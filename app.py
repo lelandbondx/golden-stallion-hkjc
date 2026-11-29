@@ -1132,7 +1132,10 @@ with tab1:
                                 true_p5_fb = df_runners[rem_mask].sort_values(by='gs_score', ascending=False).iloc[0]
                                 rem_droppers = rem_df[rem_df['is_exotic_class_dropper'].astype(bool) & (pd.to_numeric(rem_df.get('gs_score', 0), errors='coerce').fillna(0) >= 5.0)] if 'is_exotic_class_dropper' in rem_df.columns else pd.DataFrame()
                                 rem_p5_quals = rem_df[rem_df['pick5_qualifier_reason'].fillna('').astype(str).str.len() > 0] if 'pick5_qualifier_reason' in rem_df.columns else pd.DataFrame()
-                                if not rem_droppers.empty:
+                                rem_key = rem_df[rem_df['name'].str.upper().isin(key_runners)] if key_runners else pd.DataFrame()
+                                if not rem_key.empty:
+                                    chosen_p5 = rem_key.sort_values(by='gs_score', ascending=False).iloc[0]
+                                elif not rem_droppers.empty:
                                     chosen_p5 = rem_droppers.sort_values(by='gs_score', ascending=False).iloc[0]
                                 elif not rem_p5_quals.empty:
                                     chosen_p5 = rem_p5_quals.sort_values(by='gs_score', ascending=False).iloc[0]
