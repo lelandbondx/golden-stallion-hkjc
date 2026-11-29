@@ -1,6 +1,6 @@
 {
   "bot": "grok_bot",
-  "built_at": "2026-11-24T18:38:43.774718-05:00",
+  "built_at": "2026-11-29T07:46:01.603012-08:00",
   "schema_version": "1",
   "meetings": [
     {
@@ -50,9 +50,33 @@
       ],
       "records_missing_keys": 0,
       "records_missing_horse_code": 0
+    },
+    {
+      "meeting_date": "2026-11-25",
+      "venue": "HV",
+      "generated_at": "2026-11-25T13:03:30-05:00",
+      "records": 58,
+      "files": [
+        "2026-11-25_HV.json",
+        "2026-11-25_HV.md"
+      ],
+      "records_missing_keys": 0,
+      "records_missing_horse_code": 0
+    },
+    {
+      "meeting_date": "2026-11-29",
+      "venue": "ST",
+      "generated_at": "2026-11-29T08:03:00-05:00",
+      "records": 72,
+      "files": [
+        "2026-11-29_ST.json",
+        "2026-11-29_ST.md"
+      ],
+      "records_missing_keys": 0,
+      "records_missing_horse_code": 0
     }
   ],
-  "total_rows": 212,
+  "total_rows": 342,
   "files": [
     "2026-11-11_HV.json",
     "2026-11-11_HV.md",
@@ -62,8 +86,12 @@
     "2026-11-18_HV.md",
     "2026-11-22_ST.json",
     "2026-11-22_ST.md",
+    "2026-11-25_HV.json",
+    "2026-11-25_HV.md",
+    "2026-11-29_ST.json",
+    "2026-11-29_ST.md",
     "all_ev_records.csv",
     "schema.md"
   ],
-  "notes": "1 record (2026-11-11 HV, QUICK CONTRIBUTION) has blank race_no by design (eligibility note). 2026-11-22 ST added in this run."
+  "notes": "1 record (2026-11-11 HV, QUICK CONTRIBUTION) has blank race_no by design (eligibility note). 2026-11-25 HV and 2026-11-29 ST added in this run."
 }
