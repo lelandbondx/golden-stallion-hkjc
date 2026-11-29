@@ -1,18 +1,17 @@
 {
   "overall_status": "warn",
-  "updated_at": "2026-11-29T03:42:46Z",
+  "updated_at": "2026-11-29T05:49:35Z",
   "components": {
     "scraper": {
-      "status": "ok",
-      "last_attempt_at": "2026-11-29T03:42:43Z",
-      "last_success_at": "2026-11-29T03:42:43Z",
+      "status": "warn",
+      "last_attempt_at": "2026-11-29T05:49:35Z",
+      "last_success_at": "2026-11-29T04:22:27Z",
       "metrics": {
-        "source": "live_html_racecard",
+        "source": "cache",
         "meeting_date": "2026-11-29",
-        "meetings_count": 2,
-        "races_count": 11
+        "cache_age_s": 5226.9
       },
-      "error": null
+      "error": "Fell back to cached meeting after live error: GraphQL (GraphQL returned empty activeMeetings) & HTML racecard error: Could not parse Race 1 header/table from HKJC HTML racecard"
     },
     "incident_memory": {
       "status": "ok",
