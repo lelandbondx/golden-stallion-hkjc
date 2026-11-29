@@ -1,0 +1,593 @@
+{
+ "meeting_id": "ST-20261129",
+ "meeting_date": "2026-11-29",
+ "venue": "ST",
+ "description": "Sha Tin Turf C / AWT (R2, R8), 11 races (227-237), going GOOD, first race 12:45 HKT; official results for all 11 races and stewards report (labelled interim; summary section complete) published; reviewed after the last race",
+ "status": "FLAGGED",
+ "reviewed_at": "2026-11-29T04:45:33-08:00",
+ "records_count": 41,
+ "horses_with_records": 26,
+ "summary": {
+  "bleeding": [
+   "BLAZING WIND (R8, 5th): bled from both nostrils (nostril), SECOND bleed: ineligible to run in any Club race (compulsory retirement); prior bleed 09/01/2024 after barrier trial",
+   "HAPPY SHOOTER (R11, 12th): bled from both nostrils (nostril), SECOND bleed: ineligible to run in any Club race (compulsory retirement); prior bleed 13/06/2026",
+   "AMAZING DUCK (R1, 11th), ALABAMA SONG (R1, 10th), E HO HO (R2, 9th), COPARTNER A I (R3, 7th): substantial blood in trachea on endoscopy (tracheal): official vet exam (AMAZING DUCK: 3rd tracheal-blood entry on vet page, last 25/10/2026 passed 20/11/2026)"
+  ],
+  "irregular_heart": [],
+  "lameness": [
+   "TRIPLE FORTUNE (R10, withdrawn 28.11 on vet advice): lame right fore: official vet exam (ENTERPRISE TRIUMPH promoted from standby, won R10)"
+  ],
+  "injury": [
+   "GOLD LIGHTAN (R8 standby, withdrawn 26.11): right front tendon injury: official vet exam",
+   "YEE CHEONG BRIGHT (R11, withdrawn 26.11): right front tendon injury: official vet exam (HAPPY YOUMZAIN promoted from standby, finished 8th)",
+   "POWER OF VITAM (R9, withdrawn 27.11): head wound: official vet exam (SMART AVENUE promoted from standby)",
+   "SIX PACK (R7, 10th): jockey concerned with action over final 200m, vet inspection no significant findings: official vet exam",
+   "STANLEY EXPRESS (R3) hit a rail entering the track, TYCOON EXPRESS (R6) replaced plate: both passed suitable by Veterinary Officer (non-material, no requirement)"
+  ],
+  "disappointing_performance": [
+   "BABY SAKURA (R7, 11th): barrier trial + official vet exam (vet inspection no significant findings)",
+   "SMART GOLF (R8, 11th): barrier trial + official vet exam (vet inspection no significant findings; vet page: bled 31/05/2026, lame 12/04/2026, fetlock injury 03/08/2026, all passed)"
+  ],
+  "stalls_test_requirements": [
+   "GIANT SPIRIT (R2, 3rd; difficult to load, start delayed)",
+   "HAPPY YOUMZAIN (R11, 8th; bounded at start)"
+  ],
+  "barrier_trial_requirements": [
+   "BABY SAKURA",
+   "SMART GOLF"
+  ],
+  "vet_exam_requirements": [
+   "AMAZING DUCK",
+   "ALABAMA SONG",
+   "E HO HO",
+   "COPARTNER A I",
+   "SIX PACK",
+   "BABY SAKURA",
+   "SMART GOLF",
+   "GOLD LIGHTAN",
+   "POWER OF VITAM",
+   "TRIPLE FORTUNE",
+   "YEE CHEONG BRIGHT"
+  ],
+  "compulsory_retirement": [
+   "BLAZING WIND",
+   "HAPPY SHOOTER"
+  ],
+  "suspensions": [],
+  "integrity": [
+   "R1: Stewards considered a protest/objection re CHILL MASTER (2nd) contacting THE ALL ROUNDER (1st, won by a nose) near the 100m and declined to lodge one; result unchanged",
+   "R2: apprentice H Y Yuen (GIANT LEAP, 10th) questioned on tactics: error of judgement agreed in early stages, home-straight tactics found reasonable; no charge"
+  ],
+  "clearances": [
+   "None from re-check of open items. Bookkeeping only: UNSTOPPAPLE (official vet exam passed 19/11/2026) and SPEEDY PATCH (passed 20/11/2026) pending flags now superseded"
+  ],
+  "other": [
+   "Severe reprimand: A Badel (LOVE TOGETHER R5); reprimand: B Avdulla (TRINITY TREASURE R6); warnings: P N Wong (TEN LOVES R4, shifting out), A Badel (ALL ARE MINE R6, shifting out), J Orman (GOLD TAOGETHER R9, riding out)",
+   "Fines $2,000 each: J Orman (GUTSY BRAVO) and A Atzeni (SPEEDY POWER) R3 for weighing out with incorrect saddle cloth",
+   "S Osborne indisposed: riding changes made for 27 Nov (7 races) per stewards' summary",
+   "Races 6 and 7 put back 5 minutes; track not rolled; going GOOD (Turf R1,3-7,9-11; AWT R2,8); penetrometer 2.72",
+   "Prior-meeting laboratory tests (18.11.26: Star Brose, Young Fighter, Golden Friendship, Mapogo, Lean Master, Never Settle, Better And Better, Gazeley, Red Brick Warrior, Falcon Hunter, Private Wealth, Georgian Sigma, Country Pride, Prestige Good, Windlord, Motor, Amazing Kid, Virtus Glory, Danica's Choice, Savvy Brilliant) all negative",
+   "No suspension, careless-riding or irregular-heart item in the interim report summary; report is labelled interim and will be finalised after the meeting (re-check for additions)"
+  ]
+ },
+ "open_items": [
+  {
+   "horse_id": "HK_2022_H455",
+   "horse_name": "MONTA FRUTTA",
+   "remaining": [
+    "compulsory retirement"
+   ],
+   "since": "2026-11-04"
+  },
+  {
+   "horse_id": "HK_2023_J332",
+   "horse_name": "TELECOM POWER",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-04"
+  },
+  {
+   "horse_id": "HK_2025_L142",
+   "horse_name": "LIVE WIRE",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-04"
+  },
+  {
+   "horse_id": "HK_2025_L193",
+   "horse_name": "ALL OUT FOR SIX",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-04"
+  },
+  {
+   "horse_id": "HK_2023_J294",
+   "horse_name": "TURF PHOENIX",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-08"
+  },
+  {
+   "horse_id": "HK_2025_L305",
+   "horse_name": "KANSAS",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-08"
+  },
+  {
+   "horse_id": "HK_2024_K238",
+   "horse_name": "PERFECTDAY",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-08"
+  },
+  {
+   "horse_id": "HK_2024_K032",
+   "horse_name": "SKY JEWELLERY",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-08"
+  },
+  {
+   "horse_id": "HK_2024_K308",
+   "horse_name": "CIRCUIT CENTURY",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-11"
+  },
+  {
+   "horse_id": "HK_2025_L238",
+   "horse_name": "HYMNBOOK",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-11"
+  },
+  {
+   "horse_id": "HK_2023_J050",
+   "horse_name": "AWESOME FLUKE",
+   "remaining": [
+    "stalls test"
+   ],
+   "since": "2026-11-11"
+  },
+  {
+   "horse_id": "HK_2025_L028",
+   "horse_name": "HELENE SUPAFEELING",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-05"
+  },
+  {
+   "horse_id": "HK_2024_K228",
+   "horse_name": "FLYING TING LOK",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-25"
+  },
+  {
+   "horse_id": "HK_2024_K334",
+   "horse_name": "LUNAR DASH",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-18"
+  },
+  {
+   "horse_id": "HK_2023_J501",
+   "horse_name": "CIRCUIT DUFFY",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-14"
+  },
+  {
+   "horse_id": "HK_2024_K399",
+   "horse_name": "HAPPY ACTION",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-13"
+  },
+  {
+   "horse_id": "HK_2023_J224",
+   "horse_name": "GOOD GOOD",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-14"
+  },
+  {
+   "horse_id": "HK_2020_E356",
+   "horse_name": "LUCKY WITH YOU",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-14"
+  },
+  {
+   "horse_id": "HK_2024_K527",
+   "horse_name": "FOREST KING",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-14"
+  },
+  {
+   "horse_id": "HK_2025_L398",
+   "horse_name": "VOYAGE HORIZON",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-14"
+  },
+  {
+   "horse_id": "HK_2019_D241",
+   "horse_name": "SUPER HONG KONG",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-18"
+  },
+  {
+   "horse_id": "HK_2024_K203",
+   "horse_name": "MORGAN SUCCESS",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-18"
+  },
+  {
+   "horse_id": "HK_2025_L248",
+   "horse_name": "PRESTIGE WIN",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-17"
+  },
+  {
+   "horse_id": "HK_2025_L328",
+   "horse_name": "TURBO JEFFERIES",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2024_K456",
+   "horse_name": "SO MY FOLKS",
+   "remaining": [
+    "compulsory retirement"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L458",
+   "horse_name": "REBORN HERO",
+   "remaining": [
+    "barrier trial"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L533",
+   "horse_name": "S AND S GLORY",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-20"
+  },
+  {
+   "horse_id": "HK_2023_J116",
+   "horse_name": "WINNING MONEY",
+   "remaining": [
+    "further assessment of heart condition"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L434",
+   "horse_name": "SHANGHAI WARRIOR",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L419",
+   "horse_name": "HARVEST MOON",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L347",
+   "horse_name": "MIGHTY PROFIT",
+   "remaining": [
+    "barrier practice",
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2026_M035",
+   "horse_name": "AUTUMN KING",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2024_K458",
+   "horse_name": "SUPER GOLDENDRAGON",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2024_K902",
+   "horse_name": "DOCKLANDS",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-21"
+  },
+  {
+   "horse_id": "HK_2024_K180",
+   "horse_name": "SUPER STRONG KID",
+   "remaining": [
+    "barrier trial (around a bend, 2 consecutive)",
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L409",
+   "horse_name": "GREAT LEGEND",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2024_K122",
+   "horse_name": "EMBLAZON",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L563",
+   "horse_name": "FIRE DRAGON",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L074",
+   "horse_name": "STARRY SHOW",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-25"
+  },
+  {
+   "horse_id": "HK_2024_K517",
+   "horse_name": "ORIGIN OF FORM",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-25"
+  },
+  {
+   "horse_id": "HK_2025_L221",
+   "horse_name": "QUANTUM CLOUD",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-25"
+  },
+  {
+   "horse_id": "HK_2023_J231",
+   "horse_name": "SUNDAY'S SERENADE",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-24"
+  },
+  {
+   "horse_id": "HK_2024_K252",
+   "horse_name": "ENTHRALLED",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-25"
+  },
+  {
+   "horse_id": "HK_2024_K397",
+   "horse_name": "KING OF SELECTION",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-25"
+  },
+  {
+   "horse_id": "HK_2022_H392",
+   "horse_name": "AMAZING DUCK",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2024_K480",
+   "horse_name": "ALABAMA SONG",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2025_L119",
+   "horse_name": "E HO HO",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2025_L280",
+   "horse_name": "COPARTNER A I",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2025_L169",
+   "horse_name": "GIANT SPIRIT",
+   "remaining": [
+    "stalls test"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2025_L529",
+   "horse_name": "HAPPY YOUMZAIN",
+   "remaining": [
+    "stalls test"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2024_K061",
+   "horse_name": "SIX PACK",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2025_L230",
+   "horse_name": "BABY SAKURA",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2025_L004",
+   "horse_name": "SMART GOLF",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2023_J157",
+   "horse_name": "BLAZING WIND",
+   "remaining": [
+    "compulsory retirement"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2023_J427",
+   "horse_name": "HAPPY SHOOTER",
+   "remaining": [
+    "compulsory retirement"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2026_M072",
+   "horse_name": "GOLD LIGHTAN",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-26"
+  },
+  {
+   "horse_id": "HK_2025_L171",
+   "horse_name": "POWER OF VITAM",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-27"
+  },
+  {
+   "horse_id": "HK_2025_L302",
+   "horse_name": "TRIPLE FORTUNE",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-28"
+  },
+  {
+   "horse_id": "HK_2026_M068",
+   "horse_name": "YEE CHEONG BRIGHT",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-26"
+  }
+ ],
+ "sources_checked": [
+  "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST",
+  "https://racing.hkjc.com/en-us/local/information/localresults?racedate=2026/11/29&Racecourse=ST&RaceNo=1..11",
+  "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=<id> (15 flagged/withdrawn horses + 47 open-item horses; 7 open-item horses redirect, no vet table)",
+  "https://racing.hkjc.com/en-us/local/information/btresult (newest 27/11/2026)",
+  "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=11",
+  "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=12",
+  "https://racing.hkjc.com/racing/english/racing-widget/meetingreminder.aspx",
+  "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1 (No information)"
+ ],
+ "source_gaps": [
+  "Stewards report is labelled interim; summary section used. Re-check for the final version (possible suspensions/inquiries).",
+  "HKJC horse vet pages show no 29/11 (or 26-28/11 withdrawal) entries yet for the 15 newly flagged horses (stewards report only source).",
+  "Awesome Fluke (J050) stalls test 16/11/2026: result still unpublished.",
+  "No barrier trial since 27/11/2026 on btresult page; no open-item horse in the 27/11 trial results.",
+  "HV 02/12 racecard not declared yet (racecard page returns No information), so no runner cross-match possible.",
+  "7 open-item horses (MONTA FRUTTA, TELECOM POWER, TURF PHOENIX, CIRCUIT CENTURY, CIRCUIT DUFFY, SO MY FOLKS, TURBO JEFFERIES) redirect on the vet page (retired/sold, no vet table); statuses left as recorded."
+ ],
+ "replay_bot_coverage": "Replay Bot /workspace/replays/2026-11-29/trip_notes.csv (145 rows, read-only): finishing positions match official localresults for all 11 races (0 mismatches, 0 missing runners); all 15 vet/stalls/withdrawn horses (AMAZING DUCK, ALABAMA SONG, E HO HO, GIANT SPIRIT, COPARTNER A I, SIX PACK, BABY SAKURA, BLAZING WIND, SMART GOLF, HAPPY YOUMZAIN, HAPPY SHOOTER, GOLD LIGHTAN, POWER OF VITAM, TRIPLE FORTUNE, YEE CHEONG BRIGHT) present with the official vet wording. Nothing material missed.",
+ "notes": "Facts only. Results verified from official localresults pages; winners R1-R11: THE ALL ROUNDER, MEGA CAPTAIN, SPEEDY POWER, SAMARKAND, JUMBO TREASURE, KINGMAN REEF, PACKING FIGHTER, PEJIBAYE, FLYING LUCK, ENTERPRISE TRIUMPH, SPICY STANDARD."
+}

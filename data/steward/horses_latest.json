@@ -67,7 +67,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2022_H455 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H455"
  },
  "HK_2024_K073": {
@@ -101,7 +101,7 @@
    "category": "tracheal_blood",
    "event_date": "2026-11-04",
    "meeting_id": "HV-20261104",
-   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse\u2019s trachea.",
+   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.",
    "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261104"
   },
   "passed_on": null,
@@ -119,7 +119,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J332 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J332"
  },
  "HK_2024_K112": {
@@ -146,20 +146,20 @@
   "horse_id": "HK_2025_L205",
   "horse_code": "L205",
   "horse_name": "UNSTOPPAPLE",
-  "status": "pending",
+  "status": "cleared",
   "latest_entry": {
    "record_id": "cf73adda27728136dfe7e06b0cbac689ae62c493",
    "record_type": "flag",
    "category": "tracheal_blood",
    "event_date": "2026-11-04",
    "meeting_id": "HV-20261104",
-   "finding_verbatim": "After the race an endoscopic examination was conducted on UNSTOPPAPLE at the request of Trainer C S Shum. The Veterinary Surgeon said this examination showed a substantial amount of blood in the horse\u2019s trachea.",
+   "finding_verbatim": "After the race an endoscopic examination was conducted on UNSTOPPAPLE at the request of Trainer C S Shum. The Veterinary Surgeon said this examination showed a substantial amount of blood in the horse’s trachea.",
    "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261104"
   },
   "passed_on": "2026-11-19",
   "open_requirements": [],
-  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L205 (6 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L205 (8 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L205"
  },
  "HK_2025_L330": {
@@ -231,7 +231,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L142 (3 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L142"
  },
  "HK_2025_L193": {
@@ -263,7 +263,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L193 (4 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L193"
  },
  "HK_2023_J294": {
@@ -294,7 +294,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J294 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J294"
  },
  "HK_2025_L305": {
@@ -308,7 +308,7 @@
    "category": "tracheal_blood",
    "event_date": "2026-11-08",
    "meeting_id": "ST-20261108",
-   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse\u2019s trachea.",
+   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.",
    "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261108"
   },
   "passed_on": null,
@@ -325,7 +325,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L305 (4 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L305"
  },
  "HK_2025_L265": {
@@ -397,7 +397,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K238 (3 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K238"
  },
  "HK_2024_K032": {
@@ -429,7 +429,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K032 (5 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K032"
  },
  "HK_2025_L016": {
@@ -443,7 +443,7 @@
    "category": "tracheal_blood",
    "event_date": "2026-11-08",
    "meeting_id": "ST-20261108",
-   "finding_verbatim": "After the race an endoscopic examination was conducted on MAJESTIC VALOUR at the request of Trainer C S Shum. The Veterinary Surgeon said this examination showed a substantial amount of blood in the horse\u2019s trachea.",
+   "finding_verbatim": "After the race an endoscopic examination was conducted on MAJESTIC VALOUR at the request of Trainer C S Shum. The Veterinary Surgeon said this examination showed a substantial amount of blood in the horse’s trachea.",
    "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261108"
   },
   "passed_on": "2026-11-26",
@@ -480,7 +480,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K308 (6 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K308"
  },
  "HK_2025_L339": {
@@ -514,7 +514,7 @@
    "category": "tracheal_blood",
    "event_date": "2026-11-11",
    "meeting_id": "HV-20261111",
-   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse\u2019s trachea.",
+   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.",
    "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261111"
   },
   "passed_on": null,
@@ -531,7 +531,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L238 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L238"
  },
  "HK_2023_J050": {
@@ -572,14 +572,14 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J050 (5 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J050"
  },
  "HK_2025_L104": {
   "horse_id": "HK_2025_L104",
   "horse_code": "L104",
   "horse_name": "SPEEDY PATCH",
-  "status": "pending",
+  "status": "cleared",
   "latest_entry": {
    "record_id": "64359bfa215f2780b2d50269c87a203b4eb3d738",
    "record_type": "flag",
@@ -591,8 +591,8 @@
   },
   "passed_on": "2026-11-20",
   "open_requirements": [],
-  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L104 (5 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L104 (6 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L104"
  },
  "HK_2025_L028": {
@@ -623,7 +623,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L028 (3 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L028"
  },
  "HK_2025_L177": {
@@ -697,7 +697,7 @@
    "category": "riding_offence",
    "event_date": "2026-11-04",
    "meeting_id": "HV-20261104",
-   "finding_verbatim": "Whip Rule Offences \u2013 1 November 2026 Happy Valley Racemeeting: Apprentice H Y Yuen (SUPER SIXTY) \u2013 2 consecutive strides near the 200 Metres (5th offence last 200 rides) \u2013 A fine of $8,000",
+   "finding_verbatim": "Whip Rule Offences – 1 November 2026 Happy Valley Racemeeting: Apprentice H Y Yuen (SUPER SIXTY) – 2 consecutive strides near the 200 Metres (5th offence last 200 rides) – A fine of $8,000",
    "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261104"
   },
   "passed_on": null,
@@ -797,7 +797,7 @@
    "category": "tracheal_blood",
    "event_date": "2026-11-25",
    "meeting_id": "HV-20261125",
-   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse\u2019s trachea.",
+   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.",
    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=20261125"
   },
   "passed_on": null,
@@ -814,7 +814,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K228 (3 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K228"
  },
  "HK_2024_K334": {
@@ -846,7 +846,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K334 (3 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K334"
  },
  "HK_2024_K356": {
@@ -960,7 +960,7 @@
    "category": "riding_offence",
    "event_date": "2026-10-28",
    "meeting_id": "ST-20261114",
-   "finding_verbatim": "C L Chau (suspended: 29/11 - 02/12\uff0cresuming: 03/12)",
+   "finding_verbatim": "C L Chau (suspended: 29/11 - 02/12，resuming: 03/12)",
    "source_url": "https://racing.hkjc.com/racing/english/racing-widget/meetingreminder.aspx"
   },
   "passed_on": null,
@@ -1266,7 +1266,7 @@
   "passed_on": "2026-09-21",
   "open_requirements": [],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L154 (5 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L154"
  },
  "HK_2023_J545": {
@@ -1498,7 +1498,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J501 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J501"
  },
  "HK_2025_L060": {
@@ -1549,7 +1549,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K399 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K399"
  },
  "HK_2023_J224": {
@@ -1581,7 +1581,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J224 (4 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J224"
  },
  "HK_2020_E356": {
@@ -1612,7 +1612,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2020_E356 (8 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2020_E356"
  },
  "HK_2024_K527": {
@@ -1644,7 +1644,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K527 (5 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K527"
  },
  "HK_2025_L398": {
@@ -1676,7 +1676,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L398 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L398"
  },
  "HK_2025_L438": {
@@ -1727,7 +1727,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2019_D241 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2019_D241"
  },
  "HK_2024_K203": {
@@ -1759,7 +1759,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K203 (3 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K203"
  },
  "HK_2025_L248": {
@@ -1791,7 +1791,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L248 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L248"
  },
  "HK_2024_K434": {
@@ -1863,7 +1863,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L328 (3 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L328"
  },
  "HK_2024_K456": {
@@ -1894,7 +1894,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K456 (1 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K456"
  },
  "HK_2025_L458": {
@@ -1925,7 +1925,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L458 (1 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L458"
  },
  "HK_2025_L533": {
@@ -1956,7 +1956,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L533 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L533"
  },
  "HK_2023_J116": {
@@ -1987,7 +1987,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J116 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J116"
  },
  "HK_2025_L434": {
@@ -2001,7 +2001,7 @@
    "category": "tracheal_blood",
    "event_date": "2026-11-22",
    "meeting_id": "ST-20261122",
-   "finding_verbatim": "After the race an endoscopic examination was conducted on SHANGHAI WARRIOR at the request of Trainer C S Shum. The Veterinary Surgeon said this examination showed a substantial amount of blood in the horse\u2019s trachea.",
+   "finding_verbatim": "After the race an endoscopic examination was conducted on SHANGHAI WARRIOR at the request of Trainer C S Shum. The Veterinary Surgeon said this examination showed a substantial amount of blood in the horse’s trachea.",
    "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261122"
   },
   "passed_on": null,
@@ -2018,7 +2018,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L434 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L434"
  },
  "HK_2025_L419": {
@@ -2050,7 +2050,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L419 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L419"
  },
  "HK_2026_M010": {
@@ -2103,7 +2103,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L347 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L347"
  },
  "HK_2026_M035": {
@@ -2117,7 +2117,7 @@
    "category": "tracheal_blood",
    "event_date": "2026-11-22",
    "meeting_id": "ST-20261122",
-   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse\u2019s trachea.",
+   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.",
    "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261122"
   },
   "passed_on": null,
@@ -2134,7 +2134,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2026_M035 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M035"
  },
  "HK_2024_K458": {
@@ -2166,7 +2166,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K458 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K458"
  },
  "HK_2024_K902": {
@@ -2197,7 +2197,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K902 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K902"
  },
  "HK_2024_K180": {
@@ -2229,7 +2229,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K180 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K180"
  },
  "HK_2025_L409": {
@@ -2260,7 +2260,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L409 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L409"
  },
  "HK_2024_K122": {
@@ -2292,7 +2292,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K122 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K122"
  },
  "HK_2025_L563": {
@@ -2324,7 +2324,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L563 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L563"
  },
  "HK_2025_L445": {
@@ -2396,7 +2396,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L074 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L074"
  },
  "HK_2024_K517": {
@@ -2428,7 +2428,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K517 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K517"
  },
  "HK_2025_L221": {
@@ -2460,7 +2460,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L221 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L221"
  },
  "HK_2023_J231": {
@@ -2492,7 +2492,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J231 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J231"
  },
  "HK_2024_K252": {
@@ -2506,7 +2506,7 @@
    "category": "tracheal_blood",
    "event_date": "2026-11-25",
    "meeting_id": "HV-20261125",
-   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse\u2019s trachea.",
+   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.",
    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=20261125"
   },
   "passed_on": null,
@@ -2523,7 +2523,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K252 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K252"
  },
  "HK_2024_K397": {
@@ -2537,7 +2537,7 @@
    "category": "tracheal_blood",
    "event_date": "2026-11-25",
    "meeting_id": "HV-20261125",
-   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse\u2019s trachea.",
+   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.",
    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=20261125"
   },
   "passed_on": null,
@@ -2554,7 +2554,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K397 (2 rows)",
-  "last_checked": "2026-11-28T07:55:00-05:00",
+  "last_checked": "2026-11-29T04:45:33-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K397"
  },
  "HK_2024_K379": {
@@ -2708,7 +2708,7 @@
    "category": "administrative",
    "event_date": "2026-11-25",
    "meeting_id": "HV-20261125",
-   "finding_verbatim": "After weighing out and whilst the horse was in the Parade Ring, S Osborne became ill and was stood down by the Club\u2019s Chief Medical Officer. As such permission was given for H Bentley to be substituted as the rider of CALL ME SUCCESS.",
+   "finding_verbatim": "After weighing out and whilst the horse was in the Parade Ring, S Osborne became ill and was stood down by the Club’s Chief Medical Officer. As such permission was given for H Bentley to be substituted as the rider of CALL ME SUCCESS.",
    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=20261125"
   },
   "passed_on": null,
@@ -2716,5 +2716,692 @@
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K462 (1 rows)",
   "last_checked": "2026-11-27T07:46:08-05:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K462"
+ },
+ "HK_2022_H392": {
+  "horse_id": "HK_2022_H392",
+  "horse_code": "H392",
+  "horse_name": "AMAZING DUCK",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "455062e420c997a1b1cfe2c02664e0afccc484bd",
+   "record_type": "flag",
+   "category": "tracheal_blood",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": "2026-11-20",
+  "open_requirements": [
+   {
+    "record_id": "950a5c9c3425f13b23e3724e7d9e23f18633b37c",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-29",
+    "requirement": "official vet exam",
+    "remaining": [
+     "official vet exam"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2022_H392 (3 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H392"
+ },
+ "HK_2024_K480": {
+  "horse_id": "HK_2024_K480",
+  "horse_code": "K480",
+  "horse_name": "ALABAMA SONG",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "b2f5c6a3f09dbf0b3701ce24b87c8c34c99bc251",
+   "record_type": "flag",
+   "category": "tracheal_blood",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [
+   {
+    "record_id": "ef591c92c8912ef09ea98d2f70a804a18a7421b6",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-29",
+    "requirement": "official vet exam",
+    "remaining": [
+     "official vet exam"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2024_K480 (2 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K480"
+ },
+ "HK_2025_L119": {
+  "horse_id": "HK_2025_L119",
+  "horse_code": "L119",
+  "horse_name": "E HO HO",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "0c22bd1a662b78e72cbba9d7ffc1dbb960a616e2",
+   "record_type": "flag",
+   "category": "tracheal_blood",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": "2026-02-27",
+  "open_requirements": [
+   {
+    "record_id": "fd6c357ece4da2dea8e20551a7ef7f0b333c46b4",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-29",
+    "requirement": "official vet exam",
+    "remaining": [
+     "official vet exam"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L119 (3 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L119"
+ },
+ "HK_2025_L280": {
+  "horse_id": "HK_2025_L280",
+  "horse_code": "L280",
+  "horse_name": "COPARTNER A I",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "3e230bc4792de3c20804c99828affc5d71f4049d",
+   "record_type": "flag",
+   "category": "tracheal_blood",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [
+   {
+    "record_id": "e4173f24d44fac6b5680fb1550c3faed75eb686b",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-29",
+    "requirement": "official vet exam",
+    "remaining": [
+     "official vet exam"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L280 (2 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L280"
+ },
+ "HK_2025_L169": {
+  "horse_id": "HK_2025_L169",
+  "horse_code": "L169",
+  "horse_name": "GIANT SPIRIT",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "794aecf3e892ece39273dc7ac54f17b442ea06a2",
+   "record_type": "flag",
+   "category": "racing_manners",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "The start was delayed when GIANT SPIRIT proved difficult to load.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": "2026-04-14",
+  "open_requirements": [
+   {
+    "record_id": "bb7f4b076d5f1f63d06c19d4c0f57fe82244b2bc",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-29",
+    "requirement": "stalls test",
+    "remaining": [
+     "stalls test"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L169 (3 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L169"
+ },
+ "HK_2025_L529": {
+  "horse_id": "HK_2025_L529",
+  "horse_code": "L529",
+  "horse_name": "HAPPY YOUMZAIN",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "fa47dc45223ede067638e95edf21bd8ca0cc1b1f",
+   "record_type": "flag",
+   "category": "racing_manners",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "As the start was effected bounded and as a result lost ground.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [
+   {
+    "record_id": "5a091021c78055933a489b4927174efe3d052a91",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-29",
+    "requirement": "stalls test",
+    "remaining": [
+     "stalls test"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L529 (2 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L529"
+ },
+ "HK_2024_K061": {
+  "horse_id": "HK_2024_K061",
+  "horse_code": "K061",
+  "horse_name": "SIX PACK",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "604c84151bd3e29ee08ca27f6064536bb771618c",
+   "record_type": "flag",
+   "category": "other",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "L Ferraris reported ... he had some concerns with its action over the final 200 Metres. A veterinary inspection immediately following the race did not show any significant findings.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [
+   {
+    "record_id": "2a5e462d8ab437c4dfc044d0acee5cc3c44e830d",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-29",
+    "requirement": "official vet exam",
+    "remaining": [
+     "official vet exam"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2024_K061 (2 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K061"
+ },
+ "HK_2025_L230": {
+  "horse_id": "HK_2025_L230",
+  "horse_code": "L230",
+  "horse_name": "BABY SAKURA",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "01efa2a54b3dbbbd6679ac569a3470b95c5ffe9f",
+   "record_type": "flag",
+   "category": "administrative",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "The performance of BABY SAKURA, a last start winner, was considered disappointing. A veterinary inspection immediately following the race did not show any significant findings.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [
+   {
+    "record_id": "e51012c92c87daafb0e8b7cb5fc342a8081951a4",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-29",
+    "requirement": "barrier trial + official vet exam",
+    "remaining": [
+     "barrier trial",
+     "official vet exam"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L230 (2 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L230"
+ },
+ "HK_2025_L004": {
+  "horse_id": "HK_2025_L004",
+  "horse_code": "L004",
+  "horse_name": "SMART GOLF",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "58234625f98eb53c42267fcd5789a7c9d0a2d4d0",
+   "record_type": "flag",
+   "category": "administrative",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "The performance of SMART GOLF was considered disappointing. A veterinary inspection immediately following the race did not show any significant findings.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": "2026-09-22",
+  "open_requirements": [
+   {
+    "record_id": "e57058580982771e94cd51bbbedee55dbae219f5",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-29",
+    "requirement": "barrier trial + official vet exam",
+    "remaining": [
+     "barrier trial",
+     "official vet exam"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L004 (5 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L004"
+ },
+ "HK_2023_J157": {
+  "horse_id": "HK_2023_J157",
+  "horse_code": "J157",
+  "horse_name": "BLAZING WIND",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "ecd0d93475639217b3b10a5febc63c077e008a05",
+   "record_type": "flag",
+   "category": "bleeding_nostrils",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "Noted to have bled from both nostrils after the race.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": "2026-04-30",
+  "open_requirements": [
+   {
+    "record_id": "7904929d3e9f2f04d630e2d09be5d749c562714f",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-29",
+    "requirement": "compulsory retirement",
+    "remaining": [
+     "compulsory retirement"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2023_J157 (4 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J157"
+ },
+ "HK_2023_J427": {
+  "horse_id": "HK_2023_J427",
+  "horse_code": "J427",
+  "horse_name": "HAPPY SHOOTER",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "e8f6374421d6759012fde3d6a644de8ec6479408",
+   "record_type": "flag",
+   "category": "bleeding_nostrils",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "A veterinary inspection immediately following the race found that horse to have bled from both nostrils.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": "2026-09-02",
+  "open_requirements": [
+   {
+    "record_id": "7e15f8735ffb76f022eb79a5fe2f0a2e82d818e3",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-29",
+    "requirement": "compulsory retirement",
+    "remaining": [
+     "compulsory retirement"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2023_J427 (3 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J427"
+ },
+ "HK_2026_M072": {
+  "horse_id": "HK_2026_M072",
+  "horse_code": "M072",
+  "horse_name": "GOLD LIGHTAN",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "9169e243336a0ced10bcf0f98326b0afca110a12",
+   "record_type": "flag",
+   "category": "injury",
+   "event_date": "2026-11-26",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "GOLD LIGHTAN, Standby Declared Starter, was withdrawn on 26.11.26 by order of the Stewards acting on veterinary advice (right front tendon injury).",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [
+   {
+    "record_id": "ac75342b5c6aa81ae75d46d8e1d3a1e160b669a0",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-26",
+    "requirement": "official vet exam",
+    "remaining": [
+     "official vet exam"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2026_M072 (2 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M072"
+ },
+ "HK_2025_L171": {
+  "horse_id": "HK_2025_L171",
+  "horse_code": "L171",
+  "horse_name": "POWER OF VITAM",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "b5911056773ddefc8d2916e3ba7eba594a5f8e24",
+   "record_type": "flag",
+   "category": "injury",
+   "event_date": "2026-11-27",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "Withdrawn on 27.11.26 by order of the Stewards acting on veterinary advice (head wound) and replaced by Standby Declared Starter SMART AVENUE.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [
+   {
+    "record_id": "d1e33649f08cadd8872c92467e79408744e15af1",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-27",
+    "requirement": "official vet exam",
+    "remaining": [
+     "official vet exam"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L171 (2 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L171"
+ },
+ "HK_2025_L302": {
+  "horse_id": "HK_2025_L302",
+  "horse_code": "L302",
+  "horse_name": "TRIPLE FORTUNE",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "8f8c29326140f29693081393dd430b32ffc7989c",
+   "record_type": "flag",
+   "category": "lameness",
+   "event_date": "2026-11-28",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "Withdrawn on 28.11.26 by order of the Stewards acting on veterinary advice (lame right fore) and replaced by Standby Declared Starter ENTERPRISE TRIUMPH.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [
+   {
+    "record_id": "d24d1fd7045a68530aad7661c6a3b857b0c3bde5",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-28",
+    "requirement": "official vet exam",
+    "remaining": [
+     "official vet exam"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L302 (2 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L302"
+ },
+ "HK_2026_M068": {
+  "horse_id": "HK_2026_M068",
+  "horse_code": "M068",
+  "horse_name": "YEE CHEONG BRIGHT",
+  "status": "active_requirement",
+  "latest_entry": {
+   "record_id": "6d73064c5ea06fd6ca65ebecd2c2e86dcee02cce",
+   "record_type": "flag",
+   "category": "injury",
+   "event_date": "2026-11-26",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "Withdrawn on 26.11.26 by order of the Stewards acting on veterinary advice (right front tendon injury) and replaced by Standby Declared Starter HAPPY YOUMZAIN.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [
+   {
+    "record_id": "a8a50f7f7e0953fac1586d87e27e44434cf3c48e",
+    "meeting_id": "ST-20261129",
+    "event_date": "2026-11-26",
+    "requirement": "official vet exam",
+    "remaining": [
+     "official vet exam"
+    ],
+    "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+   }
+  ],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2026_M068 (2 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M068"
+ },
+ "HK_2024_K476": {
+  "horse_id": "HK_2024_K476",
+  "horse_code": "K476",
+  "horse_name": "STANLEY EXPRESS",
+  "status": "no_requirement",
+  "latest_entry": {
+   "record_id": "6a5947e073ef47fd007f291056f6c2aec0697a8d",
+   "record_type": "flag",
+   "category": "other",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "Made contact with a rail on entering the track, was examined by the Veterinary Officer and passed suitable to race.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2024_K476 (1 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K476"
+ },
+ "HK_2024_K376": {
+  "horse_id": "HK_2024_K376",
+  "horse_code": "K376",
+  "horse_name": "TYCOON EXPRESS",
+  "status": "no_requirement",
+  "latest_entry": {
+   "record_id": "43b0ca3c855eaf8aed646cf6c96afc957fabaaf4",
+   "record_type": "flag",
+   "category": "other",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "Had its right front plate replaced in the Parade Ring, was examined by the Veterinary Officer and passed suitable to race.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2024_K376 (1 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K376"
+ },
+ "HK_2025_L052": {
+  "horse_id": "HK_2025_L052",
+  "horse_code": "L052",
+  "horse_name": "LOVE TOGETHER",
+  "status": "no_requirement",
+  "latest_entry": {
+   "record_id": "253cb8f69b40d8ac4a186fdbf94b959b6831c5af",
+   "record_type": "flag",
+   "category": "riding_offence",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "Severe reprimand: A Badel (LOVE TOGETHER) for shifting out near the 100 Metres.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L052 (1 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L052"
+ },
+ "HK_2025_L167": {
+  "horse_id": "HK_2025_L167",
+  "horse_code": "L167",
+  "horse_name": "TRINITY TREASURE",
+  "status": "no_requirement",
+  "latest_entry": {
+   "record_id": "7af53845efbbf0f48bbc8d3f152e71e9579ec224",
+   "record_type": "flag",
+   "category": "riding_offence",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "Reprimand: B Avdulla (TRINITY TREASURE) for shifting out near the 100 Metres. B Avdulla was reprimanded and advised he must stop riding and straighten his mounts when they shift ground whilst not clear.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L167 (1 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L167"
+ },
+ "HK_2025_L371": {
+  "horse_id": "HK_2025_L371",
+  "horse_code": "L371",
+  "horse_name": "TEN LOVES",
+  "status": "no_requirement",
+  "latest_entry": {
+   "record_id": "28b1b2ce701ecae36104b0bdffcf92809943583a",
+   "record_type": "flag",
+   "category": "riding_offence",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "Warning: Apprentice P N Wong (TEN LOVES) for shifting out shortly after the start.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L371 (1 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L371"
+ },
+ "HK_2022_H293": {
+  "horse_id": "HK_2022_H293",
+  "horse_code": "H293",
+  "horse_name": "ALL ARE MINE",
+  "status": "no_requirement",
+  "latest_entry": {
+   "record_id": "2a3f6425b722db7d29551e8769351e4fa9eac204",
+   "record_type": "flag",
+   "category": "riding_offence",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "Warning: A Badel (ALL ARE MINE) for shifting out near the 150 Metres.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2022_H293 (1 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H293"
+ },
+ "HK_2025_L479": {
+  "horse_id": "HK_2025_L479",
+  "horse_code": "L479",
+  "horse_name": "GOLD TAOGETHER",
+  "status": "no_requirement",
+  "latest_entry": {
+   "record_id": "37995f1940a31624231e896569958f443e25b334",
+   "record_type": "flag",
+   "category": "racing_manners",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "Warning: J Orman (GOLD TAOGETHER) re the manner in which he rode his mount out to the end of the race. The Stewards were satisfied his riding over the concluding stages did not affect the horse's finishing position.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L479 (1 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L479"
+ },
+ "HK_2025_L178": {
+  "horse_id": "HK_2025_L178",
+  "horse_code": "L178",
+  "horse_name": "GUTSY BRAVO",
+  "status": "no_requirement",
+  "latest_entry": {
+   "record_id": "6ba5294157d56c2384b1fc5a8c298220d7246ce1",
+   "record_type": "flag",
+   "category": "administrative",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "J Orman was fined the sum of $2,000 for initially presenting himself to be weighed out with the incorrect saddle cloth number.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L178 (1 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L178"
+ },
+ "HK_2025_L362": {
+  "horse_id": "HK_2025_L362",
+  "horse_code": "L362",
+  "horse_name": "SPEEDY POWER",
+  "status": "no_requirement",
+  "latest_entry": {
+   "record_id": "f6e7e2ef6a93f14fe72f1b5be5aeae0b6978d108",
+   "record_type": "flag",
+   "category": "administrative",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "A Atzeni was fined the sum of $2,000 for initially presenting himself to be weighed out with the incorrect saddle cloth number.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2025_L362 (1 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L362"
+ },
+ "HK_2023_J319": {
+  "horse_id": "HK_2023_J319",
+  "horse_code": "J319",
+  "horse_name": "CHILL MASTER",
+  "status": "no_requirement",
+  "latest_entry": {
+   "record_id": "61e6f2b066602bbc97854908e615c55fcaa396db",
+   "record_type": "integrity",
+   "category": "administrative",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "Prior to declaring weighed-in the Stewards gave consideration if there were sufficient grounds for a protest/objection following CHILL MASTER making contact with THE ALL ROUNDER approaching the 100 Metres. When the Stewards were satisfied that the contact took place due to CHILL MASTER principally shifting out, they declined to lodge a protest/objection when they formed the opinion that there were not sufficient grounds to do so.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2023_J319 (1 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J319"
+ },
+ "HK_2023_J143": {
+  "horse_id": "HK_2023_J143",
+  "horse_code": "J143",
+  "horse_name": "GIANT LEAP",
+  "status": "no_requirement",
+  "latest_entry": {
+   "record_id": "1cba09882693f2bfcaaaae70efa1993e14e29623",
+   "record_type": "integrity",
+   "category": "riding_offence",
+   "event_date": "2026-11-29",
+   "meeting_id": "ST-20261129",
+   "finding_verbatim": "When questioned if there was an opportunity to make more effort in the early stages to prevent MR DESIRA from shifting in Apprentice Yuen agreed with the Stewards that she had made an error of judgement in not riding with more vigour to hold a more forward position in the early stages as instructed. ... the Stewards found the tactics adopted by Apprentice Yuen were reasonable in the circumstances.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=2026/11/29&Racecourse=ST"
+  },
+  "passed_on": null,
+  "open_requirements": [],
+  "history_pointer": "records.jsonl rows with horse_id=HK_2023_J143 (1 rows)",
+  "last_checked": "2026-11-29T04:45:33-08:00",
+  "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J143"
  }
 }
