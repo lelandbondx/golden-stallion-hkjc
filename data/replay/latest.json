@@ -1,10 +1,10 @@
 {
  "schema_version": 2,
- "latest_meeting": "2026-11-25_HV",
- "date": "2026-11-25",
- "venue": "HV",
- "csv": "2026-11-25_HV.csv",
- "json": "2026-11-25_HV.json",
+ "latest_meeting": "2026-11-29_ST",
+ "date": "2026-11-29",
+ "venue": "ST",
+ "csv": "2026-11-29_ST.csv",
+ "json": "2026-11-29_ST.json",
  "all_csv": "all_trip_notes.csv",
  "meetings": [
   "2026-11-08_ST",
@@ -12,8 +12,9 @@
   "2026-11-14_ST",
   "2026-11-18_HV",
   "2026-11-22_ST",
-  "2026-11-25_HV"
+  "2026-11-25_HV",
+  "2026-11-29_ST"
  ],
- "generated_at": "2026-11-26T01:23:14+08:00",
- "source_fetched_at": "2026-11-26T01:23:13+08:00"
+ "generated_at": "2026-11-29T20:39:57+08:00",
+ "source_fetched_at": "2026-11-29T20:39:57+08:00"
 }
