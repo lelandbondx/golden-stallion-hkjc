@@ -718,8 +718,11 @@ def run():
             rem_eligible = rem
             
         if not rem_eligible.empty:
+            key_runner_rem = rem_eligible[rem_eligible['name'].str.upper().isin(key_runners)]
             rem_droppers = rem_eligible[rem_eligible['is_exotic_class_dropper'] & (rem_eligible['gs_score'] >= 5.0)]
-            if not rem_droppers.empty:
+            if not key_runner_rem.empty:
+                p5 = key_runner_rem.sort_values(by='gs_score', ascending=False).iloc[0]
+            elif not rem_droppers.empty:
                 p5 = rem_droppers.sort_values(by='gs_score', ascending=False).iloc[0]
             else:
                 best_sleeper = rem_eligible.sort_values(by='value_diff', ascending=False).iloc[0]
