@@ -1,11 +1,11 @@
 {
   "overall_status": "warn",
-  "updated_at": "2026-11-29T03:28:53Z",
+  "updated_at": "2026-11-29T03:30:03Z",
   "components": {
     "scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-11-29T03:28:20Z",
-      "last_success_at": "2026-11-29T03:28:20Z",
+      "last_attempt_at": "2026-11-29T03:30:03Z",
+      "last_success_at": "2026-11-29T03:30:03Z",
       "metrics": {
         "source": "live_html_racecard",
         "meeting_date": "2026-11-29",
@@ -213,12 +213,10 @@
     },
     "monitor_track_condition": {
       "status": "ok",
-      "last_attempt_at": "2026-11-14T00:24:06Z",
-      "last_success_at": "2026-11-14T00:24:06Z",
+      "last_attempt_at": "2026-11-29T03:28:57Z",
+      "last_success_at": "2026-11-29T03:28:57Z",
       "metrics": {
-        "venue": "Sha Tin",
-        "date": "2026-11-14",
-        "races": 11
+        "git_push": "success"
       },
       "error": null
     },

@@ -24,3 +24,5 @@
 {"component": "frozen_predictions", "status": "ok", "timestamp": "2026-11-29T03:28:53Z", "metrics": {"file": "frozen_predictions_20261129.json", "races_cached": 11}, "error": null}
 {"component": "frozen_predictions", "status": "ok", "timestamp": "2026-11-29T03:28:53Z", "metrics": {"file": "frozen_predictions_20261129.json", "races_cached": 11}, "error": null}
 {"component": "run_predictions", "status": "ok", "timestamp": "2026-11-29T03:28:53Z", "metrics": {"meeting_date": "2026-11-29", "venue": "Sha Tin", "races_predicted": 11}, "error": null}
+{"component": "monitor_track_condition", "status": "ok", "timestamp": "2026-11-29T03:28:57Z", "metrics": {"git_push": "success"}, "error": null}
+{"component": "scraper", "status": "ok", "timestamp": "2026-11-29T03:30:03Z", "metrics": {"source": "live_html_racecard", "meeting_date": "2026-11-29", "meetings_count": 2, "races_count": 11}, "error": null}
