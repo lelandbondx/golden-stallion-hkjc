@@ -1,78 +1,81 @@
 {
  "schema_version": "1.0",
- "run_id": "2026-11-29_0600HKT_ST_20261129",
+ "run_id": "2026-12-01_0600HKT_HV_20261202",
  "status": "ok",
- "run_time_hkt": "2026-11-29T06:00:00+08:00",
- "retrieved_at_hkt": "2026-11-29T06:17:00+08:00",
- "retrieved_at_utc": "2026-11-28T22:17:00+00:00",
- "manifest_written_at_hkt": "2026-11-29T06:18:24+08:00",
+ "run_time_hkt": "2026-12-01T06:00:00+08:00",
+ "retrieved_at_hkt": "2026-12-01T06:22:05+08:00",
+ "retrieved_at_utc": "2026-11-30T22:22:05+00:00",
+ "manifest_written_at_hkt": "2026-12-01T06:28:45+08:00",
  "window_hkt": [
-  "2026-11-29T06:00:00+08:00",
-  "2026-12-01T06:00:00+08:00"
+  "2026-12-01T06:00:00+08:00",
+  "2026-12-03T06:00:00+08:00"
  ],
  "meetings": [
   {
-   "meeting_date": "2026-11-29",
-   "venue": "ST",
-   "races": 11,
-   "runners": 155,
-   "declared": 141,
-   "standby": 14,
+   "meeting_date": "2026-12-02",
+   "venue": "HV",
+   "races": 9,
+   "runners": 126,
+   "declared": 108,
+   "standby": 18,
    "withdrawn_listed": 0
   }
  ],
  "meetings_checked_without_card": [
-  "HV 2026-11-29",
-  "HV 2026-11-30",
-  "ST 2026-11-30",
   "HV 2026-12-01",
-  "ST 2026-12-01"
+  "ST 2026-12-01",
+  "ST 2026-12-02",
+  "HV 2026-12-03",
+  "ST 2026-12-03"
  ],
  "row_counts": {
-  "declared_trials_latest_csv": 155,
-  "declared_trials_latest_json": 155,
-  "meeting_csv": 155,
-  "meeting_json": 155,
-  "trials_history": 812,
+  "declared_trials_latest_csv": 126,
+  "declared_trials_latest_json": 126,
+  "meeting_csv": 126,
+  "meeting_json": 126,
+  "trials_history": 851,
   "trials_history_seeded_this_run": 0,
-  "trials_history_new_this_run": 0
+  "trials_history_new_this_run": 39
  },
  "coverage": {
-  "runners": 155,
-  "with_trial": 155,
+  "runners": 126,
+  "with_trial": 126,
   "missing_trial": 0,
   "trial_coverage_pct": 100.0
  },
  "completeness": {
-  "complete": 155
+  "complete": 126
  },
  "flag_counts": {
   "speed_outlier_fast": {
-   "false": 134,
-   "true": 18,
-   "unknown": 3
+   "false": 112,
+   "unknown": 4,
+   "true": 10
   },
   "speed_outlier_slow": {
-   "false": 152,
-   "unknown": 3
+   "false": 119,
+   "unknown": 4,
+   "true": 3
   },
   "quality_opposition": {
-   "false": 58,
-   "unknown": 21,
-   "true": 76
+   "false": 52,
+   "unknown": 36,
+   "true": 38
   },
   "poor_finish": {
-   "false": 104,
-   "true": 51
+   "false": 76,
+   "true": 50
   },
   "stale_trial": {
-   "false": 146,
-   "true": 9
+   "false": 104,
+   "true": 22
   }
  },
  "source_failures": {
   "http_failures": [],
-  "horse_pages_unavailable": [],
+  "horse_pages_unavailable": [
+   "M071"
+  ],
   "note": "horse_pages_unavailable: HTTP 200 but stub page without rating; opponents treated as rating unavailable"
  },
  "validation": {
@@ -82,11 +85,11 @@
   "csv_json_counts_match": true
  },
  "sha256": {
-  "declared_trials_latest.csv": "411011382e9fd91ffefd68d1b14f4eec902f80e9df8970db7790b371618debd3",
-  "declared_trials_latest.json": "f577a67e6d3358d6ae58558e4db58232c9ffd12e1099cdf641de2e80edb88f5d",
-  "meeting_2026-11-29_ST.csv": "411011382e9fd91ffefd68d1b14f4eec902f80e9df8970db7790b371618debd3",
-  "meeting_2026-11-29_ST.json": "24fd4cd8a485800e781056867eaf0a5914f6d443ba2c871b81882ddbf538d339",
+  "declared_trials_latest.csv": "3cead910017d480cef4d6bd85a47bbc1d41332e03d23939a48c38d7eb8ee00c1",
+  "declared_trials_latest.json": "2b445a9c29b5863724fb2b5b844f77a8c936848dd866b717cda3134f47f94c4c",
+  "meeting_2026-12-02_HV.csv": "3cead910017d480cef4d6bd85a47bbc1d41332e03d23939a48c38d7eb8ee00c1",
+  "meeting_2026-12-02_HV.json": "f7b0e0e43d3d8a38f030ee472bf11346445954a5b636b03c72c9b008adb68288",
   "schema.md": "6ac00f3856e3407d7a880aae595d79958a25127261c366a44790506f2e1aa01f",
-  "trials_history.csv": "d7e6b4ad7a168fe1f1d18e713fd69a718cd96175455478d6045aa71d08f575e0"
+  "trials_history.csv": "5ea812ec235dcf17a37f74487d4ec7dfbef5f90090c4198867e8d249b543ae2a"
  }
 }
