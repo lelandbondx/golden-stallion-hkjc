@@ -1,11 +1,11 @@
 {
   "overall_status": "fail",
-  "updated_at": "2026-11-30T15:04:30Z",
+  "updated_at": "2026-11-30T18:47:06Z",
   "components": {
     "scraper": {
       "status": "fail",
-      "last_attempt_at": "2026-11-30T15:04:30Z",
-      "last_success_at": "2026-11-29T04:22:27Z",
+      "last_attempt_at": "2026-11-30T18:47:06Z",
+      "last_success_at": "2026-11-30T18:46:24Z",
       "metrics": {
         "source": "error"
       },
@@ -23,12 +23,12 @@
     },
     "run_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-11-30T15:04:29Z",
-      "last_success_at": "2026-11-30T15:04:29Z",
+      "last_attempt_at": "2026-11-30T18:46:30Z",
+      "last_success_at": "2026-11-30T18:46:30Z",
       "metrics": {
-        "meeting_date": "2026-11-29",
-        "venue": "Sha Tin",
-        "races_predicted": 11
+        "meeting_date": "2026-12-02",
+        "venue": "Happy Valley",
+        "races_predicted": 9
       },
       "error": null
     },
@@ -220,11 +220,11 @@
     },
     "frozen_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-11-29T03:42:46Z",
-      "last_success_at": "2026-11-29T03:42:46Z",
+      "last_attempt_at": "2026-11-30T18:46:30Z",
+      "last_success_at": "2026-11-30T18:46:30Z",
       "metrics": {
-        "file": "frozen_predictions_20261129.json",
-        "races_cached": 11
+        "file": "frozen_predictions_20261202.json",
+        "races_cached": 9
       },
       "error": null
     },

@@ -107,9 +107,11 @@ def run():
                     "p1_no": p1['no'],
                     "p1_name": p1['name'],
                     "p1_odds": float(p1.get('win_odds', 20.0)),
+                    "p1_status": p1.get('primary_reason', ''),
                     "p5_no": p5['no'],
                     "p5_name": p5['name'],
-                    "p5_odds": float(p5.get('win_odds', 20.0))
+                    "p5_odds": float(p5.get('win_odds', 20.0)),
+                    "p5_ev": float(p5.get('value_diff', 0.0))
                 })
             
             best = race_picks.iloc[0].to_dict()
@@ -464,9 +466,9 @@ def run():
             np.where(is_st_awt_1turn & (draws <= 4), 0.01, 0.0),
         )
         st_wide_draw_penalty = np.where(
-            (is_st_bend | is_st_awt_2turn) & (draws >= 11) & (df_runners['avg_first_pos'] > 3.5),
+            (is_st_bend | is_st_awt_2turn) & (draws >= 10) & (df_runners['avg_first_pos'] > 3.5),
             -0.025,
-            np.where(is_st_awt_1turn & (draws >= 11) & (df_runners['avg_first_pos'] > 3.5), -0.015, 0.0),
+            np.where(is_st_awt_1turn & (draws >= 10) & (df_runners['avg_first_pos'] > 3.5), -0.015, 0.0),
         )
 
         # Quantitative Barrier Trial Multipliers
@@ -758,7 +760,7 @@ def run():
         p1_odds_missing = bool(p1.get('odds_missing', False))
         p1_has_health_risk = bool(p1.get('has_health_risk', False))
         p1_live = (not p1_odds_missing) and (not race_odds_incomplete) and (p1_odds > 0) and (p1_odds < 20.0)
-        p1_passes_val = p1_live and (p1_odds <= 13.0) and (not p1_has_health_risk) and ((p1_prob * p1_odds > 1.0) or (p1_is_cd_dom and p1_odds >= 2.2))
+        p1_passes_val = p1_live and (p1_odds <= 13.0) and (not p1_has_health_risk) and ((p1_odds <= 6.0) or (p1_prob * p1_odds > 1.0) or (p1_is_cd_dom and p1_odds >= 2.2))
         
         # Check sprint wide+heavy split rule:
         is_sprint = (distance <= 1200)
@@ -767,7 +769,7 @@ def run():
         shifted_win_runner = None
         shifted_from_rank = None
         
-        # Helper to find if Pick 2 passes price & <=13.0 win-cap test (Picks 3-4 restricted to exotics only)
+        # Helper to find if Pick 2 passes <=6.0 high-strike window (Picks 3-4 restricted to exotics only)
         def get_best_p24_shifted():
             if race_odds_incomplete:
                 return None, None
@@ -779,7 +781,7 @@ def run():
                     c_prob = float(cand.get('model_prob', 0.0))
                     c_missing = bool(cand.get('odds_missing', False))
                     c_health = bool(cand.get('has_health_risk', False))
-                    if (not c_missing) and (not c_health) and (c_odds > 0) and (c_odds <= 13.0) and (c_prob * c_odds > 1.0):
+                    if (not c_missing) and (not c_health) and (c_odds > 0) and (c_odds <= 6.0) and ((c_odds <= 6.0) or (c_prob * c_odds > 1.0)):
                         valid.append((cand, r_idx, c_prob * c_odds))
             if valid:
                 valid.sort(key=lambda x: x[2], reverse=True)

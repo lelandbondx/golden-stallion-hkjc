@@ -1166,7 +1166,7 @@ with tab1:
                                     and bool(p1_row_f.get('had_excuse', False))
                                 )
                                 p1_live = (p1_o > 0) and (p1_o < 20.0)
-                                p1_pass = p1_live and (p1_o <= 13.0) and (not p1_h) and ((p1_p * p1_o > 1.0) or (p1_is_cd_dom_f and p1_o >= 2.2))
+                                p1_pass = p1_live and (p1_o <= 13.0) and (not p1_h) and ((p1_o <= 6.0) or (p1_p * p1_o > 1.0) or (p1_is_cd_dom_f and p1_o >= 2.2))
                                 
                                 df_runners['win_stake_active'] = 0
                                 df_runners.loc[df_runners['card_rank'] != 1, 'primary_reason'] = ""
@@ -1176,12 +1176,12 @@ with tab1:
                                 elif p1_live:
                                     p1_reason_suffix = "Exotic / Place key only — odds > 13.0 win cap" if p1_o > 13.0 else "Winning-horse pick / exotic key only — no win stake"
                                     df_runners.loc[p1_idx, 'primary_reason'] = f"Top GS Score ({safe_fmt(df_runners.loc[p1_idx, 'gs_score'])}) - {p1_reason_suffix}"
-                                    # Pick 1 failed -> check strictly Pick 2 (Picks 3-4 restricted to exotics only)
+                                    # Pick 1 failed -> check strictly Pick 2 within <=6.0 high-strike window (Picks 3-4 restricted to exotics only)
                                     p24_mask = df_runners['card_rank'] == 2
                                     p24_df = df_runners[p24_mask].copy()
                                     if not p24_df.empty:
                                         p2_h_col = p24_df['has_health_risk'].astype(bool) if 'has_health_risk' in p24_df.columns else pd.Series(False, index=p24_df.index)
-                                        p24_pass = p24_df[(p24_df['win_odds'] > 0) & (p24_df['win_odds'] <= 13.0) & (~p2_h_col) & (p24_df['model_prob'] * p24_df['win_odds'] > 1.0)].copy()
+                                        p24_pass = p24_df[(p24_df['win_odds'] > 0) & (p24_df['win_odds'] <= 6.0) & (~p2_h_col) & ((p24_df['win_odds'] <= 6.0) | (p24_df['model_prob'] * p24_df['win_odds'] > 1.0))].copy()
                                         if not p24_pass.empty:
                                             p24_pass['ev_mult'] = p24_pass['model_prob'] * p24_pass['win_odds']
                                             best_s = p24_pass.sort_values(by='ev_mult', ascending=False).iloc[0]
@@ -1619,9 +1619,9 @@ with tab1:
             np.where(is_st_awt_1turn & (draws <= 4), 0.01, 0.0),
         )
         st_wide_draw_penalty = np.where(
-            (is_st_bend | is_st_awt_2turn) & (draws >= 11) & (df_runners['avg_first_pos'] > 3.5),
+            (is_st_bend | is_st_awt_2turn) & (draws >= 10) & (df_runners['avg_first_pos'] > 3.5),
             -0.025,
-            np.where(is_st_awt_1turn & (draws >= 11) & (df_runners['avg_first_pos'] > 3.5), -0.015, 0.0),
+            np.where(is_st_awt_1turn & (draws >= 10) & (df_runners['avg_first_pos'] > 3.5), -0.015, 0.0),
         )
 
         # Quantitative Barrier Trial Multipliers
@@ -1934,7 +1934,7 @@ with tab1:
         p1_is_crosser = (p1_first_pos <= 3.5) or (p1_recent_pos <= 3.5) or p1_is_cd_dom
         p1_has_health_risk = bool(p1.get('has_health_risk', False))
         p1_live = (p1_odds > 0) and (p1_odds < 20.0)
-        p1_passes_val = p1_live and (p1_odds <= 13.0) and (not p1_has_health_risk) and ((p1_prob * p1_odds > 1.0) or (p1_is_cd_dom and p1_odds >= 2.2))
+        p1_passes_val = p1_live and (p1_odds <= 13.0) and (not p1_has_health_risk) and ((p1_odds <= 6.0) or (p1_prob * p1_odds > 1.0) or (p1_is_cd_dom and p1_odds >= 2.2))
         
         # Check sprint wide+heavy split rule:
         is_sprint = (distance <= 1200)
@@ -1943,7 +1943,7 @@ with tab1:
         shifted_win_runner = None
         shifted_from_rank = None
         
-        # Helper to find if Pick 2 passes price & <=13.0 win-cap test (Picks 3-4 restricted to exotics only)
+        # Helper to find if Pick 2 passes <=6.0 high-strike window (Picks 3-4 restricted to exotics only)
         def get_best_p24_shifted():
             p24_cands = [(p2, 2)]
             valid = []
@@ -1952,7 +1952,7 @@ with tab1:
                     c_odds = safe_num(cand.get('win_odds'), 20.0)
                     c_prob = safe_num(cand.get('model_prob'), 0.0)
                     c_health = bool(cand.get('has_health_risk', False))
-                    if (not c_health) and (c_odds > 0) and (c_odds <= 13.0) and (c_prob * c_odds > 1.0):
+                    if (not c_health) and (c_odds > 0) and (c_odds <= 6.0) and ((c_odds <= 6.0) or (c_prob * c_odds > 1.0)):
                         valid.append((cand, r_idx, c_prob * c_odds))
             if valid:
                 valid.sort(key=lambda x: x[2], reverse=True)
@@ -2681,6 +2681,7 @@ with tab1:
                 r_cand = m.iloc[0] if not m.empty else {'no': n_val}
                 return _ticket_runner_pill(r_cand)
 
+            q_direct_str = f"{_ticket_runner_pill(best)} + {_ticket_runner_pill(second)}"
             q_box_str = ", ".join([_ticket_runner_pill(best), _ticket_runner_pill(second), _ticket_runner_pill(third)])
             trio_pill_str = ", ".join(_ticket_no_pill(n) for n in trio_box_nos)
             tierce_cd_pill = ""
@@ -2700,6 +2701,7 @@ with tab1:
             <div style="background: linear-gradient(145deg, rgba(38, 5, 12, 0.96), rgba(20, 3, 6, 0.98)); padding: 14px 20px; border-radius: 10px; border: 1.5px solid rgba(56, 189, 248, 0.55); margin-bottom: 12px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; box-shadow: 0 4px 14px rgba(0,0,0,0.4);">
                 <div style="color:#f8fafc; line-height:1.8;">
                     <b style="font-size:1.05rem; color:#38bdf8;">Official Window Tickets:</b> &nbsp;
+                    <span style="color:#cbd5e1; font-weight:700;">⚡ Direct 1–2 Q:</span> <span class="ticket-pill">{q_direct_str}</span> &nbsp;
                     <span style="color:#cbd5e1; font-weight:700;">🎯 Quinella Box:</span> <span class="ticket-pill">{q_box_str}</span> &nbsp;
                     <span style="color:#cbd5e1; font-weight:700;">💠 Trio Box:</span> <span class="ticket-pill">{trio_pill_str}</span> &nbsp;
                     <span style="color:#cbd5e1; font-weight:700;">💣 Dual-Stake:</span> <span class="ticket-pill">Anchor {_ticket_runner_pill(best)} + Sleeper {_ticket_runner_pill(fifth)}</span>{tierce_cd_pill}
