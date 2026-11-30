@@ -1,0 +1,5422 @@
+{
+ "meta": {
+  "schema_version": "1",
+  "feed": "steward_prerace_vet_audit",
+  "advisory": true,
+  "generated_at": "2026-11-30T11:04:43-08:00",
+  "generated_at_utc": "2026-11-30T19:04:43+00:00",
+  "meeting": {
+   "id": "HV-20261202",
+   "date": "2026-12-02",
+   "venue": "HV",
+   "races": 9,
+   "runners": 108,
+   "standbys": 18,
+   "first_post_hkt": "2026-12-02T18:40:00+08:00",
+   "first_post_pt": "2026-12-02T02:40:00-08:00"
+  },
+  "source": {
+   "racecard": "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1..9",
+   "vet": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=<horse_id> (126 pages fetched 2026-11-30 ~10:55 PT, HTTP 200)",
+   "silks_compared": "main@043e9f6 data/vet_records.json + data/frozen_predictions_20261202.json"
+  },
+  "window": "365 days before race day 2026-12-02 (entry date >= 2025-12-02)",
+  "note": "Silks vet scrape on 30 Nov 2026 (pipeline_health veterinary_records: declared 141, coverage 100%) targeted the ST 29 Nov field, not HV 2 Dec: only 1 of 126 HV 2 Dec horses was scraped; 33 are absent from vet_records.json. active_vet_risk_penalty is non-zero for only 2 of 108 runners because cleared entries never trigger it.",
+  "risk_rules": [
+   ">=2 trachea/nostril bleeds in 365d",
+   "any bleed within 90d",
+   ">=2 heart irregularities in 365d",
+   ">=2 lameness/injury entries on the same leg in 365d",
+   "uncleared (no Passed Date) material entry within 730d (excludes castration, mucus, 8yo check, unraced)"
+  ],
+  "counts": {
+   "rows": 126,
+   "status": {
+    "missing;no_hkjc_but_official_has_entries": 8,
+    "stale": 80,
+    "missing": 25,
+    "ok": 13
+   },
+   "recommended_has_health_risk": 7
+  }
+ },
+ "horses": [
+  {
+   "horse_code": "L069",
+   "horse_id": "HK_2025_L069",
+   "name": "GET FRIENDLY",
+   "race": 1,
+   "no": 1,
+   "standby": false,
+   "silks_vet_status": "missing;no_hkjc_but_official_has_entries",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 6,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "10/06/2026",
+     "date_iso": "2026-06-10",
+     "details": "Right fore ligament injury.",
+     "passed": "29/10/2026",
+     "passed_iso": "2026-10-29"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "10/06/2026",
+    "details": "Right fore ligament injury.",
+    "passed": "29/10/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L069",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "L101",
+   "horse_id": "HK_2025_L101",
+   "name": "CASA BUDDY",
+   "race": 1,
+   "no": 2,
+   "standby": false,
+   "silks_vet_status": "stale_5d",
+   "silks_vet_scraped_at": "2026-11-25T13:56:09Z",
+   "silks_latest_vet_note": "17/05/2026: Unacceptable performance. (Passed: 26/06/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 12,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "17/05/2026",
+     "date_iso": "2026-05-17",
+     "details": "Unacceptable performance.",
+     "passed": "26/06/2026",
+     "passed_iso": "2026-06-26"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "17/05/2026",
+    "details": "Unacceptable performance.",
+    "passed": "26/06/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L101",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "H208",
+   "horse_id": "HK_2022_H208",
+   "name": "HAPPY UNITED",
+   "race": 1,
+   "no": 3,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "23/09/2026: Lame left front leg after racing. (Passed: 02/10/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 7,
+   "official_entry_count": 6,
+   "official_entries": [
+    {
+     "date": "14/06/2023",
+     "date_iso": "2023-06-14",
+     "details": "Unacceptable performance.",
+     "passed": "09/10/2023",
+     "passed_iso": "2023-10-09"
+    },
+    {
+     "date": "27/03/2024",
+     "date_iso": "2024-03-27",
+     "details": "Disappointing performance.",
+     "passed": "12/04/2024",
+     "passed_iso": "2024-04-12"
+    },
+    {
+     "date": "09/07/2024",
+     "date_iso": "2024-07-09",
+     "details": "Lame right fore. Withdrawn from racing.",
+     "passed": "30/09/2024",
+     "passed_iso": "2024-09-30"
+    },
+    {
+     "date": "12/09/2024",
+     "date_iso": "2024-09-12",
+     "details": "Failed vet exam: Lame left fore after gallop.",
+     "passed": "30/09/2024",
+     "passed_iso": "2024-09-30"
+    },
+    {
+     "date": "08/10/2025",
+     "date_iso": "2025-10-08",
+     "details": "Bled from both nostrils after racing.",
+     "passed": "30/12/2025",
+     "passed_iso": "2025-12-30"
+    },
+    {
+     "date": "23/09/2026",
+     "date_iso": "2026-09-23",
+     "details": "Lame left front leg after racing.",
+     "passed": "02/10/2026",
+     "passed_iso": "2026-10-02"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "23/09/2026",
+    "details": "Lame left front leg after racing.",
+    "passed": "02/10/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H208",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "K099",
+   "horse_id": "HK_2024_K099",
+   "name": "KING ALLOY",
+   "race": 1,
+   "no": 4,
+   "standby": false,
+   "silks_vet_status": "stale_5d",
+   "silks_vet_scraped_at": "2026-11-25T13:56:06Z",
+   "silks_latest_vet_note": "25/06/2026: Lame right front leg on the day after racing. (Passed: 08/09/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 11,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "25/06/2026",
+     "date_iso": "2026-06-25",
+     "details": "Lame right front leg on the day after racing.",
+     "passed": "08/09/2026",
+     "passed_iso": "2026-09-08"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "25/06/2026",
+    "details": "Lame right front leg on the day after racing.",
+    "passed": "08/09/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K099",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "L136",
+   "horse_id": "HK_2025_L136",
+   "name": "LIGHTNING ACE",
+   "race": 1,
+   "no": 5,
+   "standby": false,
+   "silks_vet_status": "stale_5d",
+   "silks_vet_scraped_at": "2026-11-25T13:56:07Z",
+   "silks_latest_vet_note": "03/10/2025: Castration. (Passed: -)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 4,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "03/10/2025",
+     "date_iso": "2025-10-03",
+     "details": "Castration.",
+     "passed": "-",
+     "passed_iso": null
+    }
+   ],
+   "official_latest_entry": {
+    "date": "03/10/2025",
+    "details": "Castration.",
+    "passed": "-"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L136",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "L235",
+   "horse_id": "HK_2025_L235",
+   "name": "JOY STAR",
+   "race": 1,
+   "no": 6,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:02Z",
+   "silks_latest_vet_note": "24/06/2026: Substantial blood in trachea noted on post-race scoping. (Passed: 22/09/2026)",
+   "silks_bleed_count_12m": 1.0,
+   "silks_tracheal_bleed_count_12m": 1.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 8,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "24/06/2026",
+     "date_iso": "2026-06-24",
+     "details": "Substantial blood in trachea noted on post-race scoping.",
+     "passed": "22/09/2026",
+     "passed_iso": "2026-09-22"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "24/06/2026",
+    "details": "Substantial blood in trachea noted on post-race scoping.",
+    "passed": "22/09/2026"
+   },
+   "bleed_count_12m_official": 1,
+   "tracheal_bleed_count_12m_official": 1,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L235",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "L072",
+   "horse_id": "HK_2025_L072",
+   "name": "SEA DIAMOND",
+   "race": 1,
+   "no": 7,
+   "standby": false,
+   "silks_vet_status": "missing;no_hkjc_but_official_has_entries",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 5,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "04/10/2026",
+     "date_iso": "2026-10-04",
+     "details": "Unacceptable performance and substantial blood in trachea noted on post-race scoping.",
+     "passed": "06/11/2026",
+     "passed_iso": "2026-11-06"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "04/10/2026",
+    "details": "Unacceptable performance and substantial blood in trachea noted on post-race scoping.",
+    "passed": "06/11/2026"
+   },
+   "bleed_count_12m_official": 1,
+   "tracheal_bleed_count_12m_official": 1,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": true,
+   "recurrence_reason": "bleed within 90d (04/10/2026)",
+   "recommended_has_health_risk": true,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L072",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "J345",
+   "horse_id": "HK_2023_J345",
+   "name": "ALWAYS MY FOLKS",
+   "race": 1,
+   "no": 8,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "15/04/2026: Substantial blood in trachea noted on post-race scoping. (Passed: 07/05/2026)",
+   "silks_bleed_count_12m": 4.0,
+   "silks_tracheal_bleed_count_12m": 4.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 3,
+   "official_entry_count": 5,
+   "official_entries": [
+    {
+     "date": "22/10/2024",
+     "date_iso": "2024-10-22",
+     "details": "Castration.",
+     "passed": "-",
+     "passed_iso": null
+    },
+    {
+     "date": "26/11/2025",
+     "date_iso": "2025-11-26",
+     "details": "Substantial blood in trachea noted on post-race scoping.",
+     "passed": "03/02/2026",
+     "passed_iso": "2026-02-03"
+    },
+    {
+     "date": "15/01/2026",
+     "date_iso": "2026-01-15",
+     "details": "Failed vet exam: Substantial blood on scope after barrier trial.",
+     "passed": "03/02/2026",
+     "passed_iso": "2026-02-03"
+    },
+    {
+     "date": "19/02/2026",
+     "date_iso": "2026-02-19",
+     "details": "Substantial blood in trachea noted on post-race scoping.",
+     "passed": "05/03/2026",
+     "passed_iso": "2026-03-05"
+    },
+    {
+     "date": "15/04/2026",
+     "date_iso": "2026-04-15",
+     "details": "Substantial blood in trachea noted on post-race scoping.",
+     "passed": "07/05/2026",
+     "passed_iso": "2026-05-07"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "15/04/2026",
+    "details": "Substantial blood in trachea noted on post-race scoping.",
+    "passed": "07/05/2026"
+   },
+   "bleed_count_12m_official": 3,
+   "tracheal_bleed_count_12m_official": 3,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": true,
+   "recurrence_reason": "3 bleeds in 365d before race day (15/01/2026, 19/02/2026, 15/04/2026)",
+   "recommended_has_health_risk": true,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J345",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "L175",
+   "horse_id": "HK_2025_L175",
+   "name": "MAPOGO",
+   "race": 1,
+   "no": 9,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 2,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L175",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "H134",
+   "horse_id": "HK_2022_H134",
+   "name": "LEAN MASTER",
+   "race": 1,
+   "no": 10,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "30/09/2025: Struck on the head by adjacent runner in the barriers. Withdrawn from barrier trial. (Passed: 02/10/2025)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 1,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "16/03/2023",
+     "date_iso": "2023-03-16",
+     "details": "Castration.",
+     "passed": "-",
+     "passed_iso": null
+    },
+    {
+     "date": "30/09/2025",
+     "date_iso": "2025-09-30",
+     "details": "Struck on the head by adjacent runner in the barriers. Withdrawn from barrier trial.",
+     "passed": "02/10/2025",
+     "passed_iso": "2025-10-02"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "30/09/2025",
+    "details": "Struck on the head by adjacent runner in the barriers. Withdrawn from barrier trial.",
+    "passed": "02/10/2025"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H134",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "J545",
+   "horse_id": "HK_2023_J545",
+   "name": "HAPPY BOYS",
+   "race": 1,
+   "no": 11,
+   "standby": false,
+   "silks_vet_status": "missing;no_hkjc_but_official_has_entries",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 9,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "31/08/2026",
+     "date_iso": "2026-08-31",
+     "details": "Both fore fetlock bone injuries.",
+     "passed": "13/10/2026",
+     "passed_iso": "2026-10-13"
+    },
+    {
+     "date": "27/10/2026",
+     "date_iso": "2026-10-27",
+     "details": "Throat surgery to release epiglottic entrapment.",
+     "passed": "13/11/2026",
+     "passed_iso": "2026-11-13"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "27/10/2026",
+    "details": "Throat surgery to release epiglottic entrapment.",
+    "passed": "13/11/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J545",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "J482",
+   "horse_id": "HK_2023_J482",
+   "name": "THOUSAND CUPS",
+   "race": 1,
+   "no": 12,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "23/04/2026: Lame right front leg on the day after racing. (Passed: 09/05/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 10,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "23/04/2026",
+     "date_iso": "2026-04-23",
+     "details": "Lame right front leg on the day after racing.",
+     "passed": "09/05/2026",
+     "passed_iso": "2026-05-09"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "23/04/2026",
+    "details": "Lame right front leg on the day after racing.",
+    "passed": "09/05/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J482",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "K103",
+   "horse_id": "HK_2024_K103",
+   "name": "BLAZING BEAM",
+   "race": 1,
+   "no": 1,
+   "standby": true,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": null,
+   "silks_tracheal_bleed_count_12m": null,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 3,
+   "official_entries": [
+    {
+     "date": "25/05/2025",
+     "date_iso": "2025-05-25",
+     "details": "Right hind foot injury. Update: Surgery to right hind foot.",
+     "passed": "16/09/2025",
+     "passed_iso": "2025-09-16"
+    },
+    {
+     "date": "10/06/2026",
+     "date_iso": "2026-06-10",
+     "details": "Unacceptable performance.",
+     "passed": "17/11/2026",
+     "passed_iso": "2026-11-17"
+    },
+    {
+     "date": "19/09/2026",
+     "date_iso": "2026-09-19",
+     "details": "Irregular heart rhythm noted after barrier trial.",
+     "passed": "17/11/2026",
+     "passed_iso": "2026-11-17"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "19/09/2026",
+    "details": "Irregular heart rhythm noted after barrier trial.",
+    "passed": "17/11/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 1,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K103",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "J504",
+   "horse_id": "HK_2023_J504",
+   "name": "ICONICAL",
+   "race": 1,
+   "no": 2,
+   "standby": true,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-28T12:45:22Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 3,
+   "official_entries": [
+    {
+     "date": "27/01/2025",
+     "date_iso": "2025-01-27",
+     "details": "Inappetence.",
+     "passed": "04/02/2025",
+     "passed_iso": "2025-02-04"
+    },
+    {
+     "date": "22/04/2026",
+     "date_iso": "2026-04-22",
+     "details": "Throat surgery to correct an airway abnormality (hobday).",
+     "passed": "28/05/2026",
+     "passed_iso": "2026-05-28"
+    },
+    {
+     "date": "10/06/2026",
+     "date_iso": "2026-06-10",
+     "details": "Lung infection.",
+     "passed": "24/08/2026",
+     "passed_iso": "2026-08-24"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "10/06/2026",
+    "details": "Lung infection.",
+    "passed": "24/08/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J504",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=1"
+   ]
+  },
+  {
+   "horse_code": "J169",
+   "horse_id": "HK_2023_J169",
+   "name": "APOLAR FIGHTER",
+   "race": 2,
+   "no": 1,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:03Z",
+   "silks_latest_vet_note": "13/01/2026: Lame left fore. Withdrawn from racing. (Passed: 04/02/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 7,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "13/01/2026",
+     "date_iso": "2026-01-13",
+     "details": "Lame left fore. Withdrawn from racing.",
+     "passed": "04/02/2026",
+     "passed_iso": "2026-02-04"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "13/01/2026",
+    "details": "Lame left fore. Withdrawn from racing.",
+    "passed": "04/02/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J169",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "K500",
+   "horse_id": "HK_2024_K500",
+   "name": "GOLDEN FORTUNE",
+   "race": 2,
+   "no": 2,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 10,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K500",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "J182",
+   "horse_id": "HK_2023_J182",
+   "name": "ON THE LASH",
+   "race": 2,
+   "no": 3,
+   "standby": false,
+   "silks_vet_status": "stale_19d",
+   "silks_vet_scraped_at": "2026-11-11T11:45:00Z",
+   "silks_latest_vet_note": "05/04/2025: Lame left hind. Withdrawn from racing. (Passed: 17/04/2025)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 9,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "05/04/2025",
+     "date_iso": "2025-04-05",
+     "details": "Lame left hind. Withdrawn from racing.",
+     "passed": "17/04/2025",
+     "passed_iso": "2025-04-17"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "05/04/2025",
+    "details": "Lame left hind. Withdrawn from racing.",
+    "passed": "17/04/2025"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J182",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "H087",
+   "horse_id": "HK_2022_H087",
+   "name": "CAN'T GO WONG",
+   "race": 2,
+   "no": 4,
+   "standby": false,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-28T12:45:22Z",
+   "silks_latest_vet_note": "19/10/2023: Wound to left front leg. Withdrawn from racing. (Passed: 28/10/2023)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 4,
+   "official_entry_count": 4,
+   "official_entries": [
+    {
+     "date": "12/04/2023",
+     "date_iso": "2023-04-12",
+     "details": "Unacceptable performance.",
+     "passed": "28/04/2023",
+     "passed_iso": "2023-04-28"
+    },
+    {
+     "date": "19/10/2023",
+     "date_iso": "2023-10-19",
+     "details": "Wound to left front leg. Withdrawn from racing.",
+     "passed": "28/10/2023",
+     "passed_iso": "2023-10-28"
+    },
+    {
+     "date": "10/11/2023",
+     "date_iso": "2023-11-10",
+     "details": "Inadvertent treatment. Withdrawn from racing.",
+     "passed": "14/11/2023",
+     "passed_iso": "2023-11-14"
+    },
+    {
+     "date": "11/08/2026",
+     "date_iso": "2026-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "21/08/2026",
+     "passed_iso": "2026-08-21"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/08/2026",
+    "details": "Eight years of age or above at season end.",
+    "passed": "21/08/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H087",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "H011",
+   "horse_id": "HK_2021_H011",
+   "name": "COOL BLUE",
+   "race": 2,
+   "no": 5,
+   "standby": false,
+   "silks_vet_status": "stale_19d",
+   "silks_vet_scraped_at": "2026-11-11T11:45:00Z",
+   "silks_latest_vet_note": "04/08/2026: Left pelvis injury. (Passed: 29/10/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 3,
+   "official_entry_count": 4,
+   "official_entries": [
+    {
+     "date": "11/01/2023",
+     "date_iso": "2023-01-11",
+     "details": "Unacceptable performance.",
+     "passed": "07/02/2023",
+     "passed_iso": "2023-02-07"
+    },
+    {
+     "date": "26/12/2023",
+     "date_iso": "2023-12-26",
+     "details": "Disappointing performance.",
+     "passed": "12/01/2024",
+     "passed_iso": "2024-01-12"
+    },
+    {
+     "date": "04/08/2026",
+     "date_iso": "2026-08-04",
+     "details": "Left pelvis injury.",
+     "passed": "29/10/2026",
+     "passed_iso": "2026-10-29"
+    },
+    {
+     "date": "11/08/2026",
+     "date_iso": "2026-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "29/10/2026",
+     "passed_iso": "2026-10-29"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/08/2026",
+    "details": "Eight years of age or above at season end.",
+    "passed": "29/10/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2021_H011",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "K457",
+   "horse_id": "HK_2024_K457",
+   "name": "FORTUNE KINGO",
+   "race": 2,
+   "no": 6,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:03Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 5,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K457",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "K336",
+   "horse_id": "HK_2024_K336",
+   "name": "SMILING ONE",
+   "race": 2,
+   "no": 7,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "23/11/2025: Heart irregularity noted after racing. (Passed: 30/12/2025)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 12,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "23/11/2025",
+     "date_iso": "2025-11-23",
+     "details": "Heart irregularity noted after racing.",
+     "passed": "30/12/2025",
+     "passed_iso": "2025-12-30"
+    },
+    {
+     "date": "04/07/2026",
+     "date_iso": "2026-07-04",
+     "details": "Unacceptable performance.",
+     "passed": "31/08/2026",
+     "passed_iso": "2026-08-31"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "04/07/2026",
+    "details": "Unacceptable performance.",
+    "passed": "31/08/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K336",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "K464",
+   "horse_id": "HK_2024_K464",
+   "name": "YOUNG FIGHTER",
+   "race": 2,
+   "no": 8,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "28/04/2026: Right fore fetlock injury. (Passed: 20/06/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 2,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "12/01/2026",
+     "date_iso": "2026-01-12",
+     "details": "Lame left front leg on the day after racing. Update: Left fore fetlock injury.",
+     "passed": "20/06/2026",
+     "passed_iso": "2026-06-20"
+    },
+    {
+     "date": "28/04/2026",
+     "date_iso": "2026-04-28",
+     "details": "Right fore fetlock injury.",
+     "passed": "20/06/2026",
+     "passed_iso": "2026-06-20"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "28/04/2026",
+    "details": "Right fore fetlock injury.",
+    "passed": "20/06/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K464",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "J037",
+   "horse_id": "HK_2023_J037",
+   "name": "ONLY U",
+   "race": 2,
+   "no": 9,
+   "standby": false,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-28T12:45:22Z",
+   "silks_latest_vet_note": "01/04/2026: Disappointing performance. (Passed: 20/04/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 1,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "01/05/2024",
+     "date_iso": "2024-05-01",
+     "details": "Unacceptable performance.",
+     "passed": "21/05/2024",
+     "passed_iso": "2024-05-21"
+    },
+    {
+     "date": "01/04/2026",
+     "date_iso": "2026-04-01",
+     "details": "Disappointing performance.",
+     "passed": "20/04/2026",
+     "passed_iso": "2026-04-20"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "01/04/2026",
+    "details": "Disappointing performance.",
+    "passed": "20/04/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J037",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "K120",
+   "horse_id": "HK_2024_K120",
+   "name": "SPLENDID FORCE",
+   "race": 2,
+   "no": 10,
+   "standby": false,
+   "silks_vet_status": "stale_19d",
+   "silks_vet_scraped_at": "2026-11-11T11:45:00Z",
+   "silks_latest_vet_note": "07/10/2026: Substantial blood in trachea noted on post-race scoping. (Passed: 22/10/2026)",
+   "silks_bleed_count_12m": 2.0,
+   "silks_tracheal_bleed_count_12m": 2.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 11,
+   "official_entry_count": 4,
+   "official_entries": [
+    {
+     "date": "08/08/2025",
+     "date_iso": "2025-08-08",
+     "details": "Unraced for 12 months.",
+     "passed": "26/09/2025",
+     "passed_iso": "2025-09-26"
+    },
+    {
+     "date": "20/12/2025",
+     "date_iso": "2025-12-20",
+     "details": "Substantial blood in trachea noted on post-race scoping.",
+     "passed": "06/01/2026",
+     "passed_iso": "2026-01-06"
+    },
+    {
+     "date": "05/07/2026",
+     "date_iso": "2026-07-05",
+     "details": "Lame both hind legs.",
+     "passed": "31/08/2026",
+     "passed_iso": "2026-08-31"
+    },
+    {
+     "date": "07/10/2026",
+     "date_iso": "2026-10-07",
+     "details": "Substantial blood in trachea noted on post-race scoping.",
+     "passed": "22/10/2026",
+     "passed_iso": "2026-10-22"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "07/10/2026",
+    "details": "Substantial blood in trachea noted on post-race scoping.",
+    "passed": "22/10/2026"
+   },
+   "bleed_count_12m_official": 2,
+   "tracheal_bleed_count_12m_official": 2,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": true,
+   "recurrence_reason": "2 bleeds in 365d before race day (20/12/2025, 07/10/2026); bleed within 90d (07/10/2026)",
+   "recommended_has_health_risk": true,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K120",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "G312",
+   "horse_id": "HK_2021_G312",
+   "name": "KASA PAPA",
+   "race": 2,
+   "no": 11,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "01/05/2024: Substantial blood in trachea noted on post-race scoping. (Passed: 16/05/2024)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 8,
+   "official_entry_count": 5,
+   "official_entries": [
+    {
+     "date": "09/10/2022",
+     "date_iso": "2022-10-09",
+     "details": "Substantial mucus in trachea noted on post-race scoping.",
+     "passed": "-",
+     "passed_iso": null
+    },
+    {
+     "date": "06/02/2023",
+     "date_iso": "2023-02-06",
+     "details": "Right humeral bone injury.",
+     "passed": "26/05/2023",
+     "passed_iso": "2023-05-26"
+    },
+    {
+     "date": "01/05/2024",
+     "date_iso": "2024-05-01",
+     "details": "Substantial blood in trachea noted on post-race scoping.",
+     "passed": "16/05/2024",
+     "passed_iso": "2024-05-16"
+    },
+    {
+     "date": "11/08/2025",
+     "date_iso": "2025-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "27/08/2025",
+     "passed_iso": "2025-08-27"
+    },
+    {
+     "date": "11/08/2026",
+     "date_iso": "2026-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "21/08/2026",
+     "passed_iso": "2026-08-21"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/08/2026",
+    "details": "Eight years of age or above at season end.",
+    "passed": "21/08/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2021_G312",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "H419",
+   "horse_id": "HK_2022_H419",
+   "name": "WINDICATOR FAMILY",
+   "race": 2,
+   "no": 12,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:03Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 6,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H419",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "G095",
+   "horse_id": "HK_2021_G095",
+   "name": "SETANTA",
+   "race": 2,
+   "no": 1,
+   "standby": true,
+   "silks_vet_status": "stale_12d",
+   "silks_vet_scraped_at": "2026-11-18T12:42:24Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 4,
+   "official_entries": [
+    {
+     "date": "06/09/2021",
+     "date_iso": "2021-09-06",
+     "details": "Castration.",
+     "passed": "-",
+     "passed_iso": null
+    },
+    {
+     "date": "11/08/2025",
+     "date_iso": "2025-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "02/09/2025",
+     "passed_iso": "2025-09-02"
+    },
+    {
+     "date": "11/08/2026",
+     "date_iso": "2026-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "20/08/2026",
+     "passed_iso": "2026-08-20"
+    },
+    {
+     "date": "13/08/2026",
+     "date_iso": "2026-08-13",
+     "details": "Lame right hind.",
+     "passed": "20/08/2026",
+     "passed_iso": "2026-08-20"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "13/08/2026",
+    "details": "Lame right hind.",
+    "passed": "20/08/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2021_G095",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "J331",
+   "horse_id": "HK_2023_J331",
+   "name": "PERFECT PAIRING",
+   "race": 2,
+   "no": 2,
+   "standby": true,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J331",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=2"
+   ]
+  },
+  {
+   "horse_code": "K064",
+   "horse_id": "HK_2024_K064",
+   "name": "LUCKY MCQUEEN",
+   "race": 3,
+   "no": 1,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:03Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 1,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K064",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "K512",
+   "horse_id": "HK_2024_K512",
+   "name": "DOUBLE MONEY",
+   "race": 3,
+   "no": 2,
+   "standby": false,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-29T12:59:45Z",
+   "silks_latest_vet_note": "22/04/2026: Substantial blood in trachea noted on post-race scoping. (Passed: 07/05/2026)",
+   "silks_bleed_count_12m": 1.0,
+   "silks_tracheal_bleed_count_12m": 1.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 10,
+   "official_entry_count": 4,
+   "official_entries": [
+    {
+     "date": "13/06/2025",
+     "date_iso": "2025-06-13",
+     "details": "Left fore humeral bone injury.",
+     "passed": "12/01/2026",
+     "passed_iso": "2026-01-12"
+    },
+    {
+     "date": "03/10/2025",
+     "date_iso": "2025-10-03",
+     "details": "Right elbow bone injury.",
+     "passed": "12/01/2026",
+     "passed_iso": "2026-01-12"
+    },
+    {
+     "date": "29/01/2026",
+     "date_iso": "2026-01-29",
+     "details": "Lame right front leg on the day after racing.",
+     "passed": "12/03/2026",
+     "passed_iso": "2026-03-12"
+    },
+    {
+     "date": "22/04/2026",
+     "date_iso": "2026-04-22",
+     "details": "Substantial blood in trachea noted on post-race scoping.",
+     "passed": "07/05/2026",
+     "passed_iso": "2026-05-07"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "22/04/2026",
+    "details": "Substantial blood in trachea noted on post-race scoping.",
+    "passed": "07/05/2026"
+   },
+   "bleed_count_12m_official": 1,
+   "tracheal_bleed_count_12m_official": 1,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K512",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "J217",
+   "horse_id": "HK_2023_J217",
+   "name": "ISLAND BUDDY",
+   "race": 3,
+   "no": 3,
+   "standby": false,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-28T12:45:22Z",
+   "silks_latest_vet_note": "01/04/2025: Lame left hind. Withdrawn from racing. (Passed: 17/04/2025)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 6,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "01/04/2025",
+     "date_iso": "2025-04-01",
+     "details": "Lame left hind. Withdrawn from racing.",
+     "passed": "17/04/2025",
+     "passed_iso": "2025-04-17"
+    },
+    {
+     "date": "11/06/2025",
+     "date_iso": "2025-06-11",
+     "details": "Disappointing performance.",
+     "passed": "18/10/2025",
+     "passed_iso": "2025-10-18"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/06/2025",
+    "details": "Disappointing performance.",
+    "passed": "18/10/2025"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J217",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "L249",
+   "horse_id": "HK_2025_L249",
+   "name": "TACTICAL ACE",
+   "race": 3,
+   "no": 4,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No Findings",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 7,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L249",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "H317",
+   "horse_id": "HK_2022_H317",
+   "name": "DAN ATTACK",
+   "race": 3,
+   "no": 5,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "23/04/2023: Unacceptable performance. (Passed: 16/05/2023)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 2,
+   "official_entry_count": 8,
+   "official_entries": [
+    {
+     "date": "23/04/2023",
+     "date_iso": "2023-04-23",
+     "details": "Unacceptable performance.",
+     "passed": "16/05/2023",
+     "passed_iso": "2023-05-16"
+    },
+    {
+     "date": "29/05/2023",
+     "date_iso": "2023-05-29",
+     "details": "Swollen left front leg on the day after racing.",
+     "passed": "08/06/2023",
+     "passed_iso": "2023-06-08"
+    },
+    {
+     "date": "18/06/2023",
+     "date_iso": "2023-06-18",
+     "details": "Unacceptable performance and rider concerned horse's action during racing. Also found to be lame in its right front leg.",
+     "passed": "31/08/2023",
+     "passed_iso": "2023-08-31"
+    },
+    {
+     "date": "22/10/2023",
+     "date_iso": "2023-10-22",
+     "details": "Substantial mucus in trachea noted on post-race scoping.",
+     "passed": "-",
+     "passed_iso": null
+    },
+    {
+     "date": "03/12/2023",
+     "date_iso": "2023-12-03",
+     "details": "Unacceptable performance and substantial mucus in trachea noted on post-race scoping.",
+     "passed": "19/12/2023",
+     "passed_iso": "2023-12-19"
+    },
+    {
+     "date": "23/01/2025",
+     "date_iso": "2025-01-23",
+     "details": "Lame left front leg on the day after racing.",
+     "passed": "13/05/2025",
+     "passed_iso": "2025-05-13"
+    },
+    {
+     "date": "25/02/2026",
+     "date_iso": "2026-02-25",
+     "details": "Lame left front leg after racing.",
+     "passed": "12/03/2026",
+     "passed_iso": "2026-03-12"
+    },
+    {
+     "date": "11/08/2026",
+     "date_iso": "2026-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "20/08/2026",
+     "passed_iso": "2026-08-20"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/08/2026",
+    "details": "Eight years of age or above at season end.",
+    "passed": "20/08/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H317",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "M078",
+   "horse_id": "HK_2026_M078",
+   "name": "SPEED BABY",
+   "race": 3,
+   "no": 6,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 12,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M078",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "L497",
+   "horse_id": "HK_2025_L497",
+   "name": "TRIPLE ELITE",
+   "race": 3,
+   "no": 7,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 9,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L497",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "L448",
+   "horse_id": "HK_2025_L448",
+   "name": "MR INVINCIBLE",
+   "race": 3,
+   "no": 8,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:04Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 3,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L448",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "L400",
+   "horse_id": "HK_2025_L400",
+   "name": "SASSPHIRE",
+   "race": 3,
+   "no": 9,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No Findings",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 11,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L400",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "L199",
+   "horse_id": "HK_2025_L199",
+   "name": "NEXT FORTUNE",
+   "race": 3,
+   "no": 10,
+   "standby": false,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-29T12:59:45Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 5,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L199",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "L296",
+   "horse_id": "HK_2025_L296",
+   "name": "PRECISION MIND",
+   "race": 3,
+   "no": 11,
+   "standby": false,
+   "silks_vet_status": "missing;no_hkjc_but_official_has_entries",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 8,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "24/06/2025",
+     "date_iso": "2025-06-24",
+     "details": "Pre-import heart irregularity.",
+     "passed": "-",
+     "passed_iso": null
+    },
+    {
+     "date": "19/10/2026",
+     "date_iso": "2026-10-19",
+     "details": "Substantial blood in trachea noted on post-race scoping.",
+     "passed": "03/11/2026",
+     "passed_iso": "2026-11-03"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "19/10/2026",
+    "details": "Substantial blood in trachea noted on post-race scoping.",
+    "passed": "03/11/2026"
+   },
+   "bleed_count_12m_official": 1,
+   "tracheal_bleed_count_12m_official": 1,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": true,
+   "recurrence_reason": "bleed within 90d (19/10/2026); uncleared material entry: 24/06/2025 Pre-import heart irregularity.",
+   "recommended_has_health_risk": true,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L296",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "K017",
+   "horse_id": "HK_2024_K017",
+   "name": "THUNDER PRINCE",
+   "race": 3,
+   "no": 12,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:04Z",
+   "silks_latest_vet_note": "20/05/2026: Unacceptable racing manners. (Passed: 02/06/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 4,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "20/05/2026",
+     "date_iso": "2026-05-20",
+     "details": "Unacceptable racing manners.",
+     "passed": "02/06/2026",
+     "passed_iso": "2026-06-02"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "20/05/2026",
+    "details": "Unacceptable racing manners.",
+    "passed": "02/06/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K017",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "L387",
+   "horse_id": "HK_2025_L387",
+   "name": "ULTRA BOLT",
+   "race": 3,
+   "no": 1,
+   "standby": true,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-28T12:45:22Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L387",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "K416",
+   "horse_id": "HK_2024_K416",
+   "name": "DECISION LINK",
+   "race": 3,
+   "no": 2,
+   "standby": true,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": null,
+   "silks_tracheal_bleed_count_12m": null,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K416",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=3"
+   ]
+  },
+  {
+   "horse_code": "H382",
+   "horse_id": "HK_2022_H382",
+   "name": "DOUBLE WIN",
+   "race": 4,
+   "no": 1,
+   "standby": false,
+   "silks_vet_status": "missing;no_hkjc_but_official_has_entries",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 8,
+   "official_entry_count": 5,
+   "official_entries": [
+    {
+     "date": "18/10/2023",
+     "date_iso": "2023-10-18",
+     "details": "Substantial mucus in trachea noted on post-race scoping.",
+     "passed": "-",
+     "passed_iso": null
+    },
+    {
+     "date": "10/01/2024",
+     "date_iso": "2024-01-10",
+     "details": "Substantial mucus in trachea noted on post-race scoping.",
+     "passed": "-",
+     "passed_iso": null
+    },
+    {
+     "date": "11/09/2024",
+     "date_iso": "2024-09-11",
+     "details": "Substantial blood in trachea noted on post-race scoping.",
+     "passed": "27/09/2024",
+     "passed_iso": "2024-09-27"
+    },
+    {
+     "date": "20/11/2024",
+     "date_iso": "2024-11-20",
+     "details": "Bled from both nostrils after racing.",
+     "passed": "06/02/2025",
+     "passed_iso": "2025-02-06"
+    },
+    {
+     "date": "28/06/2025",
+     "date_iso": "2025-06-28",
+     "details": "Substantial blood in trachea noted on post-race scoping.",
+     "passed": "02/09/2025",
+     "passed_iso": "2025-09-02"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "28/06/2025",
+    "details": "Substantial blood in trachea noted on post-race scoping.",
+    "passed": "02/09/2025"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H382",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "L185",
+   "horse_id": "HK_2025_L185",
+   "name": "HAPPY TERCENTENARY",
+   "race": 4,
+   "no": 2,
+   "standby": false,
+   "silks_vet_status": "stale_12d",
+   "silks_vet_scraped_at": "2026-11-18T12:42:24Z",
+   "silks_latest_vet_note": "08/05/2026: Lame left hind. Withdrawn from racing. (Passed: 23/06/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 4,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "08/05/2026",
+     "date_iso": "2026-05-08",
+     "details": "Lame left hind. Withdrawn from racing.",
+     "passed": "23/06/2026",
+     "passed_iso": "2026-06-23"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "08/05/2026",
+    "details": "Lame left hind. Withdrawn from racing.",
+    "passed": "23/06/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L185",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "L125",
+   "horse_id": "HK_2025_L125",
+   "name": "LUCKY BALERION",
+   "race": 4,
+   "no": 3,
+   "standby": false,
+   "silks_vet_status": "stale_12d",
+   "silks_vet_scraped_at": "2026-11-18T12:42:24Z",
+   "silks_latest_vet_note": "22/02/2026: Substantial blood in trachea noted on post-race scoping. (Passed: 25/03/2026)",
+   "silks_bleed_count_12m": 1.0,
+   "silks_tracheal_bleed_count_12m": 1.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 2,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "22/02/2026",
+     "date_iso": "2026-02-22",
+     "details": "Substantial blood in trachea noted on post-race scoping.",
+     "passed": "25/03/2026",
+     "passed_iso": "2026-03-25"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "22/02/2026",
+    "details": "Substantial blood in trachea noted on post-race scoping.",
+    "passed": "25/03/2026"
+   },
+   "bleed_count_12m_official": 1,
+   "tracheal_bleed_count_12m_official": 1,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L125",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "K178",
+   "horse_id": "HK_2024_K178",
+   "name": "YOUNG BRAVO",
+   "race": 4,
+   "no": 4,
+   "standby": false,
+   "silks_vet_status": "stale_12d",
+   "silks_vet_scraped_at": "2026-11-18T12:42:24Z",
+   "silks_latest_vet_note": "04/03/2026: Heart irregularity noted after racing. (Passed: 15/05/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 7,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "04/03/2026",
+     "date_iso": "2026-03-04",
+     "details": "Heart irregularity noted after racing.",
+     "passed": "15/05/2026",
+     "passed_iso": "2026-05-15"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "04/03/2026",
+    "details": "Heart irregularity noted after racing.",
+    "passed": "15/05/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 1,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K178",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "K093",
+   "horse_id": "HK_2024_K093",
+   "name": "EXCELLENCE VALUE",
+   "race": 4,
+   "no": 5,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "22/04/2026: Unacceptable performance. (Passed: 25/08/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 10,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "22/04/2026",
+     "date_iso": "2026-04-22",
+     "details": "Unacceptable performance.",
+     "passed": "25/08/2026",
+     "passed_iso": "2026-08-25"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "22/04/2026",
+    "details": "Unacceptable performance.",
+    "passed": "25/08/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K093",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "J536",
+   "horse_id": "HK_2023_J536",
+   "name": "NOISY BOY",
+   "race": 4,
+   "no": 6,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "16/09/2026: Disappointing performance. (Passed: 09/10/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 9,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "16/09/2026",
+     "date_iso": "2026-09-16",
+     "details": "Disappointing performance.",
+     "passed": "09/10/2026",
+     "passed_iso": "2026-10-09"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "16/09/2026",
+    "details": "Disappointing performance.",
+    "passed": "09/10/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J536",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "G476",
+   "horse_id": "HK_2021_G476",
+   "name": "ROMANTIC LAOS",
+   "race": 4,
+   "no": 7,
+   "standby": false,
+   "silks_vet_status": "stale_12d",
+   "silks_vet_scraped_at": "2026-11-18T12:42:24Z",
+   "silks_latest_vet_note": "11/08/2026: Eight years of age or above at season end. (Passed: 19/08/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 3,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "11/08/2026",
+     "date_iso": "2026-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "19/08/2026",
+     "passed_iso": "2026-08-19"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/08/2026",
+    "details": "Eight years of age or above at season end.",
+    "passed": "19/08/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2021_G476",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "J463",
+   "horse_id": "HK_2023_J463",
+   "name": "STAR BROSE",
+   "race": 4,
+   "no": 8,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 1,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J463",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "J098",
+   "horse_id": "HK_2023_J098",
+   "name": "TAKE ACTION",
+   "race": 4,
+   "no": 9,
+   "standby": false,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-28T12:45:22Z",
+   "silks_latest_vet_note": "19/09/2023: Castration. (Passed: -)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 6,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "19/09/2023",
+     "date_iso": "2023-09-19",
+     "details": "Castration.",
+     "passed": "-",
+     "passed_iso": null
+    }
+   ],
+   "official_latest_entry": {
+    "date": "19/09/2023",
+    "details": "Castration.",
+    "passed": "-"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J098",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "H168",
+   "horse_id": "HK_2022_H168",
+   "name": "ROMANTIC FANTASY",
+   "race": 4,
+   "no": 10,
+   "standby": false,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-28T12:45:22Z",
+   "silks_latest_vet_note": "16/09/2024: Lame right fore. Update: Right fore ligament injury. (Passed: 28/01/2025)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 12,
+   "official_entry_count": 3,
+   "official_entries": [
+    {
+     "date": "08/10/2023",
+     "date_iso": "2023-10-08",
+     "details": "Unraced for 12 months.",
+     "passed": "09/11/2023",
+     "passed_iso": "2023-11-09"
+    },
+    {
+     "date": "16/09/2024",
+     "date_iso": "2024-09-16",
+     "details": "Lame right fore. Update: Right fore ligament injury.",
+     "passed": "28/01/2025",
+     "passed_iso": "2025-01-28"
+    },
+    {
+     "date": "05/03/2025",
+     "date_iso": "2025-03-05",
+     "details": "Unacceptable performance.",
+     "passed": "25/03/2025",
+     "passed_iso": "2025-03-25"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "05/03/2025",
+    "details": "Unacceptable performance.",
+    "passed": "25/03/2025"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H168",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "L241",
+   "horse_id": "HK_2025_L241",
+   "name": "PRESIDENT PEGASUS",
+   "race": 4,
+   "no": 11,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No Findings",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 11,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L241",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "L211",
+   "horse_id": "HK_2025_L211",
+   "name": "POLAR PATCH",
+   "race": 4,
+   "no": 12,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:02Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 5,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L211",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "J452",
+   "horse_id": "HK_2023_J452",
+   "name": "STORM RUNNER",
+   "race": 4,
+   "no": 1,
+   "standby": true,
+   "silks_vet_status": "stale_12d",
+   "silks_vet_scraped_at": "2026-11-18T12:42:24Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "29/03/2026",
+     "date_iso": "2026-03-29",
+     "details": "Disappointing performance.",
+     "passed": "16/04/2026",
+     "passed_iso": "2026-04-16"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "29/03/2026",
+    "details": "Disappointing performance.",
+    "passed": "16/04/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J452",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "J524",
+   "horse_id": "HK_2023_J524",
+   "name": "ROSEWOOD FLEETFOOT",
+   "race": 4,
+   "no": 2,
+   "standby": true,
+   "silks_vet_status": "stale_19d",
+   "silks_vet_scraped_at": "2026-11-11T11:45:01Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 3,
+   "official_entries": [
+    {
+     "date": "07/05/2025",
+     "date_iso": "2025-05-07",
+     "details": "Unacceptable performance.",
+     "passed": "30/05/2025",
+     "passed_iso": "2025-05-30"
+    },
+    {
+     "date": "28/06/2025",
+     "date_iso": "2025-06-28",
+     "details": "Lame right hind. Withdrawn from racing.",
+     "passed": "09/09/2025",
+     "passed_iso": "2025-09-09"
+    },
+    {
+     "date": "26/03/2026",
+     "date_iso": "2026-03-26",
+     "details": "Lame left front leg on the day after racing.",
+     "passed": "09/04/2026",
+     "passed_iso": "2026-04-09"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "26/03/2026",
+    "details": "Lame left front leg on the day after racing.",
+    "passed": "09/04/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J524",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=4"
+   ]
+  },
+  {
+   "horse_code": "K322",
+   "horse_id": "HK_2024_K322",
+   "name": "ARGENTO OCEAN",
+   "race": 5,
+   "no": 1,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:03Z",
+   "silks_latest_vet_note": "25/06/2026: Right hind ligament injury. (Passed: 03/10/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 5,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "25/06/2026",
+     "date_iso": "2026-06-25",
+     "details": "Right hind ligament injury.",
+     "passed": "03/10/2026",
+     "passed_iso": "2026-10-03"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "25/06/2026",
+    "details": "Right hind ligament injury.",
+    "passed": "03/10/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K322",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "J158",
+   "horse_id": "HK_2023_J158",
+   "name": "KING MILES",
+   "race": 5,
+   "no": 2,
+   "standby": false,
+   "silks_vet_status": "stale_5d",
+   "silks_vet_scraped_at": "2026-11-25T13:56:06Z",
+   "silks_latest_vet_note": "12/03/2026: Lame right front leg on the day after racing. (Passed: 27/03/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 11,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "11/06/2025",
+     "date_iso": "2025-06-11",
+     "details": "Disappointing performance.",
+     "passed": "04/07/2025",
+     "passed_iso": "2025-07-04"
+    },
+    {
+     "date": "12/03/2026",
+     "date_iso": "2026-03-12",
+     "details": "Lame right front leg on the day after racing.",
+     "passed": "27/03/2026",
+     "passed_iso": "2026-03-27"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "12/03/2026",
+    "details": "Lame right front leg on the day after racing.",
+    "passed": "27/03/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J158",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "L161",
+   "horse_id": "HK_2025_L161",
+   "name": "GALLANT DESIGN",
+   "race": 5,
+   "no": 3,
+   "standby": false,
+   "silks_vet_status": "stale_5d",
+   "silks_vet_scraped_at": "2026-11-25T13:56:07Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 1,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L161",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "M102",
+   "horse_id": "HK_2026_M102",
+   "name": "AMAZING ODYSSEY",
+   "race": 5,
+   "no": 4,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 9,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M102",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "L424",
+   "horse_id": "HK_2025_L424",
+   "name": "TELECOM FORTUNE",
+   "race": 5,
+   "no": 5,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 12,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L424",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "M012",
+   "horse_id": "HK_2026_M012",
+   "name": "FLOW RIDER",
+   "race": 5,
+   "no": 6,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:04Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 2,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M012",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "L174",
+   "horse_id": "HK_2025_L174",
+   "name": "IRON SECURITY",
+   "race": 5,
+   "no": 7,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:03Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 4,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L174",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "L063",
+   "horse_id": "HK_2025_L063",
+   "name": "PARROT BLESSING",
+   "race": 5,
+   "no": 8,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No Findings",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 10,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L063",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "L275",
+   "horse_id": "HK_2025_L275",
+   "name": "PERFECT TRIUMPH",
+   "race": 5,
+   "no": 9,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 6,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L275",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "L231",
+   "horse_id": "HK_2025_L231",
+   "name": "DAILY FUN",
+   "race": 5,
+   "no": 10,
+   "standby": false,
+   "silks_vet_status": "stale_12d",
+   "silks_vet_scraped_at": "2026-11-18T12:42:25Z",
+   "silks_latest_vet_note": "25/11/2025: Lame right hind. (Passed: 13/03/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 8,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "25/11/2025",
+     "date_iso": "2025-11-25",
+     "details": "Lame right hind.",
+     "passed": "13/03/2026",
+     "passed_iso": "2026-03-13"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "25/11/2025",
+    "details": "Lame right hind.",
+    "passed": "13/03/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L231",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "G192",
+   "horse_id": "HK_2021_G192",
+   "name": "PHOENIX LIGHT",
+   "race": 5,
+   "no": 11,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "20/11/2025: Failed vet exam: Lame left fore after gallop. (Passed: 18/12/2025)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 3,
+   "official_entry_count": 5,
+   "official_entries": [
+    {
+     "date": "12/03/2022",
+     "date_iso": "2022-03-12",
+     "details": "When proceeding to barriers became fractious, resulting in rider being dislodged, galloped for some distance. Lame right hind leg. Withdrawn from race.",
+     "passed": "18/03/2022",
+     "passed_iso": "2022-03-18"
+    },
+    {
+     "date": "27/03/2025",
+     "date_iso": "2025-03-27",
+     "details": "Left front cannon bone injury.",
+     "passed": "18/12/2025",
+     "passed_iso": "2025-12-18"
+    },
+    {
+     "date": "11/08/2025",
+     "date_iso": "2025-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "18/12/2025",
+     "passed_iso": "2025-12-18"
+    },
+    {
+     "date": "20/11/2025",
+     "date_iso": "2025-11-20",
+     "details": "Failed vet exam: Lame left fore after gallop.",
+     "passed": "18/12/2025",
+     "passed_iso": "2025-12-18"
+    },
+    {
+     "date": "11/08/2026",
+     "date_iso": "2026-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "30/10/2026",
+     "passed_iso": "2026-10-30"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/08/2026",
+    "details": "Eight years of age or above at season end.",
+    "passed": "30/10/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2021_G192",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "H173",
+   "horse_id": "HK_2022_H173",
+   "name": "PODIUM",
+   "race": 5,
+   "no": 12,
+   "standby": false,
+   "silks_vet_status": "stale_5d",
+   "silks_vet_scraped_at": "2026-11-25T13:56:06Z",
+   "silks_latest_vet_note": "11/08/2026: Eight years of age or above at season end. (Passed: 21/08/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 7,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "11/08/2026",
+     "date_iso": "2026-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "21/08/2026",
+     "passed_iso": "2026-08-21"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/08/2026",
+    "details": "Eight years of age or above at season end.",
+    "passed": "21/08/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H173",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "L200",
+   "horse_id": "HK_2025_L200",
+   "name": "BULLISH NOVA",
+   "race": 5,
+   "no": 1,
+   "standby": true,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L200",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "K293",
+   "horse_id": "HK_2024_K293",
+   "name": "FLOWING RICHES",
+   "race": 5,
+   "no": 2,
+   "standby": true,
+   "silks_vet_status": "stale_5d",
+   "silks_vet_scraped_at": "2026-11-25T13:56:07Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "07/02/2026",
+     "date_iso": "2026-02-07",
+     "details": "Swollen left front leg. Withdrawn from racing.",
+     "passed": "20/02/2026",
+     "passed_iso": "2026-02-20"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "07/02/2026",
+    "details": "Swollen left front leg. Withdrawn from racing.",
+    "passed": "20/02/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K293",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=5"
+   ]
+  },
+  {
+   "horse_code": "J511",
+   "horse_id": "HK_2023_J511",
+   "name": "HOLMES A COURT",
+   "race": 6,
+   "no": 1,
+   "standby": false,
+   "silks_vet_status": "missing;no_hkjc_but_official_has_entries",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 9,
+   "official_entry_count": 3,
+   "official_entries": [
+    {
+     "date": "15/07/2024",
+     "date_iso": "2024-07-15",
+     "details": "Castration.",
+     "passed": "-",
+     "passed_iso": null
+    },
+    {
+     "date": "16/03/2025",
+     "date_iso": "2025-03-16",
+     "details": "Lame left hind.",
+     "passed": "27/08/2025",
+     "passed_iso": "2025-08-27"
+    },
+    {
+     "date": "11/10/2026",
+     "date_iso": "2026-10-11",
+     "details": "Poor performance.",
+     "passed": "10/11/2026",
+     "passed_iso": "2026-11-10"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/10/2026",
+    "details": "Poor performance.",
+    "passed": "10/11/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J511",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "L027",
+   "horse_id": "HK_2025_L027",
+   "name": "VECU",
+   "race": 6,
+   "no": 2,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:03Z",
+   "silks_latest_vet_note": "06/01/2026: Right fore fetlock bone injury. (Passed: 04/06/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 12,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "06/01/2026",
+     "date_iso": "2026-01-06",
+     "details": "Right fore fetlock bone injury.",
+     "passed": "04/06/2026",
+     "passed_iso": "2026-06-04"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "06/01/2026",
+    "details": "Right fore fetlock bone injury.",
+    "passed": "04/06/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L027",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "M007",
+   "horse_id": "HK_2026_M007",
+   "name": "FIRE BABY",
+   "race": 6,
+   "no": 3,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 10,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M007",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "L068",
+   "horse_id": "HK_2025_L068",
+   "name": "VIGOR EYE",
+   "race": 6,
+   "no": 4,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "13/05/2026: Disappointing performance. (Passed: 27/05/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 3,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "13/05/2026",
+     "date_iso": "2026-05-13",
+     "details": "Disappointing performance.",
+     "passed": "27/05/2026",
+     "passed_iso": "2026-05-27"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "13/05/2026",
+    "details": "Disappointing performance.",
+    "passed": "27/05/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L068",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "J393",
+   "horse_id": "HK_2023_J393",
+   "name": "VICTOR THE RAPID",
+   "race": 6,
+   "no": 5,
+   "standby": false,
+   "silks_vet_status": "missing;no_hkjc_but_official_has_entries",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 8,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "02/11/2024",
+     "date_iso": "2024-11-02",
+     "details": "Lame right fore. Withdrawn from racing.",
+     "passed": "14/01/2025",
+     "passed_iso": "2025-01-14"
+    },
+    {
+     "date": "14/10/2026",
+     "date_iso": "2026-10-14",
+     "details": "On arrival at the start was examined and found to be lame in its right front leg. Withdrawn from racing.",
+     "passed": "09/11/2026",
+     "passed_iso": "2026-11-09"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "14/10/2026",
+    "details": "On arrival at the start was examined and found to be lame in its right front leg. Withdrawn from racing.",
+    "passed": "09/11/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J393",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "H321",
+   "horse_id": "HK_2022_H321",
+   "name": "HAYDAY",
+   "race": 6,
+   "no": 6,
+   "standby": false,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-30T14:59:11Z",
+   "silks_latest_vet_note": "12/07/2026: Airway abnormality (dorsal displacement of the soft palate) noted after racing. (Passed: -)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": -0.02,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 5,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "23/02/2023",
+     "date_iso": "2023-02-23",
+     "details": "Right fore humerus bone injury.",
+     "passed": "29/06/2023",
+     "passed_iso": "2023-06-29"
+    },
+    {
+     "date": "12/07/2026",
+     "date_iso": "2026-07-12",
+     "details": "Airway abnormality (dorsal displacement of the soft palate) noted after racing.",
+     "passed": "-",
+     "passed_iso": null
+    }
+   ],
+   "official_latest_entry": {
+    "date": "12/07/2026",
+    "details": "Airway abnormality (dorsal displacement of the soft palate) noted after racing.",
+    "passed": "-"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": true,
+   "recurrence_reason": "uncleared material entry: 12/07/2026 Airway abnormality (dorsal displacement of the soft palate) noted after racing.",
+   "recommended_has_health_risk": true,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H321",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "L115",
+   "horse_id": "HK_2025_L115",
+   "name": "JOKER ORBIT",
+   "race": 6,
+   "no": 7,
+   "standby": false,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-28T12:45:22Z",
+   "silks_latest_vet_note": "09/04/2026: Lame right front leg on the day after racing. (Passed: 18/08/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 1,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "28/12/2025",
+     "date_iso": "2025-12-28",
+     "details": "Lame right front leg on the day after racing.",
+     "passed": "22/01/2026",
+     "passed_iso": "2026-01-22"
+    },
+    {
+     "date": "09/04/2026",
+     "date_iso": "2026-04-09",
+     "details": "Lame right front leg on the day after racing.",
+     "passed": "18/08/2026",
+     "passed_iso": "2026-08-18"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "09/04/2026",
+    "details": "Lame right front leg on the day after racing.",
+    "passed": "18/08/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 2,
+   "recurrence_risk": true,
+   "recurrence_reason": "2 right fore lameness/injury entries in 365d (28/12/2025, 09/04/2026)",
+   "recommended_has_health_risk": true,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L115",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "L208",
+   "horse_id": "HK_2025_L208",
+   "name": "RELENTLESS PURSUIT",
+   "race": 6,
+   "no": 8,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "12/05/2026: Lame left fore. Withdrawn from racing. Update: Left fore radial bone injury. (Passed: 15/09/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 6,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "12/05/2026",
+     "date_iso": "2026-05-12",
+     "details": "Lame left fore. Withdrawn from racing. Update: Left fore radial bone injury.",
+     "passed": "15/09/2026",
+     "passed_iso": "2026-09-15"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "12/05/2026",
+    "details": "Lame left fore. Withdrawn from racing. Update: Left fore radial bone injury.",
+    "passed": "15/09/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L208",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "K391",
+   "horse_id": "HK_2024_K391",
+   "name": "LITTLE MONSTER",
+   "race": 6,
+   "no": 9,
+   "standby": false,
+   "silks_vet_status": "stale_19d",
+   "silks_vet_scraped_at": "2026-11-11T11:45:01Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 2,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K391",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "L177",
+   "horse_id": "HK_2025_L177",
+   "name": "PRIVATE WEALTH",
+   "race": 6,
+   "no": 10,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:17Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 4,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L177",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "H407",
+   "horse_id": "HK_2022_H407",
+   "name": "KING OBERON",
+   "race": 6,
+   "no": 11,
+   "standby": false,
+   "silks_vet_status": "stale_5d",
+   "silks_vet_scraped_at": "2026-11-25T13:56:06Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 7,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H407",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "J187",
+   "horse_id": "HK_2023_J187",
+   "name": "VERBIER",
+   "race": 6,
+   "no": 12,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "28/12/2024: Heart irregularity noted during pre-race vet inspection. Withdrawn from racing. (Passed: 20/01/2025)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 11,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "28/12/2024",
+     "date_iso": "2024-12-28",
+     "details": "Heart irregularity noted during pre-race vet inspection. Withdrawn from racing.",
+     "passed": "20/01/2025",
+     "passed_iso": "2025-01-20"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "28/12/2024",
+    "details": "Heart irregularity noted during pre-race vet inspection. Withdrawn from racing.",
+    "passed": "20/01/2025"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J187",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "H037",
+   "horse_id": "HK_2022_H037",
+   "name": "A AMERIC TE SPECSO",
+   "race": 6,
+   "no": 1,
+   "standby": true,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:18Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "11/08/2026",
+     "date_iso": "2026-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "09/09/2026",
+     "passed_iso": "2026-09-09"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/08/2026",
+    "details": "Eight years of age or above at season end.",
+    "passed": "09/09/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H037",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "K586",
+   "horse_id": "HK_2024_K586",
+   "name": "MABUBU",
+   "race": 6,
+   "no": 2,
+   "standby": true,
+   "silks_vet_status": "stale_12d",
+   "silks_vet_scraped_at": "2026-11-18T12:42:24Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "13/12/2025",
+     "date_iso": "2025-12-13",
+     "details": "Heart irregularity noted during pre-race vet inspection. Withdrawn from racing.",
+     "passed": "20/01/2026",
+     "passed_iso": "2026-01-20"
+    },
+    {
+     "date": "22/02/2026",
+     "date_iso": "2026-02-22",
+     "details": "Disappointing performance.",
+     "passed": "27/04/2026",
+     "passed_iso": "2026-04-27"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "22/02/2026",
+    "details": "Disappointing performance.",
+    "passed": "27/04/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 1,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K586",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=6"
+   ]
+  },
+  {
+   "horse_code": "K010",
+   "horse_id": "HK_2024_K010",
+   "name": "ETERNAL FORTUNE",
+   "race": 7,
+   "no": 1,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "26/06/2025: Lame left front leg on the day after racing. Update: Left humeral bone injury. (Passed: 26/09/2025)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 3,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "26/06/2025",
+     "date_iso": "2025-06-26",
+     "details": "Lame left front leg on the day after racing. Update: Left humeral bone injury.",
+     "passed": "26/09/2025",
+     "passed_iso": "2025-09-26"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "26/06/2025",
+    "details": "Lame left front leg on the day after racing. Update: Left humeral bone injury.",
+    "passed": "26/09/2025"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K010",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "M112",
+   "horse_id": "HK_2026_M112",
+   "name": "BAMBOO COPTER",
+   "race": 7,
+   "no": 2,
+   "standby": false,
+   "silks_vet_status": "stale_12d",
+   "silks_vet_scraped_at": "2026-11-18T12:42:24Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 5,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M112",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "L041",
+   "horse_id": "HK_2025_L041",
+   "name": "LUCKY CANDY",
+   "race": 7,
+   "no": 3,
+   "standby": false,
+   "silks_vet_status": "stale_12d",
+   "silks_vet_scraped_at": "2026-11-18T12:42:24Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 2,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L041",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "K310",
+   "horse_id": "HK_2024_K310",
+   "name": "CASA OF HONOR",
+   "race": 7,
+   "no": 4,
+   "standby": false,
+   "silks_vet_status": "stale_12d",
+   "silks_vet_scraped_at": "2026-11-18T12:42:24Z",
+   "silks_latest_vet_note": "19/05/2025: Lame left fore. (Passed: 16/09/2025)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 4,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "19/05/2025",
+     "date_iso": "2025-05-19",
+     "details": "Lame left fore.",
+     "passed": "16/09/2025",
+     "passed_iso": "2025-09-16"
+    },
+    {
+     "date": "15/11/2025",
+     "date_iso": "2025-11-15",
+     "details": "Disappointing performance.",
+     "passed": "04/12/2025",
+     "passed_iso": "2025-12-04"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "15/11/2025",
+    "details": "Disappointing performance.",
+    "passed": "04/12/2025"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K310",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "L518",
+   "horse_id": "HK_2025_L518",
+   "name": "MASK WARRIOR",
+   "race": 7,
+   "no": 5,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:04Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 1,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L518",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "M054",
+   "horse_id": "HK_2026_M054",
+   "name": "MASTER OF SHANGHAI",
+   "race": 7,
+   "no": 6,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 9,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M054",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "M026",
+   "horse_id": "HK_2026_M026",
+   "name": "DYNAMIC BEAST",
+   "race": 7,
+   "no": 7,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 11,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M026",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "L470",
+   "horse_id": "HK_2025_L470",
+   "name": "DYNAMIC BROSE",
+   "race": 7,
+   "no": 8,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:18Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 12,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L470",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "L075",
+   "horse_id": "HK_2025_L075",
+   "name": "PEGAS",
+   "race": 7,
+   "no": 9,
+   "standby": false,
+   "silks_vet_status": "stale_19d",
+   "silks_vet_scraped_at": "2026-11-11T11:45:02Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 6,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L075",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "H241",
+   "horse_id": "HK_2022_H241",
+   "name": "RED ELEGANCE",
+   "race": 7,
+   "no": 10,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "07/05/2023: Substantial mucus in trachea noted on post-race scoping. (Passed: -)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 10,
+   "official_entry_count": 4,
+   "official_entries": [
+    {
+     "date": "07/05/2023",
+     "date_iso": "2023-05-07",
+     "details": "Substantial mucus in trachea noted on post-race scoping.",
+     "passed": "-",
+     "passed_iso": null
+    },
+    {
+     "date": "11/11/2023",
+     "date_iso": "2023-11-11",
+     "details": "Unacceptable performance and rider concerned horse's action during racing.",
+     "passed": "01/12/2023",
+     "passed_iso": "2023-12-01"
+    },
+    {
+     "date": "13/01/2024",
+     "date_iso": "2024-01-13",
+     "details": "Rider concerned horse's action during racing.",
+     "passed": "29/01/2024",
+     "passed_iso": "2024-01-29"
+    },
+    {
+     "date": "28/06/2025",
+     "date_iso": "2025-06-28",
+     "details": "Rider concerned horse's action during racing.",
+     "passed": "12/08/2025",
+     "passed_iso": "2025-08-12"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "28/06/2025",
+    "details": "Rider concerned horse's action during racing.",
+    "passed": "12/08/2025"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H241",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "L552",
+   "horse_id": "HK_2025_L552",
+   "name": "DA AI",
+   "race": 7,
+   "no": 11,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:18Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 8,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L552",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "H405",
+   "horse_id": "HK_2022_H405",
+   "name": "PARENTS' LOVE",
+   "race": 7,
+   "no": 12,
+   "standby": false,
+   "silks_vet_status": "stale_8d",
+   "silks_vet_scraped_at": "2026-11-22T12:19:21Z",
+   "silks_latest_vet_note": "15/12/2025: Lame left hind. Withdrawn from racing. (Passed: 22/12/2025)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 7,
+   "official_entry_count": 3,
+   "official_entries": [
+    {
+     "date": "17/04/2024",
+     "date_iso": "2024-04-17",
+     "details": "Disappointing performance.",
+     "passed": "21/05/2024",
+     "passed_iso": "2024-05-21"
+    },
+    {
+     "date": "15/12/2025",
+     "date_iso": "2025-12-15",
+     "details": "Lame left hind. Withdrawn from racing.",
+     "passed": "22/12/2025",
+     "passed_iso": "2025-12-22"
+    },
+    {
+     "date": "18/03/2026",
+     "date_iso": "2026-03-18",
+     "details": "Disappointing performance.",
+     "passed": "02/04/2026",
+     "passed_iso": "2026-04-02"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "18/03/2026",
+    "details": "Disappointing performance.",
+    "passed": "02/04/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H405",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "M036",
+   "horse_id": "HK_2026_M036",
+   "name": "TURBO GRANNY",
+   "race": 7,
+   "no": 1,
+   "standby": true,
+   "silks_vet_status": "stale_19d",
+   "silks_vet_scraped_at": "2026-11-11T11:45:02Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M036",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "L516",
+   "horse_id": "HK_2025_L516",
+   "name": "LUCKY RIVER",
+   "race": 7,
+   "no": 2,
+   "standby": true,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:18Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L516",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=7"
+   ]
+  },
+  {
+   "horse_code": "L336",
+   "horse_id": "HK_2025_L336",
+   "name": "GRAND EAGLE",
+   "race": 8,
+   "no": 1,
+   "standby": false,
+   "silks_vet_status": "stale_19d",
+   "silks_vet_scraped_at": "2026-11-11T11:45:02Z",
+   "silks_latest_vet_note": "27/03/2026: Lame left fore. (Passed: 08/04/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 2,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "27/03/2026",
+     "date_iso": "2026-03-27",
+     "details": "Lame left fore.",
+     "passed": "08/04/2026",
+     "passed_iso": "2026-04-08"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "27/03/2026",
+    "details": "Lame left fore.",
+    "passed": "08/04/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L336",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "K165",
+   "horse_id": "HK_2024_K165",
+   "name": "MOTOR",
+   "race": 8,
+   "no": 2,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:18Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 5,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K165",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "J417",
+   "horse_id": "HK_2023_J417",
+   "name": "PERFECT GENERAL",
+   "race": 8,
+   "no": 3,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 1,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J417",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "K352",
+   "horse_id": "HK_2024_K352",
+   "name": "SYMBOL OF STRENGTH",
+   "race": 8,
+   "no": 4,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "11/04/2025: Castration. (Passed: -)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 3,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "11/04/2025",
+     "date_iso": "2025-04-11",
+     "details": "Castration.",
+     "passed": "-",
+     "passed_iso": null
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/04/2025",
+    "details": "Castration.",
+    "passed": "-"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K352",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "J303",
+   "horse_id": "HK_2023_J303",
+   "name": "GUSTOSISIMO",
+   "race": 8,
+   "no": 5,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:18Z",
+   "silks_latest_vet_note": "18/03/2026: Heart irregularity noted after racing. (Passed: 14/04/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 10,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "11/05/2024",
+     "date_iso": "2024-05-11",
+     "details": "Substantial mucus in trachea noted on post-race scoping.",
+     "passed": "-",
+     "passed_iso": null
+    },
+    {
+     "date": "18/03/2026",
+     "date_iso": "2026-03-18",
+     "details": "Heart irregularity noted after racing.",
+     "passed": "14/04/2026",
+     "passed_iso": "2026-04-14"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "18/03/2026",
+    "details": "Heart irregularity noted after racing.",
+    "passed": "14/04/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 1,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J303",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "L553",
+   "horse_id": "HK_2025_L553",
+   "name": "HAR HAR POWER",
+   "race": 8,
+   "no": 6,
+   "standby": false,
+   "silks_vet_status": "stale_19d",
+   "silks_vet_scraped_at": "2026-11-11T11:45:01Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 12,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L553",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "J346",
+   "horse_id": "HK_2023_J346",
+   "name": "JUBILANT WINNER",
+   "race": 8,
+   "no": 7,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:04Z",
+   "silks_latest_vet_note": "09/11/2025: Disappointing performance. (Passed: 25/11/2025)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 8,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "09/11/2025",
+     "date_iso": "2025-11-09",
+     "details": "Disappointing performance.",
+     "passed": "25/11/2025",
+     "passed_iso": "2025-11-25"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "09/11/2025",
+    "details": "Disappointing performance.",
+    "passed": "25/11/2025"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J346",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "L469",
+   "horse_id": "HK_2025_L469",
+   "name": "HEAVEN'S TALENT",
+   "race": 8,
+   "no": 8,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 9,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L469",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "M157",
+   "horse_id": "HK_2026_M157",
+   "name": "HONG KONG SPIRIT",
+   "race": 8,
+   "no": 9,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 11,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M157",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "L414",
+   "horse_id": "HK_2025_L414",
+   "name": "STAR COMMANDER",
+   "race": 8,
+   "no": 10,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:04Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 6,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L414",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "K314",
+   "horse_id": "HK_2024_K314",
+   "name": "WUKONG JEWELLERY",
+   "race": 8,
+   "no": 11,
+   "standby": false,
+   "silks_vet_status": "stale_5d",
+   "silks_vet_scraped_at": "2026-11-25T13:56:07Z",
+   "silks_latest_vet_note": "15/10/2026: Lame right hind leg on the day after racing. (Passed: 26/10/2026)",
+   "silks_bleed_count_12m": 1.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 4,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "15/03/2026",
+     "date_iso": "2026-03-15",
+     "details": "Bled from both nostrils after racing.",
+     "passed": "07/09/2026",
+     "passed_iso": "2026-09-07"
+    },
+    {
+     "date": "15/10/2026",
+     "date_iso": "2026-10-15",
+     "details": "Lame right hind leg on the day after racing.",
+     "passed": "26/10/2026",
+     "passed_iso": "2026-10-26"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "15/10/2026",
+    "details": "Lame right hind leg on the day after racing.",
+    "passed": "26/10/2026"
+   },
+   "bleed_count_12m_official": 1,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 1,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K314",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "H325",
+   "horse_id": "HK_2022_H325",
+   "name": "NEW POWER",
+   "race": 8,
+   "no": 12,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:03Z",
+   "silks_latest_vet_note": "03/01/2026: Left front ligament injury. Withdrawn from racing. (Passed: 24/04/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 7,
+   "official_entry_count": 4,
+   "official_entries": [
+    {
+     "date": "18/03/2023",
+     "date_iso": "2023-03-18",
+     "details": "Lame left fore.",
+     "passed": "22/09/2023",
+     "passed_iso": "2023-09-22"
+    },
+    {
+     "date": "05/01/2024",
+     "date_iso": "2024-01-05",
+     "details": "Lame left front leg on the day after racing.",
+     "passed": "19/01/2024",
+     "passed_iso": "2024-01-19"
+    },
+    {
+     "date": "13/06/2024",
+     "date_iso": "2024-06-13",
+     "details": "Arthroscopic surgery to left knee (bone fragment removal).",
+     "passed": "30/08/2024",
+     "passed_iso": "2024-08-30"
+    },
+    {
+     "date": "03/01/2026",
+     "date_iso": "2026-01-03",
+     "details": "Left front ligament injury. Withdrawn from racing.",
+     "passed": "24/04/2026",
+     "passed_iso": "2026-04-24"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "03/01/2026",
+    "details": "Left front ligament injury. Withdrawn from racing.",
+    "passed": "24/04/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H325",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "L312",
+   "horse_id": "HK_2025_L312",
+   "name": "INVINCIBLE STEED",
+   "race": 8,
+   "no": 1,
+   "standby": true,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:18Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L312",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "L298",
+   "horse_id": "HK_2025_L298",
+   "name": "VIRTUS GLORY",
+   "race": 8,
+   "no": 2,
+   "standby": true,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:18Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L298",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=8"
+   ]
+  },
+  {
+   "horse_code": "K381",
+   "horse_id": "HK_2024_K381",
+   "name": "FIVEFORTWO",
+   "race": 9,
+   "no": 1,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:04Z",
+   "silks_latest_vet_note": "24/03/2026: Fever. Withdrawn from racing. (Passed: 08/04/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 4,
+   "official_entry_count": 3,
+   "official_entries": [
+    {
+     "date": "01/07/2025",
+     "date_iso": "2025-07-01",
+     "details": "Unacceptable performance.",
+     "passed": "02/09/2025",
+     "passed_iso": "2025-09-02"
+    },
+    {
+     "date": "21/09/2025",
+     "date_iso": "2025-09-21",
+     "details": "Unacceptable performance. (Second consecutive occasion)",
+     "passed": "28/10/2025",
+     "passed_iso": "2025-10-28"
+    },
+    {
+     "date": "24/03/2026",
+     "date_iso": "2026-03-24",
+     "details": "Fever. Withdrawn from racing.",
+     "passed": "08/04/2026",
+     "passed_iso": "2026-04-08"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "24/03/2026",
+    "details": "Fever. Withdrawn from racing.",
+    "passed": "08/04/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K381",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "K395",
+   "horse_id": "HK_2024_K395",
+   "name": "CHINA WIN",
+   "race": 9,
+   "no": 2,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:04Z",
+   "silks_latest_vet_note": "11/05/2026: Heart irregularity noted during pre-race vet inspection. Withdrawn from racing. (Passed: 02/09/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 3,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "13/02/2026",
+     "date_iso": "2026-02-13",
+     "details": "Heart irregularity noted during pre-race vet inspection. Withdrawn from racing.",
+     "passed": "03/03/2026",
+     "passed_iso": "2026-03-03"
+    },
+    {
+     "date": "11/05/2026",
+     "date_iso": "2026-05-11",
+     "details": "Heart irregularity noted during pre-race vet inspection. Withdrawn from racing.",
+     "passed": "02/09/2026",
+     "passed_iso": "2026-09-02"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/05/2026",
+    "details": "Heart irregularity noted during pre-race vet inspection. Withdrawn from racing.",
+    "passed": "02/09/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 2,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": true,
+   "recurrence_reason": "2 heart irregularities in 365d (13/02/2026, 11/05/2026)",
+   "recommended_has_health_risk": true,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K395",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "H376",
+   "horse_id": "HK_2022_H376",
+   "name": "MISTER DAPPER",
+   "race": 9,
+   "no": 3,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:04Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 5,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H376",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "K131",
+   "horse_id": "HK_2024_K131",
+   "name": "PRESTIGE GOOD",
+   "race": 9,
+   "no": 4,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:18Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 1,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K131",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "H219",
+   "horse_id": "HK_2022_H219",
+   "name": "FALLON",
+   "race": 9,
+   "no": 5,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:05Z",
+   "silks_latest_vet_note": "02/08/2023: Castration. (Passed: -)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 11,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "02/08/2023",
+     "date_iso": "2023-08-02",
+     "details": "Castration.",
+     "passed": "-",
+     "passed_iso": null
+    }
+   ],
+   "official_latest_entry": {
+    "date": "02/08/2023",
+    "details": "Castration.",
+    "passed": "-"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H219",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "L109",
+   "horse_id": "HK_2025_L109",
+   "name": "GLITTERING LEGEND",
+   "race": 9,
+   "no": 6,
+   "standby": false,
+   "silks_vet_status": "missing",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 7,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L109",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "K368",
+   "horse_id": "HK_2024_K368",
+   "name": "WIN BEAUTY VIVA",
+   "race": 9,
+   "no": 7,
+   "standby": false,
+   "silks_vet_status": "missing;no_hkjc_but_official_has_entries",
+   "silks_vet_scraped_at": null,
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 10,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "29/05/2025",
+     "date_iso": "2025-05-29",
+     "details": "Lame right front leg on the day after racing. Update: Arthroscopic surgery to right knee (bone fragment removal).",
+     "passed": "07/11/2025",
+     "passed_iso": "2025-11-07"
+    },
+    {
+     "date": "16/04/2026",
+     "date_iso": "2026-04-16",
+     "details": "Right knee injury.",
+     "passed": "01/09/2026",
+     "passed_iso": "2026-09-01"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "16/04/2026",
+    "details": "Right knee injury.",
+    "passed": "01/09/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K368",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "L402",
+   "horse_id": "HK_2025_L402",
+   "name": "MONEY GAMES",
+   "race": 9,
+   "no": 8,
+   "standby": false,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-28T12:45:23Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 2,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L402",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "L057",
+   "horse_id": "HK_2025_L057",
+   "name": "FLYING FORTUNE",
+   "race": 9,
+   "no": 9,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:05Z",
+   "silks_latest_vet_note": "12/11/2026: Lame right front leg on the day after racing. (Passed: -)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": -0.02,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 6,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "12/11/2026",
+     "date_iso": "2026-11-12",
+     "details": "Lame right front leg on the day after racing.",
+     "passed": "26/11/2026",
+     "passed_iso": "2026-11-26"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "12/11/2026",
+    "details": "Lame right front leg on the day after racing.",
+    "passed": "26/11/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L057",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "L384",
+   "horse_id": "HK_2025_L384",
+   "name": "PASS LINE",
+   "race": 9,
+   "no": 10,
+   "standby": false,
+   "silks_vet_status": "ok",
+   "silks_vet_scraped_at": "2026-11-28T12:45:23Z",
+   "silks_latest_vet_note": "04/10/2026: Colic. (Passed: 12/10/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 8,
+   "official_entry_count": 1,
+   "official_entries": [
+    {
+     "date": "04/10/2026",
+     "date_iso": "2026-10-04",
+     "details": "Colic.",
+     "passed": "12/10/2026",
+     "passed_iso": "2026-10-12"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "04/10/2026",
+    "details": "Colic.",
+    "passed": "12/10/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L384",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "L410",
+   "horse_id": "HK_2025_L410",
+   "name": "SONIC LINER",
+   "race": 9,
+   "no": 11,
+   "standby": false,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:05Z",
+   "silks_latest_vet_note": "No HKJC veterinary records",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 12,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L410",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "K357",
+   "horse_id": "HK_2024_K357",
+   "name": "CALL ME TOPSEED",
+   "race": 9,
+   "no": 12,
+   "standby": false,
+   "silks_vet_status": "stale_9d",
+   "silks_vet_scraped_at": "2026-11-21T12:10:18Z",
+   "silks_latest_vet_note": "18/12/2025: Lame right hind leg on the day after racing. Update: Right hind ligament injury. (Passed: 22/05/2026)",
+   "silks_bleed_count_12m": 0.0,
+   "silks_tracheal_bleed_count_12m": 0.0,
+   "silks_active_vet_risk_penalty": 0.0,
+   "silks_has_health_risk": false,
+   "silks_gs_rank": 9,
+   "official_entry_count": 2,
+   "official_entries": [
+    {
+     "date": "29/07/2025",
+     "date_iso": "2025-07-29",
+     "details": "Castration.",
+     "passed": "-",
+     "passed_iso": null
+    },
+    {
+     "date": "18/12/2025",
+     "date_iso": "2025-12-18",
+     "details": "Lame right hind leg on the day after racing. Update: Right hind ligament injury.",
+     "passed": "22/05/2026",
+     "passed_iso": "2026-05-22"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "18/12/2025",
+    "details": "Lame right hind leg on the day after racing. Update: Right hind ligament injury.",
+    "passed": "22/05/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 1,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K357",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "L149",
+   "horse_id": "HK_2025_L149",
+   "name": "VIOLET STAR",
+   "race": 9,
+   "no": 1,
+   "standby": true,
+   "silks_vet_status": "stale_16d",
+   "silks_vet_scraped_at": "2026-11-14T11:16:05Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 0,
+   "official_entries": [],
+   "official_latest_entry": null,
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L149",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  },
+  {
+   "horse_code": "G463",
+   "horse_id": "HK_2021_G463",
+   "name": "FOREVER FOLKS",
+   "race": 9,
+   "no": 2,
+   "standby": true,
+   "silks_vet_status": "stale_12d",
+   "silks_vet_scraped_at": "2026-11-18T12:42:25Z",
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": 0,
+   "silks_tracheal_bleed_count_12m": 0,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
+   "official_entry_count": 5,
+   "official_entries": [
+    {
+     "date": "14/07/2023",
+     "date_iso": "2023-07-14",
+     "details": "Lame left fore. Withdrawn from racing.",
+     "passed": "22/09/2023",
+     "passed_iso": "2023-09-22"
+    },
+    {
+     "date": "29/10/2023",
+     "date_iso": "2023-10-29",
+     "details": "Unacceptable performance and rider concerned horse's action during racing.",
+     "passed": "14/11/2023",
+     "passed_iso": "2023-11-14"
+    },
+    {
+     "date": "13/02/2025",
+     "date_iso": "2025-02-13",
+     "details": "Lame left front leg on the day after racing.",
+     "passed": "13/03/2025",
+     "passed_iso": "2025-03-13"
+    },
+    {
+     "date": "15/03/2026",
+     "date_iso": "2026-03-15",
+     "details": "Disappointing performance.",
+     "passed": "17/04/2026",
+     "passed_iso": "2026-04-17"
+    },
+    {
+     "date": "11/08/2026",
+     "date_iso": "2026-08-11",
+     "details": "Eight years of age or above at season end.",
+     "passed": "18/08/2026",
+     "passed_iso": "2026-08-18"
+    }
+   ],
+   "official_latest_entry": {
+    "date": "11/08/2026",
+    "details": "Eight years of age or above at season end.",
+    "passed": "18/08/2026"
+   },
+   "bleed_count_12m_official": 0,
+   "tracheal_bleed_count_12m_official": 0,
+   "nostril_bleed_count_12m_official": 0,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
+   "recurrence_risk": false,
+   "recurrence_reason": null,
+   "recommended_has_health_risk": false,
+   "sources": [
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2021_G463",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/02&Racecourse=HV&RaceNo=9"
+   ]
+  }
+ ]
+}
