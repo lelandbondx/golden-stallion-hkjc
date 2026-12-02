@@ -1166,7 +1166,7 @@ with tab1:
                                     and bool(p1_row_f.get('had_excuse', False))
                                 )
                                 p1_live = (p1_o > 0) and (p1_o < 20.0)
-                                p1_pass = p1_live and (p1_o <= 13.0) and (not p1_h) and ((p1_o <= 6.0) or (p1_p * p1_o > 1.0) or (p1_is_cd_dom_f and p1_o >= 2.2))
+                                p1_pass = p1_live and (p1_o <= 6.0) and (not p1_h)
                                 
                                 df_runners['win_stake_active'] = 0
                                 df_runners.loc[df_runners['card_rank'] != 1, 'primary_reason'] = ""
@@ -1934,7 +1934,7 @@ with tab1:
         p1_is_crosser = (p1_first_pos <= 3.5) or (p1_recent_pos <= 3.5) or p1_is_cd_dom
         p1_has_health_risk = bool(p1.get('has_health_risk', False))
         p1_live = (p1_odds > 0) and (p1_odds < 20.0)
-        p1_passes_val = p1_live and (p1_odds <= 13.0) and (not p1_has_health_risk) and ((p1_odds <= 6.0) or (p1_prob * p1_odds > 1.0) or (p1_is_cd_dom and p1_odds >= 2.2))
+        p1_passes_val = p1_live and (p1_odds <= 6.0) and (not p1_has_health_risk)
         
         # Check sprint wide+heavy split rule:
         is_sprint = (distance <= 1200)

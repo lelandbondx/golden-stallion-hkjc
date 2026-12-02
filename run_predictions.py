@@ -828,7 +828,7 @@ def run():
             and (float(pd.to_numeric(p1.get('best_last_sec', 99.0), errors='coerce') or 99.0) < 22.5)
             and bool(p1.get('had_excuse', False))
         )
-        p1_passes_val = p1_live and (p1_odds <= 13.0) and (not p1_has_health_risk) and ((p1_odds <= 6.0) or (p1_prob * p1_odds > 1.0) or (p1_is_cd_dom and p1_odds >= 2.2))
+        p1_passes_val = p1_live and (p1_odds <= 6.0) and (not p1_has_health_risk)
         
         # Check sprint wide+heavy split rule:
         is_sprint = (distance <= 1200)

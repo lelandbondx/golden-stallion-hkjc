@@ -760,7 +760,7 @@ def run():
         p1_odds_missing = bool(p1.get('odds_missing', False))
         p1_has_health_risk = bool(p1.get('has_health_risk', False))
         p1_live = (not p1_odds_missing) and (not race_odds_incomplete) and (p1_odds > 0) and (p1_odds < 20.0)
-        p1_passes_val = p1_live and (p1_odds <= 13.0) and (not p1_has_health_risk) and ((p1_odds <= 6.0) or (p1_prob * p1_odds > 1.0) or (p1_is_cd_dom and p1_odds >= 2.2))
+        p1_passes_val = p1_live and (p1_odds <= 6.0) and (not p1_has_health_risk)
         
         # Check sprint wide+heavy split rule:
         is_sprint = (distance <= 1200)

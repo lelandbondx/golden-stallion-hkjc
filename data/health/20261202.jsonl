@@ -1,0 +1,23 @@
+{"component": "scraper", "status": "ok", "timestamp": "2026-12-02T02:04:09Z", "metrics": {"source": "live_html_racecard", "meeting_date": "2026-12-02", "meetings_count": 2, "races_count": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:04:24Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:04:24Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:04:24Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:04:24Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:04:24Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:04:25Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:04:25Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:04:25Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:04:25Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "run_predictions", "status": "ok", "timestamp": "2026-12-02T02:04:25Z", "metrics": {"meeting_date": "2026-12-02", "venue": "Happy Valley", "races_predicted": 9}, "error": null}
+{"component": "scraper", "status": "ok", "timestamp": "2026-12-02T02:06:11Z", "metrics": {"source": "live_html_racecard", "meeting_date": "2026-12-02", "meetings_count": 2, "races_count": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:06:13Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:06:13Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:06:14Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:06:14Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:06:14Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:06:14Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:06:14Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:06:14Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-02T02:06:15Z", "metrics": {"file": "frozen_predictions_20261202.json", "races_cached": 9}, "error": null}
+{"component": "run_predictions", "status": "ok", "timestamp": "2026-12-02T02:06:15Z", "metrics": {"meeting_date": "2026-12-02", "venue": "Happy Valley", "races_predicted": 9}, "error": null}
+{"component": "scraper", "status": "fail", "timestamp": "2026-12-02T02:06:18Z", "metrics": {"source": "error"}, "error": "Live HKJC GraphQL unavailable (RuntimeError: Connection timeout) and no valid cached meeting available."}

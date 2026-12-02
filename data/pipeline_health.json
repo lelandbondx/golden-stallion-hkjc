@@ -1,11 +1,11 @@
 {
   "overall_status": "fail",
-  "updated_at": "2026-12-01T22:21:33Z",
+  "updated_at": "2026-12-02T02:06:18Z",
   "components": {
     "scraper": {
       "status": "fail",
-      "last_attempt_at": "2026-12-01T22:21:33Z",
-      "last_success_at": "2026-11-30T18:46:24Z",
+      "last_attempt_at": "2026-12-02T02:06:18Z",
+      "last_success_at": "2026-12-02T02:06:11Z",
       "metrics": {
         "source": "error"
       },
@@ -23,8 +23,8 @@
     },
     "run_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-01T22:21:32Z",
-      "last_success_at": "2026-12-01T22:21:32Z",
+      "last_attempt_at": "2026-12-02T02:06:15Z",
+      "last_success_at": "2026-12-02T02:06:15Z",
       "metrics": {
         "meeting_date": "2026-12-02",
         "venue": "Happy Valley",
@@ -168,8 +168,8 @@
     },
     "frozen_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-01T22:21:32Z",
-      "last_success_at": "2026-12-01T22:21:32Z",
+      "last_attempt_at": "2026-12-02T02:06:15Z",
+      "last_success_at": "2026-12-02T02:06:15Z",
       "metrics": {
         "file": "frozen_predictions_20261202.json",
         "races_cached": 9
