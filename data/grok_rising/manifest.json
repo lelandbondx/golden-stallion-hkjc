@@ -3,13 +3,13 @@
  "producer": "grok_rising",
  "status": "ok",
  "branch": "trial-data",
- "run_time_hkt": "2026-11-29T21:03:42+08:00",
- "run_time_utc": "2026-11-29T13:03:42+00:00",
- "manifest_written_at_hkt": "2026-11-29T21:04:49+08:00",
- "manifest_written_at_utc": "2026-11-29T13:04:49+00:00",
+ "run_time_hkt": "2026-12-03T02:03:10+08:00",
+ "run_time_utc": "2026-12-02T18:03:10+00:00",
+ "manifest_written_at_hkt": "2026-12-03T02:04:00+08:00",
+ "manifest_written_at_utc": "2026-12-02T18:04:00+00:00",
  "data_commits": [
-  "ad71f13131b25c4a77e451be912f7b6453a26d41",
-  "4dd565a94db867ebcdda067d5db1582b3be431cd"
+  "4dd565a94db867ebcdda067d5db1582b3be431cd",
+  "3207f2e1a4137a180d29359e5fbd09d0c537f425"
  ],
  "meetings": [
   {
@@ -156,6 +156,31 @@
    "clearance_required_true": 15,
    "verified_true": 69,
    "verified_false": 3
+  },
+  {
+   "meeting_date": "2026-12-02",
+   "venue": "HV",
+   "rows": 70,
+   "source_record_count": 70,
+   "flag_type_counts": {
+    "trip_excuse": 44,
+    "medical": 10,
+    "gear": 6,
+    "regulatory": 8,
+    "trial": 2
+   },
+   "direction_counts": {
+    "caution": 13,
+    "neutral": 26,
+    "upgrade_candidate": 31
+   },
+   "priority_counts": {
+    "high": 15,
+    "normal": 55
+   },
+   "clearance_required_true": 6,
+   "verified_true": 70,
+   "verified_false": 0
   }
  ],
  "row_counts": {
@@ -170,7 +195,9 @@
   "2026-11-25_HV.csv": 58,
   "2026-11-25_HV.json": 58,
   "2026-11-29_ST.csv": 72,
-  "2026-11-29_ST.json": 72
+  "2026-11-29_ST.json": 72,
+  "2026-12-02_HV.csv": 70,
+  "2026-12-02_HV.json": 70
  },
  "completeness": {
   "2026-11-11_HV": {
@@ -232,6 +259,46 @@
    "missing_horse_code": [],
    "missing_race_no": [],
    "row_count_matches_source": true
+  },
+  "2026-12-02_HV": {
+   "rows": 70,
+   "rows_with_horse_code": 70,
+   "rows_with_race_no": 64,
+   "rows_with_source_url": 70,
+   "missing_horse_code": [],
+   "missing_race_no": [
+    {
+     "horse_name": "DARYL FLASH",
+     "horse_code": "L168",
+     "flag_type": "regulatory"
+    },
+    {
+     "horse_name": "ELITE GOLF",
+     "horse_code": "L023",
+     "flag_type": "regulatory"
+    },
+    {
+     "horse_name": "WOLF COMING",
+     "horse_code": "K353",
+     "flag_type": "medical"
+    },
+    {
+     "horse_name": "POWER OF VITAM",
+     "horse_code": "L171",
+     "flag_type": "medical"
+    },
+    {
+     "horse_name": "CREATIVITY STAR",
+     "horse_code": "M199",
+     "flag_type": "trial"
+    },
+    {
+     "horse_name": "DR ACT NOW",
+     "horse_code": "M014",
+     "flag_type": "trial"
+    }
+   ],
+   "row_count_matches_source": true
   }
  },
  "validation": {
@@ -270,6 +337,11 @@
    "json": "/workspace/silks_ev_summaries/2026-11-29_ST.json",
    "md": "/workspace/silks_ev_summaries/2026-11-29_ST.md",
    "source_record_count": 72
+  },
+  "2026-12-02_HV": {
+   "json": "/workspace/silks_ev_summaries/2026-12-02_HV.json",
+   "md": "/workspace/silks_ev_summaries/2026-12-02_HV.md",
+   "source_record_count": 70
   }
  },
  "files": [
@@ -291,7 +363,10 @@
   "data/grok_rising/2026-11-25_HV.md",
   "data/grok_rising/2026-11-29_ST.csv",
   "data/grok_rising/2026-11-29_ST.json",
-  "data/grok_rising/2026-11-29_ST.md"
+  "data/grok_rising/2026-11-29_ST.md",
+  "data/grok_rising/2026-12-02_HV.csv",
+  "data/grok_rising/2026-12-02_HV.json",
+  "data/grok_rising/2026-12-02_HV.md"
  ],
  "sha256": {
   "2026-11-11_HV.csv": "c433fbb37a2e0395ec28712968dbd28533026e32f857f3c3aaeca92ed0074e6b",
@@ -312,7 +387,10 @@
   "schema.md": "59d6f50b9da1dcc977554b63f076479c54a05501968e12e9ea0a8818b212573b",
   "2026-11-29_ST.csv": "fcb1d8ceae55186822c4beead33cd96c34625dba60a967063484c65aa50057d8",
   "2026-11-29_ST.json": "f5a20359d6c193f36d1ea1c1e0befcbc0186c978e30d3b8e3a0c39f519d938ce",
-  "2026-11-29_ST.md": "b4c20e2b5e83d14f13e6358db34ad4a1a579755309e0d5bfaa44680ed81f2146"
+  "2026-11-29_ST.md": "b4c20e2b5e83d14f13e6358db34ad4a1a579755309e0d5bfaa44680ed81f2146",
+  "2026-12-02_HV.csv": "c6786f6f45e32f383201c0f6cbe25091a53ca1ba87b37e5ad855fe11f72e4019",
+  "2026-12-02_HV.json": "e6e5c07c3b1c66b737f9b00e365a81051b2bd85635831a75b7b9290696f7998d",
+  "2026-12-02_HV.md": "f85ffe817e47b1287cd758275d810caf12fb7fef7ab190cbc04760da24efea7b"
  },
  "size_bytes": {
   "2026-11-11_HV.csv": 11928,
@@ -333,6 +411,9 @@
   "schema.md": 3842,
   "2026-11-29_ST.csv": 57870,
   "2026-11-29_ST.json": 85082,
-  "2026-11-29_ST.md": 19405
+  "2026-11-29_ST.md": 19405,
+  "2026-12-02_HV.csv": 59582,
+  "2026-12-02_HV.json": 86054,
+  "2026-12-02_HV.md": 22391
  }
 }
