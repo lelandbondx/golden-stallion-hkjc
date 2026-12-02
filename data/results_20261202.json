@@ -1,0 +1,2590 @@
+{
+  "1": {
+    "race_no": 1,
+    "race_info": "Happy Valley:",
+    "runners": [
+      {
+        "plc": "1",
+        "place": 1,
+        "no": 9,
+        "name": "MAPOGO",
+        "code": "L175",
+        "jockey": "Z Purton",
+        "trainer": "K L Man",
+        "act_wt": "131",
+        "body_wt": "1234",
+        "draw": "5",
+        "lbw": "---",
+        "run_pos": "1 1 1",
+        "finish_time": "0:57.78",
+        "win_odds": "2.9"
+      },
+      {
+        "plc": "2",
+        "place": 2,
+        "no": 1,
+        "name": "GET FRIENDLY",
+        "code": "L069",
+        "jockey": "P N Wong",
+        "trainer": "D J Whyte",
+        "act_wt": "128",
+        "body_wt": "1144",
+        "draw": "2",
+        "lbw": "1-1/2",
+        "run_pos": "3 3 2",
+        "finish_time": "0:58.01",
+        "win_odds": "8.4"
+      },
+      {
+        "plc": "3",
+        "place": 3,
+        "no": 5,
+        "name": "LIGHTNING ACE",
+        "code": "L136",
+        "jockey": "R Ryan",
+        "trainer": "W K Mo",
+        "act_wt": "133",
+        "body_wt": "1043",
+        "draw": "8",
+        "lbw": "1-1/2",
+        "run_pos": "12 11 3",
+        "finish_time": "0:58.01",
+        "win_odds": "12"
+      },
+      {
+        "plc": "4",
+        "place": 4,
+        "no": 3,
+        "name": "HAPPY UNITED",
+        "code": "H208",
+        "jockey": "D B McMonagle",
+        "trainer": "J Richards",
+        "act_wt": "134",
+        "body_wt": "1197",
+        "draw": "4",
+        "lbw": "1-3/4",
+        "run_pos": "4 4 4",
+        "finish_time": "0:58.07",
+        "win_odds": "11"
+      },
+      {
+        "plc": "5",
+        "place": 5,
+        "no": 11,
+        "name": "HAPPY BOYS",
+        "code": "J545",
+        "jockey": "K C Leung",
+        "trainer": "W K Mo",
+        "act_wt": "121",
+        "body_wt": "1065",
+        "draw": "6",
+        "lbw": "2-1/2",
+        "run_pos": "11 8 5",
+        "finish_time": "0:58.17",
+        "win_odds": "13"
+      },
+      {
+        "plc": "6",
+        "place": 6,
+        "no": 4,
+        "name": "KING ALLOY",
+        "code": "K099",
+        "jockey": "R Kingscote",
+        "trainer": "K H Ting",
+        "act_wt": "134",
+        "body_wt": "1212",
+        "draw": "12",
+        "lbw": "3-1/4",
+        "run_pos": "2 2 6",
+        "finish_time": "0:58.29",
+        "win_odds": "9.8"
+      },
+      {
+        "plc": "7",
+        "place": 7,
+        "no": 10,
+        "name": "LEAN MASTER",
+        "code": "H134",
+        "jockey": "C Y Ho",
+        "trainer": "C H Yip",
+        "act_wt": "128",
+        "body_wt": "1145",
+        "draw": "3",
+        "lbw": "3-1/2",
+        "run_pos": "6 5 7",
+        "finish_time": "0:58.35",
+        "win_odds": "7.9"
+      },
+      {
+        "plc": "8",
+        "place": 8,
+        "no": 8,
+        "name": "ALWAYS MY FOLKS",
+        "code": "J345",
+        "jockey": "H Y Yuen",
+        "trainer": "C S Shum",
+        "act_wt": "124",
+        "body_wt": "1090",
+        "draw": "11",
+        "lbw": "4",
+        "run_pos": "10 10 8",
+        "finish_time": "0:58.41",
+        "win_odds": "19"
+      },
+      {
+        "plc": "9",
+        "place": 9,
+        "no": 7,
+        "name": "SEA DIAMOND",
+        "code": "L072",
+        "jockey": "M Chadwick",
+        "trainer": "P C Ng",
+        "act_wt": "132",
+        "body_wt": "1162",
+        "draw": "10",
+        "lbw": "4-1/4",
+        "run_pos": "9 9 9",
+        "finish_time": "0:58.46",
+        "win_odds": "19"
+      },
+      {
+        "plc": "10",
+        "place": 10,
+        "no": 12,
+        "name": "THOUSAND CUPS",
+        "code": "J482",
+        "jockey": "K Teetan",
+        "trainer": "A S Cruz",
+        "act_wt": "116",
+        "body_wt": "1091",
+        "draw": "9",
+        "lbw": "5-1/4",
+        "run_pos": "7 7 10",
+        "finish_time": "0:58.60",
+        "win_odds": "17"
+      },
+      {
+        "plc": "11",
+        "place": 11,
+        "no": 6,
+        "name": "JOY STAR",
+        "code": "L235",
+        "jockey": "M Guyon",
+        "trainer": "Y S Tsui",
+        "act_wt": "132",
+        "body_wt": "1140",
+        "draw": "7",
+        "lbw": "5-1/2",
+        "run_pos": "5 6 11",
+        "finish_time": "0:58.68",
+        "win_odds": "9.2"
+      },
+      {
+        "plc": "12",
+        "place": 12,
+        "no": 2,
+        "name": "CASA BUDDY",
+        "code": "L101",
+        "jockey": "M L Yeung",
+        "trainer": "C W Chang",
+        "act_wt": "134",
+        "body_wt": "1146",
+        "draw": "1",
+        "lbw": "13-3/4",
+        "run_pos": "8 12 12",
+        "finish_time": "0:59.97",
+        "win_odds": "76"
+      }
+    ],
+    "dividends": {
+      "WIN": [
+        {
+          "comb": "9",
+          "div": "29.00"
+        }
+      ],
+      "PLACE": [
+        {
+          "comb": "9",
+          "div": "14.00"
+        },
+        {
+          "comb": "1",
+          "div": "30.00"
+        },
+        {
+          "comb": "5",
+          "div": "38.00"
+        }
+      ],
+      "QUINELLA": [
+        {
+          "comb": "1,9",
+          "div": "133.50"
+        }
+      ],
+      "QUINELLA PLACE": [
+        {
+          "comb": "1,9",
+          "div": "57.50"
+        },
+        {
+          "comb": "5,9",
+          "div": "84.50"
+        },
+        {
+          "comb": "1,5",
+          "div": "189.50"
+        }
+      ],
+      "FORECAST": [
+        {
+          "comb": "9,1",
+          "div": "232.00"
+        }
+      ],
+      "TIERCE": [
+        {
+          "comb": "9,1,5",
+          "div": "2,700.00"
+        }
+      ],
+      "TRIO": [
+        {
+          "comb": "1,5,9",
+          "div": "713.00"
+        }
+      ],
+      "FIRST 4": [
+        {
+          "comb": "1,3,5,9",
+          "div": "1,900.00"
+        }
+      ],
+      "QUARTET": [
+        {
+          "comb": "9,1,5,3",
+          "div": "27,384.00"
+        }
+      ]
+    }
+  },
+  "2": {
+    "race_no": 2,
+    "race_info": "Happy Valley:",
+    "runners": [
+      {
+        "plc": "1",
+        "place": 1,
+        "no": 8,
+        "name": "YOUNG FIGHTER",
+        "code": "K464",
+        "jockey": "R Ryan",
+        "trainer": "C Fownes",
+        "act_wt": "127",
+        "body_wt": "1084",
+        "draw": "4",
+        "lbw": "---",
+        "run_pos": "3 4 4 3 1",
+        "finish_time": "1:51.98",
+        "win_odds": "7.3"
+      },
+      {
+        "plc": "2",
+        "place": 2,
+        "no": 9,
+        "name": "ONLY U",
+        "code": "J037",
+        "jockey": "H Doyle",
+        "trainer": "J Cummings",
+        "act_wt": "125",
+        "body_wt": "1111",
+        "draw": "2",
+        "lbw": "N",
+        "run_pos": "4 5 6 5 2",
+        "finish_time": "1:52.03",
+        "win_odds": "2.7"
+      },
+      {
+        "plc": "3",
+        "place": 3,
+        "no": 6,
+        "name": "FORTUNE KINGO",
+        "code": "K457",
+        "jockey": "Z Purton",
+        "trainer": "D J Whyte",
+        "act_wt": "130",
+        "body_wt": "1222",
+        "draw": "6",
+        "lbw": "1",
+        "run_pos": "8 9 10 9 3",
+        "finish_time": "1:52.13",
+        "win_odds": "3.4"
+      },
+      {
+        "plc": "4",
+        "place": 4,
+        "no": 3,
+        "name": "ON THE LASH",
+        "code": "J182",
+        "jockey": "H Y Yuen",
+        "trainer": "P C Ng",
+        "act_wt": "128",
+        "body_wt": "1226",
+        "draw": "11",
+        "lbw": "1-1/2",
+        "run_pos": "5 1 1 1 4",
+        "finish_time": "1:52.20",
+        "win_odds": "36"
+      },
+      {
+        "plc": "5",
+        "place": 5,
+        "no": 2,
+        "name": "GOLDEN FORTUNE",
+        "code": "K500",
+        "jockey": "J Orman",
+        "trainer": "K L Man",
+        "act_wt": "135",
+        "body_wt": "1246",
+        "draw": "12",
+        "lbw": "1-3/4",
+        "run_pos": "2 2 2 2 5",
+        "finish_time": "1:52.27",
+        "win_odds": "29"
+      },
+      {
+        "plc": "6",
+        "place": 6,
+        "no": 4,
+        "name": "CAN'T GO WONG",
+        "code": "H087",
+        "jockey": "M F Poon",
+        "trainer": "F C Lor",
+        "act_wt": "130",
+        "body_wt": "1183",
+        "draw": "3",
+        "lbw": "2-1/2",
+        "run_pos": "1 3 3 4 6",
+        "finish_time": "1:52.38",
+        "win_odds": "10"
+      },
+      {
+        "plc": "7",
+        "place": 7,
+        "no": 11,
+        "name": "KASA PAPA",
+        "code": "G312",
+        "jockey": "A Badel",
+        "trainer": "A S Cruz",
+        "act_wt": "122",
+        "body_wt": "1176",
+        "draw": "8",
+        "lbw": "2-3/4",
+        "run_pos": "12 10 9 10 7",
+        "finish_time": "1:52.41",
+        "win_odds": "22"
+      },
+      {
+        "plc": "8",
+        "place": 8,
+        "no": 1,
+        "name": "APOLAR FIGHTER",
+        "code": "J169",
+        "jockey": "K Teetan",
+        "trainer": "D Eustace",
+        "act_wt": "135",
+        "body_wt": "1073",
+        "draw": "7",
+        "lbw": "3",
+        "run_pos": "11 11 11 12 8",
+        "finish_time": "1:52.46",
+        "win_odds": "49"
+      },
+      {
+        "plc": "9",
+        "place": 9,
+        "no": 12,
+        "name": "WINDICATOR FAMILY",
+        "code": "H419",
+        "jockey": "C Y Ho",
+        "trainer": "W K Mo",
+        "act_wt": "122",
+        "body_wt": "1032",
+        "draw": "9",
+        "lbw": "3",
+        "run_pos": "6 8 8 6 9",
+        "finish_time": "1:52.47",
+        "win_odds": "9.3"
+      },
+      {
+        "plc": "10",
+        "place": 10,
+        "no": 5,
+        "name": "COOL BLUE",
+        "code": "H011",
+        "jockey": "D B McMonagle",
+        "trainer": "W Y So",
+        "act_wt": "130",
+        "body_wt": "1048",
+        "draw": "5",
+        "lbw": "5",
+        "run_pos": "10 7 7 8 10",
+        "finish_time": "1:52.76",
+        "win_odds": "18"
+      },
+      {
+        "plc": "11",
+        "place": 11,
+        "no": 10,
+        "name": "SPLENDID FORCE",
+        "code": "K120",
+        "jockey": "K C Leung",
+        "trainer": "C H Yip",
+        "act_wt": "124",
+        "body_wt": "1105",
+        "draw": "10",
+        "lbw": "6-3/4",
+        "run_pos": "9 12 12 11 11",
+        "finish_time": "1:53.08",
+        "win_odds": "72"
+      },
+      {
+        "plc": "12",
+        "place": 12,
+        "no": 7,
+        "name": "SMILING ONE",
+        "code": "K336",
+        "jockey": "M L Yeung",
+        "trainer": "K H Ting",
+        "act_wt": "128",
+        "body_wt": "1276",
+        "draw": "1",
+        "lbw": "17-1/2",
+        "run_pos": "7 6 5 7 12",
+        "finish_time": "1:54.78",
+        "win_odds": "97"
+      }
+    ],
+    "dividends": {
+      "WIN": [
+        {
+          "comb": "8",
+          "div": "73.00"
+        }
+      ],
+      "PLACE": [
+        {
+          "comb": "8",
+          "div": "22.00"
+        },
+        {
+          "comb": "9",
+          "div": "13.00"
+        },
+        {
+          "comb": "6",
+          "div": "14.50"
+        }
+      ],
+      "QUINELLA": [
+        {
+          "comb": "8,9",
+          "div": "89.00"
+        }
+      ],
+      "QUINELLA PLACE": [
+        {
+          "comb": "8,9",
+          "div": "35.50"
+        },
+        {
+          "comb": "6,8",
+          "div": "46.50"
+        },
+        {
+          "comb": "6,9",
+          "div": "23.00"
+        }
+      ],
+      "FORECAST": [
+        {
+          "comb": "8,9",
+          "div": "253.00"
+        }
+      ],
+      "TIERCE": [
+        {
+          "comb": "8,9,6",
+          "div": "878.00"
+        }
+      ],
+      "TRIO": [
+        {
+          "comb": "6,8,9",
+          "div": "105.00"
+        }
+      ],
+      "FIRST 4": [
+        {
+          "comb": "3,6,8,9",
+          "div": "588.00"
+        }
+      ],
+      "QUARTET": [
+        {
+          "comb": "8,9,6,3",
+          "div": "11,200.00"
+        }
+      ],
+      "1ST DOUBLE": [
+        {
+          "comb": "9/8",
+          "div": "253.00"
+        },
+        {
+          "comb": "9/9",
+          "div": "21.00"
+        }
+      ]
+    }
+  },
+  "3": {
+    "race_no": 3,
+    "race_info": "Happy Valley:",
+    "runners": [
+      {
+        "plc": "1",
+        "place": 1,
+        "no": 2,
+        "name": "DOUBLE MONEY",
+        "code": "K512",
+        "jockey": "H T Mo",
+        "trainer": "C S Shum",
+        "act_wt": "131",
+        "body_wt": "1099",
+        "draw": "11",
+        "lbw": "---",
+        "run_pos": "10 10 1",
+        "finish_time": "1:10.51",
+        "win_odds": "33"
+      },
+      {
+        "plc": "2",
+        "place": 2,
+        "no": 11,
+        "name": "PRECISION MIND",
+        "code": "L296",
+        "jockey": "A Badel",
+        "trainer": "Y S Tsui",
+        "act_wt": "120",
+        "body_wt": "1213",
+        "draw": "6",
+        "lbw": "HD",
+        "run_pos": "3 3 2",
+        "finish_time": "1:10.55",
+        "win_odds": "8.5"
+      },
+      {
+        "plc": "3",
+        "place": 3,
+        "no": 4,
+        "name": "TACTICAL ACE",
+        "code": "L249",
+        "jockey": "H Y Yuen",
+        "trainer": "W Y So",
+        "act_wt": "123",
+        "body_wt": "1057",
+        "draw": "4",
+        "lbw": "1/2",
+        "run_pos": "1 1 3",
+        "finish_time": "1:10.60",
+        "win_odds": "6.1"
+      },
+      {
+        "plc": "4",
+        "place": 4,
+        "no": 10,
+        "name": "NEXT FORTUNE",
+        "code": "L199",
+        "jockey": "C Y Ho",
+        "trainer": "K W Lui",
+        "act_wt": "121",
+        "body_wt": "1160",
+        "draw": "9",
+        "lbw": "2-1/2",
+        "run_pos": "7 6 4",
+        "finish_time": "1:10.91",
+        "win_odds": "19"
+      },
+      {
+        "plc": "5",
+        "place": 5,
+        "no": 5,
+        "name": "DAN ATTACK",
+        "code": "H317",
+        "jockey": "B Avdulla",
+        "trainer": "D J Whyte",
+        "act_wt": "128",
+        "body_wt": "1203",
+        "draw": "1",
+        "lbw": "3",
+        "run_pos": "4 2 5",
+        "finish_time": "1:10.99",
+        "win_odds": "5.2"
+      },
+      {
+        "plc": "6",
+        "place": 6,
+        "no": 9,
+        "name": "SASSPHIRE",
+        "code": "L400",
+        "jockey": "L Hewitson",
+        "trainer": "M Newnham",
+        "act_wt": "126",
+        "body_wt": "1036",
+        "draw": "8",
+        "lbw": "3-3/4",
+        "run_pos": "6 7 6",
+        "finish_time": "1:11.10",
+        "win_odds": "81"
+      },
+      {
+        "plc": "7",
+        "place": 7,
+        "no": 1,
+        "name": "LUCKY MCQUEEN",
+        "code": "K064",
+        "jockey": "M F Poon",
+        "trainer": "W K Mo",
+        "act_wt": "135",
+        "body_wt": "1145",
+        "draw": "2",
+        "lbw": "3-3/4",
+        "run_pos": "5 5 7",
+        "finish_time": "1:11.12",
+        "win_odds": "2.3"
+      },
+      {
+        "plc": "8",
+        "place": 8,
+        "no": 3,
+        "name": "ISLAND BUDDY",
+        "code": "J217",
+        "jockey": "K Teetan",
+        "trainer": "B Crawford",
+        "act_wt": "130",
+        "body_wt": "1171",
+        "draw": "12",
+        "lbw": "4-1/4",
+        "run_pos": "11 11 8",
+        "finish_time": "1:11.21",
+        "win_odds": "18"
+      },
+      {
+        "plc": "9",
+        "place": 9,
+        "no": 7,
+        "name": "TRIPLE ELITE",
+        "code": "L497",
+        "jockey": "K C Leung",
+        "trainer": "F C Lor",
+        "act_wt": "128",
+        "body_wt": "1176",
+        "draw": "10",
+        "lbw": "5",
+        "run_pos": "8 8 9",
+        "finish_time": "1:11.31",
+        "win_odds": "36"
+      },
+      {
+        "plc": "10",
+        "place": 10,
+        "no": 12,
+        "name": "THUNDER PRINCE",
+        "code": "K017",
+        "jockey": "H Doyle",
+        "trainer": "J Richards",
+        "act_wt": "119",
+        "body_wt": "1087",
+        "draw": "5",
+        "lbw": "6-1/4",
+        "run_pos": "2 4 10",
+        "finish_time": "1:11.52",
+        "win_odds": "9.2"
+      },
+      {
+        "plc": "11",
+        "place": 11,
+        "no": 6,
+        "name": "SPEED BABY",
+        "code": "M078",
+        "jockey": "M Chadwick",
+        "trainer": "J Size",
+        "act_wt": "128",
+        "body_wt": "1194",
+        "draw": "3",
+        "lbw": "7-1/4",
+        "run_pos": "9 9 11",
+        "finish_time": "1:11.68",
+        "win_odds": "55"
+      },
+      {
+        "plc": "",
+        "place": 99,
+        "no": 8,
+        "name": "MR INVINCIBLE",
+        "code": "L448",
+        "jockey": "Z Purton",
+        "trainer": "P F Yiu",
+        "act_wt": "127",
+        "body_wt": "---",
+        "draw": "---",
+        "lbw": "---",
+        "run_pos": "---",
+        "finish_time": "---",
+        "win_odds": "---"
+      }
+    ],
+    "dividends": {
+      "WIN": [
+        {
+          "comb": "2",
+          "div": "333.50"
+        }
+      ],
+      "PLACE": [
+        {
+          "comb": "2",
+          "div": "69.00"
+        },
+        {
+          "comb": "11",
+          "div": "24.00"
+        },
+        {
+          "comb": "4",
+          "div": "19.50"
+        }
+      ],
+      "QUINELLA": [
+        {
+          "comb": "2,11",
+          "div": "1,483.00"
+        }
+      ],
+      "QUINELLA PLACE": [
+        {
+          "comb": "2,11",
+          "div": "413.00"
+        },
+        {
+          "comb": "2,4",
+          "div": "237.50"
+        },
+        {
+          "comb": "4,11",
+          "div": "81.50"
+        }
+      ],
+      "FORECAST": [
+        {
+          "comb": "2,11",
+          "div": "2,418.00"
+        }
+      ],
+      "TIERCE": [
+        {
+          "comb": "2,11,4",
+          "div": "17,609.00"
+        }
+      ],
+      "TRIO": [
+        {
+          "comb": "2,4,11",
+          "div": "2,172.00"
+        }
+      ],
+      "FIRST 4": [
+        {
+          "comb": "2,4,10,11",
+          "div": "6,920.00"
+        }
+      ],
+      "QUARTET": [
+        {
+          "comb": "2,11,4,10",
+          "div": "184,272.00"
+        }
+      ],
+      "2ND DOUBLE": [
+        {
+          "comb": "8/2",
+          "div": "2,914.00"
+        },
+        {
+          "comb": "8/11",
+          "div": "270.00"
+        }
+      ],
+      "1ST DOUBLE TRIO": [
+        {
+          "comb": "6,8,9/2,4,11",
+          "div": "146,664.00"
+        }
+      ]
+    }
+  },
+  "4": {
+    "race_no": 4,
+    "race_info": "Happy Valley:",
+    "runners": [
+      {
+        "plc": "1",
+        "place": 1,
+        "no": 3,
+        "name": "LUCKY BALERION",
+        "code": "L125",
+        "jockey": "M F Poon",
+        "trainer": "F C Lor",
+        "act_wt": "131",
+        "body_wt": "1351",
+        "draw": "3",
+        "lbw": "---",
+        "run_pos": "5 5 5 5 2 1",
+        "finish_time": "2:19.88",
+        "win_odds": "7.4"
+      },
+      {
+        "plc": "2",
+        "place": 2,
+        "no": 10,
+        "name": "ROMANTIC FANTASY",
+        "code": "H168",
+        "jockey": "S Osborne",
+        "trainer": "J Richards",
+        "act_wt": "121",
+        "body_wt": "1167",
+        "draw": "12",
+        "lbw": "3/4",
+        "run_pos": "9 9 9 10 11 2",
+        "finish_time": "2:20.02",
+        "win_odds": "40"
+      },
+      {
+        "plc": "3",
+        "place": 3,
+        "no": 9,
+        "name": "TAKE ACTION",
+        "code": "J098",
+        "jockey": "K Teetan",
+        "trainer": "J Size",
+        "act_wt": "122",
+        "body_wt": "1175",
+        "draw": "1",
+        "lbw": "2",
+        "run_pos": "6 6 6 6 6 3",
+        "finish_time": "2:20.19",
+        "win_odds": "9.6"
+      },
+      {
+        "plc": "4",
+        "place": 4,
+        "no": 12,
+        "name": "POLAR PATCH",
+        "code": "L211",
+        "jockey": "A Atzeni",
+        "trainer": "M Newnham",
+        "act_wt": "118",
+        "body_wt": "1222",
+        "draw": "2",
+        "lbw": "3",
+        "run_pos": "4 4 4 4 1 4",
+        "finish_time": "2:20.34",
+        "win_odds": "7.6"
+      },
+      {
+        "plc": "5",
+        "place": 5,
+        "no": 11,
+        "name": "PRESIDENT PEGASUS",
+        "code": "L241",
+        "jockey": "L Hewitson",
+        "trainer": "C S Shum",
+        "act_wt": "120",
+        "body_wt": "1099",
+        "draw": "7",
+        "lbw": "4-1/4",
+        "run_pos": "2 2 2 2 4 5",
+        "finish_time": "2:20.56",
+        "win_odds": "26"
+      },
+      {
+        "plc": "6",
+        "place": 6,
+        "no": 2,
+        "name": "HAPPY TERCENTENARY",
+        "code": "L185",
+        "jockey": "H Doyle",
+        "trainer": "J Cummings",
+        "act_wt": "131",
+        "body_wt": "1162",
+        "draw": "8",
+        "lbw": "5-1/4",
+        "run_pos": "11 10 10 11 9 6",
+        "finish_time": "2:20.71",
+        "win_odds": "8.9"
+      },
+      {
+        "plc": "7",
+        "place": 7,
+        "no": 4,
+        "name": "YOUNG BRAVO",
+        "code": "K178",
+        "jockey": "J Orman",
+        "trainer": "D J Hall",
+        "act_wt": "130",
+        "body_wt": "1021",
+        "draw": "6",
+        "lbw": "5-1/4",
+        "run_pos": "3 3 3 3 7 7",
+        "finish_time": "2:20.71",
+        "win_odds": "16"
+      },
+      {
+        "plc": "8",
+        "place": 8,
+        "no": 8,
+        "name": "STAR BROSE",
+        "code": "J463",
+        "jockey": "Z Purton",
+        "trainer": "D A Hayes",
+        "act_wt": "124",
+        "body_wt": "1216",
+        "draw": "5",
+        "lbw": "5-1/4",
+        "run_pos": "8 8 8 7 10 8",
+        "finish_time": "2:20.72",
+        "win_odds": "2.5"
+      },
+      {
+        "plc": "9",
+        "place": 9,
+        "no": 7,
+        "name": "ROMANTIC LAOS",
+        "code": "G476",
+        "jockey": "K C Leung",
+        "trainer": "C W Chang",
+        "act_wt": "124",
+        "body_wt": "1152",
+        "draw": "9",
+        "lbw": "5-1/4",
+        "run_pos": "12 12 12 9 5 9",
+        "finish_time": "2:20.72",
+        "win_odds": "16"
+      },
+      {
+        "plc": "10",
+        "place": 10,
+        "no": 1,
+        "name": "DOUBLE WIN",
+        "code": "H382",
+        "jockey": "D B McMonagle",
+        "trainer": "K L Man",
+        "act_wt": "135",
+        "body_wt": "1159",
+        "draw": "11",
+        "lbw": "9",
+        "run_pos": "1 1 1 1 3 10",
+        "finish_time": "2:21.31",
+        "win_odds": "25"
+      },
+      {
+        "plc": "11",
+        "place": 11,
+        "no": 6,
+        "name": "NOISY BOY",
+        "code": "J536",
+        "jockey": "M Guyon",
+        "trainer": "C H Yip",
+        "act_wt": "129",
+        "body_wt": "1070",
+        "draw": "4",
+        "lbw": "10",
+        "run_pos": "7 7 7 8 8 11",
+        "finish_time": "2:21.48",
+        "win_odds": "10"
+      },
+      {
+        "plc": "12",
+        "place": 12,
+        "no": 5,
+        "name": "EXCELLENCE VALUE",
+        "code": "K093",
+        "jockey": "R Ryan",
+        "trainer": "W Y So",
+        "act_wt": "129",
+        "body_wt": "1207",
+        "draw": "10",
+        "lbw": "10-1/4",
+        "run_pos": "10 11 11 12 12 12",
+        "finish_time": "2:21.52",
+        "win_odds": "46"
+      }
+    ],
+    "dividends": {
+      "WIN": [
+        {
+          "comb": "3",
+          "div": "74.00"
+        }
+      ],
+      "PLACE": [
+        {
+          "comb": "3",
+          "div": "21.50"
+        },
+        {
+          "comb": "10",
+          "div": "108.00"
+        },
+        {
+          "comb": "9",
+          "div": "27.00"
+        }
+      ],
+      "QUINELLA": [
+        {
+          "comb": "3,10",
+          "div": "2,671.50"
+        }
+      ],
+      "QUINELLA PLACE": [
+        {
+          "comb": "3,10",
+          "div": "660.00"
+        },
+        {
+          "comb": "3,9",
+          "div": "93.50"
+        },
+        {
+          "comb": "9,10",
+          "div": "730.50"
+        }
+      ],
+      "FORECAST": [
+        {
+          "comb": "3,10",
+          "div": "3,841.00"
+        }
+      ],
+      "TIERCE": [
+        {
+          "comb": "3,10,9",
+          "div": "35,198.00"
+        }
+      ],
+      "TRIO": [
+        {
+          "comb": "3,9,10",
+          "div": "5,783.00"
+        }
+      ],
+      "FIRST 4": [
+        {
+          "comb": "3,9,10,12",
+          "div": "10,592.00"
+        }
+      ],
+      "QUARTET": [
+        {
+          "comb": "3,10,9,12",
+          "div": "241,457.00"
+        }
+      ],
+      "3RD DOUBLE": [
+        {
+          "comb": "2/3",
+          "div": "3,851.00"
+        },
+        {
+          "comb": "2/10",
+          "div": "1,931.50"
+        }
+      ]
+    }
+  },
+  "5": {
+    "race_no": 5,
+    "race_info": "Happy Valley:",
+    "runners": [
+      {
+        "plc": "1",
+        "place": 1,
+        "no": 1,
+        "name": "ARGENTO OCEAN",
+        "code": "K322",
+        "jockey": "B Avdulla",
+        "trainer": "D J Whyte",
+        "act_wt": "135",
+        "body_wt": "1095",
+        "draw": "10",
+        "lbw": "---",
+        "run_pos": "2 2 1",
+        "finish_time": "1:10.94",
+        "win_odds": "8.1"
+      },
+      {
+        "plc": "2",
+        "place": 2,
+        "no": 3,
+        "name": "GALLANT DESIGN",
+        "code": "L161",
+        "jockey": "D B McMonagle",
+        "trainer": "J Richards",
+        "act_wt": "132",
+        "body_wt": "1205",
+        "draw": "4",
+        "lbw": "HD",
+        "run_pos": "6 6 2",
+        "finish_time": "1:10.97",
+        "win_odds": "2.7"
+      },
+      {
+        "plc": "3",
+        "place": 3,
+        "no": 2,
+        "name": "KING MILES",
+        "code": "J158",
+        "jockey": "L Ferraris",
+        "trainer": "K W Lui",
+        "act_wt": "135",
+        "body_wt": "1157",
+        "draw": "7",
+        "lbw": "1/2",
+        "run_pos": "1 1 3",
+        "finish_time": "1:11.03",
+        "win_odds": "14"
+      },
+      {
+        "plc": "4",
+        "place": 4,
+        "no": 12,
+        "name": "PODIUM",
+        "code": "H173",
+        "jockey": "A Badel",
+        "trainer": "D Eustace",
+        "act_wt": "118",
+        "body_wt": "1078",
+        "draw": "9",
+        "lbw": "1-1/4",
+        "run_pos": "10 9 4",
+        "finish_time": "1:11.15",
+        "win_odds": "13"
+      },
+      {
+        "plc": "5",
+        "place": 5,
+        "no": 6,
+        "name": "FLOW RIDER",
+        "code": "M012",
+        "jockey": "Z Purton",
+        "trainer": "D J Hall",
+        "act_wt": "128",
+        "body_wt": "1072",
+        "draw": "8",
+        "lbw": "1-1/2",
+        "run_pos": "11 12 5",
+        "finish_time": "1:11.16",
+        "win_odds": "6.9"
+      },
+      {
+        "plc": "6",
+        "place": 6,
+        "no": 11,
+        "name": "PHOENIX LIGHT",
+        "code": "G192",
+        "jockey": "M F Poon",
+        "trainer": "C H Yip",
+        "act_wt": "119",
+        "body_wt": "1084",
+        "draw": "5",
+        "lbw": "2-1/4",
+        "run_pos": "7 7 6",
+        "finish_time": "1:11.30",
+        "win_odds": "22"
+      },
+      {
+        "plc": "7",
+        "place": 7,
+        "no": 10,
+        "name": "DAILY FUN",
+        "code": "L231",
+        "jockey": "M Chadwick",
+        "trainer": "F C Lor",
+        "act_wt": "120",
+        "body_wt": "1209",
+        "draw": "3",
+        "lbw": "2-3/4",
+        "run_pos": "5 5 7",
+        "finish_time": "1:11.37",
+        "win_odds": "12"
+      },
+      {
+        "plc": "8",
+        "place": 8,
+        "no": 4,
+        "name": "AMAZING ODYSSEY",
+        "code": "M102",
+        "jockey": "K Teetan",
+        "trainer": "D A Hayes",
+        "act_wt": "129",
+        "body_wt": "1236",
+        "draw": "1",
+        "lbw": "4",
+        "run_pos": "3 4 8",
+        "finish_time": "1:11.60",
+        "win_odds": "22"
+      },
+      {
+        "plc": "9",
+        "place": 9,
+        "no": 8,
+        "name": "PARROT BLESSING",
+        "code": "L063",
+        "jockey": "H T Mo",
+        "trainer": "W Y So",
+        "act_wt": "121",
+        "body_wt": "1060",
+        "draw": "12",
+        "lbw": "4-3/4",
+        "run_pos": "12 11 9",
+        "finish_time": "1:11.68",
+        "win_odds": "21"
+      },
+      {
+        "plc": "10",
+        "place": 10,
+        "no": 7,
+        "name": "IRON SECURITY",
+        "code": "L174",
+        "jockey": "M Guyon",
+        "trainer": "Y S Tsui",
+        "act_wt": "126",
+        "body_wt": "1218",
+        "draw": "2",
+        "lbw": "4-3/4",
+        "run_pos": "4 3 10",
+        "finish_time": "1:11.71",
+        "win_odds": "6"
+      },
+      {
+        "plc": "11",
+        "place": 11,
+        "no": 5,
+        "name": "TELECOM FORTUNE",
+        "code": "L424",
+        "jockey": "H Doyle",
+        "trainer": "P C Ng",
+        "act_wt": "129",
+        "body_wt": "994",
+        "draw": "6",
+        "lbw": "6-1/2",
+        "run_pos": "8 10 11",
+        "finish_time": "1:11.96",
+        "win_odds": "89"
+      },
+      {
+        "plc": "12",
+        "place": 12,
+        "no": 9,
+        "name": "PERFECT TRIUMPH",
+        "code": "L275",
+        "jockey": "C Y Ho",
+        "trainer": "C Fownes",
+        "act_wt": "121",
+        "body_wt": "1103",
+        "draw": "11",
+        "lbw": "7",
+        "run_pos": "9 8 12",
+        "finish_time": "1:12.06",
+        "win_odds": "28"
+      }
+    ],
+    "dividends": {
+      "WIN": [
+        {
+          "comb": "1",
+          "div": "81.00"
+        }
+      ],
+      "PLACE": [
+        {
+          "comb": "1",
+          "div": "21.00"
+        },
+        {
+          "comb": "3",
+          "div": "12.00"
+        },
+        {
+          "comb": "2",
+          "div": "43.50"
+        }
+      ],
+      "QUINELLA": [
+        {
+          "comb": "1,3",
+          "div": "99.50"
+        }
+      ],
+      "QUINELLA PLACE": [
+        {
+          "comb": "1,3",
+          "div": "43.00"
+        },
+        {
+          "comb": "1,2",
+          "div": "217.50"
+        },
+        {
+          "comb": "2,3",
+          "div": "94.50"
+        }
+      ],
+      "FORECAST": [
+        {
+          "comb": "1,3",
+          "div": "294.00"
+        }
+      ],
+      "TIERCE": [
+        {
+          "comb": "1,3,2",
+          "div": "4,027.00"
+        }
+      ],
+      "TRIO": [
+        {
+          "comb": "1,2,3",
+          "div": "591.00"
+        }
+      ],
+      "FIRST 4": [
+        {
+          "comb": "1,2,3,12",
+          "div": "1,115.00"
+        }
+      ],
+      "QUARTET": [
+        {
+          "comb": "1,3,2,12",
+          "div": "31,775.00"
+        }
+      ],
+      "4TH DOUBLE": [
+        {
+          "comb": "3/1",
+          "div": "937.50"
+        },
+        {
+          "comb": "3/3",
+          "div": "34.50"
+        }
+      ],
+      "1ST TREBLE": [
+        {
+          "comb": "2/3/1",
+          "div": "20,704.00"
+        },
+        {
+          "comb": "2/3/3",
+          "div": "1,879.00"
+        }
+      ],
+      "2ND DOUBLE TRIO": [
+        {
+          "comb": "3,9,10/1,2,3",
+          "div": "701,243.00"
+        }
+      ]
+    }
+  },
+  "6": {
+    "race_no": 6,
+    "race_info": "Happy Valley:",
+    "runners": [
+      {
+        "plc": "1",
+        "place": 1,
+        "no": 7,
+        "name": "JOKER ORBIT",
+        "code": "L115",
+        "jockey": "Z Purton",
+        "trainer": "C S Shum",
+        "act_wt": "123",
+        "body_wt": "1077",
+        "draw": "6",
+        "lbw": "---",
+        "run_pos": "6 6 1",
+        "finish_time": "1:10.30",
+        "win_odds": "3.1"
+      },
+      {
+        "plc": "2",
+        "place": 2,
+        "no": 1,
+        "name": "HOLMES A COURT",
+        "code": "J511",
+        "jockey": "B Avdulla",
+        "trainer": "D Eustace",
+        "act_wt": "129",
+        "body_wt": "1158",
+        "draw": "5",
+        "lbw": "1/2",
+        "run_pos": "2 2 2",
+        "finish_time": "1:10.41",
+        "win_odds": "17"
+      },
+      {
+        "plc": "3",
+        "place": 3,
+        "no": 8,
+        "name": "RELENTLESS PURSUIT",
+        "code": "L208",
+        "jockey": "L Ferraris",
+        "trainer": "M Newnham",
+        "act_wt": "123",
+        "body_wt": "1124",
+        "draw": "12",
+        "lbw": "1",
+        "run_pos": "12 11 3",
+        "finish_time": "1:10.46",
+        "win_odds": "6.5"
+      },
+      {
+        "plc": "4",
+        "place": 4,
+        "no": 10,
+        "name": "PRIVATE WEALTH",
+        "code": "L177",
+        "jockey": "A Atzeni",
+        "trainer": "D J Hall",
+        "act_wt": "122",
+        "body_wt": "1071",
+        "draw": "7",
+        "lbw": "1-3/4",
+        "run_pos": "9 9 4",
+        "finish_time": "1:10.57",
+        "win_odds": "8.5"
+      },
+      {
+        "plc": "5",
+        "place": 5,
+        "no": 11,
+        "name": "KING OBERON",
+        "code": "H407",
+        "jockey": "P N Wong",
+        "trainer": "D J Whyte",
+        "act_wt": "111",
+        "body_wt": "1089",
+        "draw": "4",
+        "lbw": "1-3/4",
+        "run_pos": "7 7 5",
+        "finish_time": "1:10.58",
+        "win_odds": "28"
+      },
+      {
+        "plc": "6",
+        "place": 6,
+        "no": 12,
+        "name": "VERBIER",
+        "code": "J187",
+        "jockey": "K Teetan",
+        "trainer": "C Fownes",
+        "act_wt": "117",
+        "body_wt": "1253",
+        "draw": "1",
+        "lbw": "2",
+        "run_pos": "5 5 6",
+        "finish_time": "1:10.61",
+        "win_odds": "4"
+      },
+      {
+        "plc": "7",
+        "place": 7,
+        "no": 4,
+        "name": "VIGOR EYE",
+        "code": "L068",
+        "jockey": "H Bentley",
+        "trainer": "D A Hayes",
+        "act_wt": "127",
+        "body_wt": "1084",
+        "draw": "2",
+        "lbw": "2-1/4",
+        "run_pos": "4 3 7",
+        "finish_time": "1:10.66",
+        "win_odds": "11"
+      },
+      {
+        "plc": "8",
+        "place": 8,
+        "no": 5,
+        "name": "VICTOR THE RAPID",
+        "code": "J393",
+        "jockey": "D B McMonagle",
+        "trainer": "P C Ng",
+        "act_wt": "125",
+        "body_wt": "1063",
+        "draw": "10",
+        "lbw": "2-3/4",
+        "run_pos": "11 10 8",
+        "finish_time": "1:10.73",
+        "win_odds": "25"
+      },
+      {
+        "plc": "9",
+        "place": 9,
+        "no": 9,
+        "name": "LITTLE MONSTER",
+        "code": "K391",
+        "jockey": "H Doyle",
+        "trainer": "W K Mo",
+        "act_wt": "122",
+        "body_wt": "1164",
+        "draw": "9",
+        "lbw": "4",
+        "run_pos": "3 4 9",
+        "finish_time": "1:10.95",
+        "win_odds": "17"
+      },
+      {
+        "plc": "10",
+        "place": 10,
+        "no": 6,
+        "name": "HAYDAY",
+        "code": "H321",
+        "jockey": "H Y Yuen",
+        "trainer": "P F Yiu",
+        "act_wt": "117",
+        "body_wt": "1134",
+        "draw": "11",
+        "lbw": "4",
+        "run_pos": "1 1 10",
+        "finish_time": "1:10.96",
+        "win_odds": "28"
+      },
+      {
+        "plc": "11",
+        "place": 11,
+        "no": 3,
+        "name": "FIRE BABY",
+        "code": "M007",
+        "jockey": "K C Leung",
+        "trainer": "B Crawford",
+        "act_wt": "127",
+        "body_wt": "1138",
+        "draw": "3",
+        "lbw": "5",
+        "run_pos": "8 8 11",
+        "finish_time": "1:11.09",
+        "win_odds": "25"
+      },
+      {
+        "plc": "12",
+        "place": 12,
+        "no": 2,
+        "name": "VECU",
+        "code": "L027",
+        "jockey": "R Ryan",
+        "trainer": "A S Cruz",
+        "act_wt": "129",
+        "body_wt": "1075",
+        "draw": "8",
+        "lbw": "6-3/4",
+        "run_pos": "10 12 12",
+        "finish_time": "1:11.38",
+        "win_odds": "50"
+      }
+    ],
+    "dividends": {
+      "WIN": [
+        {
+          "comb": "7",
+          "div": "31.00"
+        }
+      ],
+      "PLACE": [
+        {
+          "comb": "7",
+          "div": "14.50"
+        },
+        {
+          "comb": "1",
+          "div": "46.00"
+        },
+        {
+          "comb": "8",
+          "div": "25.00"
+        }
+      ],
+      "QUINELLA": [
+        {
+          "comb": "1,7",
+          "div": "263.00"
+        }
+      ],
+      "QUINELLA PLACE": [
+        {
+          "comb": "1,7",
+          "div": "97.50"
+        },
+        {
+          "comb": "7,8",
+          "div": "43.00"
+        },
+        {
+          "comb": "1,8",
+          "div": "176.50"
+        }
+      ],
+      "FORECAST": [
+        {
+          "comb": "7,1",
+          "div": "420.00"
+        }
+      ],
+      "TIERCE": [
+        {
+          "comb": "7,1,8",
+          "div": "3,187.00"
+        }
+      ],
+      "TRIO": [
+        {
+          "comb": "1,7,8",
+          "div": "665.00"
+        }
+      ],
+      "FIRST 4": [
+        {
+          "comb": "1,7,8,10",
+          "div": "1,306.00"
+        }
+      ],
+      "QUARTET": [
+        {
+          "comb": "7,1,8,10",
+          "div": "22,211.00"
+        }
+      ],
+      "5TH DOUBLE": [
+        {
+          "comb": "1/7",
+          "div": "312.50"
+        },
+        {
+          "comb": "1/1",
+          "div": "326.00"
+        }
+      ]
+    }
+  },
+  "7": {
+    "race_no": 7,
+    "race_info": "Happy Valley:",
+    "runners": [
+      {
+        "plc": "1",
+        "place": 1,
+        "no": 10,
+        "name": "RED ELEGANCE",
+        "code": "H241",
+        "jockey": "M Chadwick",
+        "trainer": "D J Whyte",
+        "act_wt": "123",
+        "body_wt": "1156",
+        "draw": "9",
+        "lbw": "---",
+        "run_pos": "9 8 1",
+        "finish_time": "0:57.69",
+        "win_odds": "6.4"
+      },
+      {
+        "plc": "2",
+        "place": 2,
+        "no": 9,
+        "name": "PEGAS",
+        "code": "L075",
+        "jockey": "M Guyon",
+        "trainer": "Y S Tsui",
+        "act_wt": "124",
+        "body_wt": "1152",
+        "draw": "11",
+        "lbw": "2",
+        "run_pos": "11 11 2",
+        "finish_time": "0:58.00",
+        "win_odds": "6.9"
+      },
+      {
+        "plc": "3",
+        "place": 3,
+        "no": 4,
+        "name": "CASA OF HONOR",
+        "code": "K310",
+        "jockey": "M F Poon",
+        "trainer": "C W Chang",
+        "act_wt": "126",
+        "body_wt": "1166",
+        "draw": "5",
+        "lbw": "2-1/2",
+        "run_pos": "3 2 3",
+        "finish_time": "0:58.08",
+        "win_odds": "16"
+      },
+      {
+        "plc": "4",
+        "place": 4,
+        "no": 11,
+        "name": "DA AI",
+        "code": "L552",
+        "jockey": "R Kingscote",
+        "trainer": "P C Ng",
+        "act_wt": "121",
+        "body_wt": "1120",
+        "draw": "8",
+        "lbw": "3-1/4",
+        "run_pos": "7 6 4",
+        "finish_time": "0:58.22",
+        "win_odds": "51"
+      },
+      {
+        "plc": "5",
+        "place": 5,
+        "no": 2,
+        "name": "BAMBOO COPTER",
+        "code": "M112",
+        "jockey": "K C Leung",
+        "trainer": "J Richards",
+        "act_wt": "130",
+        "body_wt": "1203",
+        "draw": "7",
+        "lbw": "3-3/4",
+        "run_pos": "6 7 5",
+        "finish_time": "0:58.30",
+        "win_odds": "20"
+      },
+      {
+        "plc": "6",
+        "place": 6,
+        "no": 1,
+        "name": "ETERNAL FORTUNE",
+        "code": "K010",
+        "jockey": "K Teetan",
+        "trainer": "C S Shum",
+        "act_wt": "133",
+        "body_wt": "1041",
+        "draw": "4",
+        "lbw": "4",
+        "run_pos": "4 4 6",
+        "finish_time": "0:58.33",
+        "win_odds": "3.2"
+      },
+      {
+        "plc": "7",
+        "place": 7,
+        "no": 12,
+        "name": "PARENTS' LOVE",
+        "code": "H405",
+        "jockey": "P N Wong",
+        "trainer": "A S Cruz",
+        "act_wt": "113",
+        "body_wt": "1062",
+        "draw": "1",
+        "lbw": "4",
+        "run_pos": "2 1 7",
+        "finish_time": "0:58.34",
+        "win_odds": "11"
+      },
+      {
+        "plc": "8",
+        "place": 8,
+        "no": 5,
+        "name": "MASK WARRIOR",
+        "code": "L518",
+        "jockey": "A Badel",
+        "trainer": "J Cummings",
+        "act_wt": "125",
+        "body_wt": "1045",
+        "draw": "12",
+        "lbw": "4-3/4",
+        "run_pos": "1 3 8",
+        "finish_time": "0:58.44",
+        "win_odds": "7.6"
+      },
+      {
+        "plc": "9",
+        "place": 9,
+        "no": 8,
+        "name": "DYNAMIC BROSE",
+        "code": "L470",
+        "jockey": "M L Yeung",
+        "trainer": "D A Hayes",
+        "act_wt": "124",
+        "body_wt": "1140",
+        "draw": "10",
+        "lbw": "5",
+        "run_pos": "12 12 9",
+        "finish_time": "0:58.51",
+        "win_odds": "91"
+      },
+      {
+        "plc": "10",
+        "place": 10,
+        "no": 6,
+        "name": "MASTER OF SHANGHAI",
+        "code": "M054",
+        "jockey": "A Atzeni",
+        "trainer": "J Size",
+        "act_wt": "125",
+        "body_wt": "1023",
+        "draw": "2",
+        "lbw": "5-3/4",
+        "run_pos": "10 10 10",
+        "finish_time": "0:58.62",
+        "win_odds": "21"
+      },
+      {
+        "plc": "11",
+        "place": 11,
+        "no": 3,
+        "name": "LUCKY CANDY",
+        "code": "L041",
+        "jockey": "C Y Ho",
+        "trainer": "W K Mo",
+        "act_wt": "127",
+        "body_wt": "1189",
+        "draw": "3",
+        "lbw": "6-1/4",
+        "run_pos": "5 5 11",
+        "finish_time": "0:58.69",
+        "win_odds": "5.9"
+      },
+      {
+        "plc": "12",
+        "place": 12,
+        "no": 7,
+        "name": "DYNAMIC BEAST",
+        "code": "M026",
+        "jockey": "L Hewitson",
+        "trainer": "B Crawford",
+        "act_wt": "124",
+        "body_wt": "1128",
+        "draw": "6",
+        "lbw": "6-1/2",
+        "run_pos": "8 9 12",
+        "finish_time": "0:58.73",
+        "win_odds": "31"
+      }
+    ],
+    "dividends": {
+      "WIN": [
+        {
+          "comb": "10",
+          "div": "64.50"
+        }
+      ],
+      "PLACE": [
+        {
+          "comb": "10",
+          "div": "20.00"
+        },
+        {
+          "comb": "9",
+          "div": "23.50"
+        },
+        {
+          "comb": "4",
+          "div": "41.50"
+        }
+      ],
+      "QUINELLA": [
+        {
+          "comb": "9,10",
+          "div": "243.00"
+        }
+      ],
+      "QUINELLA PLACE": [
+        {
+          "comb": "9,10",
+          "div": "80.00"
+        },
+        {
+          "comb": "4,10",
+          "div": "132.50"
+        },
+        {
+          "comb": "4,9",
+          "div": "150.50"
+        }
+      ],
+      "FORECAST": [
+        {
+          "comb": "10,9",
+          "div": "564.00"
+        }
+      ],
+      "TIERCE": [
+        {
+          "comb": "10,9,4",
+          "div": "3,550.00"
+        }
+      ],
+      "TRIO": [
+        {
+          "comb": "4,9,10",
+          "div": "721.00"
+        }
+      ],
+      "FIRST 4": [
+        {
+          "comb": "4,9,10,11",
+          "div": "5,436.00"
+        }
+      ],
+      "QUARTET": [
+        {
+          "comb": "10,9,4,11",
+          "div": "78,682.00"
+        }
+      ],
+      "6TH DOUBLE": [
+        {
+          "comb": "7/10",
+          "div": "127.50"
+        },
+        {
+          "comb": "7/9",
+          "div": "63.00"
+        }
+      ],
+      "3RD DOUBLE TRIO": [
+        {
+          "comb": "1,7,8/4,9,10",
+          "div": "66,963.00"
+        }
+      ],
+      "TRIPLE TRIO": [
+        {
+          "comb": "1,2,3/1,7,8/4,9,10",
+          "div": "4,237,329.00"
+        }
+      ],
+      "TRIPLE TRIO(Consolation)": [
+        {
+          "comb": "1,2,3/1,7,8/Any Combination",
+          "div": "14,732.00"
+        }
+      ]
+    }
+  },
+  "8": {
+    "race_no": 8,
+    "race_info": "Happy Valley:",
+    "runners": [
+      {
+        "plc": "1",
+        "place": 1,
+        "no": 1,
+        "name": "GRAND EAGLE",
+        "code": "L336",
+        "jockey": "Z Purton",
+        "trainer": "J Cummings",
+        "act_wt": "134",
+        "body_wt": "1136",
+        "draw": "6",
+        "lbw": "---",
+        "run_pos": "7 6 1",
+        "finish_time": "1:10.54",
+        "win_odds": "6.2"
+      },
+      {
+        "plc": "2",
+        "place": 2,
+        "no": 3,
+        "name": "PERFECT GENERAL",
+        "code": "J417",
+        "jockey": "E C W Wong",
+        "trainer": "C Fownes",
+        "act_wt": "131",
+        "body_wt": "1171",
+        "draw": "2",
+        "lbw": "N",
+        "run_pos": "1 2 2",
+        "finish_time": "1:10.57",
+        "win_odds": "6.9"
+      },
+      {
+        "plc": "3",
+        "place": 3,
+        "no": 9,
+        "name": "HONG KONG SPIRIT",
+        "code": "M157",
+        "jockey": "L Hewitson",
+        "trainer": "D A Hayes",
+        "act_wt": "123",
+        "body_wt": "1110",
+        "draw": "8",
+        "lbw": "1/2",
+        "run_pos": "10 8 3",
+        "finish_time": "1:10.63",
+        "win_odds": "9.2"
+      },
+      {
+        "plc": "4",
+        "place": 4,
+        "no": 12,
+        "name": "NEW POWER",
+        "code": "H325",
+        "jockey": "M L Yeung",
+        "trainer": "C W Chang",
+        "act_wt": "120",
+        "body_wt": "1153",
+        "draw": "9",
+        "lbw": "1",
+        "run_pos": "5 4 4",
+        "finish_time": "1:10.70",
+        "win_odds": "16"
+      },
+      {
+        "plc": "5",
+        "place": 5,
+        "no": 10,
+        "name": "STAR COMMANDER",
+        "code": "L414",
+        "jockey": "H Doyle",
+        "trainer": "K W Lui",
+        "act_wt": "123",
+        "body_wt": "1260",
+        "draw": "11",
+        "lbw": "1",
+        "run_pos": "12 12 5",
+        "finish_time": "1:10.70",
+        "win_odds": "9.8"
+      },
+      {
+        "plc": "6",
+        "place": 6,
+        "no": 7,
+        "name": "JUBILANT WINNER",
+        "code": "J346",
+        "jockey": "B Avdulla",
+        "trainer": "J Richards",
+        "act_wt": "126",
+        "body_wt": "1202",
+        "draw": "5",
+        "lbw": "1-1/4",
+        "run_pos": "2 1 6",
+        "finish_time": "1:10.73",
+        "win_odds": "11"
+      },
+      {
+        "plc": "7",
+        "place": 7,
+        "no": 6,
+        "name": "HAR HAR POWER",
+        "code": "L553",
+        "jockey": "H Y Yuen",
+        "trainer": "P C Ng",
+        "act_wt": "119",
+        "body_wt": "1086",
+        "draw": "7",
+        "lbw": "1-1/4",
+        "run_pos": "9 10 7",
+        "finish_time": "1:10.75",
+        "win_odds": "57"
+      },
+      {
+        "plc": "8",
+        "place": 8,
+        "no": 5,
+        "name": "GUSTOSISIMO",
+        "code": "J303",
+        "jockey": "K Teetan",
+        "trainer": "A S Cruz",
+        "act_wt": "128",
+        "body_wt": "1234",
+        "draw": "10",
+        "lbw": "2",
+        "run_pos": "8 7 8",
+        "finish_time": "1:10.87",
+        "win_odds": "19"
+      },
+      {
+        "plc": "9",
+        "place": 9,
+        "no": 8,
+        "name": "HEAVEN'S TALENT",
+        "code": "L469",
+        "jockey": "J Orman",
+        "trainer": "W Y So",
+        "act_wt": "125",
+        "body_wt": "1110",
+        "draw": "12",
+        "lbw": "2",
+        "run_pos": "11 11 9",
+        "finish_time": "1:10.87",
+        "win_odds": "56"
+      },
+      {
+        "plc": "10",
+        "place": 10,
+        "no": 2,
+        "name": "MOTOR",
+        "code": "K165",
+        "jockey": "K C Leung",
+        "trainer": "W K Mo",
+        "act_wt": "134",
+        "body_wt": "1217",
+        "draw": "3",
+        "lbw": "2-1/2",
+        "run_pos": "4 3 10",
+        "finish_time": "1:10.92",
+        "win_odds": "8.3"
+      },
+      {
+        "plc": "11",
+        "place": 11,
+        "no": 4,
+        "name": "SYMBOL OF STRENGTH",
+        "code": "K352",
+        "jockey": "L Ferraris",
+        "trainer": "F C Lor",
+        "act_wt": "130",
+        "body_wt": "1146",
+        "draw": "1",
+        "lbw": "2-1/2",
+        "run_pos": "3 5 11",
+        "finish_time": "1:10.94",
+        "win_odds": "4.5"
+      },
+      {
+        "plc": "12",
+        "place": 12,
+        "no": 11,
+        "name": "WUKONG JEWELLERY",
+        "code": "K314",
+        "jockey": "A Atzeni",
+        "trainer": "J Size",
+        "act_wt": "121",
+        "body_wt": "1200",
+        "draw": "4",
+        "lbw": "3",
+        "run_pos": "6 9 12",
+        "finish_time": "1:11.02",
+        "win_odds": "8"
+      }
+    ],
+    "dividends": {
+      "WIN": [
+        {
+          "comb": "1",
+          "div": "62.50"
+        }
+      ],
+      "PLACE": [
+        {
+          "comb": "1",
+          "div": "21.50"
+        },
+        {
+          "comb": "3",
+          "div": "24.00"
+        },
+        {
+          "comb": "9",
+          "div": "34.50"
+        }
+      ],
+      "QUINELLA": [
+        {
+          "comb": "1,3",
+          "div": "228.50"
+        }
+      ],
+      "QUINELLA PLACE": [
+        {
+          "comb": "1,3",
+          "div": "83.00"
+        },
+        {
+          "comb": "1,9",
+          "div": "122.00"
+        },
+        {
+          "comb": "3,9",
+          "div": "138.50"
+        }
+      ],
+      "FORECAST": [
+        {
+          "comb": "1,3",
+          "div": "455.00"
+        }
+      ],
+      "TIERCE": [
+        {
+          "comb": "1,3,9",
+          "div": "5,792.00"
+        }
+      ],
+      "TRIO": [
+        {
+          "comb": "1,3,9",
+          "div": "784.00"
+        }
+      ],
+      "FIRST 4": [
+        {
+          "comb": "1,3,9,12",
+          "div": "2,735.00"
+        }
+      ],
+      "QUARTET": [
+        {
+          "comb": "1,3,9,12",
+          "div": "45,002.00"
+        }
+      ],
+      "7TH DOUBLE": [
+        {
+          "comb": "10/1",
+          "div": "364.00"
+        },
+        {
+          "comb": "10/3",
+          "div": "84.50"
+        }
+      ]
+    }
+  },
+  "9": {
+    "race_no": 9,
+    "race_info": "Happy Valley:",
+    "runners": [
+      {
+        "plc": "1",
+        "place": 1,
+        "no": 4,
+        "name": "PRESTIGE GOOD",
+        "code": "K131",
+        "jockey": "Z Purton",
+        "trainer": "P F Yiu",
+        "act_wt": "133",
+        "body_wt": "1120",
+        "draw": "7",
+        "lbw": "---",
+        "run_pos": "7 9 7 1 1",
+        "finish_time": "1:50.37",
+        "win_odds": "2.9"
+      },
+      {
+        "plc": "2",
+        "place": 2,
+        "no": 8,
+        "name": "MONEY GAMES",
+        "code": "L402",
+        "jockey": "K C Leung",
+        "trainer": "M Newnham",
+        "act_wt": "125",
+        "body_wt": "1042",
+        "draw": "8",
+        "lbw": "3/4",
+        "run_pos": "10 10 11 10 2",
+        "finish_time": "1:50.51",
+        "win_odds": "3.5"
+      },
+      {
+        "plc": "3",
+        "place": 3,
+        "no": 1,
+        "name": "FIVEFORTWO",
+        "code": "K381",
+        "jockey": "M Guyon",
+        "trainer": "K W Lui",
+        "act_wt": "135",
+        "body_wt": "1093",
+        "draw": "10",
+        "lbw": "1-1/2",
+        "run_pos": "11 11 10 7 3",
+        "finish_time": "1:50.62",
+        "win_odds": "8.4"
+      },
+      {
+        "plc": "4",
+        "place": 4,
+        "no": 2,
+        "name": "CHINA WIN",
+        "code": "K395",
+        "jockey": "B Avdulla",
+        "trainer": "D A Hayes",
+        "act_wt": "134",
+        "body_wt": "1112",
+        "draw": "6",
+        "lbw": "2",
+        "run_pos": "8 8 9 4 4",
+        "finish_time": "1:50.67",
+        "win_odds": "12"
+      },
+      {
+        "plc": "5",
+        "place": 5,
+        "no": 11,
+        "name": "SONIC LINER",
+        "code": "L410",
+        "jockey": "L Hewitson",
+        "trainer": "J Richards",
+        "act_wt": "122",
+        "body_wt": "1105",
+        "draw": "4",
+        "lbw": "5-1/4",
+        "run_pos": "5 4 4 5 5",
+        "finish_time": "1:51.20",
+        "win_odds": "65"
+      },
+      {
+        "plc": "6",
+        "place": 6,
+        "no": 6,
+        "name": "GLITTERING LEGEND",
+        "code": "L109",
+        "jockey": "E C W Wong",
+        "trainer": "C Fownes",
+        "act_wt": "125",
+        "body_wt": "1047",
+        "draw": "1",
+        "lbw": "5-1/4",
+        "run_pos": "6 5 5 8 6",
+        "finish_time": "1:51.21",
+        "win_odds": "13"
+      },
+      {
+        "plc": "7",
+        "place": 7,
+        "no": 12,
+        "name": "CALL ME TOPSEED",
+        "code": "K357",
+        "jockey": "H Doyle",
+        "trainer": "K L Man",
+        "act_wt": "120",
+        "body_wt": "1096",
+        "draw": "3",
+        "lbw": "6",
+        "run_pos": "4 6 6 9 7",
+        "finish_time": "1:51.31",
+        "win_odds": "40"
+      },
+      {
+        "plc": "8",
+        "place": 8,
+        "no": 9,
+        "name": "FLYING FORTUNE",
+        "code": "L057",
+        "jockey": "C Y Ho",
+        "trainer": "W K Mo",
+        "act_wt": "122",
+        "body_wt": "1104",
+        "draw": "9",
+        "lbw": "6-3/4",
+        "run_pos": "1 3 3 6 8",
+        "finish_time": "1:51.43",
+        "win_odds": "11"
+      },
+      {
+        "plc": "9",
+        "place": 9,
+        "no": 7,
+        "name": "WIN BEAUTY VIVA",
+        "code": "K368",
+        "jockey": "K Teetan",
+        "trainer": "J Size",
+        "act_wt": "126",
+        "body_wt": "1157",
+        "draw": "12",
+        "lbw": "7-1/2",
+        "run_pos": "3 2 2 2 9",
+        "finish_time": "1:51.56",
+        "win_odds": "17"
+      },
+      {
+        "plc": "10",
+        "place": 10,
+        "no": 10,
+        "name": "PASS LINE",
+        "code": "L384",
+        "jockey": "A Atzeni",
+        "trainer": "D J Hall",
+        "act_wt": "122",
+        "body_wt": "1103",
+        "draw": "5",
+        "lbw": "9",
+        "run_pos": "9 7 8 11 10",
+        "finish_time": "1:51.80",
+        "win_odds": "18"
+      },
+      {
+        "plc": "11",
+        "place": 11,
+        "no": 3,
+        "name": "MISTER DAPPER",
+        "code": "H376",
+        "jockey": "D B McMonagle",
+        "trainer": "D Eustace",
+        "act_wt": "133",
+        "body_wt": "1203",
+        "draw": "11",
+        "lbw": "26",
+        "run_pos": "2 1 1 3 11",
+        "finish_time": "1:54.51",
+        "win_odds": "14"
+      },
+      {
+        "plc": "",
+        "place": 99,
+        "no": 5,
+        "name": "FALLON",
+        "code": "H219",
+        "jockey": "J Orman",
+        "trainer": "A S Cruz",
+        "act_wt": "129",
+        "body_wt": "---",
+        "draw": "---",
+        "lbw": "---",
+        "run_pos": "---",
+        "finish_time": "---",
+        "win_odds": "---"
+      }
+    ],
+    "dividends": {
+      "WIN": [
+        {
+          "comb": "4",
+          "div": "29.00"
+        }
+      ],
+      "PLACE": [
+        {
+          "comb": "4",
+          "div": "15.00"
+        },
+        {
+          "comb": "8",
+          "div": "14.50"
+        },
+        {
+          "comb": "1",
+          "div": "23.50"
+        }
+      ],
+      "QUINELLA": [
+        {
+          "comb": "4,8",
+          "div": "52.00"
+        }
+      ],
+      "QUINELLA PLACE": [
+        {
+          "comb": "4,8",
+          "div": "24.50"
+        },
+        {
+          "comb": "1,4",
+          "div": "44.50"
+        },
+        {
+          "comb": "1,8",
+          "div": "53.00"
+        }
+      ],
+      "FORECAST": [
+        {
+          "comb": "4,8",
+          "div": "98.00"
+        }
+      ],
+      "TIERCE": [
+        {
+          "comb": "4,8,1",
+          "div": "431.00"
+        }
+      ],
+      "TRIO": [
+        {
+          "comb": "1,4,8",
+          "div": "118.00"
+        }
+      ],
+      "FIRST 4": [
+        {
+          "comb": "1,2,4,8",
+          "div": "204.00"
+        }
+      ],
+      "QUARTET": [
+        {
+          "comb": "4,8,1,2",
+          "div": "2,137.00"
+        }
+      ],
+      "8TH DOUBLE": [
+        {
+          "comb": "1/4,5",
+          "div": "177.50"
+        },
+        {
+          "comb": "1/8",
+          "div": "58.00"
+        }
+      ],
+      "2ND TREBLE": [
+        {
+          "comb": "10/1/4,5",
+          "div": "833.00"
+        },
+        {
+          "comb": "10/1/8",
+          "div": "275.00"
+        }
+      ],
+      "4TH DOUBLE TRIO": [
+        {
+          "comb": "1,3,9/1,4,5,8",
+          "div": "10,443.00"
+        }
+      ],
+      "SIX UP": [
+        {
+          "comb": "3,10/1,3/1,7/9,10/1,3/4,5,8",
+          "div": "4,075.00"
+        },
+        {
+          "comb": "3/1/7/10/1/4,5",
+          "div": "174,442.00"
+        }
+      ],
+      "JOCKEY CHALLENGE 1": [
+        {
+          "comb": "1 [Z Purton]",
+          "div": "Details"
+        }
+      ],
+      "TRAINER CHALLENGE 1": [
+        {
+          "comb": "2 [D J Whyte]",
+          "div": "Details"
+        }
+      ]
+    }
+  }
+}
