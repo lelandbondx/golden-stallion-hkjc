@@ -6,6 +6,14 @@ import json
 import re
 from datetime import datetime, timezone, timedelta
 
+# Force standing bot feeds to live mode with all sub-overlays enabled (matches app.py)
+os.environ.setdefault("SILKS_BOT_FEEDS", "live")
+os.environ.setdefault("SILKS_BOT_LIVE_TRIALS", "1")
+os.environ.setdefault("SILKS_BOT_LIVE_STEWARD", "1")
+os.environ.setdefault("SILKS_BOT_LIVE_REPLAY", "1")
+if os.environ.get("SILKS_BOT_FEEDS") == "shadow":
+    os.environ["SILKS_BOT_FEEDS"] = "live"
+
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8')
 
@@ -683,7 +691,7 @@ def run():
         q = 1.0 - p
         has_live_price = (~df_runners['odds_missing']) & (df_runners['win_odds'] > 0) & (df_runners['win_odds'] < 20.0) & (not race_odds_incomplete)
         has_health_risk_col = df_runners['has_health_risk'].astype(bool) if 'has_health_risk' in df_runners.columns else pd.Series(False, index=df_runners.index)
-        passes_price = has_live_price & (df_runners['win_odds'] <= 13.0) & (~has_health_risk_col) & (df_runners['model_prob'] * df_runners['win_odds'] > 1.0)
+        passes_price = has_live_price & (df_runners['win_odds'] <= 6.0) & (~has_health_risk_col) & (df_runners['model_prob'] * df_runners['win_odds'] > 1.0)
         f = np.where((b > 0) & passes_price, (b * p - q) / b, 0)
         df_runners['kelly_stake'] = np.clip(f * 0.25, 0, 1)
         if class_int == 5:
@@ -766,26 +774,11 @@ def run():
         is_sprint = (distance <= 1200)
         is_p1_wide_heavy = is_hv and is_sprint and (p1_draw >= 9) and (p1_wt >= 132)
         
+        # Strict staking policy: win stake active ONLY on Pick 1 when odds <= 6.0 (no Pick 2 stake shift)
         shifted_win_runner = None
         shifted_from_rank = None
-        
-        # Helper to find if Pick 2 passes <=6.0 high-strike window (Picks 3-4 restricted to exotics only)
+
         def get_best_p24_shifted():
-            if race_odds_incomplete:
-                return None, None
-            p24_cands = [(p2, 2)]
-            valid = []
-            for cand, r_idx in p24_cands:
-                if cand is not None:
-                    c_odds = float(cand.get('win_odds', 20.0))
-                    c_prob = float(cand.get('model_prob', 0.0))
-                    c_missing = bool(cand.get('odds_missing', False))
-                    c_health = bool(cand.get('has_health_risk', False))
-                    if (not c_missing) and (not c_health) and (c_odds > 0) and (c_odds <= 6.0) and ((c_odds <= 6.0) or (c_prob * c_odds > 1.0)):
-                        valid.append((cand, r_idx, c_prob * c_odds))
-            if valid:
-                valid.sort(key=lambda x: x[2], reverse=True)
-                return valid[0][0], valid[0][1]
             return None, None
             
         if not p1_live:
@@ -810,7 +803,7 @@ def run():
                 df_runners.loc[df_runners['no'] == p1['no'], 'kelly_stake'] = df_runners.loc[df_runners['no'] == p1['no'], 'kelly_stake'] * 0.5
             else:
                 p1_passes_test = False
-                p1_status = "Exotic / Place key only — odds > 13.0 win cap" if p1_odds > 13.0 else "Winning-horse pick / exotic key only — no win stake"
+                p1_status = "Exotic / Place key only — odds > 6.0 win cap" if p1_odds > 6.0 else "Winning-horse pick / exotic key only — no win stake"
                 df_runners.loc[df_runners['no'] == p1['no'], 'kelly_stake'] = 0.0
                 shifted_win_runner, shifted_from_rank = get_best_p24_shifted()
         else:
@@ -820,7 +813,7 @@ def run():
                 p1_status = "WIN STAKE ACTIVE (Half Unit Win + Place)"
             else:
                 p1_passes_test = False
-                p1_status = "Exotic / Place key only — odds > 13.0 win cap" if p1_odds > 13.0 else "Winning-horse pick / exotic key only — no win stake"
+                p1_status = "Exotic / Place key only — odds > 6.0 win cap" if p1_odds > 6.0 else "Winning-horse pick / exotic key only — no win stake"
                 df_runners.loc[df_runners['no'] == p1['no'], 'kelly_stake'] = 0.0
                 shifted_win_runner, shifted_from_rank = get_best_p24_shifted()
 

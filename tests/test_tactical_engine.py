@@ -709,9 +709,10 @@ class TestAppMultipliers(unittest.TestCase):
 
 class TestFailLoudMonitoringRegressions(unittest.TestCase):
 
+    @patch("scraper._scrape_html_racecard", return_value=None)
     @patch("scraper.requests.post")
-    def test_scraper_graphql_down_never_returns_fake_kasa_papa(self, mock_post):
-        """Regression 0.1: When GraphQL fails and no cache exists, return status='error', never 'KASA PAPA'."""
+    def test_scraper_graphql_down_never_returns_fake_kasa_papa(self, mock_post, _mock_html):
+        """Regression 0.1: When GraphQL and HTML both fail and no cache exists, return status='error', never 'KASA PAPA'."""
         mock_post.side_effect = RuntimeError("Connection timeout")
         res = scraper.get_live_meeting_data(force_network=True, cache_path="data/non_existent_cache_12345.json")
         self.assertEqual(res.get("status"), "error")
@@ -793,18 +794,18 @@ class TestFailLoudMonitoringRegressions(unittest.TestCase):
 
     def test_staking_audit_filters_enforced_across_scripts(self):
         """
-        Verify the 189-race audit staking guards are present in run_predictions.py,
+        Verify strict staking guards are enforced across run_predictions.py,
         get_detailed_picks.py, and app.py:
-        1. Pure win stakes capped at <= 13.0 odds (13/1).
-        2. Shifted win stakes restricted strictly to Pick 2 (p24_cands = [(p2, 2)]).
+        1. Pure win stakes capped strictly at <= 6.0 odds on Pick 1 only.
+        2. No Pick 2 win-stake shift (get_best_p24_shifted disabled / removed).
         3. Medical health risk guard (~has_health_risk) blocks win_stake_active.
         """
         for fname in ["run_predictions.py", "get_detailed_picks.py", "app.py"]:
             fpath = os.path.join(PROJECT_ROOT, fname)
             with open(fpath, "r", encoding="utf-8") as f:
                 src = f.read()
-            self.assertIn("p24_cands = [(p2, 2)]", src, f"{fname} must restrict shifted win stakes to Pick 2 only")
-            self.assertIn("<= 13.0", src, f"{fname} must cap pure win stakes at <= 13.0 odds")
+            self.assertNotIn("p24_cands = [(p2, 2)]", src, f"{fname} must not shift win stakes to Pick 2")
+            self.assertIn("<= 6.0", src, f"{fname} must cap pure win stakes strictly at <= 6.0 odds")
             self.assertIn("has_health_risk", src, f"{fname} must enforce medical health risk guard on win stakes")
 
     def test_going_parser_good_to_yielding_and_wet_slow(self):

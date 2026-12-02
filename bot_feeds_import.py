@@ -1788,3 +1788,83 @@ def get_bot_feeds_health_summary(cache_dir: Optional[str] = None) -> dict[str, A
         except Exception as exc:
             base["error"] = f"Corrupted bot feeds cache health file: {exc}"
     return base
+
+
+def load_steward_prerace_health_risks(
+    meeting_date: Optional[str],
+    venue: Optional[str],
+    cache_dir: Optional[str] = None,
+    transport: Optional[Callable[[str, str], bytes]] = None,
+    timeout_s: float = 4.0,
+) -> dict[str, dict[str, Any]]:
+    """
+    Read-only loader for `data/steward/prerace/{VENUE_CODE}-{YYYYMMDD}.json` on `trial-data`.
+    Returns a dict keyed by uppercase `horse_code` (and uppercase horse `name` as secondary lookup)
+    containing ONLY runners with `recommended_has_health_risk == True`.
+    Used strictly for report-only UI badges ("vet-risk recurrence") — NEVER mutates
+    `has_health_risk`, `gs_rank`, `card_rank`, or stakes.
+    """
+    if not meeting_date:
+        return {}
+    iso_date = normalize_date(meeting_date)
+    if not iso_date:
+        return {}
+    ymd = iso_date.replace("-", "")
+    v_str = str(venue or "").upper()
+    v_code = "HV" if ("VALLEY" in v_str or v_str == "HV") else "ST"
+    relpath = f"prerace/{v_code}-{ymd}.json"
+
+    cache_root = get_bot_feeds_cache_dir(cache_dir)
+    local_path = os.path.join(cache_root, "steward", "prerace", f"{v_code}-{ymd}.json")
+    payload = None
+
+    # Reuse fresh local cache (< 15 min) before hitting GitHub raw
+    if os.path.exists(local_path):
+        try:
+            age_s = time.time() - os.path.getmtime(local_path)
+            if age_s < 900:
+                with open(local_path, "r", encoding="utf-8") as f:
+                    payload = json.load(f)
+        except Exception:
+            payload = None
+
+    if payload is None:
+        fetch_fn = transport or _default_http_transport(get_bot_feeds_ref(), timeout_s)
+        try:
+            raw_bytes = fetch_fn("steward", relpath)
+            payload = json.loads(raw_bytes.decode("utf-8"))
+            try:
+                _atomic_write_bytes(local_path, raw_bytes)
+            except Exception:
+                pass
+        except Exception:
+            # Fallback to stale cache if offline
+            if os.path.exists(local_path):
+                try:
+                    with open(local_path, "r", encoding="utf-8") as f:
+                        payload = json.load(f)
+                except Exception:
+                    payload = None
+
+    if not isinstance(payload, dict):
+        return {}
+
+    flagged: dict[str, dict[str, Any]] = {}
+    for h in payload.get("horses") or []:
+        if not isinstance(h, dict):
+            continue
+        if not bool(h.get("recommended_has_health_risk")):
+            continue
+        info = {
+            "horse_code": str(h.get("horse_code") or "").strip().upper(),
+            "name": str(h.get("name") or "").strip().upper(),
+            "recurrence_reason": str(h.get("recurrence_reason") or "Recurring vet-risk history (365d)").strip(),
+            "bleed_count_12m_official": h.get("bleed_count_12m_official", 0),
+            "heart_irregularity_12m": h.get("heart_irregularity_12m", 0),
+            "lameness_same_leg_12m": h.get("lameness_same_leg_12m", 0),
+        }
+        if info["horse_code"]:
+            flagged[info["horse_code"]] = info
+        if info["name"]:
+            flagged[info["name"]] = info
+    return flagged

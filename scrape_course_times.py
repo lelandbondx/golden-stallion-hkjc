@@ -1,3 +1,4 @@
+import io
 import pandas as pd
 from playwright.sync_api import sync_playwright
 import os
@@ -15,7 +16,7 @@ def scrape_times():
         
         print("Extracting HTML...")
         html = page.content()
-        dfs = pd.read_html(html)
+        dfs = pd.read_html(io.StringIO(html))
         
         print(f"Found {len(dfs)} tables.")
         

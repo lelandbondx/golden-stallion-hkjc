@@ -184,8 +184,16 @@ def get_current_odds_with_fallback(date_str, venue, race_no, horse_no, scraped_o
 def save_frozen_predictions(date_str, venue, race_no, runners_list):
     """
     Saves predictions (runners list) to data/frozen_predictions_{date}.json to preserve the final ratings state.
+    Refuses to overwrite any frozen predictions file dated strictly before today (HKT).
     """
-    cleaned_date = str(date_str).replace('-', '') if date_str else 'today'
+    cleaned_date = str(date_str).replace('-', '').replace('/', '') if date_str else 'today'
+    # Race-day / historical preservation guard: never overwrite past meeting frozen snapshots
+    if len(cleaned_date) == 8 and cleaned_date.isdigit():
+        from datetime import datetime, timezone, timedelta
+        today_hkt = datetime.now(timezone(timedelta(hours=8))).strftime("%Y%m%d")
+        if cleaned_date < today_hkt:
+            print(f"[GUARD] SKIPPED: refusing to overwrite past frozen predictions for {cleaned_date} (today HKT is {today_hkt}).")
+            return False
     filename = os.path.join(BASE_DIR, "data", f"frozen_predictions_{cleaned_date}.json")
     cache = {}
     if os.path.exists(filename):

@@ -2,11 +2,22 @@ name: Auto-Update Horse Database
 
 on:
   schedule:
-    # Run twice daily:
-    # - 10:00 UTC (6:00 PM HKT) to capture overnight odds & initialize baseline
-    # - 04:00 UTC (12:00 PM HKT) to capture any late-morning vet/gear/trial updates
-    - cron: '0 4,10 * * *'
+    # Run four times daily (HKT = UTC+8):
+    # - 01:30 UTC (09:30 HKT) morning declaration & vet refresh
+    # - 04:00 UTC (12:00 HKT) midday vet/gear/trial freeze window
+    # - 07:00 UTC (15:00 HKT) afternoon pre-meeting update (before 16:30 HKT guard)
+    # - 10:00 UTC (18:00 HKT) overnight baseline on non-race days (skipped on race days by guard)
+    - cron: '30 1 * * *'
+    - cron: '0 4 * * *'
+    - cron: '0 7 * * *'
+    - cron: '0 10 * * *'
   workflow_dispatch: # Allow manual trigger from GitHub UI
+    inputs:
+      force:
+        description: 'Override race-day guard (set true only outside active meeting post times)'
+        required: false
+        default: false
+        type: boolean
 
 concurrency:
   group: auto-update-data
@@ -18,28 +29,52 @@ jobs:
     timeout-minutes: 30
     permissions:
       contents: write
+    env:
+      SILKS_BOT_FEEDS: live
+      SILKS_BOT_LIVE_TRIALS: "1"
+      SILKS_BOT_LIVE_STEWARD: "1"
+      SILKS_BOT_LIVE_REPLAY: "1"
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Race-Day Guard (Prevent Mid-Meeting Overwrites & Redeploys)
+        id: guard
+        run: |
+          TODAY_HKT=$(TZ=Asia/Hong_Kong date +%Y%m%d)
+          HHMM_HKT=$(TZ=Asia/Hong_Kong date +%H%M)
+          FROZEN_FILE="data/frozen_predictions_${TODAY_HKT}.json"
+          FORCE_RUN="${{ github.event.inputs.force }}"
+          echo "HKT date=${TODAY_HKT}, HKT time=${HHMM_HKT}, frozen_exists=$(test -f "$FROZEN_FILE" && echo yes || echo no), force=${FORCE_RUN}"
+          if [ "$FORCE_RUN" != "true" ] && [ -f "$FROZEN_FILE" ] && (( 10#$HHMM_HKT >= 1630 && 10#$HHMM_HKT <= 2359 )); then
+            echo "SKIPPED: race-day guard (${FROZEN_FILE} exists and HKT time ${HHMM_HKT} is within 16:30-23:59 meeting window)"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Set up Python
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Install dependencies
+        if: steps.guard.outputs.skip != 'true'
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
           pip install lxml html5lib pytest
 
       - name: Refresh Official HKJC Veterinary Records
+        if: steps.guard.outputs.skip != 'true'
         run: |
           python vet_records.py
           pytest tests/test_vet_records.py -q
 
       - name: Commit Veterinary Records Immediately
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config --global user.name 'Golden Stallion Automator'
           git config --global user.email 'automator@golden-stallion.local'
@@ -51,21 +86,24 @@ jobs:
           fi
 
       - name: Sync All Telemetry (Trials, Profiles, Trackwork, Incidents, Precomputed Features)
+        if: steps.guard.outputs.skip != 'true'
         run: |
           python sync_offseason_data.py 200
           python initialize_baseline_odds.py
 
       - name: Train Model & Generate Live Predictions
+        if: steps.guard.outputs.skip != 'true'
         run: |
           python train_model.py
           python run_predictions.py
 
       - name: Run Unit Tests Before Final Commit
+        if: steps.guard.outputs.skip != 'true'
         run: |
-          pytest tests/test_vet_records.py tests/test_tactical_engine.py tests/test_bot_feeds_import.py -q
+          pytest tests/test_vet_records.py tests/test_tactical_engine.py tests/test_bot_feeds_import.py tests/test_scraper_html.py -q
 
       - name: Commit and Push Changes to Render
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         run: |
           git config --global user.name 'Golden Stallion Automator'
           git config --global user.email 'automator@golden-stallion.local'
@@ -76,7 +114,27 @@ jobs:
             git push origin main
           fi
 
+      - name: Pipeline Health Gate
+        if: always() && steps.guard.outputs.skip != 'true'
+        run: |
+          python -c "
+          import json, os, sys
+          p = 'data/pipeline_health.json'
+          if not os.path.exists(p):
+              print('Health file missing:', p)
+              sys.exit(0)
+          h = json.load(open(p, encoding='utf-8'))
+          status = h.get('overall_status')
+          print('pipeline_health overall_status:', status, 'feed_status:', h.get('feed_status'))
+          if status == 'fail':
+              print('FAIL: pipeline_health.json reports overall_status=fail')
+              for k, v in (h.get('components') or {}).items():
+                  if v.get('status') == 'fail':
+                      print(f'  FAILED component {k}: {v.get(\"error\")}')
+              sys.exit(1)
+          "
+
       - name: Verify Live Render App Health
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         run: |
           curl -s -f -o /dev/null -w "HTTP %{http_code}\n" https://silks-ai.onrender.com/?health=1

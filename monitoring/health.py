@@ -83,6 +83,19 @@ def record(component: str, status: str, metrics: dict = None, error: str = None)
             "updated_at": now_iso,
             "components": components,
         }
+        # Surface scraper feed_status / degraded_at_hkt at top level for fast UI & health-gate checks
+        scraper_metrics = (components.get("scraper") or {}).get("metrics") or {}
+        if scraper_metrics.get("feed_status"):
+            payload["feed_status"] = scraper_metrics.get("feed_status")
+            if scraper_metrics.get("degraded_at_hkt"):
+                payload["degraded_at_hkt"] = scraper_metrics.get("degraded_at_hkt")
+        elif component == "scraper" and status == "ok":
+            payload["feed_status"] = "ok"
+        elif current.get("feed_status"):
+            payload["feed_status"] = current.get("feed_status")
+            if current.get("degraded_at_hkt"):
+                payload["degraded_at_hkt"] = current.get("degraded_at_hkt")
+
         with open(PIPELINE_HEALTH_FILE, "w", encoding="utf-8") as f:
             json.dump(payload, f, indent=2, ensure_ascii=False)
     except Exception as e:

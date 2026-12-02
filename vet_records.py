@@ -11,7 +11,8 @@ import concurrent.futures
 import json
 import os
 import re
-from datetime import datetime, timezone
+import sys
+from datetime import datetime, timezone, timedelta
 from io import BytesIO
 from typing import Dict, List, Optional, Tuple
 
@@ -1082,14 +1083,17 @@ def discover_meeting_and_stewards_horses() -> Tuple[Dict[str, Dict], set]:
     """
     Discovers:
     1. Every declared runner AND standby for the next/active meeting (from live meeting data + RaceCard.aspx).
+       Refuses past meeting dates (< today HKT). If GraphQL/cache has no active meeting, falls back
+       directly to parsing the HKJC HTML RaceCard header date.
     2. Every horse in the most recent stewards' report (RaceReportFull.aspx).
     Returns (horses_by_code, declared_codes_set).
     Each value in horses_by_code is {'horse_code': code, 'horse_id': hid_or_None, 'horse_name': name, 'is_declared': bool}.
     """
-    from scraper import get_live_meeting_data, select_active_meeting
+    from scraper import get_live_meeting_data, select_active_meeting, _parse_race_html
 
     horses_by_code: Dict[str, Dict] = {}
     declared_codes = set()
+    hkt_today = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
 
     live_data = get_live_meeting_data()
     meeting_date = None
@@ -1097,23 +1101,46 @@ def discover_meeting_and_stewards_horses() -> Tuple[Dict[str, Dict], set]:
     num_races = 11
 
     if live_data and live_data.get("meetings"):
-        m0 = select_active_meeting(live_data) or live_data["meetings"][0]
-        meeting_date = m0.get("date")
-        venue_code = "HV" if "VALLEY" in str(m0.get("venue", "")).upper() else "ST"
-        races = m0.get("races") or []
-        num_races = max(len(races), 9)
-        for race in races:
-            for runner in race.get("runners", []):
-                c = str(runner.get("code") or "").strip().upper()
-                n = str(runner.get("name") or "").strip().upper()
-                if c:
-                    declared_codes.add(c)
-                    horses_by_code[c] = {
-                        "horse_code": c,
-                        "horse_id": None,
-                        "horse_name": n,
-                        "is_declared": True,
-                    }
+        m0 = select_active_meeting(live_data)
+        if m0 is not None:
+            m_date = str(m0.get("date") or "").strip().replace("/", "-")
+            if not m_date or m_date >= hkt_today:
+                meeting_date = m_date or None
+                venue_code = "HV" if "VALLEY" in str(m0.get("venue", "")).upper() else "ST"
+                races = m0.get("races") or []
+                num_races = max(len(races), 9)
+                for race in races:
+                    for runner in race.get("runners", []):
+                        c = str(runner.get("code") or "").strip().upper()
+                        n = str(runner.get("name") or "").strip().upper()
+                        if c:
+                            declared_codes.add(c)
+                            horses_by_code[c] = {
+                                "horse_code": c,
+                                "horse_id": None,
+                                "horse_name": n,
+                                "is_declared": True,
+                            }
+
+    # If live_data yielded no valid active meeting, inspect HKJC RaceCard HTML directly for the next meeting date
+    if not meeting_date:
+        try:
+            rc1 = requests.get(
+                "https://racing.hkjc.com/en-us/local/information/racecard",
+                headers=HEADERS,
+                timeout=12,
+                verify=False,
+            )
+            if rc1.status_code == 200:
+                parsed = _parse_race_html(rc1.content, expected_rn=1)
+                if parsed:
+                    p_date = str(parsed.get("date_iso") or "").strip()
+                    if p_date and p_date >= hkt_today:
+                        meeting_date = p_date
+                        venue_code = "HV" if "VALLEY" in str(parsed.get("venue", "")).upper() else "ST"
+                        print(f"[Vet Scraper] HTML RaceCard detected next meeting: {meeting_date} ({venue_code})")
+        except Exception as _rc_err:
+            print(f"[Vet Scraper] HTML RaceCard date probe failed: {_rc_err}")
 
     # Scrape live RaceCard endpoint for all races to get exact horse_id for all declared + standby starters
     racedate_param = meeting_date.replace("-", "/") if meeting_date else None
@@ -1126,6 +1153,12 @@ def discover_meeting_and_stewards_horses() -> Tuple[Dict[str, Dict], set]:
             resp = requests.get(rc_url, headers=HEADERS, timeout=10, verify=False)
             if resp.status_code != 200:
                 continue
+            # Guard against HKJC serving a past meeting when racedate_param was omitted
+            if not racedate_param:
+                parsed_rc = _parse_race_html(resp.content, expected_rn=r_no)
+                if parsed_rc and parsed_rc.get("date_iso") and parsed_rc["date_iso"] < hkt_today:
+                    print(f"[Vet Scraper] Ignoring past RaceCard page dated {parsed_rc['date_iso']} (< {hkt_today}).")
+                    break
             soup = BeautifulSoup(resp.content, "html.parser")
             for a in soup.find_all("a", href=True):
                 m_hid = re.search(r"horseid=(HK_\d+_([A-Z0-9]+))", a["href"], re.IGNORECASE)
@@ -1133,13 +1166,15 @@ def discover_meeting_and_stewards_horses() -> Tuple[Dict[str, Dict], set]:
                     full_hid = m_hid.group(1)
                     code = m_hid.group(2).upper()
                     name_txt = a.get_text(strip=True).upper()
+                    was_declared = code in declared_codes
+                    declared_codes.add(code)  # Include both declared starters AND standbys in next-meeting coverage
                     entry = horses_by_code.get(code, {})
                     horses_by_code[code] = {
                         "horse_code": code,
                         "horse_id": full_hid,
                         "horse_name": name_txt or entry.get("horse_name", ""),
-                        "is_declared": code in declared_codes,
-                        "is_standby": code not in declared_codes,
+                        "is_declared": True,
+                        "is_standby": not was_declared and bool(entry.get("is_standby", False)),
                     }
         except Exception:
             continue
@@ -1652,11 +1687,17 @@ def refresh_all_vet_records(extra_codes: Optional[List[str]] = None) -> Dict:
 
     declared_total = len(declared_codes)
     declared_scraped = len(scraped_declared_codes)
-    coverage_pct = round((declared_scraped / declared_total) * 100.0, 2) if declared_total > 0 else 100.0
-    status = "ok" if (coverage_pct >= 100.0 and len(disagreements) == 0) else "warn"
+    coverage_pct = round((declared_scraped / declared_total) * 100.0, 2) if declared_total > 0 else 0.0
+    if declared_total == 0 or coverage_pct < 100.0:
+        status = "fail"
+    elif len(disagreements) > 0:
+        status = "warn"
+    else:
+        status = "ok"
     now_iso = utc_now_iso()
 
     metrics = {
+        "status": status,
         "horses_scraped": len(scraped_records),
         "target_horses_this_run": len(targets_by_code),
         "horses_declared": declared_total,
@@ -1669,14 +1710,16 @@ def refresh_all_vet_records(extra_codes: Optional[List[str]] = None) -> Dict:
         "source_url": "https://racing.hkjc.com/en-us/local/information/ovehorse",
     }
     warn_msg = None
-    if coverage_pct < 100.0:
-        warn_msg = f"Declared runner coverage {coverage_pct}% ({declared_scraped}/{declared_total})"
+    if declared_total == 0:
+        warn_msg = "Zero declared runners discovered for active/next meeting (0% vet coverage)"
+    elif coverage_pct < 100.0:
+        warn_msg = f"Declared runner coverage {coverage_pct}% ({declared_scraped}/{declared_total}) < 100%"
     elif disagreements:
         warn_msg = f"{len(disagreements)} disagreement(s) between ovehorse and overecord"
 
     record_health("veterinary_records", status, metrics=metrics, error=warn_msg)
     print(
-        f"[Vet Pipeline] Complete: {len(scraped_records)} horses stored in data/vet_records.json, "
+        f"[Vet Pipeline] Complete ({status.upper()}): {len(scraped_records)} horses stored in data/vet_records.json, "
         f"declared coverage {declared_scraped}/{declared_total} ({coverage_pct}%), "
         f"disagreements={len(disagreements)}."
     )
@@ -1684,4 +1727,7 @@ def refresh_all_vet_records(extra_codes: Optional[List[str]] = None) -> Dict:
 
 
 if __name__ == "__main__":
-    refresh_all_vet_records()
+    result = refresh_all_vet_records()
+    if result.get("status") == "fail":
+        print(f"[Vet Pipeline] FAILING EXIT: declared_coverage_pct={result.get('declared_coverage_pct')}% (declared={result.get('horses_declared')})")
+        sys.exit(1)

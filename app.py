@@ -912,6 +912,41 @@ with tab1:
     if data.get('status') != 'success':
         st.warning("Live connection failed. Secure fallback models initialized.")
 
+    # Degraded Feed Banner (surfaces when GraphQL + HTML both fail and cached card is in use)
+    _is_feed_degraded = (
+        str(data.get('feed_status') or '').lower() == 'degraded'
+        or str(data.get('source') or '').lower() == 'degraded_cache'
+    )
+    _degraded_at_hkt = data.get('degraded_at_hkt')
+    if not _is_feed_degraded:
+        try:
+            _ph_path = os.path.join('data', 'pipeline_health.json')
+            if os.path.exists(_ph_path):
+                with open(_ph_path, 'r', encoding='utf-8') as _phf:
+                    _ph_data = json.load(_phf)
+                if str(_ph_data.get('feed_status') or '').lower() == 'degraded':
+                    _is_feed_degraded = True
+                    _degraded_at_hkt = _degraded_at_hkt or _ph_data.get('degraded_at_hkt')
+        except Exception:
+            pass
+    if _is_feed_degraded:
+        _deg_ts = f" (since {_degraded_at_hkt})" if _degraded_at_hkt else ""
+        st.markdown(clean_html(f'''
+        <div style="background: rgba(239, 68, 68, 0.16); border: 1px solid #ef4444; border-left: 5px solid #ef4444; padding: 12px 16px; border-radius: 6px; margin: 8px 0 12px 0; color: #fee2e2; font-size: 0.95rem; font-weight: 600;">
+            🚨 Live card feed degraded - check HKJC changes page for scratchings{_deg_ts}
+        </div>
+        '''), unsafe_allow_html=True)
+
+    # Report-only Steward Pre-Race Vet-Risk Recurrence Lookup (NEVER mutates has_health_risk, ranks, or stakes)
+    steward_prerace_risks = {}
+    try:
+        from bot_feeds_import import load_steward_prerace_health_risks
+        steward_prerace_risks = load_steward_prerace_health_risks(
+            meeting.get('date'), meeting.get('venue')
+        ) or {}
+    except Exception:
+        steward_prerace_risks = {}
+
     # Meeting Status Grid (Venue, Date, Track Conditions, Weather, Post Times)
     first_post_time = races[0].get('time') if races and len(races) > 0 else None
     hkt_fp, est_fp, comb_fp = format_post_time_hkt_est(first_post_time)
@@ -1079,7 +1114,7 @@ with tab1:
                         p = df_runners['model_prob']
                         q = 1.0 - p
                         has_health_col_f = df_runners['has_health_risk'].astype(bool) if 'has_health_risk' in df_runners.columns else pd.Series(False, index=df_runners.index)
-                        passes_price_f = (df_runners['win_odds'] > 0) & (df_runners['win_odds'] <= 13.0) & (~has_health_col_f) & (df_runners['model_prob'] * df_runners['win_odds'] > 1.0)
+                        passes_price_f = (df_runners['win_odds'] > 0) & (df_runners['win_odds'] <= 6.0) & (~has_health_col_f) & (df_runners['model_prob'] * df_runners['win_odds'] > 1.0)
                         f = np.where((b > 0) & passes_price_f, (b * p - q) / b, 0)
                         df_runners['kelly_stake'] = np.clip(f * 0.25, 0, 1)
                         
@@ -1174,19 +1209,9 @@ with tab1:
                                     df_runners.loc[p1_idx, 'win_stake_active'] = 1
                                     df_runners.loc[p1_idx, 'primary_reason'] = f"Top GS Score ({safe_fmt(df_runners.loc[p1_idx, 'gs_score'])}) - WIN STAKE ACTIVE (Half Unit Win + Place)"
                                 elif p1_live:
-                                    p1_reason_suffix = "Exotic / Place key only — odds > 13.0 win cap" if p1_o > 13.0 else "Winning-horse pick / exotic key only — no win stake"
+                                    p1_reason_suffix = "Exotic / Place key only — odds > 6.0 win cap" if p1_o > 6.0 else "Winning-horse pick / exotic key only — no win stake"
                                     df_runners.loc[p1_idx, 'primary_reason'] = f"Top GS Score ({safe_fmt(df_runners.loc[p1_idx, 'gs_score'])}) - {p1_reason_suffix}"
-                                    # Pick 1 failed -> check strictly Pick 2 within <=6.0 high-strike window (Picks 3-4 restricted to exotics only)
-                                    p24_mask = df_runners['card_rank'] == 2
-                                    p24_df = df_runners[p24_mask].copy()
-                                    if not p24_df.empty:
-                                        p2_h_col = p24_df['has_health_risk'].astype(bool) if 'has_health_risk' in p24_df.columns else pd.Series(False, index=p24_df.index)
-                                        p24_pass = p24_df[(p24_df['win_odds'] > 0) & (p24_df['win_odds'] <= 6.0) & (~p2_h_col) & ((p24_df['win_odds'] <= 6.0) | (p24_df['model_prob'] * p24_df['win_odds'] > 1.0))].copy()
-                                        if not p24_pass.empty:
-                                            p24_pass['ev_mult'] = p24_pass['model_prob'] * p24_pass['win_odds']
-                                            best_s = p24_pass.sort_values(by='ev_mult', ascending=False).iloc[0]
-                                            df_runners.loc[df_runners['no'] == best_s['no'], 'win_stake_active'] = 1
-                                            df_runners.loc[df_runners['no'] == best_s['no'], 'primary_reason'] = f"Shifted Win Stake (Pick {safe_int(best_s.get('card_rank'))} - EV +{safe_fmt(best_s.get('value_diff'), default=0.0, decimals=3)})"
+                                    # Strict staking policy: win stake active ONLY on Pick 1 when odds <= 6.0 (no Pick 2 stake shift)
             
             if 'clean_name' not in df_runners.columns:
                 df_runners['clean_name'] = df_runners['name'].str.upper().str.strip()
@@ -1818,7 +1843,7 @@ with tab1:
         q = 1.0 - p
         has_live_price = (df_runners['win_odds'] > 0) & (df_runners['win_odds'] < 20.0)
         has_health_risk_col = df_runners['has_health_risk'].astype(bool) if 'has_health_risk' in df_runners.columns else pd.Series(False, index=df_runners.index)
-        passes_price = has_live_price & (df_runners['win_odds'] <= 13.0) & (~has_health_risk_col) & (df_runners['model_prob'] * df_runners['win_odds'] > 1.0)
+        passes_price = has_live_price & (df_runners['win_odds'] <= 6.0) & (~has_health_risk_col) & (df_runners['model_prob'] * df_runners['win_odds'] > 1.0)
         f = np.where((b > 0) & passes_price, (b * p - q) / b, 0)
         df_runners['kelly_stake'] = np.clip(f * 0.25, 0, 1) 
         
@@ -1940,23 +1965,11 @@ with tab1:
         is_sprint = (distance <= 1200)
         is_p1_wide_heavy = is_hv and is_sprint and (p1_draw >= 9) and (p1_wt >= 132)
         
+        # Strict staking policy: win stake active ONLY on Pick 1 when odds <= 6.0 (no Pick 2 stake shift)
         shifted_win_runner = None
         shifted_from_rank = None
-        
-        # Helper to find if Pick 2 passes <=6.0 high-strike window (Picks 3-4 restricted to exotics only)
+
         def get_best_p24_shifted():
-            p24_cands = [(p2, 2)]
-            valid = []
-            for cand, r_idx in p24_cands:
-                if cand is not None:
-                    c_odds = safe_num(cand.get('win_odds'), 20.0)
-                    c_prob = safe_num(cand.get('model_prob'), 0.0)
-                    c_health = bool(cand.get('has_health_risk', False))
-                    if (not c_health) and (c_odds > 0) and (c_odds <= 6.0) and ((c_odds <= 6.0) or (c_prob * c_odds > 1.0)):
-                        valid.append((cand, r_idx, c_prob * c_odds))
-            if valid:
-                valid.sort(key=lambda x: x[2], reverse=True)
-                return valid[0][0], valid[0][1]
             return None, None
             
         if not p1_live:
@@ -1981,7 +1994,7 @@ with tab1:
                 df_runners.loc[df_runners['no'] == p1['no'], 'kelly_stake'] = df_runners.loc[df_runners['no'] == p1['no'], 'kelly_stake'] * 0.5
             else:
                 p1_passes_test = False
-                p1_status = "Exotic / Place key only — odds > 13.0 win cap" if p1_odds > 13.0 else "Winning-horse pick / exotic key only — no win stake"
+                p1_status = "Exotic / Place key only — odds > 6.0 win cap" if p1_odds > 6.0 else "Winning-horse pick / exotic key only — no win stake"
                 df_runners.loc[df_runners['no'] == p1['no'], 'kelly_stake'] = 0.0
                 shifted_win_runner, shifted_from_rank = get_best_p24_shifted()
         else:
@@ -1991,7 +2004,7 @@ with tab1:
                 p1_status = "WIN STAKE ACTIVE (Half Unit Win + Place)"
             else:
                 p1_passes_test = False
-                p1_status = "Exotic / Place key only — odds > 13.0 win cap" if p1_odds > 13.0 else "Winning-horse pick / exotic key only — no win stake"
+                p1_status = "Exotic / Place key only — odds > 6.0 win cap" if p1_odds > 6.0 else "Winning-horse pick / exotic key only — no win stake"
                 df_runners.loc[df_runners['no'] == p1['no'], 'kelly_stake'] = 0.0
                 shifted_win_runner, shifted_from_rank = get_best_p24_shifted()
 
@@ -2603,6 +2616,18 @@ with tab1:
                                 'text': f"<b>{r_item_link}</b>: Factual integrity/medical notice on {f_dt} flagged by Grok Bot for caution."
                             })
 
+                # 9. Report-Only Steward Pre-Race Vet-Risk Recurrence Badge (zero effect on rankings or stakes)
+                _r_code = str(r_item.get('code') or '').strip().upper()
+                _vet_rec_info = steward_prerace_risks.get(_r_code) or steward_prerace_risks.get(r_name)
+                if _vet_rec_info:
+                    tactical_radar_items.append({
+                        'type': '🩺 VET-RISK RECURRENCE (REPORT-ONLY)',
+                        'color': '#f59e0b',
+                        'bg': 'rgba(245, 158, 11, 0.12)',
+                        'border': 'rgba(245, 158, 11, 0.45)',
+                        'text': f"<b>{r_item_link}</b>: Steward pre-race audit flags recurring 365d vet risk — {_vet_rec_info.get('recurrence_reason', 'recurrence watch')} (informational only; ranking & staking unchanged)."
+                    })
+
             if tactical_radar_items:
                 with st.expander("⚡ TACTICAL EDGE & OUTLIER RADAR (STEWARDS & VET MONITOR)", expanded=False):
                     radar_html = '<div style="display:flex; flex-direction:column; gap:8px;">'
@@ -2640,17 +2665,22 @@ with tab1:
             p5_match = df_runners[df_runners['card_rank'] == 5]
             fifth = p5_match.iloc[0] if not p5_match.empty else (df_sorted_gs.iloc[4] if len(df_sorted_gs) > 4 else df_sorted_gs.iloc[-1])
             
-            # Official betting ticket badges for clients at the window
+            # Official betting ticket badges for clients at the window (Pick 1 <= 6.0 ONLY; no Pick 2 shift)
             p1_is_win_active = safe_int(best.get('win_stake_active'), 0) == 1
-            other_win_active = df_runners[(df_runners['win_stake_active'] == 1) & (df_runners['no'] != best['no'])]
-            
+            _p1_code_u = str(best.get('code') or '').strip().upper()
+            _p1_name_u = str(best.get('name') or '').strip().upper()
+            _p1_vet_rec = steward_prerace_risks.get(_p1_code_u) or steward_prerace_risks.get(_p1_name_u)
+            _p1_ev_mult = safe_num(best.get('model_prob'), 0.0) * safe_num(best.get('win_odds'), 0.0)
+
             if p1_is_win_active:
                 stake_badge = '<span style="background:#10b981; color:#ffffff; padding:4px 10px; border-radius:6px; font-weight:700; font-size:0.85rem; letter-spacing:0.5px;">🟢 WIN STAKE ACTIVE (Half Unit Win + Place)</span>'
-            elif not other_win_active.empty:
-                shifted_h = other_win_active.iloc[0]
-                stake_badge = f'<span style="background:#334155; color:#cbd5e1; padding:4px 10px; border-radius:6px; font-weight:600; font-size:0.82rem;">⚪ Pick 1 Key Only</span> &nbsp; <span style="background:#10b981; color:#ffffff; padding:4px 10px; border-radius:6px; font-weight:700; font-size:0.85rem;">⚡ Shifted Win Stake: {format_horse_link(shifted_h, "#")} ({safe_fmt(shifted_h.get("win_odds"))})</span>'
+                if 0.0 < _p1_ev_mult < 1.0:
+                    stake_badge += f' &nbsp; <span style="background:rgba(245,158,11,0.18); color:#fde68a; border:1px solid rgba(245,158,11,0.45); padding:3px 8px; border-radius:6px; font-weight:600; font-size:0.78rem;">ℹ️ ≤6.0 favorite rule (EV {_p1_ev_mult:.2f}x &lt; 1.0)</span>'
             else:
                 stake_badge = '<span style="background:#334155; color:#cbd5e1; padding:4px 10px; border-radius:6px; font-weight:600; font-size:0.82rem;">⚪ EXOTIC KEY ONLY</span>'
+
+            if _p1_vet_rec:
+                stake_badge += f' &nbsp; <span style="background:rgba(245,158,11,0.22); color:#fef3c7; border:1px solid #f59e0b; padding:3px 8px; border-radius:6px; font-weight:700; font-size:0.78rem;" title="{_p1_vet_rec.get("recurrence_reason", "")}">🩺 VET-RISK RECURRENCE</span>'
 
             trio_box_nos = []
             for p_cand in [best, second, third, fourth, fifth]:

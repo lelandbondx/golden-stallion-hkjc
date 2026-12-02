@@ -1,3 +1,4 @@
+import io
 import os
 import sys
 import re
@@ -112,7 +113,8 @@ def scrape_trials_for_meeting(racedate=None, venue=None):
                         break
                     continue
 
-                dfs = pd.read_html(res.content)
+                html_text = res.content.decode("utf-8", "replace") if isinstance(res.content, (bytes, bytearray)) else str(res.content)
+                dfs = pd.read_html(io.StringIO(html_text))
                 trackwork_df = None
                 for df in dfs:
                     if df.shape[1] >= 3 and any("Barrier Trial" in str(col) for col in df.columns):
