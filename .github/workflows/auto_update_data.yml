@@ -47,8 +47,8 @@ jobs:
           FROZEN_FILE="data/frozen_predictions_${TODAY_HKT}.json"
           FORCE_RUN="${{ github.event.inputs.force }}"
           echo "HKT date=${TODAY_HKT}, HKT time=${HHMM_HKT}, frozen_exists=$(test -f "$FROZEN_FILE" && echo yes || echo no), force=${FORCE_RUN}"
-          if [ "$FORCE_RUN" != "true" ] && [ -f "$FROZEN_FILE" ] && (( 10#$HHMM_HKT >= 1630 && 10#$HHMM_HKT <= 2359 )); then
-            echo "SKIPPED: race-day guard (${FROZEN_FILE} exists and HKT time ${HHMM_HKT} is within 16:30-23:59 meeting window)"
+          if [ "$FORCE_RUN" != "true" ] && [ -f "$FROZEN_FILE" ] && (( 10#$HHMM_HKT >= 1200 && 10#$HHMM_HKT <= 2359 )); then
+            echo "SKIPPED: race-day guard (${FROZEN_FILE} exists and HKT time ${HHMM_HKT} is within 12:00-23:59 locked race-day window)"
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
