@@ -1,6 +1,6 @@
 {
   "bot": "grok_bot",
-  "built_at": "2026-11-29T07:46:01.603012-08:00",
+  "built_at": "2026-12-02T15:26:01.675691-08:00",
   "schema_version": "1",
   "meetings": [
     {
@@ -74,9 +74,21 @@
       ],
       "records_missing_keys": 0,
       "records_missing_horse_code": 0
+    },
+    {
+      "meeting_date": "2026-12-02",
+      "venue": "HV",
+      "generated_at": "2026-12-02T13:02:00-05:00",
+      "records": 70,
+      "files": [
+        "2026-12-02_HV.json",
+        "2026-12-02_HV.md"
+      ],
+      "records_missing_keys": 6,
+      "records_missing_horse_code": 0
     }
   ],
-  "total_rows": 342,
+  "total_rows": 412,
   "files": [
     "2026-11-11_HV.json",
     "2026-11-11_HV.md",
@@ -90,8 +102,10 @@
     "2026-11-25_HV.md",
     "2026-11-29_ST.json",
     "2026-11-29_ST.md",
+    "2026-12-02_HV.json",
+    "2026-12-02_HV.md",
     "all_ev_records.csv",
     "schema.md"
   ],
-  "notes": "1 record (2026-11-11 HV, QUICK CONTRIBUTION) has blank race_no by design (eligibility note). 2026-11-25 HV and 2026-11-29 ST added in this run."
+  "notes": "Blank race_no is by design for non-race records: 1 in 2026-11-11 HV (QUICK CONTRIBUTION eligibility note) and 6 in 2026-12-02 HV (stewards General-section items, a vet clearance, and two 01/12 barrier trials). 2026-12-02 HV added in this run."
 }
