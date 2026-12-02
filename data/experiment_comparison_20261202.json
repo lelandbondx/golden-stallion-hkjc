@@ -543,7 +543,7 @@
       ]
     },
     "R9": {
-      "modified_for_experiment": false,
+      "modified_for_experiment": true,
       "ai_original_top5": [
         {
           "pick": 1,
@@ -591,21 +591,21 @@
         },
         {
           "pick": 3,
-          "no": 1,
-          "name": "FIVEFORTWO",
-          "odds": 6.4
-        },
-        {
-          "pick": 4,
           "no": 9,
           "name": "FLYING FORTUNE",
           "odds": 11.0
         },
         {
+          "pick": 4,
+          "no": 1,
+          "name": "FIVEFORTWO",
+          "odds": 6.4
+        },
+        {
           "pick": 5,
-          "no": 11,
-          "name": "SONIC LINER",
-          "odds": 32.0
+          "no": 2,
+          "name": "CHINA WIN",
+          "odds": 12.0
         }
       ]
     }
