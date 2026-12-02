@@ -342,7 +342,7 @@
       ]
     },
     "R6": {
-      "modified_for_experiment": false,
+      "modified_for_experiment": true,
       "ai_original_top5": [
         {
           "pick": 1,
@@ -384,27 +384,27 @@
         },
         {
           "pick": 2,
-          "no": 10,
-          "name": "PRIVATE WEALTH",
-          "odds": 7.6
-        },
-        {
-          "pick": 3,
           "no": 4,
           "name": "VIGOR EYE",
           "odds": 8.7
         },
         {
+          "pick": 3,
+          "no": 12,
+          "name": "VERBIER",
+          "odds": 7.2
+        },
+        {
           "pick": 4,
-          "no": 8,
-          "name": "RELENTLESS PURSUIT",
-          "odds": 8.9
+          "no": 10,
+          "name": "PRIVATE WEALTH",
+          "odds": 7.6
         },
         {
           "pick": 5,
-          "no": 6,
-          "name": "HAYDAY",
-          "odds": 15.0
+          "no": 8,
+          "name": "RELENTLESS PURSUIT",
+          "odds": 8.9
         }
       ]
     },
