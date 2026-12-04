@@ -240,7 +240,7 @@ query racing($date: String, $venueCode: String, $oddsTypes: [OddsType], $raceNo:
 """.strip()
 
 
-def _refresh_cached_meetings_with_live_odds(cached_data, url, headers):
+def _refresh_cached_meetings_with_live_odds(cached_data, url, headers, cache_path=None):
     """
     Updates cached meeting runners with live WIN odds and removes scratched ('SCR')
     horses using the whitelisted ODDS_GRAPHQL_QUERY endpoint.
@@ -305,11 +305,11 @@ def _refresh_cached_meetings_with_live_odds(cached_data, url, headers):
                     active_runners.append(runner)
                 r["runners"] = active_runners
 
-    if updated_any:
+    if updated_any and cache_path:
         try:
             import os
-            os.makedirs('data', exist_ok=True)
-            with open('data/last_scraped_meeting.json', 'w', encoding='utf-8') as f:
+            os.makedirs(os.path.dirname(cache_path) or 'data', exist_ok=True)
+            with open(cache_path, 'w', encoding='utf-8') as f:
                 json.dump(cached_data, f, indent=2)
         except Exception as e:
             print("Failed to save refreshed cached meeting:", e)
@@ -571,7 +571,7 @@ def _scrape_html_racecard(graphql_url, graphql_headers):
         "races": races_list,
     }
     temp_payload = {"status": "success", "meetings": [meeting_out]}
-    temp_payload = _refresh_cached_meetings_with_live_odds(temp_payload, graphql_url, graphql_headers)
+    temp_payload = _refresh_cached_meetings_with_live_odds(temp_payload, graphql_url, graphql_headers, cache_path=None)
     return temp_payload["meetings"][0]
 
 
@@ -594,9 +594,11 @@ def get_live_meeting_data(force_network=False, cache_path='data/last_scraped_mee
         print("Failed to read cached meeting file:", e)
         record_health("scraper_cache_read", "warn", error=str(e))
 
-    # Fast-path: return cached data only if under 60 seconds old to ensure fast rendering without network lag
+    # Fast-path: return cached data if under 180 seconds old (and valid non-test card) to ensure instant mobile/PC rendering
     if not force_network and cached_data and cached_data.get('status') == 'success' and cached_data.get('meetings'):
-        if cache_age_s is not None and cache_age_s < 60:
+        first_runners = (cached_data['meetings'][0].get('races') or [{}])[0].get('runners') or []
+        is_valid_card = bool(first_runners) and not (len(first_runners) == 1 and str(first_runners[0].get('name', '')).upper() == 'ACTIVE RUNNER')
+        if is_valid_card and cache_age_s is not None and cache_age_s < 180:
             first_date = cached_data['meetings'][0].get('date') if cached_data.get('meetings') else None
             cached_data.setdefault('source', 'cache')
             cached_data.setdefault('fetched_at', now_iso)
@@ -795,6 +797,9 @@ def get_live_meeting_data(force_network=False, cache_path='data/last_scraped_mee
             out_meetings = [html_meeting]
             if cached_data and cached_data.get("meetings"):
                 for prev_m in cached_data.get("meetings", []):
+                    prev_runners = (prev_m.get("races") or [{}])[0].get("runners") or []
+                    if len(prev_runners) <= 1 and any(str(r.get("name", "")).upper() == "ACTIVE RUNNER" for r in prev_runners):
+                        continue
                     if prev_m.get("date") and prev_m.get("date") != html_meeting.get("date"):
                         prev_copy = dict(prev_m)
                         if prev_copy.get("date", "") < html_meeting.get("date", ""):
@@ -849,7 +854,7 @@ def get_live_meeting_data(force_network=False, cache_path='data/last_scraped_mee
 
         from datetime import timedelta
         now_hkt = (datetime.now(timezone.utc) + timedelta(hours=8)).strftime("%Y-%m-%d %H:%M:%S HKT")
-        refreshed = _refresh_cached_meetings_with_live_odds(cached_data, url, headers)
+        refreshed = _refresh_cached_meetings_with_live_odds(cached_data, url, headers, cache_path=cache_path)
         first_date = refreshed['meetings'][0].get('date') if refreshed.get('meetings') else None
         refreshed['source'] = 'degraded_cache'
         refreshed['feed_status'] = 'degraded'

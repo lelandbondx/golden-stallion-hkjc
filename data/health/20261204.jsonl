@@ -30,3 +30,5 @@
 {"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-04T19:35:06Z", "metrics": {"file": "frozen_predictions_20261206.json", "races_cached": 11}, "error": null}
 {"component": "run_predictions", "status": "ok", "timestamp": "2026-12-04T19:35:06Z", "metrics": {"meeting_date": "2026-12-06", "venue": "Sha Tin", "races_predicted": 11}, "error": null}
 {"component": "scraper", "status": "fail", "timestamp": "2026-12-04T19:35:10Z", "metrics": {"source": "error"}, "error": "Live HKJC GraphQL unavailable (RuntimeError: Connection timeout) and no valid cached meeting available."}
+{"component": "scraper", "status": "ok", "timestamp": "2026-12-04T19:59:56Z", "metrics": {"source": "live_html_racecard", "feed_status": "ok", "meeting_date": "2026-12-06", "meetings_count": 1, "races_count": 11}, "error": null}
+{"component": "scraper", "status": "fail", "timestamp": "2026-12-04T19:59:59Z", "metrics": {"source": "error"}, "error": "Live HKJC GraphQL unavailable (RuntimeError: Connection timeout) and no valid cached meeting available."}

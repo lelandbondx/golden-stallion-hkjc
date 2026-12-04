@@ -177,6 +177,9 @@ def test_degraded_cache_fallback_marks_feed_degraded_and_scratches(monkeypatch, 
     monkeypatch.setattr(health_mod, "record", lambda comp, st, metrics=None, error=None: health_calls.append((comp, st, metrics)))
 
     # Point scraper's cache lookup directly to our temp cache file with force_network=True
+    prod_cache = os.path.join("data", "last_scraped_meeting.json")
+    prod_before = open(prod_cache, "rb").read() if os.path.exists(prod_cache) else None
+
     res = scraper.get_live_meeting_data(force_network=True, cache_path=str(cache_file))
     assert res["status"] == "success"
     assert res["source"] == "degraded_cache"
@@ -187,6 +190,9 @@ def test_degraded_cache_fallback_marks_feed_degraded_and_scratches(monkeypatch, 
     assert runners[0]["no"] == 1
     assert runners[0]["win_odds"] == 4.2
     assert any(comp == "scraper" and (m or {}).get("feed_status") == "degraded" for comp, _, m in health_calls)
+    # Guard: test cache_path must NEVER overwrite real data/last_scraped_meeting.json
+    if prod_before is not None:
+        assert open(prod_cache, "rb").read() == prod_before
 
 
 def test_select_active_meeting_rejects_past_dates():

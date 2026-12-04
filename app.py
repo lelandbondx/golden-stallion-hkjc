@@ -518,7 +518,7 @@ st.markdown("""
 # Central Banner (Big, Horizontal, Beautiful & Strictly Centered)
 render_hero_banner()
 
-@st.cache_data(ttl=20)
+@st.cache_data(ttl=120)
 def fetch_data():
     return get_live_meeting_data(force_network=False)
 
@@ -573,7 +573,7 @@ def fetch_trial_features():
 @st.cache_data(ttl=900)
 def fetch_bot_feeds_cached(meeting_date, venue, runners_json, mode, ref):
     from bot_feeds_import import load_bot_feeds
-    return load_bot_feeds(meeting_date, venue, json.loads(runners_json), ref=ref)
+    return load_bot_feeds(meeting_date, venue, json.loads(runners_json), ref=ref, retry_delay_s=1.0)
 
 @st.cache_data(ttl=86400)
 def fetch_horse_memory():
@@ -645,11 +645,17 @@ sectional_bursts = precomputed.get('sectional_bursts', {})
 
 std_times_df = fetch_standard_times()
 horse_stats_df = fetch_horse_stats()
-tips_data = fetch_tips()
 trial_features = fetch_trial_features()
 horse_memory = fetch_horse_memory()
 jt_partnerships_df = fetch_jt_partnerships()
-meetings = data.get('meetings', [])
+meetings = [
+    m for m in (data.get('meetings') or [])
+    if not (
+        len(m.get('races') or []) == 1
+        and len((m.get('races') or [{}])[0].get('runners') or []) == 1
+        and str(((m.get('races') or [{}])[0].get('runners') or [{}])[0].get('name', '')).upper() == 'ACTIVE RUNNER'
+    )
+]
 
 # Lightweight ?health=1 JSON inspection support on Render
 try:
@@ -850,11 +856,17 @@ def get_hkjc_profile_url(runner):
     return "https://racing.hkjc.com/racing/information/English/Horse/SelectHorse.aspx"
 
 def get_silks_url(runner):
-    """Returns official HKJC image URL for jockey silks by horse brand code."""
+    """Returns official HKJC image URL for jockey silks by verified horse brand code."""
     if not isinstance(runner, dict) and not hasattr(runner, 'get'):
         return ""
-    code = str(runner.get('code') or runner.get('horse_code') or '').strip().upper()
-    if not code or code in ('NAN', 'NONE', 'NULL'):
+    raw_code = runner.get('code')
+    if raw_code is None or (isinstance(raw_code, float) and pd.isna(raw_code)) or str(raw_code).strip().upper() in ('', 'NAN', 'NONE', 'NULL', '-'):
+        raw_code = runner.get('horse_code')
+    code = '' if (raw_code is None or (isinstance(raw_code, float) and pd.isna(raw_code))) else str(raw_code).strip().upper()
+    if not code or code in ('NAN', 'NONE', 'NULL', '-'):
+        r_name = runner.get('clean_name') or runner.get('name') or ''
+        code = horse_code_lookup.get(str(r_name).strip().upper(), '')
+    if not code or code in ('NAN', 'NONE', 'NULL', '-'):
         return ""
     if '_' in code:
         code = code.split('_')[-1]
@@ -1281,6 +1293,7 @@ with tab1:
                     p2_dict = race_picks_gs.iloc[1].to_dict()
                     best_gs['p2_no'] = p2_dict.get('no')
                     best_gs['p2_name'] = p2_dict.get('name')
+                    best_gs['p2_code'] = p2_dict.get('code') or p2_dict.get('horse_code')
                     best_gs['p2_odds'] = safe_num(p2_dict.get('win_odds'), 20.0)
                     best_gs['p2_gs'] = safe_num(p2_dict.get('gs_score'), 0.0)
                 class_str_frozen = str(race.get("class_dist", ""))
@@ -2127,6 +2140,7 @@ with tab1:
         if p2 is not None:
             best_gs['p2_no'] = p2.get('no')
             best_gs['p2_name'] = p2.get('name')
+            best_gs['p2_code'] = p2.get('code') or p2.get('horse_code')
             best_gs['p2_odds'] = safe_num(p2.get('win_odds'), 20.0)
             best_gs['p2_gs'] = safe_num(p2.get('gs_score'), 0.0)
         best_gs.update({"race_no": race.get("race_no"), "primary_reason": p1_status, "class_dist": class_str})
@@ -2768,7 +2782,7 @@ with tab1:
                 <div class="tech-panel pick-card-1" style="{check_highlight(best, search_term)}">
                     {get_match_badge(best, search_term)}
                     <div class="data-label" style="color:#38bdf8; font-size:0.85rem; font-weight:800;">🏆 PICK 1 — WINNING HORSE</div>
-                    <div class="data-value" style="font-size:1.35rem; color:#ffffff; font-weight:800;">{format_horse_link(best, '.', show_silks=True, silks_size=24)}</div>
+                    <div class="data-value" style="font-size:1.12rem; line-height:1.3; color:#ffffff; font-weight:800; word-break:normal; overflow-wrap:break-word;">{format_horse_link(best, '.', show_silks=True, silks_size=24)}</div>
                     <div class="data-value" style="font-size:0.92rem; color:#cbd5e1; margin-top:8px;">
                         J: <span style="color:#ffffff; font-weight:800;">{best.get('jockey', 'Unknown')}</span> | T: <span style="color:#ffffff; font-weight:800;">{best.get('trainer', 'Unknown')}</span>
                         <br><span style="color:#94a3b8;">Odds:</span> <span style="color:#38bdf8; font-weight:800;">{safe_fmt(best.get('win_odds'))}</span>{get_shift_badge(best)}
@@ -2782,7 +2796,7 @@ with tab1:
                 <div class="tech-panel pick-card-2" style="{check_highlight(second, search_term)}">
                     {get_match_badge(second, search_term)}
                     <div class="data-label" style="font-size:0.85rem; color:#38bdf8; font-weight:800;">🎯 PICK 2 — EXACTA/QUINELLA</div>
-                    <div class="data-value" style="font-size:1.25rem; color:#ffffff; font-weight:800;">{format_horse_link(second, '.', show_silks=True, silks_size=24)}</div>
+                    <div class="data-value" style="font-size:1.08rem; line-height:1.3; color:#ffffff; font-weight:800; word-break:normal; overflow-wrap:break-word;">{format_horse_link(second, '.', show_silks=True, silks_size=24)}</div>
                     <div class="data-value" style="font-size:0.92rem; color:#cbd5e1; margin-top:8px;">
                         J: <span style="color:#ffffff; font-weight:800;">{second.get('jockey', 'Unknown')}</span> | T: <span style="color:#ffffff; font-weight:800;">{second.get('trainer', 'Unknown')}</span>
                         <br><span style="color:#94a3b8;">Odds:</span> <span style="color:#38bdf8; font-weight:800;">{safe_fmt(second.get('win_odds'))}</span>{get_shift_badge(second)}
@@ -2796,7 +2810,7 @@ with tab1:
                 <div class="tech-panel pick-card-3" style="{check_highlight(third, search_term)}">
                     {get_match_badge(third, search_term)}
                     <div class="data-label" style="font-size:0.85rem; color:#38bdf8; font-weight:800;">💠 PICK 3 — TRIO PODIUM</div>
-                    <div class="data-value" style="font-size:1.25rem; color:#ffffff; font-weight:800;">{format_horse_link(third, '.', show_silks=True, silks_size=24)}</div>
+                    <div class="data-value" style="font-size:1.08rem; line-height:1.3; color:#ffffff; font-weight:800; word-break:normal; overflow-wrap:break-word;">{format_horse_link(third, '.', show_silks=True, silks_size=24)}</div>
                     <div class="data-value" style="font-size:0.92rem; color:#cbd5e1; margin-top:8px;">
                         J: <span style="color:#ffffff; font-weight:800;">{third.get('jockey', 'Unknown')}</span> | T: <span style="color:#ffffff; font-weight:800;">{third.get('trainer', 'Unknown')}</span>
                         <br><span style="color:#94a3b8;">Odds:</span> <span style="color:#38bdf8; font-weight:800;">{safe_fmt(third.get('win_odds'))}</span>{get_shift_badge(third)}
@@ -2810,7 +2824,7 @@ with tab1:
                 <div class="tech-panel pick-card-4" style="{check_highlight(fourth, search_term)}">
                     {get_match_badge(fourth, search_term)}
                     <div class="data-label" style="font-size:0.85rem; color:#cbd5e1; font-weight:800;">📊 PICK 4 — 4TH TRIO BOX</div>
-                    <div class="data-value" style="font-size:1.25rem; color:#ffffff; font-weight:800;">{format_horse_link(fourth, '.', show_silks=True, silks_size=24)}</div>
+                    <div class="data-value" style="font-size:1.08rem; line-height:1.3; color:#ffffff; font-weight:800; word-break:normal; overflow-wrap:break-word;">{format_horse_link(fourth, '.', show_silks=True, silks_size=24)}</div>
                     <div class="data-value" style="font-size:0.92rem; color:#cbd5e1; margin-top:8px;">
                         J: <span style="color:#ffffff; font-weight:800;">{fourth.get('jockey', 'Unknown')}</span> | T: <span style="color:#ffffff; font-weight:800;">{fourth.get('trainer', 'Unknown')}</span>
                         <br><span style="color:#94a3b8;">Odds:</span> <span style="color:#38bdf8; font-weight:800;">{safe_fmt(fourth.get('win_odds'))}</span>{get_shift_badge(fourth)}
@@ -2824,7 +2838,7 @@ with tab1:
                 <div class="tech-panel pick-card-5" style="{check_highlight(fifth, search_term)}">
                     {get_match_badge(fifth, search_term)}
                     <div class="data-label" style="font-size:0.85rem; color:#38bdf8; font-weight:800;">💣 PICK 5 — DUAL-STAKE SLEEPER</div>
-                    <div class="data-value" style="font-size:1.25rem; color:#ffffff; font-weight:800;">{format_horse_link(fifth, '.', show_silks=True, silks_size=24)}</div>
+                    <div class="data-value" style="font-size:1.08rem; line-height:1.3; color:#ffffff; font-weight:800; word-break:normal; overflow-wrap:break-word;">{format_horse_link(fifth, '.', show_silks=True, silks_size=24)}</div>
                     <div class="data-value" style="font-size:0.92rem; color:#cbd5e1; margin-top:8px;">
                         J: <span style="color:#ffffff; font-weight:800;">{fifth.get('jockey', 'Unknown')}</span> | T: <span style="color:#ffffff; font-weight:800;">{fifth.get('trainer', 'Unknown')}</span>
                         <br><span style="color:#94a3b8;">Odds:</span> <span style="color:#38bdf8; font-weight:800;">{safe_fmt(fifth.get('win_odds'))}</span>{get_shift_badge(fifth)}
