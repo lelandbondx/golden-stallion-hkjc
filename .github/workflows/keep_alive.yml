@@ -13,4 +13,4 @@ jobs:
     steps:
       - name: Send fail-loud keep-alive health check to Render
         run: |
-          curl -s -f -o /dev/null -w "Render Health HTTP %{http_code}\n" https://silks-ai.onrender.com/?health=1
+          curl -s -f --retry 2 --retry-delay 5 --max-time 25 -o /dev/null -w "Render Health HTTP %{http_code}\n" https://silks-ai.onrender.com/_stcore/health

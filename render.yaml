@@ -4,6 +4,7 @@ services:
     env: python
     buildCommand: pip install -r requirements.txt
     startCommand: python patch_index.py && streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true --client.showErrorDetails false
+    healthCheckPath: /_stcore/health
     envVars:
       - key: STREAMLIT_SERVER_HEADLESS
         value: "true"

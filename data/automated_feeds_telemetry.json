@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-02T02:06:13Z",
-  "target_meeting": "2026-12-02 Happy Valley",
+  "updated_at_utc": "2026-12-04T19:35:03Z",
+  "target_meeting": "2026-12-06 Sha Tin",
   "first_filtered_meeting": "2026-11-14 Sha Tin",
   "standing_bots": {
     "trial_bot": {
       "duty": "Daily 06:00 HKT (speed_diff, quality opposition, poor-finish flag - recent trials only)",
       "file_used": "engineered_trial_features.json",
       "file_path": "C:\\Users\\lelan\\Desktop\\golden-stallion-hkjc\\data\\engineered_trial_features.json",
-      "timestamp_hkt": "2026-12-02 10:02:44 HKT",
-      "timestamp_utc": "2026-12-02T02:02:44Z",
+      "timestamp_hkt": "2026-12-05 03:32:01 HKT",
+      "timestamp_utc": "2026-12-04T19:32:01Z",
       "fields_read": [
         "best_trial_speed_diff",
         "best_trial_pos_ratio",
@@ -17,8 +17,8 @@
         "recent_top2_trials",
         "trial_count_30d"
       ],
-      "record_count": 48,
-      "rejected_incomplete": 226,
+      "record_count": 59,
+      "rejected_incomplete": 265,
       "status": "loaded"
     },
     "replay_bot": {
@@ -42,15 +42,15 @@
       "duty": "2h post-meeting (official vet clearance or active requirement flag)",
       "file_used": "vet_records.json",
       "file_path": "C:\\Users\\lelan\\Desktop\\golden-stallion-hkjc\\data\\vet_records.json",
-      "timestamp_hkt": "2026-12-02 10:02:44 HKT",
-      "timestamp_utc": "2026-12-02T02:02:44Z",
+      "timestamp_hkt": "2026-12-05 03:32:53 HKT",
+      "timestamp_utc": "2026-12-04T19:32:53Z",
       "fields_read": [
         "horse_code",
         "status",
         "prev_run_vet_finding",
         "latest_vet_note"
       ],
-      "record_count": 838,
+      "record_count": 881,
       "rejected_incomplete": 0,
       "status": "loaded"
     }

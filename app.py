@@ -80,6 +80,16 @@ st.set_page_config(
     }
 )
 
+# Instant ?health=1 JSON check before loading heavy datasets or rendering UI
+try:
+    _q_params = st.query_params if hasattr(st, "query_params") else st.experimental_get_query_params()
+    if str(_q_params.get("health", "")) in ("1", "['1']", "true"):
+        from monitoring.health import get_pipeline_health
+        st.json(get_pipeline_health())
+        st.stop()
+except Exception:
+    pass
+
 @st.cache_data
 def get_hero_banner_b64():
     banner_filename = "silks_ai_banner.jpg"
@@ -174,14 +184,12 @@ if APP_PAUSED:
     st.stop()
 # --------------------
 
-# Ultra-smooth live odds refresh every 20 seconds (keeps session live and odds fresh)
-st_autorefresh(interval=20000, key="hkjc_live_refresh_pulse")
+# Mobile-safe live odds refresh every 60 seconds (keeps session warm without choking mobile WebSockets)
+st_autorefresh(interval=60000, key="hkjc_live_refresh_pulse")
 
 # CSS Injection for Chinese-Friendly Ruby/Gold 3D UI
 st.markdown("""
 <style>
-    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;500;600;700&display=swap');
-    
     /* Suppress Streamlit's dimming/greying out during background refresh */
     [data-testid="stAppViewContainer"] > .main {
         opacity: 1 !important;
@@ -205,7 +213,7 @@ st.markdown("""
     div[data-testid="stActionButton"] {display: none !important;}
 
     html, body, [class*="css"], [data-testid="stMarkdownContainer"] p, [data-testid="stMarkdownContainer"] span, label, [data-testid="stWidgetLabel"] p {
-        font-family: 'Inter', sans-serif;
+        font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif;
         color: #ffffff;
     }
     
@@ -351,6 +359,8 @@ st.markdown("""
         .tech-panel {
             padding: 15px 16px !important;
             margin: 8px 0 !important;
+            backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
         }
         /* Mobile Card Stacking: Guarantee cards stack full-width for effortless phone scrolling */
         div[data-testid="stHorizontalBlock"] > div[data-testid="column"],
@@ -766,23 +776,25 @@ try:
 except Exception as _bot_err:
     print("Warning in bot_feeds fetch/merge:", _bot_err)
 
-# Proactively ensure all runners on the active card have complete HKJC profiles synced (once per session)
+# Proactively ensure missing runner profiles are synced in background (never blocks mobile page loads)
+@st.cache_resource
+def _get_profile_sync_registry():
+    return set()
+
 try:
     if str(meeting.get('status', 'UPCOMING')).upper() != 'CLOSED':
         sync_key = f"profiles_synced_{meeting.get('date')}_{meeting.get('venue')}"
-        if not st.session_state.get(sync_key, False):
-            from hkjc_profile_scraper import ensure_meeting_profiles_synced
-            synced_count = ensure_meeting_profiles_synced(meeting)
-            st.session_state[sync_key] = True
-            if synced_count > 0:
-                fetch_horse_stats.clear()
-                load_precomputed_data.clear()
-                horse_stats_df = fetch_horse_stats()
-                precomputed = load_precomputed_data()
-                last_comments = precomputed.get('last_comments', {})
-                winning_gears = {k: set(v) for k, v in precomputed.get('winning_gears', {}).items()}
-                running_styles = precomputed.get('running_styles', {})
-                sectional_bursts = precomputed.get('sectional_bursts', {})
+        _sync_reg = _get_profile_sync_registry()
+        if sync_key not in _sync_reg:
+            _sync_reg.add(sync_key)
+            import threading
+            def _bg_sync_profiles(_mt=meeting):
+                try:
+                    from hkjc_profile_scraper import ensure_meeting_profiles_synced
+                    ensure_meeting_profiles_synced(_mt)
+                except Exception as _bg_err:
+                    print("Warning in background ensure_meeting_profiles_synced:", _bg_err)
+            threading.Thread(target=_bg_sync_profiles, daemon=True).start()
 except Exception as e:
     print("Warning in ensure_meeting_profiles_synced:", e)
 
@@ -854,7 +866,7 @@ def get_silks_img_html(runner, size=24):
     if not url:
         return ""
     return (
-        f'<img src="{url}" alt="" class="jockey-silks-icon" '
+        f'<img src="{url}" alt="" loading="lazy" decoding="async" class="jockey-silks-icon" '
         f'style="width:{size}px; height:{size}px; vertical-align:middle; border-radius:3px; '
         f'margin-right:6px; display:inline-block; box-shadow:0 1px 4px rgba(0,0,0,0.4);" '
         f'onerror="this.style.display=\'none\';" />'
