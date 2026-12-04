@@ -6169,7 +6169,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Whilst parading in the Parade Ring kicked out, resulting in its left hind leg being cast over the rail.  Acting on veterinary advice that FALLON was not suitable to race, the horse was withdrawn by order of the Stewards.  Before being allowed to race again, FALLON will be subjected to an official veterinary examination. Last Run (11/11/26 HV / Turf / \"B\" 1800m): Fin 10 (LBW 4-3/4) | RunPos: 11 10 10 10 10 02/08/2023: Castration. (Passed: -)"
+        "steward_comment": "Whilst parading in the Parade Ring kicked out, resulting in its left hind leg being cast over the rail.  Acting on veterinary advice that FALLON was not suitable to race, the horse was withdrawn by order of the Stewards.  Before being allowed to race again, FALLON will be subjected to an official veterinary examination. Last Run (11/11/26 HV / Turf / \"B\" 1800m): Fin 10 (LBW 4-3/4) | RunPos: 11 10 10 10 10 02/12/2026: Whilst parading in the Parade Ring kicked out, resulted in its left hind leg being cast over the rail. Withdrawn from racing. (Passed: -)"
       }
     ],
     "trial_note": null
@@ -8638,7 +8638,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": true,
-        "steward_comment": "D B McMonagle stated that after leading the event his mount came under pressure on the Home Turn before weakening noticeably in the Home Straight.  A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.  The performance of MISTER DAPPER, which finished tailed out, was considered unacceptable.  Before being allowed to race again, MISTER DAPPER will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination. Last Run (11/11/26 HV / Turf / \"B\" 1800m): Fin 03 (LBW 1/2) | RunPos: 1 1 1 1 3 No HKJC veterinary records"
+        "steward_comment": "D B McMonagle stated that after leading the event his mount came under pressure on the Home Turn before weakening noticeably in the Home Straight.  A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.  The performance of MISTER DAPPER, which finished tailed out, was considered unacceptable.  Before being allowed to race again, MISTER DAPPER will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination. Last Run (11/11/26 HV / Turf / \"B\" 1800m): Fin 03 (LBW 1/2) | RunPos: 1 1 1 1 3 02/12/2026: Unacceptable performance and substantial blood in trachea noted on post-race scoping. (Passed: -)"
       },
       {
         "race_date": "2026-11-11",
@@ -8671,7 +8671,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": true,
-        "steward_comment": "D B McMonagle stated that after leading the event his mount came under pressure on the Home Turn before weakening noticeably in the Home Straight.  A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.  The performance of MISTER DAPPER, which finished tailed out, was considered unacceptable.  Before being allowed to race again, MISTER DAPPER will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination. Last Run (11/11/26 HV / Turf / \"B\" 1800m): Fin 03 (LBW 1/2) | RunPos: 1 1 1 1 3 No HKJC veterinary records"
+        "steward_comment": "D B McMonagle stated that after leading the event his mount came under pressure on the Home Turn before weakening noticeably in the Home Straight.  A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.  The performance of MISTER DAPPER, which finished tailed out, was considered unacceptable.  Before being allowed to race again, MISTER DAPPER will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination. Last Run (11/11/26 HV / Turf / \"B\" 1800m): Fin 03 (LBW 1/2) | RunPos: 1 1 1 1 3 02/12/2026: Unacceptable performance and substantial blood in trachea noted on post-race scoping. (Passed: -)"
       }
     ],
     "trial_note": null
@@ -25338,18 +25338,26 @@
         "field_size": 12,
         "incident_flags": [
           {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_400m",
+            "snippet": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to esta",
+            "vet_blocked": true,
+            "is_victim": false
+          },
+          {
             "flag": "traffic_trouble",
             "severity": 2,
             "marker": "final_400m",
             "snippet": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to esta",
-            "vet_blocked": false,
+            "vet_blocked": true,
             "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
         "interference_severity": 2,
         "gate_speed_proven": false,
-        "steward_comment": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to establish a position to the outside of YOUNG BRAVO.  Approaching the 100 Metres had difficulty obtaining clear running when improving into a narrow run between PRESIDENT PEGASUS and ROMANTIC LAOS.  Z Purton stated that with the early and middle stages being run outside of standard time STAR BROSE raced keenly and would not settle.  He said as the race developed into a sprint home STAR BROSE found it difficult to make up ground in the Home Straight.  A veterinary inspection immediately following the race did not show any significant findings.  Sent for sampling post-race. Last Run (18/11/26 HV / Turf / \"C\" 2200m): Fin 01 (LBW 2-1/4) | RunPos: 8 7 6 6 5 1 No HKJC veterinary records"
+        "steward_comment": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to establish a position to the outside of YOUNG BRAVO.  Approaching the 100 Metres had difficulty obtaining clear running when improving into a narrow run between PRESIDENT PEGASUS and ROMANTIC LAOS.  Z Purton stated that with the early and middle stages being run outside of standard time STAR BROSE raced keenly and would not settle.  He said as the race developed into a sprint home STAR BROSE found it difficult to make up ground in the Home Straight.  A veterinary inspection immediately following the race did not show any significant findings.  Sent for sampling post-race. Last Run (18/11/26 HV / Turf / \"C\" 2200m): Fin 01 (LBW 2-1/4) | RunPos: 8 7 6 6 5 1 03/12/2026: Lame left front leg on the day after racing. (Passed: -)"
       },
       {
         "race_date": "2026-11-18",
@@ -25371,18 +25379,26 @@
         "field_size": 12,
         "incident_flags": [
           {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_400m",
+            "snippet": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to esta",
+            "vet_blocked": true,
+            "is_victim": false
+          },
+          {
             "flag": "traffic_trouble",
             "severity": 2,
             "marker": "final_400m",
             "snippet": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to esta",
-            "vet_blocked": false,
+            "vet_blocked": true,
             "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
         "interference_severity": 2,
         "gate_speed_proven": false,
-        "steward_comment": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to establish a position to the outside of YOUNG BRAVO.  Approaching the 100 Metres had difficulty obtaining clear running when improving into a narrow run between PRESIDENT PEGASUS and ROMANTIC LAOS.  Z Purton stated that with the early and middle stages being run outside of standard time STAR BROSE raced keenly and would not settle.  He said as the race developed into a sprint home STAR BROSE found it difficult to make up ground in the Home Straight.  A veterinary inspection immediately following the race did not show any significant findings.  Sent for sampling post-race. Last Run (18/11/26 HV / Turf / \"C\" 2200m): Fin 01 (LBW 2-1/4) | RunPos: 8 7 6 6 5 1 No HKJC veterinary records"
+        "steward_comment": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to establish a position to the outside of YOUNG BRAVO.  Approaching the 100 Metres had difficulty obtaining clear running when improving into a narrow run between PRESIDENT PEGASUS and ROMANTIC LAOS.  Z Purton stated that with the early and middle stages being run outside of standard time STAR BROSE raced keenly and would not settle.  He said as the race developed into a sprint home STAR BROSE found it difficult to make up ground in the Home Straight.  A veterinary inspection immediately following the race did not show any significant findings.  Sent for sampling post-race. Last Run (18/11/26 HV / Turf / \"C\" 2200m): Fin 01 (LBW 2-1/4) | RunPos: 8 7 6 6 5 1 03/12/2026: Lame left front leg on the day after racing. (Passed: -)"
       },
       {
         "race_date": "2026-11-08",
@@ -25404,18 +25420,26 @@
         "field_size": 14,
         "incident_flags": [
           {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_400m",
+            "snippet": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to esta",
+            "vet_blocked": true,
+            "is_victim": false
+          },
+          {
             "flag": "traffic_trouble",
             "severity": 2,
             "marker": "final_400m",
             "snippet": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to esta",
-            "vet_blocked": false,
+            "vet_blocked": true,
             "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
         "interference_severity": 2,
         "gate_speed_proven": false,
-        "steward_comment": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to establish a position to the outside of YOUNG BRAVO.  Approaching the 100 Metres had difficulty obtaining clear running when improving into a narrow run between PRESIDENT PEGASUS and ROMANTIC LAOS.  Z Purton stated that with the early and middle stages being run outside of standard time STAR BROSE raced keenly and would not settle.  He said as the race developed into a sprint home STAR BROSE found it difficult to make up ground in the Home Straight.  A veterinary inspection immediately following the race did not show any significant findings.  Sent for sampling post-race. Last Run (18/11/26 HV / Turf / \"C\" 2200m): Fin 01 (LBW 2-1/4) | RunPos: 8 7 6 6 5 1 No HKJC veterinary records"
+        "steward_comment": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to establish a position to the outside of YOUNG BRAVO.  Approaching the 100 Metres had difficulty obtaining clear running when improving into a narrow run between PRESIDENT PEGASUS and ROMANTIC LAOS.  Z Purton stated that with the early and middle stages being run outside of standard time STAR BROSE raced keenly and would not settle.  He said as the race developed into a sprint home STAR BROSE found it difficult to make up ground in the Home Straight.  A veterinary inspection immediately following the race did not show any significant findings.  Sent for sampling post-race. Last Run (18/11/26 HV / Turf / \"C\" 2200m): Fin 01 (LBW 2-1/4) | RunPos: 8 7 6 6 5 1 03/12/2026: Lame left front leg on the day after racing. (Passed: -)"
       },
       {
         "race_date": "2026-10-01",
@@ -25437,18 +25461,26 @@
         "field_size": 14,
         "incident_flags": [
           {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_400m",
+            "snippet": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to esta",
+            "vet_blocked": true,
+            "is_victim": false
+          },
+          {
             "flag": "traffic_trouble",
             "severity": 2,
             "marker": "final_400m",
             "snippet": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to esta",
-            "vet_blocked": false,
+            "vet_blocked": true,
             "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
         "interference_severity": 2,
         "gate_speed_proven": false,
-        "steward_comment": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to establish a position to the outside of YOUNG BRAVO.  Approaching the 100 Metres had difficulty obtaining clear running when improving into a narrow run between PRESIDENT PEGASUS and ROMANTIC LAOS.  Z Purton stated that with the early and middle stages being run outside of standard time STAR BROSE raced keenly and would not settle.  He said as the race developed into a sprint home STAR BROSE found it difficult to make up ground in the Home Straight.  A veterinary inspection immediately following the race did not show any significant findings.  Sent for sampling post-race. Last Run (18/11/26 HV / Turf / \"C\" 2200m): Fin 01 (LBW 2-1/4) | RunPos: 8 7 6 6 5 1 No HKJC veterinary records"
+        "steward_comment": "For some distance after the 700 Metres made contact with NOISY BOY when it shifted to the outside of YOUNG BRAVO to establish a position to the outside of YOUNG BRAVO.  Approaching the 100 Metres had difficulty obtaining clear running when improving into a narrow run between PRESIDENT PEGASUS and ROMANTIC LAOS.  Z Purton stated that with the early and middle stages being run outside of standard time STAR BROSE raced keenly and would not settle.  He said as the race developed into a sprint home STAR BROSE found it difficult to make up ground in the Home Straight.  A veterinary inspection immediately following the race did not show any significant findings.  Sent for sampling post-race. Last Run (18/11/26 HV / Turf / \"C\" 2200m): Fin 01 (LBW 2-1/4) | RunPos: 8 7 6 6 5 1 03/12/2026: Lame left front leg on the day after racing. (Passed: -)"
       }
     ],
     "trial_note": null
@@ -48238,7 +48270,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "A veterinary inspection immediately following the race revealed that the horse was displaying an irregular heart rhythm, a condition which had previously been reported on 23.11.25.  Before being allowed to race again, SMILING ONE will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (18/11/26 HV / Turf / \"C\" 2200m): Fin 10 (LBW 16-1/2) | RunPos: 4 4 3 3 4 10 23/11/2025: Heart irregularity noted after racing. (Passed: 30/12/2025)"
+        "steward_comment": "A veterinary inspection immediately following the race revealed that the horse was displaying an irregular heart rhythm, a condition which had previously been reported on 23.11.25.  Before being allowed to race again, SMILING ONE will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (18/11/26 HV / Turf / \"C\" 2200m): Fin 10 (LBW 16-1/2) | RunPos: 4 4 3 3 4 10 02/12/2026: Irregular heart rhythm noted after racing. (Passed: -)"
       },
       {
         "race_date": "2026-11-18",
@@ -48271,7 +48303,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "A veterinary inspection immediately following the race revealed that the horse was displaying an irregular heart rhythm, a condition which had previously been reported on 23.11.25.  Before being allowed to race again, SMILING ONE will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (18/11/26 HV / Turf / \"C\" 2200m): Fin 10 (LBW 16-1/2) | RunPos: 4 4 3 3 4 10 23/11/2025: Heart irregularity noted after racing. (Passed: 30/12/2025)"
+        "steward_comment": "A veterinary inspection immediately following the race revealed that the horse was displaying an irregular heart rhythm, a condition which had previously been reported on 23.11.25.  Before being allowed to race again, SMILING ONE will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (18/11/26 HV / Turf / \"C\" 2200m): Fin 10 (LBW 16-1/2) | RunPos: 4 4 3 3 4 10 02/12/2026: Irregular heart rhythm noted after racing. (Passed: -)"
       }
     ],
     "trial_note": {
@@ -64598,7 +64630,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Shifted out at the start and was bumped.  Near the 600 Metres was bumped by ETERNAL FORTUNE which shifted in.  A veterinary inspection immediately following the race found that horse to have bled from both nostrils.  Before being allowed to race again, LUCKY CANDY will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (14/11/26 ST / Turf / \"A\" 1000m): Fin 01 (LBW N) | RunPos: 3 2 1 No HKJC veterinary records"
+        "steward_comment": "Shifted out at the start and was bumped.  Near the 600 Metres was bumped by ETERNAL FORTUNE which shifted in.  A veterinary inspection immediately following the race found that horse to have bled from both nostrils.  Before being allowed to race again, LUCKY CANDY will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (14/11/26 ST / Turf / \"A\" 1000m): Fin 01 (LBW N) | RunPos: 3 2 1 02/12/2026: Bled from both nostrils after racing. (Passed: -)"
       },
       {
         "race_date": "2026-11-14",
@@ -64631,7 +64663,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Shifted out at the start and was bumped.  Near the 600 Metres was bumped by ETERNAL FORTUNE which shifted in.  A veterinary inspection immediately following the race found that horse to have bled from both nostrils.  Before being allowed to race again, LUCKY CANDY will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (14/11/26 ST / Turf / \"A\" 1000m): Fin 01 (LBW N) | RunPos: 3 2 1 No HKJC veterinary records"
+        "steward_comment": "Shifted out at the start and was bumped.  Near the 600 Metres was bumped by ETERNAL FORTUNE which shifted in.  A veterinary inspection immediately following the race found that horse to have bled from both nostrils.  Before being allowed to race again, LUCKY CANDY will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (14/11/26 ST / Turf / \"A\" 1000m): Fin 01 (LBW N) | RunPos: 3 2 1 02/12/2026: Bled from both nostrils after racing. (Passed: -)"
       },
       {
         "race_date": "2026-07-01",
@@ -79844,7 +79876,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Shifted out at the start and made contact with LIGHTNING ACE due to both runners shifting ground.  Close to the finish line was eased to avoid LEAN MASTER.  A veterinary inspection immediately following the race found that horse to have bled from both nostrils.  Before being allowed to race again, JOY STAR will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (04/11/26 HV / Turf / \"A\" 1000m): Fin 07 (LBW 1-1/4) | RunPos: 5 4 7 24/06/2026: Substantial blood in trachea noted on post-race scoping. (Passed: 22/09/2026)"
+        "steward_comment": "Shifted out at the start and made contact with LIGHTNING ACE due to both runners shifting ground.  Close to the finish line was eased to avoid LEAN MASTER.  A veterinary inspection immediately following the race found that horse to have bled from both nostrils.  Before being allowed to race again, JOY STAR will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (04/11/26 HV / Turf / \"A\" 1000m): Fin 07 (LBW 1-1/4) | RunPos: 5 4 7 02/12/2026: Bled from both nostrils after racing. (Passed: -)"
       },
       {
         "race_date": "2026-11-04",
@@ -79877,7 +79909,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Shifted out at the start and made contact with LIGHTNING ACE due to both runners shifting ground.  Close to the finish line was eased to avoid LEAN MASTER.  A veterinary inspection immediately following the race found that horse to have bled from both nostrils.  Before being allowed to race again, JOY STAR will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (04/11/26 HV / Turf / \"A\" 1000m): Fin 07 (LBW 1-1/4) | RunPos: 5 4 7 24/06/2026: Substantial blood in trachea noted on post-race scoping. (Passed: 22/09/2026)"
+        "steward_comment": "Shifted out at the start and made contact with LIGHTNING ACE due to both runners shifting ground.  Close to the finish line was eased to avoid LEAN MASTER.  A veterinary inspection immediately following the race found that horse to have bled from both nostrils.  Before being allowed to race again, JOY STAR will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (04/11/26 HV / Turf / \"A\" 1000m): Fin 07 (LBW 1-1/4) | RunPos: 5 4 7 02/12/2026: Bled from both nostrils after racing. (Passed: -)"
       },
       {
         "race_date": "2026-06-24",
@@ -92332,11 +92364,20 @@
         "final_section_time": 22.8,
         "final_section_rank": 4,
         "field_size": 12,
-        "incident_flags": [],
+        "incident_flags": [
+          {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_400m",
+            "snippet": "Bumped near the 1000 Metres. Lay in when under pressure in the Home Straight. Last Run (11/11/26 HV / Turf / \"B\" 1200m):",
+            "vet_blocked": true,
+            "is_victim": false
+          }
+        ],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Bumped near the 1000 Metres. Lay in when under pressure in the Home Straight. Last Run (11/11/26 HV / Turf / \"B\" 1200m): Fin 07 (LBW 4-1/2) | RunPos: 11 12 7 No HKJC veterinary records"
+        "steward_comment": "Bumped near the 1000 Metres. Lay in when under pressure in the Home Straight. Last Run (11/11/26 HV / Turf / \"B\" 1200m): Fin 07 (LBW 4-1/2) | RunPos: 11 12 7 02/12/2026: Whilst proceeding to the Start shifted out abruptly, made heavy contact with the outside rail and was found to be lame in its left hind leg. Withdrawn from racing. (Passed: -)"
       }
     ],
     "trial_note": {
