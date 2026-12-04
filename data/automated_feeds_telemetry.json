@@ -24,9 +24,9 @@
     "replay_bot": {
       "duty": "2h post-meeting (documented excuses: traffic/wide/checked/blocked + 400m sectional rank)",
       "file_used": "grok_trip_notes_resolved.json",
-      "file_path": "C:\\Users\\lelan\\Desktop\\golden-stallion-hkjc\\data\\grok_trip_notes_resolved.json",
-      "timestamp_hkt": "2026-11-12 12:28:15 HKT",
-      "timestamp_utc": "2026-11-12T04:28:15Z",
+      "file_path": "/home/runner/work/golden-stallion-hkjc/golden-stallion-hkjc/data/grok_trip_notes_resolved.json",
+      "timestamp_hkt": "2026-12-05 02:50:19 HKT",
+      "timestamp_utc": "2026-12-04T18:50:19Z",
       "fields_read": [
         "date",
         "excuses",

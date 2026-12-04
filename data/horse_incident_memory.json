@@ -6156,7 +6156,16 @@
         "final_section_time": 23.56,
         "final_section_rank": 6,
         "field_size": 12,
-        "incident_flags": [],
+        "incident_flags": [
+          {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "Whilst parading in the Parade Ring kicked out, resulting in its left hind leg being cast over the rail.  Acting on veter",
+            "vet_blocked": true,
+            "is_victim": false
+          }
+        ],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
@@ -6218,20 +6227,11 @@
         "final_section_time": 24.19,
         "final_section_rank": 12,
         "field_size": 12,
-        "incident_flags": [
-          {
-            "flag": "vet_or_merit",
-            "severity": 2,
-            "marker": "mid",
-            "snippet": "No report. Last Run (07/10/26 HV / Turf / \"C+3\" 1200m): Fin 08 (LBW 2-1/2) | RunPos: 1 1 8 13/06/2026: Unacceptable perf",
-            "vet_blocked": true,
-            "is_victim": false
-          }
-        ],
+        "incident_flags": [],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": true,
-        "steward_comment": "No report. Last Run (07/10/26 HV / Turf / \"C+3\" 1200m): Fin 08 (LBW 2-1/2) | RunPos: 1 1 8 13/06/2026: Unacceptable performance. (Passed: 18/09/2026)"
+        "steward_comment": "No report."
       }
     ],
     "trial_note": null
@@ -17281,7 +17281,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 3,
         "gate_speed_proven": false,
-        "steward_comment": "Held up for clear running making the Home Turn.  Near the 100 Metres was shifted to the outside of LUCK IS BACK to continue into clear running and made contact with URANUS STAR. Last Run (25/11/26 HV / Turf / \"C+3\" 1650m): Fin 05 (LBW 2) | RunPos: 8 8 9 5 15/05/2026: Right tibial bone injury. (Passed: 24/08/2026)"
+        "steward_comment": "Held up for clear running making the Home Turn.  Near the 100 Metres was shifted to the outside of LUCK IS BACK to continue into clear running and made contact with URANUS STAR. Last Run (25/11/26 HV / Turf / \"C+3\" 1650m): Fin 05 (LBW 2) | RunPos: 8 8 9 5 15/05/2026: Right tibial bone injury. (Passed: 24/08/2026) No HKJC veterinary records"
       },
       {
         "race_date": "2026-11-04",
@@ -17314,7 +17314,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 3,
         "gate_speed_proven": false,
-        "steward_comment": "Held up for clear running making the Home Turn.  Near the 100 Metres was shifted to the outside of LUCK IS BACK to continue into clear running and made contact with URANUS STAR. Last Run (25/11/26 HV / Turf / \"C+3\" 1650m): Fin 05 (LBW 2) | RunPos: 8 8 9 5 15/05/2026: Right tibial bone injury. (Passed: 24/08/2026)"
+        "steward_comment": "Held up for clear running making the Home Turn.  Near the 100 Metres was shifted to the outside of LUCK IS BACK to continue into clear running and made contact with URANUS STAR. Last Run (25/11/26 HV / Turf / \"C+3\" 1650m): Fin 05 (LBW 2) | RunPos: 8 8 9 5 15/05/2026: Right tibial bone injury. (Passed: 24/08/2026) No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -19884,7 +19884,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": true,
-        "steward_comment": "Shifted in shortly after the start and was bumped.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (25/11/26 HV / Turf / \"C+3\" 1200m): Fin 11 (LBW 8-3/4) | RunPos: 2 2 11 09/10/2025: Left hind splint bone injury. (Passed: 24/02/2026)"
+        "steward_comment": "Shifted in shortly after the start and was bumped.  A veterinary inspection immediately following the race did not show any significant findings."
       },
       {
         "race_date": "2026-11-04",
@@ -19997,7 +19997,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": true,
-        "steward_comment": "Shifted in shortly after the start and was bumped.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (25/11/26 HV / Turf / \"C+3\" 1200m): Fin 11 (LBW 8-3/4) | RunPos: 2 2 11 09/10/2025: Left hind splint bone injury. (Passed: 24/02/2026)"
+        "steward_comment": "Shifted in shortly after the start and was bumped.  A veterinary inspection immediately following the race did not show any significant findings."
       },
       {
         "race_date": "2026-11-04",
@@ -42289,7 +42289,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Sent for sampling post-race. Last Run (25/11/26 HV / Turf / \"C+3\" 1200m): Fin 02 (LBW HD) | RunPos: 3 3 2 14/07/2026: Arthroscopic surgery to both knees (bone fragment removal). (Passed: 12/10/2026)"
+        "steward_comment": "Sent for sampling post-race."
       },
       {
         "race_date": "2026-11-11",
@@ -42313,7 +42313,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Sent for sampling post-race. Last Run (25/11/26 HV / Turf / \"C+3\" 1200m): Fin 02 (LBW HD) | RunPos: 3 3 2 14/07/2026: Arthroscopic surgery to both knees (bone fragment removal). (Passed: 12/10/2026)"
+        "steward_comment": "Sent for sampling post-race."
       }
     ],
     "trial_note": {
@@ -79674,7 +79674,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Last Run (08/11/26 ST / Turf / \"C+3\" 1400m): Fin 04 (LBW 1-3/4) | RunPos: 7 5 5 4 No HKJC veterinary records"
+        "steward_comment": ""
       }
     ],
     "trial_note": null
@@ -85965,7 +85965,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 3,
         "gate_speed_proven": false,
-        "steward_comment": "When questioned Z Purton stated that after following SMART AVENUE into the race, on entering the Home Straight he shifted out with a view to improving between BEAUTY SWIFT and WILLIE OPPA.  He said as he commenced to shift out near the 350 Metres he received a call from K Teetan, rider of COMPLETE UNKNOWN, and as a result he was unable to fully commit to improving between BEAUTY SWIFT and WILLIE OPPA.  He added that when his mount then made contact with COMPLETE UNKNOWN he was disappointed for clear running between BEAUTY SWIFT and WILLIE OPPA.  He said his mount experienced difficulty obtaining clear running until near the 200 Metres and in the circumstances he was satisfied with the horse’s finishing effort.  Sent for sampling post-race. Last Run (14/11/26 ST / Turf / \"A\" 1600m): Fin 06 (LBW 2-1/4) | RunPos: 7 6 8 6 No HKJC veterinary records"
+        "steward_comment": "When questioned Z Purton stated that after following SMART AVENUE into the race, on entering the Home Straight he shifted out with a view to improving between BEAUTY SWIFT and WILLIE OPPA.  He said as he commenced to shift out near the 350 Metres he received a call from K Teetan, rider of COMPLETE UNKNOWN, and as a result he was unable to fully commit to improving between BEAUTY SWIFT and WILLIE OPPA.  He added that when his mount then made contact with COMPLETE UNKNOWN he was disappointed for clear running between BEAUTY SWIFT and WILLIE OPPA.  He said his mount experienced difficulty obtaining clear running until near the 200 Metres and in the circumstances he was satisfied with the horse’s finishing effort.  Sent for sampling post-race."
       },
       {
         "race_date": "2026-09-06",
@@ -86843,7 +86843,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Passing the 100 Metres was eased to avoid GALLANT DESIGN which shifted out.  Trainer P C Ng confirmed that from a wide barrier the instructions were to ride the horse in a conservative manner in the early stages.  He added these instructions were consistent with those issued at its most recent start on 31 October 2026.  A veterinary inspection immediately following the race found that horse to have blood in the mouth. Last Run (21/10/26 HV / Turf / \"B\" 1000m): Fin 10 (LBW 4-3/4) | RunPos: 11 11 10"
+        "steward_comment": "Passing the 100 Metres was eased to avoid GALLANT DESIGN which shifted out.  Trainer P C Ng confirmed that from a wide barrier the instructions were to ride the horse in a conservative manner in the early stages.  He added these instructions were consistent with those issued at its most recent start on 31 October 2026.  A veterinary inspection immediately following the race found that horse to have blood in the mouth."
       }
     ],
     "trial_note": null
@@ -88464,7 +88464,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "When questioned Z Purton stated that the instructions were to go forward.  He said BRILLIANT TURN was able to cross runners to its inside comfortably in the early stages to lead but responded only fairly to his riding in the Home Straight.  He added BRILLIANT TURN is still immature and would derive benefit from today’s race performance.  Trainer D J Hall confirmed the instructions issued.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (29/11/26 ST / Turf / \"C\" 1200m): Fin 08 (LBW 4-1/4) | RunPos: 1 1 8 No HKJC veterinary records"
+        "steward_comment": "When questioned Z Purton stated that the instructions were to go forward.  He said BRILLIANT TURN was able to cross runners to its inside comfortably in the early stages to lead but responded only fairly to his riding in the Home Straight.  He added BRILLIANT TURN is still immature and would derive benefit from today’s race performance.  Trainer D J Hall confirmed the instructions issued.  A veterinary inspection immediately following the race did not show any significant findings."
       }
     ],
     "trial_note": null
@@ -96448,7 +96448,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Withdrawn on 26.11.26 by order of the Stewards acting on veterinary advice (right front tendon injury) and replaced by Standby Declared Starter HAPPY YOUMZAIN.  Before being allowed to race again, YEE CHEONG BRIGHT will be subjected to an official veterinary examination. Last Run (14/11/26 ST / Turf / \"A\" 1000m): Fin 03 (LBW 3/4) | RunPos: 4 1 3 26/11/2026: Right front tendon injury. Withdrawn from racing. (Passed: -)"
+        "steward_comment": "Withdrawn on 26.11.26 by order of the Stewards acting on veterinary advice (right front tendon injury) and replaced by Standby Declared Starter HAPPY YOUMZAIN.  Before being allowed to race again, YEE CHEONG BRIGHT will be subjected to an official veterinary examination."
       }
     ],
     "trial_note": {
@@ -102286,7 +102286,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "No report. Last Run (14/11/26 ST / Turf / \"A\" 1000m): Fin 07 (LBW 2-3/4) | RunPos: 8 11 7 No HKJC veterinary records"
+        "steward_comment": "No report."
       }
     ],
     "trial_note": {

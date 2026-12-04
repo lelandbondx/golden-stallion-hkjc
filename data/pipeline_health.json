@@ -138,14 +138,14 @@
     },
     "baseline_odds": {
       "status": "ok",
-      "last_attempt_at": "2026-12-01T22:21:20Z",
-      "last_success_at": "2026-12-01T22:21:20Z",
+      "last_attempt_at": "2026-12-04T18:55:30Z",
+      "last_success_at": "2026-12-04T18:55:30Z",
       "metrics": {
-        "meeting_date": "2026-12-02",
-        "venue": "Happy Valley",
-        "runners_checked": 108,
-        "runners_with_live_baseline_price": 108,
-        "file": "data/baseline_odds_20261202.json"
+        "meeting_date": "2026-12-06",
+        "venue": "Sha Tin",
+        "runners_checked": 145,
+        "runners_with_live_baseline_price": 145,
+        "file": "data/baseline_odds_20261206.json"
       },
       "error": null
     },
@@ -182,10 +182,10 @@
     },
     "model_training": {
       "status": "ok",
-      "last_attempt_at": "2026-12-01T22:21:24Z",
-      "last_success_at": "2026-12-01T22:21:24Z",
+      "last_attempt_at": "2026-12-04T18:55:33Z",
+      "last_success_at": "2026-12-04T18:55:33Z",
       "metrics": {
-        "trained_at": "2026-12-01T22:21:22Z",
+        "trained_at": "2026-12-04T18:55:31Z",
         "feature_list_hash": "ff60299a1e20fd8e",
         "train_rows": 93659
       },
