@@ -55,3 +55,13 @@ Append-only. Do not rename or drop columns. If a new field is needed, append it 
 ## Out of scope
 
 No `model_prob`, `raw_model_prob`, `implied_prob`, `win_odds`, `gs_rank`, `card_rank`, `win_stake_active`, `kelly_stake`, or any other probability, ranking, or stake field is stored in this feed.
+
+## Addendum 2026-12-06 (append-only; no earlier text changed)
+
+Conventions used from the `2026-12-06_ST` files onward. No columns, allowed values or file names change.
+
+- `flag_type=trip_excuse` covers all replay excuses (`traffic`, `wide_no_cover`, `blocked`, `checked`, `hampered`). The importer also accepts `traffic` and `wide_no_cover` as `flag_type`, but this feed does not use them because they are not in the allowed list above. A `trip_excuse` row is withheld for any runner the Steward Bot pre-race audit lists as a vet-risk runner.
+- `trip_excuse` `priority=high` means a top-3 finish, a margin of 1.5 lengths or less (official LBW), or a top-3 last 400m in the official sectional table of the excuse run. The basis is written in `source_ref` as `priority_basis=`.
+- `trial` rows come from the Trial Bot declared-trial flags, one row per horse: `upgrade_candidate` = fast outlier and/or quality opposition with no poor-finish, stale or slow flag; `caution` = poor finish, stale or slow outlier with no favourable flag; `neutral` = both. `priority=high` only when fast outlier and quality opposition are both set and the horse has no `medical` caution row. Opposition ratings are current HKJC ratings at the Trial Bot run date, not as-of-trial.
+- `medical` `caution` rows from the Steward Bot pre-race audit use `clearance_required=false` when the Steward ledger shows no active requirement and the horse is a declared runner.
+- Only declared runners get rows; standbys are listed in the `.md` only.
