@@ -126,3 +126,16 @@
 {"component": "scraper", "status": "fail", "timestamp": "2026-12-05T22:40:24Z", "metrics": {"source": "error"}, "error": "Live HKJC GraphQL unavailable (RuntimeError: Connection timeout) and no valid cached meeting available."}
 {"component": "bot_feed_coverage", "status": "ok", "timestamp": "2026-12-05T22:40:26Z", "metrics": {"meeting_date": "2026-12-06", "venue": "ST", "matched": 145, "declared": 145, "coverage_ratio": 1.0}, "error": null}
 {"component": "scraper", "status": "ok", "timestamp": "2026-12-05T22:41:18Z", "metrics": {"source": "live_html_racecard", "feed_status": "ok", "meeting_date": "2026-12-06", "meetings_count": 1, "races_count": 11}, "error": null}
+{"component": "scraper", "status": "ok", "timestamp": "2026-12-05T23:28:48Z", "metrics": {"source": "live_html_racecard", "feed_status": "ok", "meeting_date": "2026-12-06", "meetings_count": 1, "races_count": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-05T23:29:27Z", "metrics": {"file": "frozen_predictions_20261206.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-05T23:29:27Z", "metrics": {"file": "frozen_predictions_20261206.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-05T23:29:27Z", "metrics": {"file": "frozen_predictions_20261206.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-05T23:29:27Z", "metrics": {"file": "frozen_predictions_20261206.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-05T23:29:27Z", "metrics": {"file": "frozen_predictions_20261206.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-05T23:29:28Z", "metrics": {"file": "frozen_predictions_20261206.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-05T23:29:28Z", "metrics": {"file": "frozen_predictions_20261206.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-05T23:29:28Z", "metrics": {"file": "frozen_predictions_20261206.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-05T23:29:28Z", "metrics": {"file": "frozen_predictions_20261206.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-05T23:29:28Z", "metrics": {"file": "frozen_predictions_20261206.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-05T23:29:29Z", "metrics": {"file": "frozen_predictions_20261206.json", "races_cached": 11}, "error": null}
+{"component": "run_predictions", "status": "ok", "timestamp": "2026-12-05T23:29:29Z", "metrics": {"meeting_date": "2026-12-06", "venue": "Sha Tin", "races_predicted": 11}, "error": null}
