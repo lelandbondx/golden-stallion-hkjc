@@ -4,7 +4,7 @@
   "date": "2026-11-29",
   "venue": "ST",
   "venue_name": "Sha Tin",
-  "generated_at": "2026-11-29T20:39:57+08:00",
+  "generated_at": "2026-12-06T06:55:02+08:00",
   "source_fetched_at": "2026-11-29T20:39:57+08:00",
   "source_fetched_at_by_race": {
    "R01": "2026-11-29T20:39:34+08:00",
@@ -99,7 +99,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -138,7 +138,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -158,9 +158,8 @@
    "win_odds": 3.2,
    "flags": [
     "bumped",
-    "keen",
     "checked",
-    "favourite_beaten"
+    "strong_closer"
    ],
    "traffic": true,
    "wide_no_cover": false,
@@ -168,18 +167,18 @@
    "stewards_excuse": "Shifted in slightly shortly after the start and was bumped. Approaching the 900 Metres was steadied to avoid MAJESTIC LIFE when racing keenly. Sent for sampling post-race.",
    "sampled": true,
    "pace_role": "midfield",
-   "pace_note": "official running positions 6 7 7 3; review flags: keen",
+   "pace_note": "official running positions 6 7 7 3; review flags: strong_closer",
    "vet_finding": null,
    "clearance_required": null,
    "horse_last_400m_sec": 23.49,
    "race_last_400m_sec": 23.92,
-   "note": "3.2 favourite: shifted in slightly shortly after the start and was bumped; approaching the 900m was steadied to avoid Majestic Life when racing keenly (official). Midfield mostly on the rail (official 6-7-7-3), angled off the rail in the straight and ran on for 3rd, beaten a neck (replay; margin official); last 400m 23.49 (official sectional); sent for sampling",
+   "note": "3.2 favourite: shifted in slightly shortly after the start and was bumped; approaching the 900m was steadied to avoid Majestic Life when racing keenly (official). Midfield mostly on the rail (official 6-7-7-3), angled off the rail in the straight and ran on for 3rd, beaten a neck (replay; margin official); last 400m 23.49 (official sectional); sent for sampling [2026-12-06 audit: non-canonical review tag(s) moved out of flags: keen, favourite_beaten] [2026-12-06 audit: strong_closer added by sectional rule: last 400m 23.49 was #3 of the race's finishers and 0.43s faster than the race's last 400m 23.92 (official DisplaySectionalTime)]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=1",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -217,7 +216,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -253,7 +252,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -271,27 +270,25 @@
    "jockey": "L Ferraris",
    "finish": "6",
    "win_odds": 17.0,
-   "flags": [
-    "faded_after_leading"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
    "stewards_excuse": null,
    "sampled": false,
    "pace_role": "led",
-   "pace_note": "official running positions 1 2 2 6; review flags: faded_after_leading",
+   "pace_note": "official running positions 1 2 2 6",
    "vet_finding": null,
    "clearance_required": null,
    "horse_last_400m_sec": 24.29,
    "race_last_400m_sec": 23.92,
-   "note": "17: no stewards report. From barrier 9 led at the first call (official 1-2-2-6) and weakened over the final 200m (replay), beaten 3 lengths (official). The reviewer said it led on the rail into the straight; official positions show Team Happy in front at the 2nd and 3rd calls, so that was not used",
+   "note": "17: no stewards report. From barrier 9 led at the first call (official 1-2-2-6) and weakened over the final 200m (replay), beaten 3 lengths (official). The reviewer said it led on the rail into the straight; official positions show Team Happy in front at the 2nd and 3rd calls, so that was not used [2026-12-06 audit: non-canonical review tag(s) moved out of flags: faded_after_leading]",
    "source": "replay",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=1",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -329,7 +326,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -348,8 +345,7 @@
    "finish": "8",
    "win_odds": 11.0,
    "flags": [
-    "bumped",
-    "faded_after_leading"
+    "bumped"
    ],
    "traffic": true,
    "wide_no_cover": false,
@@ -357,18 +353,18 @@
    "stewards_excuse": "Bumped shortly after the start.",
    "sampled": false,
    "pace_role": "on_pace",
-   "pace_note": "official running positions 2 1 1 8; review flags: faded_after_leading",
+   "pace_note": "official running positions 2 1 1 8",
    "vet_finding": null,
    "clearance_required": null,
    "horse_last_400m_sec": 24.61,
    "race_last_400m_sec": 23.92,
-   "note": "11: bumped shortly after the start (official). From barrier 3 went forward and was in front at the 2nd and 3rd calls (official 2-1-1-8), weakened over the final 200m (replay); last 400m 24.61 (official sectional)",
+   "note": "11: bumped shortly after the start (official). From barrier 3 went forward and was in front at the 2nd and 3rd calls (official 2-1-1-8), weakened over the final 200m (replay); last 400m 24.61 (official sectional) [2026-12-06 audit: non-canonical review tag(s) moved out of flags: faded_after_leading]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=1",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -406,7 +402,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -444,7 +440,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -483,7 +479,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -519,7 +515,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -555,7 +551,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/01/eng/replay-full_20261129_01_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -593,7 +589,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": null,
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=1 (raw/sectional_2026-11-29_ST_R01.html)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -631,7 +627,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/02/eng/replay-full_20261129_02_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=2 (raw/sectional_2026-11-29_ST_R02.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -667,7 +663,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/02/eng/replay-full_20261129_02_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=2 (raw/sectional_2026-11-29_ST_R02.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -687,8 +683,7 @@
    "win_odds": 46.0,
    "flags": [
     "bumped",
-    "wide_no_cover",
-    "stewards_flag"
+    "wide_no_cover"
    ],
    "traffic": true,
    "wide_no_cover": true,
@@ -701,13 +696,13 @@
    "clearance_required": "Before being allowed to race again, GIANT SPIRIT will be required to perform satisfactorily in a stalls test.",
    "horse_last_400m_sec": 23.28,
    "race_last_400m_sec": 23.05,
-   "note": "46: the start was delayed when GIANT SPIRIT proved difficult to load; bumped at the start (by E Ho Ho); raced wide and without cover for the majority of the event (official; sat outside the leader without cover on replay; the loading delay is not shown). Official 2-2-3, beaten 1-3/4 lengths. Official clearance: 'Before being allowed to race again, GIANT SPIRIT will be required to perform satisfactorily in a stalls test.' Listed under Stalls Tests in the stewards' summary",
+   "note": "46: the start was delayed when GIANT SPIRIT proved difficult to load; bumped at the start (by E Ho Ho); raced wide and without cover for the majority of the event (official; sat outside the leader without cover on replay; the loading delay is not shown). Official 2-2-3, beaten 1-3/4 lengths. Official clearance: 'Before being allowed to race again, GIANT SPIRIT will be required to perform satisfactorily in a stalls test.' Listed under Stalls Tests in the stewards' summary [2026-12-06 audit: non-canonical review tag(s) moved out of flags: stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=2",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/02/eng/replay-full_20261129_02_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=2 (raw/sectional_2026-11-29_ST_R02.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -746,7 +741,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/02/eng/replay-full_20261129_02_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=2 (raw/sectional_2026-11-29_ST_R02.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -765,8 +760,7 @@
    "finish": "5",
    "win_odds": 3.8,
    "flags": [
-    "bumped",
-    "favourite_beaten"
+    "bumped"
    ],
    "traffic": true,
    "wide_no_cover": false,
@@ -779,13 +773,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 22.9,
    "race_last_400m_sec": 23.05,
-   "note": "3.8 favourite: on jumping made contact with Giant Leap due to both runners shifting ground (official; obscured on replay); sent for sampling. Settled in the back half from barrier 2 (official 10-9-5) and made steady ground down the outside for 5th, beaten 2-1/4 lengths (replay; margin official); last 400m 22.90 (official sectional). No other excuse in the stewards report",
+   "note": "3.8 favourite: on jumping made contact with Giant Leap due to both runners shifting ground (official; obscured on replay); sent for sampling. Settled in the back half from barrier 2 (official 10-9-5) and made steady ground down the outside for 5th, beaten 2-1/4 lengths (replay; margin official); last 400m 22.90 (official sectional). No other excuse in the stewards report [2026-12-06 audit: non-canonical review tag(s) moved out of flags: favourite_beaten]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=2",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/02/eng/replay-full_20261129_02_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=2 (raw/sectional_2026-11-29_ST_R02.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -823,7 +817,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/02/eng/replay-full_20261129_02_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=2 (raw/sectional_2026-11-29_ST_R02.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -862,7 +856,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/02/eng/replay-full_20261129_02_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=2 (raw/sectional_2026-11-29_ST_R02.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -898,7 +892,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/02/eng/replay-full_20261129_02_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=2 (raw/sectional_2026-11-29_ST_R02.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -937,7 +931,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/02/eng/replay-full_20261129_02_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=2 (raw/sectional_2026-11-29_ST_R02.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -957,8 +951,7 @@
    "win_odds": 6.9,
    "flags": [
     "bumped",
-    "blocked",
-    "stewards_flag"
+    "blocked"
    ],
    "traffic": true,
    "wide_no_cover": false,
@@ -971,13 +964,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 23.35,
    "race_last_400m_sec": 23.05,
-   "note": "6.9: on jumping made contact with Light Years Glory due to both runners shifting ground; near the 1000m raced tight to the inside of Mr Desira, which lay in. Apprentice H Y Yuen said the instructions were to hold a forward position from barrier 1, but her mount was crossed by Mr Desira and settled further back than intended; she agreed with the Stewards she made an error of judgement in not riding with more vigour early. In the straight, improving into a run between Honest Witness and E Ho Ho near the 300m, Honest Witness shifted out and Giant Leap was disappointed for clear running near the 200m and could not secure clear running until after the 100m; the Stewards found her tactics in the straight reasonable (official). Held up on the rail behind weakening runners (replay). Official 8-8-10, beaten 4-3/4 lengths",
+   "note": "6.9: on jumping made contact with Light Years Glory due to both runners shifting ground; near the 1000m raced tight to the inside of Mr Desira, which lay in. Apprentice H Y Yuen said the instructions were to hold a forward position from barrier 1, but her mount was crossed by Mr Desira and settled further back than intended; she agreed with the Stewards she made an error of judgement in not riding with more vigour early. In the straight, improving into a run between Honest Witness and E Ho Ho near the 300m, Honest Witness shifted out and Giant Leap was disappointed for clear running near the 200m and could not secure clear running until after the 100m; the Stewards found her tactics in the straight reasonable (official). Held up on the rail behind weakening runners (replay). Official 8-8-10, beaten 4-3/4 lengths [2026-12-06 audit: non-canonical review tag(s) moved out of flags: stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=2",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/02/eng/replay-full_20261129_02_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=2 (raw/sectional_2026-11-29_ST_R02.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -995,28 +988,25 @@
    "jockey": "Z Purton",
    "finish": "11",
    "win_odds": 6.8,
-   "flags": [
-    "faded_after_leading",
-    "stewards_flag"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
    "stewards_excuse": "When questioned Z Purton stated that his mount obtained a favourable lead in the early stages but failed to respond to his riding in the Home Straight and was disappointing. Trainer D A Hayes stated the horse had pleased him leading into the event and was unable to offer any explanation for the performance. He added he would now consider applying a hood to the horse for its next race start. A veterinary inspection immediately following the race did not show any significant findings.",
    "sampled": false,
    "pace_role": "led",
-   "pace_note": "official running positions 1 1 11; review flags: faded_after_leading",
+   "pace_note": "official running positions 1 1 11",
    "vet_finding": "A veterinary inspection immediately following the race did not show any significant findings.",
    "clearance_required": null,
    "horse_last_400m_sec": 24.0,
    "race_last_400m_sec": 23.05,
-   "note": "6.8: led (official 1-1-11); Z Purton said it obtained a favourable lead but failed to respond in the home straight and was disappointing; trainer D A Hayes said it had pleased him leading into the event, could offer no explanation and would now consider applying a hood next start; vet inspection no significant findings (official). Slowest last 400m in the race, 24.00 (official sectional)",
+   "note": "6.8: led (official 1-1-11); Z Purton said it obtained a favourable lead but failed to respond in the home straight and was disappointing; trainer D A Hayes said it had pleased him leading into the event, could offer no explanation and would now consider applying a hood next start; vet inspection no significant findings (official). Slowest last 400m in the race, 24.00 (official sectional) [2026-12-06 audit: non-canonical review tag(s) moved out of flags: faded_after_leading, stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=2",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/02/eng/replay-full_20261129_02_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=2 (raw/sectional_2026-11-29_ST_R02.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1054,7 +1044,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/02/eng/replay-full_20261129_02_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=2 (raw/sectional_2026-11-29_ST_R02.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1094,7 +1084,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/03/eng/replay-full_20261129_03_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=3 (raw/sectional_2026-11-29_ST_R03.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1132,7 +1122,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/03/eng/replay-full_20261129_03_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=3 (raw/sectional_2026-11-29_ST_R03.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1171,7 +1161,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/03/eng/replay-full_20261129_03_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=3 (raw/sectional_2026-11-29_ST_R03.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1207,7 +1197,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/03/eng/replay-full_20261129_03_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=3 (raw/sectional_2026-11-29_ST_R03.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1245,7 +1235,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/03/eng/replay-full_20261129_03_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=3 (raw/sectional_2026-11-29_ST_R03.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1265,7 +1255,6 @@
    "win_odds": 23.0,
    "flags": [
     "bumped",
-    "keen",
     "checked"
    ],
    "traffic": true,
@@ -1274,18 +1263,18 @@
    "stewards_excuse": "Bumped at the start. Raced keenly in the early stages. For some distance near the 900 Metres was steadied to avoid LUCKY TWIN STARS. WARM CYCLONE continued to race keenly throughout the middle stages. Near the 500 Metres became unbalanced when it made contact with STANLEY EXPRESS due to both runners shifting ground.",
    "sampled": false,
    "pace_role": "midfield",
-   "pace_note": "official running positions 8 8 6; review flags: keen",
+   "pace_note": "official running positions 8 8 6",
    "vet_finding": null,
    "clearance_required": null,
    "horse_last_400m_sec": 23.16,
    "race_last_400m_sec": 23.19,
-   "note": "23: bumped at the start; raced keenly early and throughout the middle stages; for some distance near the 900m was steadied to avoid Lucky Twin Stars; near the 500m became unbalanced when it made contact with Stanley Express, both shifting ground (official). Official 8-8-6",
+   "note": "23: bumped at the start; raced keenly early and throughout the middle stages; for some distance near the 900m was steadied to avoid Lucky Twin Stars; near the 500m became unbalanced when it made contact with Stanley Express, both shifting ground (official). Official 8-8-6 [2026-12-06 audit: non-canonical review tag(s) moved out of flags: keen]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=3",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/03/eng/replay-full_20261129_03_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=3 (raw/sectional_2026-11-29_ST_R03.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1323,7 +1312,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/03/eng/replay-full_20261129_03_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=3 (raw/sectional_2026-11-29_ST_R03.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1341,27 +1330,25 @@
    "jockey": "Z Purton",
    "finish": "8",
    "win_odds": 6.0,
-   "flags": [
-    "faded_after_leading"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
    "stewards_excuse": "When questioned Z Purton stated that the instructions were to go forward. He said BRILLIANT TURN was able to cross runners to its inside comfortably in the early stages to lead but responded only fairly to his riding in the Home Straight. He added BRILLIANT TURN is still immature and would derive benefit from today’s race performance. Trainer D J Hall confirmed the instructions issued. A veterinary inspection immediately following the race did not show any significant findings.",
    "sampled": false,
    "pace_role": "led",
-   "pace_note": "official running positions 1 1 8; review flags: faded_after_leading",
+   "pace_note": "official running positions 1 1 8",
    "vet_finding": "A veterinary inspection immediately following the race did not show any significant findings.",
    "clearance_required": null,
    "horse_last_400m_sec": 23.89,
    "race_last_400m_sec": 23.19,
-   "note": "6: led (official 1-1-8). Z Purton said the instructions were to go forward; it crossed comfortably to lead but responded only fairly in the straight; in his opinion it is still immature and would benefit from the run; trainer D J Hall confirmed the instructions; vet inspection no significant findings (official)",
+   "note": "6: led (official 1-1-8). Z Purton said the instructions were to go forward; it crossed comfortably to lead but responded only fairly in the straight; in his opinion it is still immature and would benefit from the run; trainer D J Hall confirmed the instructions; vet inspection no significant findings (official) [2026-12-06 audit: non-canonical review tag(s) moved out of flags: faded_after_leading]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=3",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/03/eng/replay-full_20261129_03_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=3 (raw/sectional_2026-11-29_ST_R03.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1399,7 +1386,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/03/eng/replay-full_20261129_03_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=3 (raw/sectional_2026-11-29_ST_R03.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1438,7 +1425,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/03/eng/replay-full_20261129_03_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=3 (raw/sectional_2026-11-29_ST_R03.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1478,7 +1465,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": null,
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=3 (raw/sectional_2026-11-29_ST_R03.html)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1514,7 +1501,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/03/eng/replay-full_20261129_03_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=3 (raw/sectional_2026-11-29_ST_R03.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1532,27 +1519,25 @@
    "jockey": "D B McMonagle",
    "finish": "1",
    "win_odds": 36.0,
-   "flags": [
-    "led_throughout"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
    "stewards_excuse": null,
    "sampled": true,
    "pace_role": "led",
-   "pace_note": "official running positions 1 1 1 1; review flags: led_throughout",
+   "pace_note": "official running positions 1 1 1 1",
    "vet_finding": null,
    "clearance_required": null,
    "horse_last_400m_sec": 23.75,
    "race_last_400m_sec": 23.75,
-   "note": "36: from barrier 13 crossed to lead (official 1-1-1-1) and was not pressured (replay); won by a neck (margin official); sent for sampling. The reviewer's 'won dominantly' conflicts with the official neck margin and was not used",
+   "note": "36: from barrier 13 crossed to lead (official 1-1-1-1) and was not pressured (replay); won by a neck (margin official); sent for sampling. The reviewer's 'won dominantly' conflicts with the official neck margin and was not used [2026-12-06 audit: non-canonical review tag(s) moved out of flags: led_throughout]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=4",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/04/eng/replay-full_20261129_04_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1592,7 +1577,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/04/eng/replay-full_20261129_04_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1628,7 +1613,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/04/eng/replay-full_20261129_04_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1668,7 +1653,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/04/eng/replay-full_20261129_04_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1706,7 +1691,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/04/eng/replay-full_20261129_04_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1745,7 +1730,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/04/eng/replay-full_20261129_04_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1767,8 +1752,7 @@
     "checked",
     "hampered",
     "bumped",
-    "wide_no_cover",
-    "favourite_beaten"
+    "wide_no_cover"
    ],
    "traffic": true,
    "wide_no_cover": true,
@@ -1781,13 +1765,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 23.81,
    "race_last_400m_sec": 23.75,
-   "note": "2.8 favourite: near the 900m was steadied to avoid E Hopeful, which shifted out; near the 600m hampered when carried wider by E Hopeful; near the 350m made contact with E Hopeful; in the home straight lay in and proved difficult to ride out; raced wide and without cover for the majority of the event (official; three-wide without cover seen on replay). From barrier 12, official 11-8-7-7, beaten 2-1/4 lengths; sent for sampling",
+   "note": "2.8 favourite: near the 900m was steadied to avoid E Hopeful, which shifted out; near the 600m hampered when carried wider by E Hopeful; near the 350m made contact with E Hopeful; in the home straight lay in and proved difficult to ride out; raced wide and without cover for the majority of the event (official; three-wide without cover seen on replay). From barrier 12, official 11-8-7-7, beaten 2-1/4 lengths; sent for sampling [2026-12-06 audit: non-canonical review tag(s) moved out of flags: favourite_beaten]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=4",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/04/eng/replay-full_20261129_04_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1825,7 +1809,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": null,
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1861,7 +1845,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/04/eng/replay-full_20261129_04_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1900,7 +1884,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/04/eng/replay-full_20261129_04_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1936,7 +1920,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/04/eng/replay-full_20261129_04_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -1954,9 +1938,7 @@
    "jockey": "P N Wong",
    "finish": "14",
    "win_odds": 92.0,
-   "flags": [
-    "stewards_flag"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
@@ -1968,13 +1950,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 24.92,
    "race_last_400m_sec": 23.75,
-   "note": "92: individual entry 'No report'; the stewards' summary lists a warning to Apprentice P N Wong (TEN LOVES) for shifting out shortly after the start, when Top Talent had to be steadied (official). Sat outside the leader (official 3-2-3-14; replay) and dropped out in the straight; slowest last 400m in the race, 24.92 (official sectional)",
+   "note": "92: individual entry 'No report'; the stewards' summary lists a warning to Apprentice P N Wong (TEN LOVES) for shifting out shortly after the start, when Top Talent had to be steadied (official). Sat outside the leader (official 3-2-3-14; replay) and dropped out in the straight; slowest last 400m in the race, 24.92 (official sectional) [2026-12-06 audit: non-canonical review tag(s) moved out of flags: stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=4",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/04/eng/replay-full_20261129_04_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2013,7 +1995,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": null,
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2032,7 +2014,6 @@
    "finish": "11 DH",
    "win_odds": 99.0,
    "flags": [
-    "keen",
     "bumped",
     "crowded"
    ],
@@ -2042,18 +2023,18 @@
    "stewards_excuse": "In the middle stages raced keenly and approaching the 600 Metres made contact with GORGEOUS VICTORY when it shifted out whilst being steadied to avoid PEGASUS ELITE. Near the 350 Metres became unbalanced when racing tight between GORGEOUS VICTORY and SUPER LOVE, both of which shifted ground.",
    "sampled": false,
    "pace_role": "midfield",
-   "pace_note": "official running positions 7 6 5 11; review flags: keen",
+   "pace_note": "official running positions 7 6 5 11",
    "vet_finding": null,
    "clearance_required": null,
    "horse_last_400m_sec": 24.29,
    "race_last_400m_sec": 23.75,
-   "note": "99: raced keenly in the middle stages; approaching the 600m made contact with Gorgeous Victory when it shifted out whilst being steadied to avoid Pegasus Elite; near the 350m became unbalanced when racing tight between Gorgeous Victory and Super Love, both of which shifted ground (official). Official 7-6-5-11, dead-heated for 11th",
+   "note": "99: raced keenly in the middle stages; approaching the 600m made contact with Gorgeous Victory when it shifted out whilst being steadied to avoid Pegasus Elite; near the 350m became unbalanced when racing tight between Gorgeous Victory and Super Love, both of which shifted ground (official). Official 7-6-5-11, dead-heated for 11th [2026-12-06 audit: non-canonical review tag(s) moved out of flags: keen]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=4",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/04/eng/replay-full_20261129_04_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=4 (raw/sectional_2026-11-29_ST_R04.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2089,7 +2070,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/05/eng/replay-full_20261129_05_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=5 (raw/sectional_2026-11-29_ST_R05.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2127,7 +2108,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/05/eng/replay-full_20261129_05_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=5 (raw/sectional_2026-11-29_ST_R05.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2163,7 +2144,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/05/eng/replay-full_20261129_05_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=5 (raw/sectional_2026-11-29_ST_R05.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2181,10 +2162,7 @@
    "jockey": "A Badel",
    "finish": "4",
    "win_odds": 3.4,
-   "flags": [
-    "favourite_beaten",
-    "stewards_flag"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
@@ -2196,13 +2174,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 23.18,
    "race_last_400m_sec": 23.03,
-   "note": "3.4 favourite: midfield (official 7-7-4); near the 100m shifted out whilst being ridden along, crowding Stellar Express; A Badel was severely reprimanded and advised he must stop riding and straighten his mounts when they shift ground whilst not clear (official; the shift seen on replay). Finished 4th, beaten 2-1/2 lengths; sent for sampling",
+   "note": "3.4 favourite: midfield (official 7-7-4); near the 100m shifted out whilst being ridden along, crowding Stellar Express; A Badel was severely reprimanded and advised he must stop riding and straighten his mounts when they shift ground whilst not clear (official; the shift seen on replay). Finished 4th, beaten 2-1/2 lengths; sent for sampling [2026-12-06 audit: non-canonical review tag(s) moved out of flags: favourite_beaten, stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=5",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/05/eng/replay-full_20261129_05_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=5 (raw/sectional_2026-11-29_ST_R05.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2238,7 +2216,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/05/eng/replay-full_20261129_05_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=5 (raw/sectional_2026-11-29_ST_R05.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2274,7 +2252,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": null,
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=5 (raw/sectional_2026-11-29_ST_R05.html)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2313,7 +2291,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/05/eng/replay-full_20261129_05_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=5 (raw/sectional_2026-11-29_ST_R05.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2351,7 +2329,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/05/eng/replay-full_20261129_05_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=5 (raw/sectional_2026-11-29_ST_R05.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2370,7 +2348,6 @@
    "finish": "9",
    "win_odds": 8.0,
    "flags": [
-    "faded_after_leading",
     "crowded",
     "checked"
    ],
@@ -2380,18 +2357,18 @@
    "stewards_excuse": "When commencing to give ground near the 100 Metres was steadied when crowded between ROMANTIC SON and LOVE TOGETHER (A Badel) which shifted out whilst being ridden along. A Badel was severely reprimanded and advised he must stop riding and straighten his mounts when they shift ground whilst not clear. In assessing penalty the Stewards found that the fact that ROMANTIC SON improved into a tight run to the outside of STELLAR EXPRESS had contributed to the crowding. D B McMonagle stated that the horse led as expected but gave ground over the final 100 Metres and, in his opinion, would derive a fitness benefit from the performance. A veterinary inspection immediately following the race did not show any significant findings.",
    "sampled": false,
    "pace_role": "led",
-   "pace_note": "official running positions 1 2 9; review flags: faded_after_leading",
+   "pace_note": "official running positions 1 2 9",
    "vet_finding": "A veterinary inspection immediately following the race did not show any significant findings.",
    "clearance_required": null,
    "horse_last_400m_sec": 23.89,
    "race_last_400m_sec": 23.03,
-   "note": "8: led at the first call (official 1-2-9). D B McMonagle said it led as expected but gave ground over the final 100m and in his opinion would derive a fitness benefit; when commencing to give ground near the 100m was steadied when crowded between Romantic Son and Love Together, which shifted out (official; seen on replay); vet inspection no significant findings",
+   "note": "8: led at the first call (official 1-2-9). D B McMonagle said it led as expected but gave ground over the final 100m and in his opinion would derive a fitness benefit; when commencing to give ground near the 100m was steadied when crowded between Romantic Son and Love Together, which shifted out (official; seen on replay); vet inspection no significant findings [2026-12-06 audit: non-canonical review tag(s) moved out of flags: faded_after_leading]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=5",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/05/eng/replay-full_20261129_05_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=5 (raw/sectional_2026-11-29_ST_R05.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2427,7 +2404,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/05/eng/replay-full_20261129_05_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=5 (raw/sectional_2026-11-29_ST_R05.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2465,7 +2442,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2484,8 +2461,7 @@
    "finish": "2",
    "win_odds": 9.2,
    "flags": [
-    "strong_closer",
-    "stewards_flag"
+    "strong_closer"
    ],
    "traffic": false,
    "wide_no_cover": false,
@@ -2498,13 +2474,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 22.77,
    "race_last_400m_sec": 23.83,
-   "note": "9.2: from barrier 12 was shifted across behind runners early (official). Last (official 14-14-13-2), angled to the extreme outside and finished 2nd, beaten 1 length (replay; margin official) with the fastest last 400m in the race, 22.77 (official sectional; next best 23.15). Near the 150m shifted out when not sufficiently clear, causing King Zoom to be steadied; A Badel was advised to exercise more care and is listed under Warnings in the summary (official; seen on aerial replay); sent for sampling",
+   "note": "9.2: from barrier 12 was shifted across behind runners early (official). Last (official 14-14-13-2), angled to the extreme outside and finished 2nd, beaten 1 length (replay; margin official) with the fastest last 400m in the race, 22.77 (official sectional; next best 23.15). Near the 150m shifted out when not sufficiently clear, causing King Zoom to be steadied; A Badel was advised to exercise more care and is listed under Warnings in the summary (official; seen on aerial replay); sent for sampling [2026-12-06 audit: non-canonical review tag(s) moved out of flags: stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=6",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2522,9 +2498,7 @@
    "jockey": "B Avdulla",
    "finish": "3",
    "win_odds": 16.0,
-   "flags": [
-    "stewards_flag"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
@@ -2536,13 +2510,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 23.95,
    "race_last_400m_sec": 23.83,
-   "note": "16: sat outside the leader (official 2-2-2-3; replay-only observation: without cover throughout); near the 100m shifted out under pressure, causing Tycoon Express to be steadied; B Avdulla was reprimanded (official; seen on aerial replay). Beaten 1-1/4 lengths",
+   "note": "16: sat outside the leader (official 2-2-2-3; replay-only observation: without cover throughout); near the 100m shifted out under pressure, causing Tycoon Express to be steadied; B Avdulla was reprimanded (official; seen on aerial replay). Beaten 1-1/4 lengths [2026-12-06 audit: non-canonical review tag(s) moved out of flags: stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=6",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2578,7 +2552,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2614,7 +2588,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2653,7 +2627,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2689,7 +2663,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2707,27 +2681,25 @@
    "jockey": "H Y Yuen",
    "finish": "8",
    "win_odds": 6.9,
-   "flags": [
-    "faded_after_leading"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
    "stewards_excuse": "Apprentice H Y Yuen stated that her mount was able to lead the event as expected but finished the race off in a one-paced manner in the Home Straight. A veterinary inspection immediately following the race did not show any significant findings.",
    "sampled": false,
    "pace_role": "led",
-   "pace_note": "official running positions 1 1 1 8; review flags: faded_after_leading",
+   "pace_note": "official running positions 1 1 1 8",
    "vet_finding": "A veterinary inspection immediately following the race did not show any significant findings.",
    "clearance_required": null,
    "horse_last_400m_sec": 24.36,
    "race_last_400m_sec": 23.83,
-   "note": "6.9: from barrier 14 crossed to lead (official 1-1-1-8); Apprentice H Y Yuen said it led as expected but finished one-paced in the straight; vet inspection no significant findings (official)",
+   "note": "6.9: from barrier 14 crossed to lead (official 1-1-1-8); Apprentice H Y Yuen said it led as expected but finished one-paced in the straight; vet inspection no significant findings (official) [2026-12-06 audit: non-canonical review tag(s) moved out of flags: faded_after_leading]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=6",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2763,7 +2735,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2801,7 +2773,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2837,7 +2809,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2875,7 +2847,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2911,7 +2883,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2949,7 +2921,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/06/eng/replay-full_20261129_06_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=6 (raw/sectional_2026-11-29_ST_R06.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -2969,8 +2941,7 @@
    "win_odds": 1.5,
    "flags": [
     "slow_away",
-    "bumped",
-    "led_throughout"
+    "bumped"
    ],
    "traffic": true,
    "wide_no_cover": false,
@@ -2978,18 +2949,18 @@
    "stewards_excuse": "Jumped awkwardly and then was bumped by ARMOR GOLDEN EAGLE which shifted out. Sent for sampling post-race.",
    "sampled": true,
    "pace_role": "led",
-   "pace_note": "official running positions 1 1 1 1; review flags: led_throughout",
+   "pace_note": "official running positions 1 1 1 1",
    "vet_finding": null,
    "clearance_required": null,
    "horse_last_400m_sec": 23.45,
    "race_last_400m_sec": 23.45,
-   "note": "1.5 favourite: jumped awkwardly and then was bumped by Armor Golden Eagle, which shifted out (official; seen on replay); from barrier 2 led throughout (official 1-1-1-1) and won by 2-3/4 lengths (margin official). Official (Baby Sakura and Californiatotality reports): the early and middle stages were run inside of standard time; sent for sampling",
+   "note": "1.5 favourite: jumped awkwardly and then was bumped by Armor Golden Eagle, which shifted out (official; seen on replay); from barrier 2 led throughout (official 1-1-1-1) and won by 2-3/4 lengths (margin official). Official (Baby Sakura and Californiatotality reports): the early and middle stages were run inside of standard time; sent for sampling [2026-12-06 audit: non-canonical review tag(s) moved out of flags: led_throughout]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=7",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3027,7 +2998,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3066,7 +3037,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3102,7 +3073,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3140,7 +3111,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3178,7 +3149,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3214,7 +3185,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3252,7 +3223,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3290,7 +3261,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3309,8 +3280,7 @@
    "finish": "10",
    "win_odds": 41.0,
    "flags": [
-    "vet_blocked",
-    "stewards_flag"
+    "vet_blocked"
    ],
    "traffic": false,
    "wide_no_cover": false,
@@ -3323,13 +3293,13 @@
    "clearance_required": "Before being allowed to race again, SIX PACK will be subjected to an official veterinary examination.",
    "horse_last_400m_sec": 25.06,
    "race_last_400m_sec": 23.45,
-   "note": "41: sat outside the leader (official 2-2-2-10; replay); L Ferraris reported the instructions were to go forward; when asked for an effort in the home straight it did not respond and gave ground and he had some concerns with its action over the final 200m; vet inspection no significant findings (official). Official clearance: 'Before being allowed to race again, SIX PACK will be subjected to an official veterinary examination.' Last 400m 25.06 (official sectional)",
+   "note": "41: sat outside the leader (official 2-2-2-10; replay); L Ferraris reported the instructions were to go forward; when asked for an effort in the home straight it did not respond and gave ground and he had some concerns with its action over the final 200m; vet inspection no significant findings (official). Official clearance: 'Before being allowed to race again, SIX PACK will be subjected to an official veterinary examination.' Last 400m 25.06 (official sectional) [2026-12-06 audit: non-canonical review tag(s) moved out of flags: stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=7",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3349,8 +3319,7 @@
    "win_odds": 4.1,
    "flags": [
     "wide_no_cover",
-    "vet_blocked",
-    "stewards_flag"
+    "vet_blocked"
    ],
    "traffic": false,
    "wide_no_cover": true,
@@ -3363,13 +3332,13 @@
    "clearance_required": "Before being allowed to race again, BABY SAKURA will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination.",
    "horse_last_400m_sec": 25.06,
    "race_last_400m_sec": 23.45,
-   "note": "4.1: from barrier 10 raced wide and without cover for the majority of the event (official; three-wide without cover from about the 1400m on replay); approaching the 1000m shifted in before being corrected, causing Aeris Nova to be steadied (official). C Y Ho said it was disadvantaged by racing wide and without cover, particularly with the early and middle stages run inside of standard time; trainer K W Lui concurred; vet inspection no significant findings. The performance of BABY SAKURA, a last start winner, was considered disappointing. Official clearance: 'Before being allowed to race again, BABY SAKURA will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination.' Official 4-4-5-11, beaten 13-1/2 lengths",
+   "note": "4.1: from barrier 10 raced wide and without cover for the majority of the event (official; three-wide without cover from about the 1400m on replay); approaching the 1000m shifted in before being corrected, causing Aeris Nova to be steadied (official). C Y Ho said it was disadvantaged by racing wide and without cover, particularly with the early and middle stages run inside of standard time; trainer K W Lui concurred; vet inspection no significant findings. The performance of BABY SAKURA, a last start winner, was considered disappointing. Official clearance: 'Before being allowed to race again, BABY SAKURA will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination.' Official 4-4-5-11, beaten 13-1/2 lengths [2026-12-06 audit: non-canonical review tag(s) moved out of flags: stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=7",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3407,7 +3376,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3443,7 +3412,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/07/eng/replay-full_20261129_07_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=7 (raw/sectional_2026-11-29_ST_R07.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3462,8 +3431,7 @@
    "finish": "1",
    "win_odds": 3.3,
    "flags": [
-    "bumped",
-    "led_throughout"
+    "bumped"
    ],
    "traffic": true,
    "wide_no_cover": false,
@@ -3471,18 +3439,18 @@
    "stewards_excuse": "Bumped at the start. Sent for sampling post-race.",
    "sampled": true,
    "pace_role": "led",
-   "pace_note": "official running positions 1 1 1; review flags: led_throughout",
+   "pace_note": "official running positions 1 1 1",
    "vet_finding": null,
    "clearance_required": null,
    "horse_last_400m_sec": 22.96,
    "race_last_400m_sec": 22.96,
-   "note": "3.3 favourite: bumped at the start (official; obscured on the side-on-only replay); from barrier 10 crossed to lead (official 1-1-1) and won by 1/2 length (margin official); sent for sampling",
+   "note": "3.3 favourite: bumped at the start (official; obscured on the side-on-only replay); from barrier 10 crossed to lead (official 1-1-1) and won by 1/2 length (margin official); sent for sampling [2026-12-06 audit: non-canonical review tag(s) moved out of flags: led_throughout]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=8",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/08/eng/replay-full_20261129_08_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=8 (raw/sectional_2026-11-29_ST_R08.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3501,7 +3469,6 @@
    "finish": "2",
    "win_odds": 3.8,
    "flags": [
-    "keen",
     "blocked"
    ],
    "traffic": true,
@@ -3510,18 +3477,18 @@
    "stewards_excuse": "For some distance passing the 800 Metres raced keenly. Briefly held up passing the 350 Metres. Sent for sampling post-race.",
    "sampled": true,
    "pace_role": "midfield",
-   "pace_note": "official running positions 5 5 2; review flags: keen",
+   "pace_note": "official running positions 5 5 2",
    "vet_finding": null,
    "clearance_required": null,
    "horse_last_400m_sec": 22.59,
    "race_last_400m_sec": 22.96,
-   "note": "3.8: for some distance passing the 800m raced keenly; briefly held up passing the 350m (official; held up behind the leaders on straight entry on replay). Official 5-5-2, beaten 1/2 length; last 400m 22.59 (official sectional, joint fastest in the race); sent for sampling",
+   "note": "3.8: for some distance passing the 800m raced keenly; briefly held up passing the 350m (official; held up behind the leaders on straight entry on replay). Official 5-5-2, beaten 1/2 length; last 400m 22.59 (official sectional, joint fastest in the race); sent for sampling [2026-12-06 audit: non-canonical review tag(s) moved out of flags: keen]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=8",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/08/eng/replay-full_20261129_08_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=8 (raw/sectional_2026-11-29_ST_R08.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3560,7 +3527,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/08/eng/replay-full_20261129_08_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=8 (raw/sectional_2026-11-29_ST_R08.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3596,7 +3563,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/08/eng/replay-full_20261129_08_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=8 (raw/sectional_2026-11-29_ST_R08.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3635,7 +3602,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/08/eng/replay-full_20261129_08_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=8 (raw/sectional_2026-11-29_ST_R08.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3671,7 +3638,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/08/eng/replay-full_20261129_08_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=8 (raw/sectional_2026-11-29_ST_R08.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3707,7 +3674,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/08/eng/replay-full_20261129_08_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=8 (raw/sectional_2026-11-29_ST_R08.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3746,7 +3713,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/08/eng/replay-full_20261129_08_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=8 (raw/sectional_2026-11-29_ST_R08.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3782,7 +3749,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/08/eng/replay-full_20261129_08_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=8 (raw/sectional_2026-11-29_ST_R08.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3818,7 +3785,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/08/eng/replay-full_20261129_08_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=8 (raw/sectional_2026-11-29_ST_R08.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3839,8 +3806,7 @@
    "flags": [
     "slow_away",
     "checked",
-    "vet_blocked",
-    "stewards_flag"
+    "vet_blocked"
    ],
    "traffic": true,
    "wide_no_cover": false,
@@ -3853,13 +3819,13 @@
    "clearance_required": "Before being allowed to race again, SMART GOLF will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination.",
    "horse_last_400m_sec": 23.52,
    "race_last_400m_sec": 22.96,
-   "note": "40: H Bentley reported it jumped awkwardly and lost ground, settled back in the field where it resented the kickback, failed to respond in the straight and was disappointing; near the 700m was steadied to avoid Straight To Glory (official; both seen on replay); vet inspection no significant findings. The performance of SMART GOLF was considered disappointing. Official clearance: 'Before being allowed to race again, SMART GOLF will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination.' Official 11-11-11, beaten 10 lengths",
+   "note": "40: H Bentley reported it jumped awkwardly and lost ground, settled back in the field where it resented the kickback, failed to respond in the straight and was disappointing; near the 700m was steadied to avoid Straight To Glory (official; both seen on replay); vet inspection no significant findings. The performance of SMART GOLF was considered disappointing. Official clearance: 'Before being allowed to race again, SMART GOLF will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination.' Official 11-11-11, beaten 10 lengths [2026-12-06 audit: non-canonical review tag(s) moved out of flags: stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=8",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/08/eng/replay-full_20261129_08_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=8 (raw/sectional_2026-11-29_ST_R08.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3895,7 +3861,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/08/eng/replay-full_20261129_08_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=8 (raw/sectional_2026-11-29_ST_R08.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3933,7 +3899,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": null,
    "verification": "withdrawn: no sectional exists",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3971,7 +3937,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -3989,9 +3955,7 @@
    "jockey": "Z Purton",
    "finish": "2",
    "win_odds": 1.7,
-   "flags": [
-    "favourite_beaten"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
@@ -4003,13 +3967,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 23.36,
    "race_last_400m_sec": 23.47,
-   "note": "1.7 favourite: from barrier 1 trailed the leaders on the rail (official 5-3-3-2), angled out in the straight and was beaten a neck (replay; margin official); last 400m 23.36 (official sectional); sent for sampling. No excuse in the stewards report",
+   "note": "1.7 favourite: from barrier 1 trailed the leaders on the rail (official 5-3-3-2), angled out in the straight and was beaten a neck (replay; margin official); last 400m 23.36 (official sectional); sent for sampling. No excuse in the stewards report [2026-12-06 audit: non-canonical review tag(s) moved out of flags: favourite_beaten]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=9",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4045,7 +4009,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4083,7 +4047,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4119,7 +4083,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4157,7 +4121,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4195,7 +4159,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4213,27 +4177,25 @@
    "jockey": "L Hewitson",
    "finish": "8",
    "win_odds": 16.0,
-   "flags": [
-    "faded_after_leading"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
    "stewards_excuse": null,
    "sampled": false,
    "pace_role": "led",
-   "pace_note": "official running positions 1 1 1 8; review flags: faded_after_leading",
+   "pace_note": "official running positions 1 1 1 8",
    "vet_finding": null,
    "clearance_required": null,
    "horse_last_400m_sec": 24.17,
    "race_last_400m_sec": 23.47,
-   "note": "16: no stewards report. Led (official 1-1-1-8), tired over the final 200m (replay)",
+   "note": "16: no stewards report. Led (official 1-1-1-8), tired over the final 200m (replay) [2026-12-06 audit: non-canonical review tag(s) moved out of flags: faded_after_leading]",
    "source": "replay",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=9",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4252,8 +4214,7 @@
    "finish": "9",
    "win_odds": 36.0,
    "flags": [
-    "bumped",
-    "stewards_flag"
+    "bumped"
    ],
    "traffic": true,
    "wide_no_cover": false,
@@ -4266,13 +4227,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 23.66,
    "race_last_400m_sec": 23.47,
-   "note": "36: shifted in at the start and made contact with Fortune Boy (official; seen on replay). While satisfied J Orman's riding over the concluding stages did not affect its finishing position, the Stewards reminded him of his obligation to fully ride his mounts out to the finish (summary: warning) (official). Official 9-9-8-9",
+   "note": "36: shifted in at the start and made contact with Fortune Boy (official; seen on replay). While satisfied J Orman's riding over the concluding stages did not affect its finishing position, the Stewards reminded him of his obligation to fully ride his mounts out to the finish (summary: warning) (official). Official 9-9-8-9 [2026-12-06 audit: non-canonical review tag(s) moved out of flags: stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=9",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4310,7 +4271,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4329,7 +4290,6 @@
    "finish": "11",
    "win_odds": 22.0,
    "flags": [
-    "keen",
     "checked",
     "bumped"
    ],
@@ -4339,18 +4299,18 @@
    "stewards_excuse": "Near the 900 Metres, when racing keenly, was steadied to avoid FORTUNE BOY. Approaching the 400 Metres, when being shifted to the outside of GOLD TAOGETHER, made contact with HUNTER CHAMPION. A veterinary inspection immediately following the race did not show any significant findings.",
    "sampled": false,
    "pace_role": "midfield",
-   "pace_note": "official running positions 10 11 12 11; review flags: keen",
+   "pace_note": "official running positions 10 11 12 11",
    "vet_finding": "A veterinary inspection immediately following the race did not show any significant findings.",
    "clearance_required": null,
    "horse_last_400m_sec": 23.9,
    "race_last_400m_sec": 23.47,
-   "note": "22: near the 900m, when racing keenly, was steadied to avoid Fortune Boy; approaching the 400m, when being shifted to the outside of Gold Taogether, made contact with Hunter Champion; vet inspection no significant findings (official; seen on replay). Official 10-11-12-11",
+   "note": "22: near the 900m, when racing keenly, was steadied to avoid Fortune Boy; approaching the 400m, when being shifted to the outside of Gold Taogether, made contact with Hunter Champion; vet inspection no significant findings (official; seen on replay). Official 10-11-12-11 [2026-12-06 audit: non-canonical review tag(s) moved out of flags: keen]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=9",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4369,7 +4329,6 @@
    "finish": "12",
    "win_odds": 81.0,
    "flags": [
-    "keen",
     "checked",
     "bumped"
    ],
@@ -4379,18 +4338,18 @@
    "stewards_excuse": "Raced keenly in the early stages. For some distance near the 1100 Metres was steadied to avoid GOLD TAOGETHER. Bumped near the 400 Metres.",
    "sampled": false,
    "pace_role": "back",
-   "pace_note": "official running positions 12 12 13 12; review flags: keen",
+   "pace_note": "official running positions 12 12 13 12",
    "vet_finding": null,
    "clearance_required": null,
    "horse_last_400m_sec": 24.05,
    "race_last_400m_sec": 23.47,
-   "note": "81: raced keenly in the early stages; for some distance near the 1100m was steadied to avoid Gold Taogether; bumped near the 400m (by King Equine per the King Equine report) (official; seen on replay). Official 12-12-13-12",
+   "note": "81: raced keenly in the early stages; for some distance near the 1100m was steadied to avoid Gold Taogether; bumped near the 400m (by King Equine per the King Equine report) (official; seen on replay). Official 12-12-13-12 [2026-12-06 audit: non-canonical review tag(s) moved out of flags: keen]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=9",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4428,7 +4387,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4464,7 +4423,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/09/eng/replay-full_20261129_09_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=9 (raw/sectional_2026-11-29_ST_R09.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4502,7 +4461,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": null,
    "verification": "withdrawn: no sectional exists",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4520,27 +4479,25 @@
    "jockey": "J Orman",
    "finish": "1",
    "win_odds": 88.0,
-   "flags": [
-    "led_throughout"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
    "stewards_excuse": "When questioned regarding the improved performance of the horse Trainer Y S Tsui stated that in its two starts in Hong Kong the horse had raced keenly and as a result had finished its races off only fairly. He said today he instructed Jockey J Orman to allow the horse to stride forward with the option to lead if circumstances permitted. He added, in his opinion, ENTERPRISE TRIUMPH was advantaged by being able to lead without being pressured to do so and relaxing in front. Sent for sampling post-race.",
    "sampled": true,
    "pace_role": "led",
-   "pace_note": "official running positions 1 1 1 1; review flags: led_throughout",
+   "pace_note": "official running positions 1 1 1 1",
    "vet_finding": null,
    "clearance_required": null,
    "horse_last_400m_sec": 24.24,
    "race_last_400m_sec": 24.24,
-   "note": "88: Standby Declared Starter (replaced Triple Fortune); from barrier 9 led throughout (official 1-1-1-1) and won by a short head (margin official). Official: questioned about the improved performance, trainer Y S Tsui said that in its two Hong Kong starts it had raced keenly and finished only fairly; today he instructed J Orman to allow it to stride forward with the option to lead, and in his opinion it was advantaged by leading without being pressured and relaxing in front; sent for sampling",
+   "note": "88: Standby Declared Starter (replaced Triple Fortune); from barrier 9 led throughout (official 1-1-1-1) and won by a short head (margin official). Official: questioned about the improved performance, trainer Y S Tsui said that in its two Hong Kong starts it had raced keenly and finished only fairly; today he instructed J Orman to allow it to stride forward with the option to lead, and in his opinion it was advantaged by leading without being pressured and relaxing in front; sent for sampling [2026-12-06 audit: non-canonical review tag(s) moved out of flags: led_throughout]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=10",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4578,7 +4535,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4617,7 +4574,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4636,8 +4593,7 @@
    "finish": "4",
    "win_odds": 1.8,
    "flags": [
-    "wide_no_cover",
-    "favourite_beaten"
+    "wide_no_cover"
    ],
    "traffic": false,
    "wide_no_cover": true,
@@ -4650,13 +4606,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 24.35,
    "race_last_400m_sec": 24.24,
-   "note": "1.8 favourite: from barrier 10 raced wide and without cover for the majority of the event (official; three-wide without cover from about the 900m on replay). Official 8-7-3-4, beaten 2-1/4 lengths; sent for sampling",
+   "note": "1.8 favourite: from barrier 10 raced wide and without cover for the majority of the event (official; three-wide without cover from about the 900m on replay). Official 8-7-3-4, beaten 2-1/4 lengths; sent for sampling [2026-12-06 audit: non-canonical review tag(s) moved out of flags: favourite_beaten]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=10",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4692,7 +4648,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol); replay-only row: not corroborated by stewards report",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4731,7 +4687,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4771,7 +4727,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4809,7 +4765,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4849,7 +4805,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4885,7 +4841,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": null,
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4923,7 +4879,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4961,7 +4917,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -4979,9 +4935,7 @@
    "jockey": "L Hewitson",
    "finish": "13",
    "win_odds": 44.0,
-   "flags": [
-    "stewards_flag"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
@@ -4993,13 +4947,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 25.89,
    "race_last_400m_sec": 24.24,
-   "note": "44: L Hewitson could offer no explanation for it weakening in the home straight; vet inspection no significant findings (official). Handy (official 3-3-5-13)",
+   "note": "44: L Hewitson could offer no explanation for it weakening in the home straight; vet inspection no significant findings (official). Handy (official 3-3-5-13) [2026-12-06 audit: non-canonical review tag(s) moved out of flags: stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=10",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5037,7 +4991,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/10/eng/replay-full_20261129_10_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=10 (raw/sectional_2026-11-29_ST_R10.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5075,7 +5029,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": null,
    "verification": "withdrawn: no sectional exists",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5113,7 +5067,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/11/eng/replay-full_20261129_11_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=11 (raw/sectional_2026-11-29_ST_R11.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5149,7 +5103,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/11/eng/replay-full_20261129_11_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=11 (raw/sectional_2026-11-29_ST_R11.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5188,7 +5142,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/11/eng/replay-full_20261129_11_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=11 (raw/sectional_2026-11-29_ST_R11.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5207,8 +5161,7 @@
    "finish": "4",
    "win_odds": 3.3,
    "flags": [
-    "bumped",
-    "favourite_beaten"
+    "bumped"
    ],
    "traffic": true,
    "wide_no_cover": false,
@@ -5221,13 +5174,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 23.39,
    "race_last_400m_sec": 23.15,
-   "note": "3.3 favourite: from barrier 1 led (official 1-1-4); near the 250m made contact with Elite Golf due to both runners shifting ground (official; seen on replay); beaten 1-1/2 lengths; sent for sampling",
+   "note": "3.3 favourite: from barrier 1 led (official 1-1-4); near the 250m made contact with Elite Golf due to both runners shifting ground (official; seen on replay); beaten 1-1/2 lengths; sent for sampling [2026-12-06 audit: non-canonical review tag(s) moved out of flags: favourite_beaten]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=11",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/11/eng/replay-full_20261129_11_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=11 (raw/sectional_2026-11-29_ST_R11.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5265,7 +5218,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/11/eng/replay-full_20261129_11_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=11 (raw/sectional_2026-11-29_ST_R11.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5303,7 +5256,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/11/eng/replay-full_20261129_11_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=11 (raw/sectional_2026-11-29_ST_R11.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5341,7 +5294,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/11/eng/replay-full_20261129_11_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=11 (raw/sectional_2026-11-29_ST_R11.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5361,8 +5314,7 @@
    "win_odds": 17.0,
    "flags": [
     "slow_away",
-    "strong_closer",
-    "stewards_flag"
+    "strong_closer"
    ],
    "traffic": false,
    "wide_no_cover": false,
@@ -5375,13 +5327,13 @@
    "clearance_required": "Before being allowed to race again, HAPPY YOUMZAIN will be required to perform satisfactorily in a stalls test.",
    "horse_last_400m_sec": 22.58,
    "race_last_400m_sec": 23.15,
-   "note": "17: Standby Declared Starter (replaced Yee Cheong Bright); as the start was effected bounded and as a result lost ground (official; seen on replay). Last (official 12-12-8), beaten 5-1/4 lengths, with last 400m 22.58 (official sectional, 0.03 s off the fastest). Official clearance: 'Before being allowed to race again, HAPPY YOUMZAIN will be required to perform satisfactorily in a stalls test.' Listed under Stalls Tests in the stewards' summary",
+   "note": "17: Standby Declared Starter (replaced Yee Cheong Bright); as the start was effected bounded and as a result lost ground (official; seen on replay). Last (official 12-12-8), beaten 5-1/4 lengths, with last 400m 22.58 (official sectional, 0.03 s off the fastest). Official clearance: 'Before being allowed to race again, HAPPY YOUMZAIN will be required to perform satisfactorily in a stalls test.' Listed under Stalls Tests in the stewards' summary [2026-12-06 audit: non-canonical review tag(s) moved out of flags: stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=11",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/11/eng/replay-full_20261129_11_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=11 (raw/sectional_2026-11-29_ST_R11.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5420,7 +5372,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/11/eng/replay-full_20261129_11_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=11 (raw/sectional_2026-11-29_ST_R11.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5438,9 +5390,7 @@
    "jockey": "C Y Ho",
    "finish": "10",
    "win_odds": 16.0,
-   "flags": [
-    "stewards_flag"
-   ],
+   "flags": null,
    "traffic": false,
    "wide_no_cover": false,
    "slow_away": false,
@@ -5452,13 +5402,13 @@
    "clearance_required": null,
    "horse_last_400m_sec": 23.84,
    "race_last_400m_sec": 23.15,
-   "note": "16: C Y Ho could offer no explanation for the horse's disappointing run; vet inspection no significant findings (official). Midfield on the rail (official 5-6-10) (replay)",
+   "note": "16: C Y Ho could offer no explanation for the horse's disappointing run; vet inspection no significant findings (official). Midfield on the rail (official 5-6-10) (replay) [2026-12-06 audit: non-canonical review tag(s) moved out of flags: stewards_flag]",
    "source": "replay+stewards",
    "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/29&Racecourse=ST&RaceNo=11",
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/11/eng/replay-full_20261129_11_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=11 (raw/sectional_2026-11-29_ST_R11.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5496,7 +5446,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": null,
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=11 (raw/sectional_2026-11-29_ST_R11.html)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5534,7 +5484,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261129/11/eng/replay-full_20261129_11_eng_2500kbps.mp4",
    "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=29/11/2026&RaceNo=11 (raw/sectional_2026-11-29_ST_R11.html); replay observations from replay-full broadcast angle only (no patrol)",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   },
   {
    "schema_version": 2,
@@ -5572,7 +5522,7 @@
    "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/29&Racecourse=ST",
    "replay_url": null,
    "verification": "withdrawn: no sectional exists",
-   "generated_at": "2026-11-29T20:39:57+08:00"
+   "generated_at": "2026-12-06T06:55:02+08:00"
   }
  ]
 }
