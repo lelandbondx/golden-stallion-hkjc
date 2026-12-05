@@ -709,9 +709,10 @@ class TestAppMultipliers(unittest.TestCase):
 
 class TestFailLoudMonitoringRegressions(unittest.TestCase):
 
+    @patch("monitoring.health.record")
     @patch("scraper._scrape_html_racecard", return_value=None)
     @patch("scraper.requests.post")
-    def test_scraper_graphql_down_never_returns_fake_kasa_papa(self, mock_post, _mock_html):
+    def test_scraper_graphql_down_never_returns_fake_kasa_papa(self, mock_post, _mock_html, _mock_health):
         """Regression 0.1: When GraphQL and HTML both fail and no cache exists, return status='error', never 'KASA PAPA'."""
         mock_post.side_effect = RuntimeError("Connection timeout")
         res = scraper.get_live_meeting_data(force_network=True, cache_path="data/non_existent_cache_12345.json")

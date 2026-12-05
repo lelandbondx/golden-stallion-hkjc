@@ -1,15 +1,19 @@
 {
-  "overall_status": "fail",
-  "updated_at": "2026-12-05T22:40:26Z",
+  "overall_status": "ok",
+  "updated_at": "2026-12-05T22:41:18Z",
   "components": {
     "scraper": {
-      "status": "fail",
-      "last_attempt_at": "2026-12-05T22:40:24Z",
-      "last_success_at": "2026-12-05T22:37:08Z",
+      "status": "ok",
+      "last_attempt_at": "2026-12-05T22:41:18Z",
+      "last_success_at": "2026-12-05T22:41:18Z",
       "metrics": {
-        "source": "error"
+        "source": "live_html_racecard",
+        "feed_status": "ok",
+        "meeting_date": "2026-12-06",
+        "meetings_count": 1,
+        "races_count": 11
       },
-      "error": "Live HKJC GraphQL unavailable (RuntimeError: Connection timeout) and no valid cached meeting available."
+      "error": null
     },
     "incident_memory": {
       "status": "ok",

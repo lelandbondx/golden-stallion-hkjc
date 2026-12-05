@@ -125,3 +125,4 @@
 {"component": "bot_feed_coverage", "status": "ok", "timestamp": "2026-12-05T22:40:00Z", "metrics": {"meeting_date": "2026-11-14", "venue": "ST", "matched": 153, "declared": 153, "coverage_ratio": 1.0}, "error": null}
 {"component": "scraper", "status": "fail", "timestamp": "2026-12-05T22:40:24Z", "metrics": {"source": "error"}, "error": "Live HKJC GraphQL unavailable (RuntimeError: Connection timeout) and no valid cached meeting available."}
 {"component": "bot_feed_coverage", "status": "ok", "timestamp": "2026-12-05T22:40:26Z", "metrics": {"meeting_date": "2026-12-06", "venue": "ST", "matched": 145, "declared": 145, "coverage_ratio": 1.0}, "error": null}
+{"component": "scraper", "status": "ok", "timestamp": "2026-12-05T22:41:18Z", "metrics": {"source": "live_html_racecard", "feed_status": "ok", "meeting_date": "2026-12-06", "meetings_count": 1, "races_count": 11}, "error": null}
