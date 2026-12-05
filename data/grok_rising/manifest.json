@@ -3,13 +3,13 @@
  "producer": "grok_rising",
  "status": "ok",
  "branch": "trial-data",
- "run_time_hkt": "2026-12-03T02:03:10+08:00",
- "run_time_utc": "2026-12-02T18:03:10+00:00",
- "manifest_written_at_hkt": "2026-12-03T02:04:00+08:00",
- "manifest_written_at_utc": "2026-12-02T18:04:00+00:00",
+ "run_time_hkt": "2026-12-06T07:20:00+08:00",
+ "run_time_utc": "2026-12-05T23:20:00+00:00",
+ "manifest_written_at_hkt": "2026-12-06T07:23:00+08:00",
+ "manifest_written_at_utc": "2026-12-05T23:23:00+00:00",
  "data_commits": [
-  "4dd565a94db867ebcdda067d5db1582b3be431cd",
-  "3207f2e1a4137a180d29359e5fbd09d0c537f425"
+  "3207f2e1a4137a180d29359e5fbd09d0c537f425",
+  "af482cc4db132445fbaff72d996fe2b72c487f5e"
  ],
  "meetings": [
   {
@@ -181,6 +181,29 @@
    "clearance_required_true": 6,
    "verified_true": 70,
    "verified_false": 0
+  },
+  {
+   "meeting_date": "2026-12-06",
+   "venue": "ST",
+   "rows": 145,
+   "source_record_count": 145,
+   "flag_type_counts": {
+    "trip_excuse": 40,
+    "medical": 12,
+    "trial": 93
+   },
+   "direction_counts": {
+    "caution": 54,
+    "neutral": 14,
+    "upgrade_candidate": 77
+   },
+   "priority_counts": {
+    "high": 21,
+    "normal": 124
+   },
+   "clearance_required_true": 0,
+   "verified_true": 145,
+   "verified_false": 0
   }
  ],
  "row_counts": {
@@ -197,7 +220,9 @@
   "2026-11-29_ST.csv": 72,
   "2026-11-29_ST.json": 72,
   "2026-12-02_HV.csv": 70,
-  "2026-12-02_HV.json": 70
+  "2026-12-02_HV.json": 70,
+  "2026-12-06_ST.csv": 145,
+  "2026-12-06_ST.json": 145
  },
  "completeness": {
   "2026-11-11_HV": {
@@ -299,6 +324,15 @@
     }
    ],
    "row_count_matches_source": true
+  },
+  "2026-12-06_ST": {
+   "rows": 145,
+   "rows_with_horse_code": 145,
+   "rows_with_race_no": 145,
+   "rows_with_source_url": 145,
+   "missing_horse_code": [],
+   "missing_race_no": [],
+   "row_count_matches_source": true
   }
  },
  "validation": {
@@ -342,6 +376,11 @@
    "json": "/workspace/silks_ev_summaries/2026-12-02_HV.json",
    "md": "/workspace/silks_ev_summaries/2026-12-02_HV.md",
    "source_record_count": 70
+  },
+  "2026-12-06_ST": {
+   "json": "/workspace/silks_ev_summaries/2026-12-06_ST.json",
+   "md": "/workspace/silks_ev_summaries/2026-12-06_ST.md",
+   "source_record_count": 145
   }
  },
  "files": [
@@ -366,7 +405,10 @@
   "data/grok_rising/2026-11-29_ST.md",
   "data/grok_rising/2026-12-02_HV.csv",
   "data/grok_rising/2026-12-02_HV.json",
-  "data/grok_rising/2026-12-02_HV.md"
+  "data/grok_rising/2026-12-02_HV.md",
+  "data/grok_rising/2026-12-06_ST.csv",
+  "data/grok_rising/2026-12-06_ST.json",
+  "data/grok_rising/2026-12-06_ST.md"
  ],
  "sha256": {
   "2026-11-11_HV.csv": "c433fbb37a2e0395ec28712968dbd28533026e32f857f3c3aaeca92ed0074e6b",
@@ -384,13 +426,16 @@
   "2026-11-25_HV.csv": "74726e7d59c54df57c1cdec90a6c9d0472a20e81a24cbcff49add02d725d7eb9",
   "2026-11-25_HV.json": "cdbfb3c88cbb7ae90af4d1539498ec13be27ac057329d5bbb465fcbaa571301c",
   "2026-11-25_HV.md": "05f88887a2c2ac995881a2c709c4a0de741bbd981e2c713c1c1c758503855931",
-  "schema.md": "59d6f50b9da1dcc977554b63f076479c54a05501968e12e9ea0a8818b212573b",
   "2026-11-29_ST.csv": "fcb1d8ceae55186822c4beead33cd96c34625dba60a967063484c65aa50057d8",
   "2026-11-29_ST.json": "f5a20359d6c193f36d1ea1c1e0befcbc0186c978e30d3b8e3a0c39f519d938ce",
   "2026-11-29_ST.md": "b4c20e2b5e83d14f13e6358db34ad4a1a579755309e0d5bfaa44680ed81f2146",
   "2026-12-02_HV.csv": "c6786f6f45e32f383201c0f6cbe25091a53ca1ba87b37e5ad855fe11f72e4019",
   "2026-12-02_HV.json": "e6e5c07c3b1c66b737f9b00e365a81051b2bd85635831a75b7b9290696f7998d",
-  "2026-12-02_HV.md": "f85ffe817e47b1287cd758275d810caf12fb7fef7ab190cbc04760da24efea7b"
+  "2026-12-02_HV.md": "f85ffe817e47b1287cd758275d810caf12fb7fef7ab190cbc04760da24efea7b",
+  "2026-12-06_ST.csv": "ca3987f632a2ef0ebdbea692f754cb53e71211e1a032d0b512e9830fe56b7b29",
+  "2026-12-06_ST.json": "a180d0873fa48271d3129637ce1b1f6c032150e50000ac8320806b0d6fb21607",
+  "2026-12-06_ST.md": "e91c4109ca9e2113897df576ea5d91e49897a0613726da9b454d82cc3073e8ab",
+  "schema.md": "ba9444b0550ab0f17730e83412cd7d5f12c216233322c932e86b36a256d1e40d"
  },
  "size_bytes": {
   "2026-11-11_HV.csv": 11928,
@@ -408,12 +453,15 @@
   "2026-11-25_HV.csv": 44251,
   "2026-11-25_HV.json": 66149,
   "2026-11-25_HV.md": 14736,
-  "schema.md": 3842,
   "2026-11-29_ST.csv": 57870,
   "2026-11-29_ST.json": 85082,
   "2026-11-29_ST.md": 19405,
   "2026-12-02_HV.csv": 59582,
   "2026-12-02_HV.json": 86054,
-  "2026-12-02_HV.md": 22391
+  "2026-12-02_HV.md": 22391,
+  "2026-12-06_ST.csv": 134270,
+  "2026-12-06_ST.json": 189019,
+  "2026-12-06_ST.md": 14915,
+  "schema.md": 5353
  }
 }
