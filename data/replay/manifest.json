@@ -3,8 +3,8 @@
  "feed": "data/replay",
  "branch": "trial-data",
  "schema_version": 2,
- "run_time_hkt": "2026-12-03T01:28:14+08:00",
- "run_time_utc": "2026-12-02T17:28:14Z",
+ "run_time_hkt": "2026-12-06T06:56:16+08:00",
+ "run_time_utc": "2026-12-05T22:56:16Z",
  "meetings": [
   {
    "date": "2026-11-08",
@@ -23,16 +23,16 @@
     10,
     11
    ],
-   "row_count": 84,
+   "row_count": 96,
    "csv": "2026-11-08_ST.csv",
    "json": "2026-11-08_ST.json",
-   "generated_at": "2026-11-12T13:11:37+08:00",
+   "generated_at": "2026-12-06T06:55:02+08:00",
    "source_fetched_at": "2026-11-12T13:04:59+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
     "Replays: official HKJC replay-full broadcast angle only (side-on pan then head-on); no patrol/overhead footage, so some pack incidents could not be confirmed from video.",
     "R11 was reviewed from a 720p re-encode (race11_720p.mp4) of the official replay after full-size attempts failed (resource_exhausted).",
-    "Legacy row R7 MONARCH COUNTY carries flag 'wide' which is outside the legacy vocabulary; kept verbatim, wide_no_cover left blank (unknown).",
+    "R7 MONARCH COUNTY: legacy flag 'wide' converted on 2026-12-06 to wide_no_cover from the prior replay review text ('advancing four-wide without cover toward the leaders'); replay observation only, not in the stewards report.",
     "R9 HELENE SUPAFEELING was withdrawn 5.11.26 (stewards-only row): no draw, odds, running positions or sectional exist."
    ]
   },
@@ -51,10 +51,10 @@
     8,
     9
    ],
-   "row_count": 59,
+   "row_count": 63,
    "csv": "2026-11-11_HV.csv",
    "json": "2026-11-11_HV.json",
-   "generated_at": "2026-11-12T13:11:37+08:00",
+   "generated_at": "2026-12-06T06:55:02+08:00",
    "source_fetched_at": "2026-11-12T13:05:17+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -81,10 +81,10 @@
     10,
     11
    ],
-   "row_count": 112,
+   "row_count": 117,
    "csv": "2026-11-14_ST.csv",
    "json": "2026-11-14_ST.json",
-   "generated_at": "2026-11-14T20:28:22+08:00",
+   "generated_at": "2026-12-06T06:55:02+08:00",
    "source_fetched_at": "2026-11-14T20:28:22+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -116,10 +116,10 @@
     8,
     9
    ],
-   "row_count": 86,
+   "row_count": 87,
    "csv": "2026-11-18_HV.csv",
    "json": "2026-11-18_HV.json",
-   "generated_at": "2026-11-19T01:05:55+08:00",
+   "generated_at": "2026-12-06T06:55:02+08:00",
    "source_fetched_at": "2026-11-19T01:05:54+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -152,10 +152,10 @@
     10,
     11
    ],
-   "row_count": 117,
+   "row_count": 118,
    "csv": "2026-11-22_ST.csv",
    "json": "2026-11-22_ST.json",
-   "generated_at": "2026-11-22T20:56:15+08:00",
+   "generated_at": "2026-12-06T06:55:02+08:00",
    "source_fetched_at": "2026-11-22T20:55:51+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -189,7 +189,7 @@
    "row_count": 109,
    "csv": "2026-11-25_HV.csv",
    "json": "2026-11-25_HV.json",
-   "generated_at": "2026-11-26T01:23:14+08:00",
+   "generated_at": "2026-12-06T06:55:02+08:00",
    "source_fetched_at": "2026-11-26T01:23:13+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -227,7 +227,7 @@
    "row_count": 145,
    "csv": "2026-11-29_ST.csv",
    "json": "2026-11-29_ST.json",
-   "generated_at": "2026-11-29T20:39:57+08:00",
+   "generated_at": "2026-12-06T06:55:02+08:00",
    "source_fetched_at": "2026-11-29T20:39:57+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -263,7 +263,7 @@
    "row_count": 108,
    "csv": "2026-12-02_HV.csv",
    "json": "2026-12-02_HV.json",
-   "generated_at": "2026-12-03T01:26:42+08:00",
+   "generated_at": "2026-12-06T06:55:02+08:00",
    "source_fetched_at": "2026-12-03T01:26:42+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -282,7 +282,7 @@
    ]
   }
  ],
- "total_rows": 820,
+ "total_rows": 843,
  "completeness_notes": [
   "2026-11-14 ST R6 abandoned (no result, no replay); R1-R5 and R7-R11 reviewed.",
   "2026-11-18 HV: all 9 races (198-206) reviewed from official replays + stewards report; R6 PRESTIGE WIN withdrawn 17.11.26 (stewards-only row, blank finish).",
@@ -291,7 +291,8 @@
   "2026-11-22 ST: all 11 races (207-217) reviewed from official replays + full stewards report; withdrawn (stewards-only rows, blank finish): R2 WINNING MONEY, S AND S GLORY; R3 MIGHTY PROFIT, FAST TOP SEARCH; R9 DOCKLANDS. R10 SUPER STRONG KID DNF (finish 'DNF'; horse_last_400m_sec blank because its final sectional is a partial segment). R7 SING DRAGON pronounced deceased after the race (official).",
   "2026-11-25 HV: all 9 races (218-226) reviewed from official replays + full stewards report (R1-R9, General, Summary); every runner has a row (108 starters + R8 SUNDAY'S SERENADE withdrawn 24.11.26, stewards-only row, blank finish). 108/108 horse_last_400m_sec filled; no sectional gaps. No official finish clock published; review started 01:09:05 HKT 26 Nov (R9 advertised 23:00 HKT).",
   "2026-11-29 ST: all 11 races (227-237) reviewed from official replays + full stewards report (R1-R11, General, Summary); every runner has a row (141 starters + 4 withdrawn, stewards-only rows with blank finish: R8 GOLD LIGHTAN (standby), R9 POWER OF VITAM, R10 TRIPLE FORTUNE, R11 YEE CHEONG BRIGHT). 141/141 horse_last_400m_sec filled; no sectional gaps. R4 BRIGHT MORTAR and E HOPEFUL dead-heated 11th (finish '11 DH'). No official finish clock published; R11 advertised 18:20 HKT, run in 1:09.03 (est. finish ~18:22 HKT); review began ~20:25 HKT 29 Nov. Bleeders (2nd time, ineligible to race in future): R8 BLAZING WIND, R11 HAPPY SHOOTER (clearance_required is blank for these because the official text is an ineligibility, not a 'Before being allowed to race again' clearance; see vet_finding).",
-  "2026-12-02 HV: all 9 races (238-246; 9-race card) reviewed from official replays + full stewards report (R1-R9, General, Summary); every runner has a row (106 starters + 2 withdrawn, stewards-only rows with blank finish: R3 MR INVINCIBLE (lame left hind, withdrawn at the barriers), R9 FALLON (left hind cast over the Parade Ring rail)). 106/106 horse_last_400m_sec filled; no sectional gaps. Drone replay officially unavailable for the whole meeting (Police Restricted Flying Zone); broadcast angles only (R9 side-on only). No official finish clock published; R9 advertised 22:50 HKT, run in 1:50.37 (est. finish ~22:52 HKT if on time); R9 replay CDN Last-Modified 23:01:02 HKT; review began >=01:01 HKT 3 Dec. Bled from both nostrils: R1 JOY STAR, R7 LUCKY CANDY (barrier trial + vet exam). R2 SMILING ONE irregular heart rhythm (2nd time). R9 MISTER DAPPER substantial blood in the trachea (endoscopy; NOT a bleeder declaration), unacceptable performance, barrier trial + vet exam. R7 MASTER OF SHANGHAI blood in the mouth (no clearance stated)."
+  "2026-12-02 HV: all 9 races (238-246; 9-race card) reviewed from official replays + full stewards report (R1-R9, General, Summary); every runner has a row (106 starters + 2 withdrawn, stewards-only rows with blank finish: R3 MR INVINCIBLE (lame left hind, withdrawn at the barriers), R9 FALLON (left hind cast over the Parade Ring rail)). 106/106 horse_last_400m_sec filled; no sectional gaps. Drone replay officially unavailable for the whole meeting (Police Restricted Flying Zone); broadcast angles only (R9 side-on only). No official finish clock published; R9 advertised 22:50 HKT, run in 1:50.37 (est. finish ~22:52 HKT if on time); R9 replay CDN Last-Modified 23:01:02 HKT; review began >=01:01 HKT 3 Dec. Bled from both nostrils: R1 JOY STAR, R7 LUCKY CANDY (barrier trial + vet exam). R2 SMILING ONE irregular heart rhythm (2nd time). R9 MISTER DAPPER substantial blood in the trachea (endoscopy; NOT a bleeder declaration), unacceptable performance, barrier trial + vet exam. R7 MASTER OF SHANGHAI blood in the mouth (no clearance stated).",
+  "2026-12-06 race-morning audit for ST 6 Dec (145 declared runners): 87 runners have a latest-run row in the stored window (8 Nov to 2 Dec); 58 last ran before 8 Nov or are unraced, so they have no row (blank = no data). Added 23 rows (all 23 previously missing declared runners, from official results, the stewards' report, DisplaySectionalTime sectionals and the prior meeting-level replay reviews; 23/23 horse_last_400m_sec filled). Flags normalised to canonical tokens only: 216 rows had non-canonical review tags moved into note; 1 legacy 'wide' converted to wide_no_cover (replay review basis). 10 existing rows gained an official token quoted from their own stewards entry; 4 gained strong_closer by the sectional rule (see schema.md). clearance_required audited: 0 placeholders (None/N/A/nan) found; 69 non-blank cells are verbatim official stewards requirements. No video was re-reviewed in this run."
  ],
  "appended_csv_columns": [
   "meeting_date",
@@ -300,5 +301,5 @@
   "retrieved_at_hkt",
   "retrieved_at_utc"
  ],
- "validation_status": "PASS (tools/validate.py OVERALL PASS for all 8 meetings)"
+ "validation_status": "PASS (tools/validate.py OVERALL PASS for all 8 meetings after the 2026-12-06 audit rebuild)"
 }
