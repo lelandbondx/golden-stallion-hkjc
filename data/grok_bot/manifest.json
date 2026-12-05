@@ -1,111 +1,125 @@
 {
-  "bot": "grok_bot",
-  "built_at": "2026-12-02T15:26:01.675691-08:00",
-  "schema_version": "1",
-  "meetings": [
-    {
-      "meeting_date": "2026-11-11",
-      "venue": "HV",
-      "generated_at": "2026-11-12T07:58:16-05:00",
-      "records": 37,
-      "files": [
-        "2026-11-11_HV.json",
-        "2026-11-11_HV.md"
-      ],
-      "records_missing_keys": 1,
-      "records_missing_horse_code": 0
-    },
-    {
-      "meeting_date": "2026-11-14",
-      "venue": "ST",
-      "generated_at": "2026-11-14T12:56:53-05:00",
-      "records": 55,
-      "files": [
-        "2026-11-14_ST.json",
-        "2026-11-14_ST.md"
-      ],
-      "records_missing_keys": 0,
-      "records_missing_horse_code": 0
-    },
-    {
-      "meeting_date": "2026-11-18",
-      "venue": "HV",
-      "generated_at": "2026-11-18T13:01:42-05:00",
-      "records": 49,
-      "files": [
-        "2026-11-18_HV.json",
-        "2026-11-18_HV.md"
-      ],
-      "records_missing_keys": 0,
-      "records_missing_horse_code": 0
-    },
-    {
-      "meeting_date": "2026-11-22",
-      "venue": "ST",
-      "generated_at": "2026-11-22T13:00:51-05:00",
-      "records": 71,
-      "files": [
-        "2026-11-22_ST.json",
-        "2026-11-22_ST.md"
-      ],
-      "records_missing_keys": 0,
-      "records_missing_horse_code": 0
-    },
-    {
-      "meeting_date": "2026-11-25",
-      "venue": "HV",
-      "generated_at": "2026-11-25T13:03:30-05:00",
-      "records": 58,
-      "files": [
-        "2026-11-25_HV.json",
-        "2026-11-25_HV.md"
-      ],
-      "records_missing_keys": 0,
-      "records_missing_horse_code": 0
-    },
-    {
-      "meeting_date": "2026-11-29",
-      "venue": "ST",
-      "generated_at": "2026-11-29T08:03:00-05:00",
-      "records": 72,
-      "files": [
-        "2026-11-29_ST.json",
-        "2026-11-29_ST.md"
-      ],
-      "records_missing_keys": 0,
-      "records_missing_horse_code": 0
-    },
-    {
-      "meeting_date": "2026-12-02",
-      "venue": "HV",
-      "generated_at": "2026-12-02T13:02:00-05:00",
-      "records": 70,
-      "files": [
-        "2026-12-02_HV.json",
-        "2026-12-02_HV.md"
-      ],
-      "records_missing_keys": 6,
-      "records_missing_horse_code": 0
-    }
-  ],
-  "total_rows": 412,
-  "files": [
+ "bot": "grok_bot",
+ "built_at": "2026-12-05T15:26:54.919972-08:00",
+ "schema_version": "1",
+ "meetings": [
+  {
+   "meeting_date": "2026-11-11",
+   "venue": "HV",
+   "generated_at": "2026-11-12T07:58:16-05:00",
+   "records": 37,
+   "files": [
     "2026-11-11_HV.json",
-    "2026-11-11_HV.md",
+    "2026-11-11_HV.md"
+   ],
+   "records_missing_keys": 1,
+   "records_missing_horse_code": 0
+  },
+  {
+   "meeting_date": "2026-11-14",
+   "venue": "ST",
+   "generated_at": "2026-11-14T12:56:53-05:00",
+   "records": 55,
+   "files": [
     "2026-11-14_ST.json",
-    "2026-11-14_ST.md",
+    "2026-11-14_ST.md"
+   ],
+   "records_missing_keys": 0,
+   "records_missing_horse_code": 0
+  },
+  {
+   "meeting_date": "2026-11-18",
+   "venue": "HV",
+   "generated_at": "2026-11-18T13:01:42-05:00",
+   "records": 49,
+   "files": [
     "2026-11-18_HV.json",
-    "2026-11-18_HV.md",
+    "2026-11-18_HV.md"
+   ],
+   "records_missing_keys": 0,
+   "records_missing_horse_code": 0
+  },
+  {
+   "meeting_date": "2026-11-22",
+   "venue": "ST",
+   "generated_at": "2026-11-22T13:00:51-05:00",
+   "records": 71,
+   "files": [
     "2026-11-22_ST.json",
-    "2026-11-22_ST.md",
+    "2026-11-22_ST.md"
+   ],
+   "records_missing_keys": 0,
+   "records_missing_horse_code": 0
+  },
+  {
+   "meeting_date": "2026-11-25",
+   "venue": "HV",
+   "generated_at": "2026-11-25T13:03:30-05:00",
+   "records": 58,
+   "files": [
     "2026-11-25_HV.json",
-    "2026-11-25_HV.md",
+    "2026-11-25_HV.md"
+   ],
+   "records_missing_keys": 0,
+   "records_missing_horse_code": 0
+  },
+  {
+   "meeting_date": "2026-11-29",
+   "venue": "ST",
+   "generated_at": "2026-11-29T08:03:00-05:00",
+   "records": 72,
+   "files": [
     "2026-11-29_ST.json",
-    "2026-11-29_ST.md",
+    "2026-11-29_ST.md"
+   ],
+   "records_missing_keys": 0,
+   "records_missing_horse_code": 0
+  },
+  {
+   "meeting_date": "2026-12-02",
+   "venue": "HV",
+   "generated_at": "2026-12-02T13:02:00-05:00",
+   "records": 70,
+   "files": [
     "2026-12-02_HV.json",
-    "2026-12-02_HV.md",
-    "all_ev_records.csv",
-    "schema.md"
-  ],
-  "notes": "Blank race_no is by design for non-race records: 1 in 2026-11-11 HV (QUICK CONTRIBUTION eligibility note) and 6 in 2026-12-02 HV (stewards General-section items, a vet clearance, and two 01/12 barrier trials). 2026-12-02 HV added in this run."
+    "2026-12-02_HV.md"
+   ],
+   "records_missing_keys": 6,
+   "records_missing_horse_code": 0
+  },
+  {
+   "meeting_date": "2026-12-06",
+   "venue": "ST",
+   "generated_at": "2026-12-05T15:20:00-08:00",
+   "records": 145,
+   "files": [
+    "2026-12-06_ST.json",
+    "2026-12-06_ST.md"
+   ],
+   "records_missing_keys": 0,
+   "records_missing_horse_code": 0
+  }
+ ],
+ "total_rows": 557,
+ "files": [
+  "2026-11-11_HV.json",
+  "2026-11-11_HV.md",
+  "2026-11-14_ST.json",
+  "2026-11-14_ST.md",
+  "2026-11-18_HV.json",
+  "2026-11-18_HV.md",
+  "2026-11-22_ST.json",
+  "2026-11-22_ST.md",
+  "2026-11-25_HV.json",
+  "2026-11-25_HV.md",
+  "2026-11-29_ST.json",
+  "2026-11-29_ST.md",
+  "2026-12-02_HV.json",
+  "2026-12-02_HV.md",
+  "2026-12-06_ST.json",
+  "2026-12-06_ST.md",
+  "all_ev_records.csv",
+  "schema.md"
+ ],
+ "notes": "Blank race_no is by design for non-race records: 1 in 2026-11-11 HV (QUICK CONTRIBUTION eligibility note) and 6 in 2026-12-02 HV (stewards General-section items, a vet clearance, and two 01/12 barrier trials). 2026-12-06 ST added in this run (145 records). All meetings mirror data/grok_rising one-to-one at trial-data ac09dae (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). CSV booleans are now lowercase true/false."
 }
