@@ -2,12 +2,12 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-04T20:48:40+08:00",
-  "run_time_utc": "2026-12-04T12:48:40+00:00",
-  "source_last_run": "2026-12-04T04:55:00-08:00",
+  "run_time_hkt": "2026-12-05T20:40:37+08:00",
+  "run_time_utc": "2026-12-05T12:40:37+00:00",
+  "source_last_run": "2026-12-05T04:50:00-08:00",
   "row_counts": {
-    "records.jsonl": 358,
-    "records.csv": 358,
+    "records.jsonl": 361,
+    "records.csv": 361,
     "horses_latest.json": 149,
     "schema.md": 1,
     "meetings/HV-20261104.json": 1,
@@ -29,7 +29,7 @@
     },
     {
       "meeting_id": "HV-20261111",
-      "records_in_jsonl": 16,
+      "records_in_jsonl": 18,
       "has_meeting_file": true
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "meeting_id": "ST-20261114",
-      "records_in_jsonl": 33,
+      "records_in_jsonl": 34,
       "has_meeting_file": true
     },
     {
@@ -107,7 +107,7 @@
     "horses_snapshot_count": 149,
     "meeting_files": 10,
     "reviewed_meetings_in_state": 9,
-    "open_items": 62,
+    "open_items": 60,
     "records_without_meeting": 114,
     "meeting_ids_in_records_missing_file": [
       "ST-20261028"
@@ -205,18 +205,18 @@
       }
     ],
     "last_open_item_recheck": {
-      "at": "2026-12-04T04:55:00-08:00",
-      "horses_rechecked": 64,
-      "result": "Re-read HKJC vet pages (HTTP 200 all) for all open/pending horses. New Passed Date 03/12/2026: PRESTIGE WIN (L248) and LUCKY WITH YOU (E356) -> requirement_met + clearance, removed from open items. Barrier trial 04/12/2026 (Conghua): VOYAGE HORIZON (L398) Passed (batch 8) -> barrier trial met, vet exam open; SUPER STRONG KID (K180) Failed (batch 7) -> requirement stays open. 05/12 trial page: no information. Awesome Fluke (J050) stalls test result still unpublished (gap). 6 HV 02/12 vet-flag horses still have no vet-record row (gap)."
+      "at": "2026-12-05T04:50:00-08:00",
+      "horses_rechecked": 63,
+      "result": "Re-read HKJC vet pages (HTTP 200 all) for all 63 open/pending horses. New Passed Date 04/12/2026: HYMNBOOK (L238, vet exam) -> requirement_met + clearance; VOYAGE HORIZON (L398, vet exam) -> requirement_met (fully cleared). Both removed from open items. 05/12 barrier trial page: 'No information'. Awesome Fluke (J050) stalls test result still unpublished (no Nov 2026 vet-record row; gap). No new flags."
     },
     "next_meeting": {
       "date": "2026-12-06",
       "venue": "ST",
-      "verified_at": "2026-12-04T04:55:00-08:00",
-      "source": "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=12 (6 Dec: ST, day; then HV 9 Dec night)",
+      "verified_at": "2026-12-05T04:50:00-08:00",
+      "source": "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=12 (6 Dec: ST, day; then HV 9 Dec night) re-verified 2026-12-05",
       "card_published": true,
       "verified": true,
-      "declared_cross_match": "DONE 2026-12-04T04:55:00-08:00: ST 06/12 racecard R1-R11 re-read (no R12), brand codes and names matched vs ledger open items: no declared runner or standby has an open requirement."
+      "declared_cross_match": "DONE 2026-12-05T04:50:00-08:00: ST 06/12 racecard R1-R11 re-read (R12 has no card), brand codes and names matched vs ledger open items: no declared runner or standby has an open requirement."
     },
     "upcoming_known": [
       "Awesome Fluke (J050) stalls test ST 16/11/2026: result not published on any page checked (gap)",
@@ -308,14 +308,6 @@
       "since": "2026-11-11"
     },
     {
-      "horse_id": "HK_2025_L238",
-      "horse_name": "HYMNBOOK",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-11"
-    },
-    {
       "horse_id": "HK_2023_J050",
       "horse_name": "AWESOME FLUKE",
       "remaining": [
@@ -379,14 +371,6 @@
       "horse_name": "FOREST KING",
       "remaining": [
         "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-14"
-    },
-    {
-      "horse_id": "HK_2025_L398",
-      "horse_name": "VOYAGE HORIZON",
-      "remaining": [
         "official vet exam"
       ],
       "since": "2026-11-14"
@@ -756,9 +740,9 @@
     }
   ],
   "sha256": {
-    "records.jsonl": "ef10780c2369e54b092b683f17d27be238c3203c006f7d04fe1673104903d445",
-    "records.csv": "12969fbe79560643975606bc4fa905716e1ededc294b42a13c1317f67f0b83c2",
-    "horses_latest.json": "9966a3e3f91fe2bba0a6b867c89074582dc7dedefc69468422da88627356882d",
+    "records.jsonl": "867c75b166f70d584eb94818e63ff803b1b48a692a631e5dbd439bce96b54d4e",
+    "records.csv": "1b1c90768e996905b688850307a5fdde19760857e64a4fe1dc2c173e630a32be",
+    "horses_latest.json": "da280f94f0452be4bf3709230ffeeb3b894af71b39b0b16c916c9d5b5062b536",
     "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
     "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
     "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
@@ -773,11 +757,5 @@
   },
   "repo": "lelandbondx/golden-stallion-hkjc",
   "branch": "trial-data",
-  "remote_folder": "data/steward",
-  "git": {
-    "branch": "trial-data",
-    "branch_existed_before_push": true,
-    "data_commit": "4bda5b7d231f3d84fbb1a496dec4cdcbbf1a1a0c",
-    "main_untouched": true
-  }
+  "remote_folder": "data/steward"
 }
