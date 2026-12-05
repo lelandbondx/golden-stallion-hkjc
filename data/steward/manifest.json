@@ -2,9 +2,9 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-05T20:40:37+08:00",
-  "run_time_utc": "2026-12-05T12:40:37+00:00",
-  "source_last_run": "2026-12-05T04:50:00-08:00",
+  "run_time_hkt": "2026-12-06T06:54:58+08:00",
+  "run_time_utc": "2026-12-05T22:54:58+00:00",
+  "source_last_run": "2026-12-05T14:54:58-08:00",
   "row_counts": {
     "records.jsonl": 361,
     "records.csv": 361,
@@ -19,7 +19,12 @@
     "meetings/ST-20261114-precheck.json": 1,
     "meetings/ST-20261114.json": 1,
     "meetings/ST-20261122.json": 1,
-    "meetings/ST-20261129.json": 1
+    "meetings/ST-20261129.json": 1,
+    "prerace/README.md": 1,
+    "prerace/HV-20261202.json": 1,
+    "prerace/HV-20261202.csv": 126,
+    "prerace/ST-20261206.json": 1,
+    "prerace/ST-20261206.csv": 163
   },
   "meetings_covered": [
     {
@@ -753,9 +758,24 @@
     "meetings/ST-20261114-precheck.json": "bcafee74a8242a858ba50f0cfdca4c75e08f6dfd9f463962072d89810d18b006",
     "meetings/ST-20261114.json": "03e8e097d89e42742754e36416b8ddcb2cb75c20c362ffd470bff535723b221b",
     "meetings/ST-20261122.json": "83210239f34da834efad84c2c68bf0ce9ae1814d0ec6133b1ef29bbfd6e5bf23",
-    "meetings/ST-20261129.json": "b1632714c09e0e5a0611a052e6a4ef5e3e10bc22e463c9213f346755053118cc"
+    "meetings/ST-20261129.json": "b1632714c09e0e5a0611a052e6a4ef5e3e10bc22e463c9213f346755053118cc",
+    "prerace/README.md": "cc3fffbaa8bed6a143c4421f8928ed1e65ad5db5c6eee8918f0cd0d312c92ef6",
+    "prerace/HV-20261202.json": "bc6ee6eaa2a5936d1efc073777293e77ad55013dbc9b9d950641643dfea7ef05",
+    "prerace/HV-20261202.csv": "f7b1691e5f0fcca678bac5ec5ab43992fcd22963795ca3b665d3ff60bac9a890",
+    "prerace/ST-20261206.json": "ece02636c5bc716b8e18fc4b0a44e48971d76cb54c1e51468ff2c58caf6c2fce",
+    "prerace/ST-20261206.csv": "ba63bdfaa7dc264e315972022c02913bcbae7958411767984a3cb574815bf198"
   },
   "repo": "lelandbondx/golden-stallion-hkjc",
   "branch": "trial-data",
-  "remote_folder": "data/steward"
+  "remote_folder": "data/steward",
+  "prerace_st_20261206": {
+    "generated_commit_parent": "90dfce8695aea8f034f56c91f7bb712c0253243a",
+    "runners": 145,
+    "standbys": 18,
+    "total": 163,
+    "recommended_has_health_risk": 15,
+    "active_requirement_on_card": 0,
+    "new_vet_or_scratch_since_2026-12-05T20:40:00+08:00": false,
+    "changes_page": "06/12/2026 Sha Tin R1-R11 all --"
+  }
 }
