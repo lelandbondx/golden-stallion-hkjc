@@ -1178,37 +1178,39 @@ with tab1:
 
                         # Dynamic win stake shift & Pick 5 EV sleeper refresh on live odds update
                         if 'card_rank' in df_runners.columns:
-                            # Refresh Pick 5 (card_rank == 5) to the highest live EV survivor outside Picks 1-4
-                            rem_mask = ~df_runners['card_rank'].isin([1, 2, 3, 4])
-                            df_runners.loc[rem_mask, 'card_rank'] = 99
-                            rem_df = df_runners[rem_mask].copy()
-                            is_hv_frozen = ('HAPPY VALLEY' in str(meeting.get('venue', '')).upper()) or (meeting.get('venue') == 'Happy Valley')
-                            if is_hv_frozen and not rem_df.empty:
-                                rem_elig = rem_df[~((pd.to_numeric(rem_df.get('draw', 6), errors='coerce').fillna(6) >= 9) & (pd.to_numeric(rem_df.get('actual_weight', 125), errors='coerce').fillna(125) >= 132))]
-                                if not rem_elig.empty:
-                                    rem_df = rem_elig
-                            if not rem_df.empty:
-                                true_p5_fb = df_runners[rem_mask].sort_values(by='gs_score', ascending=False).iloc[0]
-                                rem_droppers = rem_df[rem_df['is_exotic_class_dropper'].astype(bool) & (pd.to_numeric(rem_df.get('gs_score', 0), errors='coerce').fillna(0) >= 5.0)] if 'is_exotic_class_dropper' in rem_df.columns else pd.DataFrame()
-                                rem_p5_quals = rem_df[rem_df['pick5_qualifier_reason'].fillna('').astype(str).str.len() > 0] if 'pick5_qualifier_reason' in rem_df.columns else pd.DataFrame()
-                                rem_key = rem_df[rem_df['name'].str.upper().isin(key_runners)] if key_runners else pd.DataFrame()
-                                if not rem_key.empty:
-                                    chosen_p5 = rem_key.sort_values(by='gs_score', ascending=False).iloc[0]
-                                elif not rem_droppers.empty:
-                                    chosen_p5 = rem_droppers.sort_values(by='gs_score', ascending=False).iloc[0]
-                                elif not rem_p5_quals.empty:
-                                    chosen_p5 = rem_p5_quals.sort_values(by='gs_score', ascending=False).iloc[0]
-                                elif 'value_diff' in rem_df.columns:
-                                    best_p5 = rem_df.sort_values(by='value_diff', ascending=False).iloc[0]
-                                    s_odds = float(safe_num(best_p5.get('win_odds'), 20.0))
-                                    s_conf = float(safe_num(best_p5.get('confidence'), 30))
-                                    s_gs = float(safe_num(best_p5.get('gs_score'), 5.0))
-                                    # Ronan's Outlier Filter: scrap sleeper if it is a massive low-confidence outlier
-                                    is_outlier = (s_odds > 20.0 and s_conf < 50) or (s_odds >= 30.0) or (s_gs < 5.0)
-                                    chosen_p5 = true_p5_fb if is_outlier else best_p5
-                                else:
-                                    chosen_p5 = true_p5_fb
-                                df_runners.loc[df_runners['no'] == chosen_p5['no'], 'card_rank'] = 5
+                            _has_manual_p5 = ('manual_p5_override' in df_runners.columns) and bool(df_runners['manual_p5_override'].fillna(False).astype(bool).any())
+                            if not _has_manual_p5:
+                                # Refresh Pick 5 (card_rank == 5) to the highest live EV survivor outside Picks 1-4
+                                rem_mask = ~df_runners['card_rank'].isin([1, 2, 3, 4])
+                                df_runners.loc[rem_mask, 'card_rank'] = 99
+                                rem_df = df_runners[rem_mask].copy()
+                                is_hv_frozen = ('HAPPY VALLEY' in str(meeting.get('venue', '')).upper()) or (meeting.get('venue') == 'Happy Valley')
+                                if is_hv_frozen and not rem_df.empty:
+                                    rem_elig = rem_df[~((pd.to_numeric(rem_df.get('draw', 6), errors='coerce').fillna(6) >= 9) & (pd.to_numeric(rem_df.get('actual_weight', 125), errors='coerce').fillna(125) >= 132))]
+                                    if not rem_elig.empty:
+                                        rem_df = rem_elig
+                                if not rem_df.empty:
+                                    true_p5_fb = df_runners[rem_mask].sort_values(by='gs_score', ascending=False).iloc[0]
+                                    rem_droppers = rem_df[rem_df['is_exotic_class_dropper'].astype(bool) & (pd.to_numeric(rem_df.get('gs_score', 0), errors='coerce').fillna(0) >= 5.0)] if 'is_exotic_class_dropper' in rem_df.columns else pd.DataFrame()
+                                    rem_p5_quals = rem_df[rem_df['pick5_qualifier_reason'].fillna('').astype(str).str.len() > 0] if 'pick5_qualifier_reason' in rem_df.columns else pd.DataFrame()
+                                    rem_key = rem_df[rem_df['name'].str.upper().isin(key_runners)] if key_runners else pd.DataFrame()
+                                    if not rem_key.empty:
+                                        chosen_p5 = rem_key.sort_values(by='gs_score', ascending=False).iloc[0]
+                                    elif not rem_droppers.empty:
+                                        chosen_p5 = rem_droppers.sort_values(by='gs_score', ascending=False).iloc[0]
+                                    elif not rem_p5_quals.empty:
+                                        chosen_p5 = rem_p5_quals.sort_values(by='gs_score', ascending=False).iloc[0]
+                                    elif 'value_diff' in rem_df.columns:
+                                        best_p5 = rem_df.sort_values(by='value_diff', ascending=False).iloc[0]
+                                        s_odds = float(safe_num(best_p5.get('win_odds'), 20.0))
+                                        s_conf = float(safe_num(best_p5.get('confidence'), 30))
+                                        s_gs = float(safe_num(best_p5.get('gs_score'), 5.0))
+                                        # Ronan's Outlier Filter: scrap sleeper if it is a massive low-confidence outlier
+                                        is_outlier = (s_odds > 20.0 and s_conf < 50) or (s_odds >= 30.0) or (s_gs < 5.0)
+                                        chosen_p5 = true_p5_fb if is_outlier else best_p5
+                                    else:
+                                        chosen_p5 = true_p5_fb
+                                    df_runners.loc[df_runners['no'] == chosen_p5['no'], 'card_rank'] = 5
 
                             p1_mask = df_runners['card_rank'] == 1
                             if p1_mask.any():
