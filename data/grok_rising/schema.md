@@ -65,3 +65,13 @@ Conventions used from the `2026-12-06_ST` files onward. No columns, allowed valu
 - `trial` rows come from the Trial Bot declared-trial flags, one row per horse: `upgrade_candidate` = fast outlier and/or quality opposition with no poor-finish, stale or slow flag; `caution` = poor finish, stale or slow outlier with no favourable flag; `neutral` = both. `priority=high` only when fast outlier and quality opposition are both set and the horse has no `medical` caution row. Opposition ratings are current HKJC ratings at the Trial Bot run date, not as-of-trial.
 - `medical` `caution` rows from the Steward Bot pre-race audit use `clearance_required=false` when the Steward ledger shows no active requirement and the horse is a declared runner.
 - Only declared runners get rows; standbys are listed in the `.md` only.
+
+## Addendum 2026-12-07 (append-only; no earlier text changed)
+
+- `2026-12-06_ST.csv/.json/.md` now hold the **post-meeting** flags for Sha Tin 6 Dec 2026 (120 rows), the same canonical `YYYY-MM-DD_V` name used for every other meeting. The pre-race version (145 rows) is superseded and stays in git history at trial-data `af482cc`. It is not kept as a separate file, because the importer combines every CSV listed in `manifest.json`, and a second file with `meeting_date=2026-12-06` would double-count that meeting as prior evidence for later cards.
+- The addendum 2026-12-06 conventions above applied to the pre-race file only. Post-meeting files follow the conventions used up to `2026-12-02_HV`:
+  - `trip_excuse` rows come from the official stewards report, cross-checked with Replay Bot trip notes.
+  - `priority=high` means official trouble plus a top-3 finish, or beaten 2 lengths or less, or a top-3 last 400m with a margin of 4 lengths or less. Trouble at the start alone (jumped only fairly, start contact) does not make a row high.
+  - `verified=false` marks claims that are replay-only (not in official data).
+- Rows with empty `race_no` carry evidence outside this meeting's races, published or checked at this meeting: newer official barrier trials, carry-over open requirements, and whip offences from an earlier meeting published in this report. `meeting_date` is still the meeting the summary covers.
+- No columns, allowed values or file names change.
