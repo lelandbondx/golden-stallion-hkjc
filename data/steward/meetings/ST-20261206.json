@@ -1,0 +1,159 @@
+{
+ "meeting_id": "ST-20261206",
+ "meeting_date": "2026-12-06",
+ "venue": "ST",
+ "description": "Sha Tin Turf C+3 / AWT (R1,2,4,7,9,10 AWT; R3,5,6,8,11 Turf), 11 races (247-257), going GOOD (penetrometer 2.72), first race 12:45 HKT; official results for all 11 races and stewards report (not labelled interim) published; reviewed ~20:40 HKT, more than 2h after last race",
+ "status": "FLAGGED",
+ "reviewed_at": "2026-12-06T04:40:48-08:00",
+ "records_count": 28,
+ "horses_with_records": 21,
+ "summary": {
+  "bleeding": [
+   "MACANESE MASTER (R1, 7th): substantial blood in trachea on endoscopy (tracheal): official vet exam",
+   "PRAY FOR JUSTICE (R10, 9th): substantial blood in trachea (tracheal): official vet exam",
+   "SUPER SICARIO (R2, 14th, tailed out): substantial blood in trachea (tracheal) + unacceptable performance: barrier trial + official vet exam",
+   "No nostril bleeders reported; LUCKY BLESSING (R1, 12th) blood in mouth only (non-material)"
+  ],
+  "irregular_heart": [
+   "INVICTUS (R8, 13th): irregular heart rhythm: barrier trial + official vet exam"
+  ],
+  "lameness": [],
+  "injury": [
+   "ANOTHER WORLD (R7, pulled up): multiple abrasions to right hock after severe check/heavy contact: barrier trial + official vet exam"
+  ],
+  "disappointing_performance": [
+   "SUPER SICARIO (R2, unacceptable, tailed out)",
+   "COSMO DRAGON (R7, 13th, unacceptable, tailed out): barrier trial + official vet exam which must include additional diagnostic assessments",
+   "BEAUTY OF POWER (R11, 14th, disappointing): barrier trial + official vet exam"
+  ],
+  "stalls_test_requirements": [],
+  "barrier_trial_requirements": [
+   "SUPER SICARIO",
+   "ANOTHER WORLD",
+   "COSMO DRAGON",
+   "INVICTUS",
+   "BEAUTY OF POWER"
+  ],
+  "vet_exam_requirements": [
+   "MACANESE MASTER",
+   "PRAY FOR JUSTICE",
+   "SUPER SICARIO",
+   "ANOTHER WORLD",
+   "COSMO DRAGON (with additional diagnostic assessments)",
+   "INVICTUS",
+   "BEAUTY OF POWER"
+  ],
+  "compulsory_retirement": [],
+  "airway_noted_non_material": [
+   "BOLTZ (R3) and RISING FROM ASHES (R8): previously reported roarers, no requirement",
+   "GAUDIUM MAGNUM (R3, 9th): respiratory noise, vet no significant findings, no requirement"
+  ],
+  "suspensions": [
+   "A Atzeni (VIVA CHALEUR, R1, careless riding Rule 100(1), pleaded guilty): 1 raceday on Wednesday 23 Dec 2026 at Happy Valley"
+  ],
+  "integrity": [
+   "R11 protest/objection SUSTAINED (D B McMonagle): RIDING TOGETHER promoted to 1st, CELESTIAL HERO relegated to 2nd, THUNDER KIT 3rd, EVERYONE'S STAR 4th (official results use amended placings)",
+   "Severe reprimand C Y Ho (I EXCELLE, shifting in, R2)",
+   "Reprimand M Guyon (SPIRITED STEED, shifting in, R3)",
+   "Warnings: D B McMonagle (UNRIVALED KING, R3, riding near 600m), M L Yeung (MEME, R11, shifting in)",
+   "Z Purton questioned on tactics (TYCOON STAR, R6): no charge",
+   "Whip offences from HV 02/12 R5 first published in this report: M Guyon (IRON SECURITY) warned; C Y Ho (PERFECT TRIUMPH) reprimanded",
+   "Racing Laboratory tests of 22 horses (25.11.26) proved negative",
+   "Standing suspensions: C L Chau 16/12-20/12 and 23/12-29/12; Z Purton 16/12 and 23/12-26/12; A Badel 16/12-21/12 (resumes 21/12); A Atzeni 23/12"
+  ],
+  "clearances": [
+   "None new: no open/pending horse had a new Passed Date at re-check"
+  ],
+  "other": [
+   "No late vet scratchings or horse withdrawals on the day (changes page: weight changes only: ORIENTAL SURPRISE, MAZING GRACE, LUCKY YEAR, GREEN FIELD PEARL, EGYPTIAN PHARAOH)",
+   "No heat stress, no failed vet exams, no manners/stalls-test warnings reported",
+   "R7 ANOTHER WORLD official result PU (pulled up)"
+  ],
+  "winners": "R1-R11: WINNING NOW, ORIENTAL SURPRISE, SPIRITED STEED, KA YING RADIANCE, SUNNY DA BEST, WAVE TREADER, CHILL KAKA, GRAND PATCH, BUSTLING CITY, SKY VINO, RIDING TOGETHER (after protest)"
+ },
+ "open_items": [
+  {
+   "horse_id": "HK_2024_K306",
+   "horse_name": "SUPER SICARIO",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  },
+  {
+   "horse_id": "HK_2026_M055",
+   "horse_name": "BEAUTY OF POWER",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  },
+  {
+   "horse_id": "HK_2024_K005",
+   "horse_name": "ANOTHER WORLD",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  },
+  {
+   "horse_id": "HK_2025_L277",
+   "horse_name": "INVICTUS",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  },
+  {
+   "horse_id": "HK_2024_K473",
+   "horse_name": "PRAY FOR JUSTICE",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  },
+  {
+   "horse_id": "HK_2025_L510",
+   "horse_name": "COSMO DRAGON",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  },
+  {
+   "horse_id": "HK_2023_J532",
+   "horse_name": "MACANESE MASTER",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  }
+ ],
+ "sources_checked": [
+  "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261206",
+  "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/12/06&Racecourse=ST&RaceNo=1..11",
+  "https://racing.hkjc.com/en-us/local/information/veterinaryrecord (per-race records incl. standbys)",
+  "https://racing.hkjc.com/en-us/local/information/overecord (declared starters)",
+  "https://racing.hkjc.com/en-us/local/information/changes",
+  "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=<id> (11 flagged/noted horses + 61 open/pending horses, all HTTP 200)",
+  "https://racing.hkjc.com/en-us/local/information/btresult (newest 04/12/2026)",
+  "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=12",
+  "https://racing.hkjc.com/racing/information/English/Racing/RaceCard.aspx?RaceDate=2026/12/09&Racecourse=HV&RaceNo=1"
+ ],
+ "source_gaps": [
+  "HKJC horse vet pages had no 06/12/2026 entries yet for the 7 newly flagged horses (stewards report only source).",
+  "Replay Bot: no trip notes / transcript for 2026-12-06 exist on the box (/workspace/replays has only up to 2026-12-02): cross-check NOT possible.",
+  "HV 09/12 racecard returns \"No information\" (not declared): declared-runner cross-match PENDING.",
+  "No barrier trial since 04/12/2026 on btresult page; no open-item horse in new trial results.",
+  "Awesome Fluke (J050) stalls test 16/11/2026 result still unpublished.",
+  "Stewards report not labelled interim, but HKJC may amend; summary section used."
+ ],
+ "replay_bot_coverage": "NOT AVAILABLE: no Replay Bot trip_notes.csv or ledger entry for 2026-12-06 found on the box at review time (read-only check). Finishing positions taken from official LocalResults pages.",
+ "replay_bot_agent_id": "dd4ab063-c9a5-4d02-b1f8-1c38a0de8980",
+ "notes": "Facts only. Meeting FLAGGED (not an all-clear): 7 new open requirements, Replay cross-check and next-card cross-match unavailable. Results verified from official LocalResults pages (R11 uses protest-amended placings)."
+}
