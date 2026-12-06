@@ -25,3 +25,7 @@ Join key for the app: (meeting_date, venue, race_no, horse_code), falling back t
 ## Mirror note (2026-12-06)
 
 From the 2026-12-06 ST build, `data/grok_bot/` is a one-to-one mirror of the canonical rows in `data/grok_rising/` (the per-meeting `.json` rows). The key `(meeting_date, horse_code, flag_type)` and the values `(direction, priority, verified)` are identical for every row. `source` is grok_rising's `source_ref`; grok_rising's `source_url`, `retrieved_at_hkt` and `retrieved_at_utc` columns are not carried here. `all_ev_records.csv` has the 13 columns above, in this order, with LF line endings. Booleans in the CSV are lowercase `true` / `false` (earlier builds wrote `True` / `False`); the JSON files use native booleans. No column was renamed or dropped. Blank `race_no` is kept blank, never filled.
+
+## Mirror note 2026-12-06 (post-meeting)
+
+- `2026-12-06_ST` now mirrors grok_rising's post-meeting file (120 rows), replacing the pre-race version (145 rows), which stays in git history. Rows with empty `race_no` follow grok_rising's schema addendum 2026-12-07. No columns change.
