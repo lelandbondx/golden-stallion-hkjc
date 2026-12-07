@@ -21,6 +21,7 @@ from ui_display_helpers import (
     select_upcoming_best_bets,
     select_results_best_exotics,
     select_upcoming_best_exotics,
+    should_use_crown_shimmer,
 )
 
 # Force standing bot feeds to live mode with all sub-overlays enabled
@@ -3544,14 +3545,18 @@ with tab1:
 
             def _render_pick_card_html(pick_row, rank_num, role_title, show_ev=False):
                 row_sym_cls = "pick-row1-card" if rank_num <= 2 else "pick-row2-card"
-                card_cls = f"tech-panel vip-crown-card {row_sym_cls}" if rank_num == 1 else f"tech-panel pick-card-{rank_num} {row_sym_cls}"
-                label_col = "#fde047" if rank_num == 1 else ("#cbd5e1" if rank_num == 4 else "#38bdf8")
-                title_size = "1.22rem" if rank_num <= 2 else "1.06rem"
                 p_no_int = safe_int(pick_row.get("no"), 0)
+                _act_info = _actual_by_no.get(p_no_int) if _actual_by_no else None
+                _act_pla = safe_int(_act_info.get("pla"), 99) if _act_info else None
+                _use_shimmer = should_use_crown_shimmer(rank_num, is_results_mode, _act_pla)
+
+                card_cls = f"tech-panel vip-crown-card {row_sym_cls}" if _use_shimmer else f"tech-panel pick-card-{rank_num} {row_sym_cls}"
+                label_col = "#fde047" if _use_shimmer else ("#cbd5e1" if rank_num == 4 else "#38bdf8")
+                title_size = "1.22rem" if rank_num <= 2 else "1.06rem"
                 p_silk_url = get_silks_url(pick_row)
                 pod_cls = "silk-pod silk-pod-lg" if rank_num <= 2 else "silk-pod silk-pod-md"
                 img_px = 38 if rank_num <= 2 else 30
-                pill_cls = "silk-no-pill silk-no-pill-gold" if rank_num == 1 else "silk-no-pill"
+                pill_cls = "silk-no-pill silk-no-pill-gold" if _use_shimmer else "silk-no-pill"
                 silk_img = (
                     f'<img src="{p_silk_url}" alt="#{p_no_int} silks" loading="lazy" decoding="async" '
                     f'style="width:{img_px}px; height:{img_px}px; object-fit:contain;" onerror="this.style.display=\'none\';" />'
@@ -3560,9 +3565,7 @@ with tab1:
                 silk_pod_html = f'<div class="{pod_cls}">{silk_img}<span class="{pill_cls}">#{p_no_int}</span></div>'
 
                 result_badge = ""
-                if _actual_by_no and p_no_int in _actual_by_no:
-                    _act_info = _actual_by_no[p_no_int]
-                    _act_pla = safe_int(_act_info.get("pla"), 99)
+                if _act_info is not None:
                     _pl_div_v = _place_div_by_no.get(p_no_int, 0.0)
                     if _act_pla == 1:
                         _w_div_v = float(((_race_res_entry.get("dividends") or {}).get("win")) or 0.0) / 10.0
@@ -3580,7 +3583,7 @@ with tab1:
                         result_badge = '<span style="background:rgba(16,185,129,0.25); color:#a7f3d0; border:1px solid #34d399; padding:3px 9px; border-radius:7px; font-size:0.78rem; font-weight:900; float:right;">🔹 4TH</span>'
 
                 conf_val = min(100, max(10, safe_int(pick_row.get("confidence"), 50)))
-                bar_fill_cls = "conf-bar-fill-gold" if rank_num == 1 else "conf-bar-fill-sky"
+                bar_fill_cls = "conf-bar-fill-gold" if _use_shimmer else "conf-bar-fill-sky"
                 stat_line = (
                     f'EV: {safe_fmt(pick_row.get("value_diff"), default=0.0, decimals=3)} &nbsp;|&nbsp; Conf: <span style="color:#38bdf8;">{conf_val}%</span>'
                     if show_ev else

@@ -440,6 +440,20 @@ def build_race_ticket_copy_text(
     return " | ".join(parts)
 
 
+def should_use_crown_shimmer(
+    rank_num: int, is_results_mode: bool, actual_pla: int | None = None
+) -> bool:
+    """
+    Control gold crown + shimmer highlight cleanly:
+    - Pre-race / Upcoming Mode: highlight Pick 1 (`rank_num == 1`).
+    - Post-race / Results Mode: highlight ONLY the winning predicted pick (`actual_pla == 1`);
+      if none of Picks 1-5 won, no card receives the shimmer graphic.
+    """
+    if is_results_mode:
+        return actual_pla == 1
+    return int(rank_num) == 1
+
+
 def _extract_ordered_picks(race: dict) -> list[dict]:
     """Return race runners ordered by card_rank asc, gs_score desc without mutating inputs."""
     proc = race.get("processed_runners")

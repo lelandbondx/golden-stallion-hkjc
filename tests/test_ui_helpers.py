@@ -288,6 +288,18 @@ class TestUiDisplayHelpers(unittest.TestCase):
             self.assertNotIn("$", b["detail_line"])
             self.assertEqual(len(b["box_runners"]), 4)
 
+    def test_shimmer_only_on_pick1_prorace_and_winner_postrace(self):
+        # Pre-race / Upcoming: only Pick 1 shines
+        self.assertTrue(udh.should_use_crown_shimmer(1, is_results_mode=False, actual_pla=None))
+        self.assertFalse(udh.should_use_crown_shimmer(2, is_results_mode=False, actual_pla=None))
+        self.assertFalse(udh.should_use_crown_shimmer(4, is_results_mode=False, actual_pla=None))
+
+        # Post-race: ONLY the winning pick shines (even if it was Pick 4), NEVER losing Pick 1
+        self.assertFalse(udh.should_use_crown_shimmer(1, is_results_mode=True, actual_pla=4))
+        self.assertFalse(udh.should_use_crown_shimmer(1, is_results_mode=True, actual_pla=None))
+        self.assertTrue(udh.should_use_crown_shimmer(4, is_results_mode=True, actual_pla=1))
+        self.assertTrue(udh.should_use_crown_shimmer(1, is_results_mode=True, actual_pla=1))
+
 
 if __name__ == "__main__":
     unittest.main()
