@@ -165,6 +165,65 @@ class TestUiDisplayHelpers(unittest.TestCase):
         txt = udh.build_race_ticket_copy_text("Sha Tin", 9, [5, 11, 1, 2, 10], [5, 11, 1, 2, 10], is_win_active=True)
         self.assertEqual(txt, "ST R9 | WIN+PL #5 | 1-2 Q: 5-11 | Q-Box(1-4): 5-11-1-2 | Trio/F4: 5-11-1-2-10 | Dual: #5+#10")
 
+    def test_results_best_three_surfaces_dec06_pick1_winners(self):
+        arch = udh.load_archived_meeting_results("data")[("2026-12-06", "SHA TIN")]
+        mtg = udh.reconstruct_meeting_from_archive(arch, "data")
+        # Populate card_rank/gs_score as app does from frozen predictions
+        with open(os.path.join(PROJECT_ROOT, "data", "frozen_predictions_20261206.json"), "r", encoding="utf-8") as f:
+            frozen = json.load(f)
+        for race in mtg["races"]:
+            race["processed_runners"] = frozen[f"Sha Tin_R{race['race_no']}"]
+        locks = udh.select_results_best_bets(mtg["races"], arch, max_picks=3)
+        self.assertEqual(len(locks), 3)
+        self.assertEqual([x["pick_rank"] for x in locks], [1, 1, 1])
+        self.assertEqual({x["race_no"] for x in locks}, {2, 8, 9})
+        self.assertEqual({x["runner"]["name"] for x in locks}, {"BUSTLING CITY", "ORIENTAL SURPRISE", "GRAND PATCH"})
+
+    def test_upcoming_best_bets_selects_2_or_max_3_excluding_vet_risks(self):
+        def mk_race(rno, cls, p1_odds, p1_gs, p2_gs, vet=False):
+            return {
+                "race_no": rno,
+                "class_dist": cls,
+                "time": f"2026-12-09T19:{10+rno}:00+08:00",
+                "processed_runners": [
+                    {"no": 1, "name": f"H{rno}A", "card_rank": 1, "gs_score": p1_gs, "win_odds": p1_odds, "confidence": 85, "has_health_risk": vet, "win_stake_active": p1_odds <= 6.0 and not vet},
+                    {"no": 2, "name": f"H{rno}B", "card_rank": 2, "gs_score": p2_gs, "win_odds": 8.0, "confidence": 75, "has_health_risk": False},
+                ],
+            }
+
+        # Only 2 Tier-A runners qualify cleanly (R4 blocked by vet risk; R5 longshot 11.0)
+        races_2 = [
+            mk_race(1, "Class 4 - 1200m", 2.4, 21.0, 15.0, vet=False),
+            mk_race(2, "Class 3 - 1650m", 3.1, 18.5, 16.0, vet=False),
+            mk_race(3, "Class 3 - 1200m", 4.0, 14.2, 13.0, vet=False),  # Tier B (< 15 GS)
+            mk_race(4, "Class 2 - 1200m", 1.9, 25.0, 14.0, vet=True),   # Health risk -> excluded!
+            mk_race(5, "Class 4 - 1800m", 11.0, 16.5, 15.5, vet=False),
+        ]
+        res_2 = udh.select_upcoming_best_bets(races_2, max_picks=3, min_picks=2)
+        self.assertFalse(res_2["is_premarket"])
+        self.assertEqual([p["race_no"] for p in res_2["picks"]], [1, 2])
+        self.assertNotIn(4, [p["race_no"] for p in res_2["picks"]])
+
+        # When 4 Tier-A runners qualify, cap strictly at 3
+        races_4 = races_2 + [
+            mk_race(6, "Class 3 - 1000m", 2.9, 19.0, 14.0, vet=False),
+            mk_race(7, "Class 4 - 1200m", 3.8, 17.5, 13.0, vet=False),
+        ]
+        res_3 = udh.select_upcoming_best_bets(races_4, max_picks=3, min_picks=2)
+        self.assertEqual(len(res_3["picks"]), 3)
+        self.assertEqual({p["race_no"] for p in res_3["picks"]}, {1, 2, 6})
+
+        # Pre-market mode (all placeholder 20.0 odds) flags cleanly
+        races_pm = [
+            mk_race(1, "Class 5 - 1200m", 20.0, 19.0, 15.0),
+            mk_race(2, "Class 3 - 1650m", 20.0, 18.0, 14.0),
+            mk_race(3, "Class 4 - 1200m", 20.0, 16.8, 13.0),
+        ]
+        res_pm = udh.select_upcoming_best_bets(races_pm, max_picks=3, min_picks=2)
+        self.assertTrue(res_pm["is_premarket"])
+        self.assertGreaterEqual(len(res_pm["picks"]), 2)
+        self.assertLessEqual(len(res_pm["picks"]), 3)
+
 
 if __name__ == "__main__":
     unittest.main()

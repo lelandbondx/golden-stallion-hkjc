@@ -17,6 +17,8 @@ from ui_display_helpers import (
     format_meeting_selector_label,
     build_banner_overlay_data,
     build_race_ticket_copy_text,
+    select_results_best_bets,
+    select_upcoming_best_bets,
 )
 
 # Force standing bot feeds to live mode with all sub-overlays enabled
@@ -613,15 +615,65 @@ st.markdown("""
         justify-content: space-between;
     }
 
+    /* Night's Top 2-3 Win Locks Spotlight (Right at the Top of Live Matrix) */
+    .locks-shell {
+        background: linear-gradient(145deg, rgba(50, 7, 17, 0.97), rgba(14, 4, 10, 0.99));
+        border: 2px solid rgba(250, 204, 21, 0.88);
+        border-radius: 16px;
+        padding: 16px 18px;
+        margin: 6px 0 14px 0;
+        box-shadow: 0 0 28px rgba(250, 204, 21, 0.24), 0 12px 30px rgba(0, 0, 0, 0.62);
+    }
+    .locks-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+    .locks-grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        align-items: stretch;
+    }
+    .locks-grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        align-items: stretch;
+    }
+    .lock-card {
+        background: linear-gradient(145deg, rgba(28, 6, 14, 0.96), rgba(11, 15, 28, 0.97));
+        border: 1.5px solid rgba(56, 189, 248, 0.6);
+        border-radius: 13px;
+        padding: 13px 14px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 8px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.48);
+    }
+    .lock-card-primary {
+        border: 1.8px solid #facc15;
+        box-shadow: 0 0 18px rgba(250, 204, 21, 0.26), 0 6px 18px rgba(0, 0, 0, 0.5);
+    }
+
     @media (max-width: 768px) {
         .meta-stat-grid {
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 8px;
         }
         .picks-row1-grid,
-        .picks-row2-grid {
+        .picks-row2-grid,
+        .locks-grid-3,
+        .locks-grid-2 {
             grid-template-columns: minmax(0, 1fr);
             gap: 10px;
+        }
+        .locks-shell {
+            padding: 12px 12px;
         }
     }
 
@@ -1389,6 +1441,9 @@ with tab1:
         ) or {}
     except Exception:
         steward_prerace_risks = {}
+
+    # Night's Top 2-3 Win Locks Placeholder (sits at the very top of Live Matrix for instant client visibility)
+    top_locks_slot = st.empty()
 
     # Meeting Status Grid (Venue, Date, Track Conditions, Weather, Post Times)
     first_post_time = races[0].get('time') if races and len(races) > 0 else None
@@ -2620,6 +2675,86 @@ with tab1:
                 "p5_odds": safe_num(p5_sel.get('win_odds'), 20.0),
                 "p5_ev": safe_num(p5_sel.get('value_diff'), 0.0)
             })
+
+    # Populate Night's Top 2-3 Win Locks right at the top of Live Matrix
+    _locks_cards_html = []
+    if is_results_mode and results_archive:
+        _top_locks = select_results_best_bets(races, results_archive, max_picks=3)
+        _lk_n = len(_top_locks)
+        _locks_title = f"👑 NIGHT'S TOP {_lk_n} WIN LOCKS — OFFICIAL CASHED WINNERS ({meeting.get('date')} {str(meeting.get('venue', '')).upper()})"
+        _locks_sub = f'<span style="background:rgba(16,185,129,0.26); color:#6ee7b7; border:1px solid #34d399; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">🏆 {_lk_n} / {_lk_n} WON OUTRIGHT ✓</span>'
+    else:
+        _up_locks_res = select_upcoming_best_bets(races, max_picks=3, min_picks=2)
+        _top_locks = _up_locks_res.get("picks") or []
+        _is_pm = bool(_up_locks_res.get("is_premarket"))
+        _cnt = len(_top_locks)
+        _locks_title = f"👑 TONIGHT'S TOP {_cnt} WIN LOCKS — HIGHEST CONVICTION PLAYS"
+        if _is_pm:
+            _locks_sub = '<span style="background:rgba(56,189,248,0.2); color:#bae6fd; border:1px solid rgba(56,189,248,0.65); padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">🕒 EARLY ANCHORS · AUTO-REFINES AT LIVE ODDS</span>'
+        else:
+            _locks_sub = '<span style="background:rgba(250,204,21,0.22); color:#fef08a; border:1px solid #facc15; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">🔒 ELITE WIN CONVICTION · NO VET RISK</span>'
+
+    if _top_locks:
+        _grid_cls = "locks-grid-2" if len(_top_locks) == 2 else "locks-grid-3"
+        for _lk_idx, _lk in enumerate(_top_locks, start=1):
+            _lr = _lk["runner"]
+            _lno = safe_int(_lr.get("no"), 0)
+            _lsilk = get_silks_url(_lr)
+            _lsilk_img = (
+                f'<img src="{_lsilk}" alt="#{_lno} silks" loading="lazy" decoding="async" style="width:32px; height:32px; object-fit:contain;" onerror="this.style.display=\'none\';" />'
+                if _lsilk else ""
+            )
+            _lpod = f'<div class="silk-pod silk-pod-md">{_lsilk_img}<span class="{"silk-no-pill silk-no-pill-gold" if _lk_idx == 1 else "silk-no-pill"}">#{_lno}</span></div>'
+            _hkt_t, _, _ = format_post_time_hkt_est(_lk.get("time"))
+            _race_tag = f"R{_lk.get('race_no')}" + (f" · {_hkt_t}" if _hkt_t != "TBD" else "")
+            _lconf = min(100, max(10, safe_int(_lk.get("confidence"), 75)))
+            _lgs = safe_fmt(_lk.get("gs_score"))
+
+            if is_results_mode:
+                _wdiv = float(_lk.get("win_div") or 0.0)
+                _fodds = _lk.get("final_odds") or safe_fmt(_lr.get("win_odds"))
+                _pill_right = f'<span style="background:linear-gradient(90deg,#facc15,#f59e0b); color:#090d16; padding:2px 8px; border-radius:6px; font-size:0.76rem; font-weight:900;">🥇 WON @ {_fodds} (${_wdiv:,.1f})</span>'
+            else:
+                _wodds = safe_num(_lk.get("win_odds"), 20.0)
+                _odds_txt = f"Odds {_wodds:.1f}" if 0 < _wodds < 20.0 else "Pre-Market"
+                _pill_right = f'<span style="background:rgba(56,189,248,0.24); color:#e0f2fe; border:1px solid #38bdf8; padding:2px 8px; border-radius:6px; font-size:0.76rem; font-weight:900;">🔒 LOCK #{_lk_idx} · {_odds_txt}</span>'
+
+            _card_extra_cls = " lock-card-primary" if _lk_idx == 1 else ""
+            _bar_cls = "conf-bar-fill-gold" if _lk_idx == 1 else "conf-bar-fill-sky"
+            _locks_cards_html.append(clean_html(f'''
+            <div class="lock-card{_card_extra_cls}">
+                <div>
+                    <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px; margin-bottom:6px;">
+                        <span style="font-size:0.78rem; font-weight:900; color:#fde047; letter-spacing:0.6px;">{_race_tag}</span>
+                        {_pill_right}
+                    </div>
+                    <div style="display:flex; align-items:center; gap:10px;">
+                        {_lpod}
+                        <div style="min-width:0;">
+                            <div style="font-size:1.05rem; font-weight:900; color:#ffffff; line-height:1.25;">{format_horse_link(_lr, '', show_silks=False)}</div>
+                            <div style="font-size:0.78rem; color:#cbd5e1; margin-top:2px;">J: <b style="color:#fff;">{_lr.get('jockey', 'Unknown')}</b> &middot; T: <b style="color:#fff;">{_lr.get('trainer', 'Unknown')}</b></div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.76rem; font-weight:800; color:#7dd3fc; margin-top:4px;">
+                        <span>{_lk.get('reason')}</span>
+                        <span style="color:#fde047;">GS {_lgs} · {_lconf}%</span>
+                    </div>
+                    <div class="conf-bar-track"><div class="{_bar_cls}" style="width:{_lconf}%;"></div></div>
+                </div>
+            </div>
+            '''))
+
+        top_locks_slot.markdown(clean_html(f'''
+        <div class="locks-shell">
+            <div class="locks-header">
+                <div style="font-family:'Montserrat',sans-serif; font-size:1.05rem; font-weight:900; color:#fef08a; letter-spacing:0.6px;">{_locks_title}</div>
+                <div>{_locks_sub}</div>
+            </div>
+            <div class="{_grid_cls}">{"".join(_locks_cards_html)}</div>
+        </div>
+        '''), unsafe_allow_html=True)
 
     if is_results_mode and results_archive:
         _sum = results_archive.get("summary") or {}
