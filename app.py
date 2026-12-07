@@ -555,6 +555,21 @@ st.markdown("""
         box-shadow: 0 0 22px rgba(250, 204, 21, 0.16), 0 10px 26px rgba(0, 0, 0, 0.5);
     }
 
+    @media (min-width: 769px) {
+        .meta-stat-panel {
+            min-height: 118px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .pick-row1-card {
+            min-height: 258px;
+        }
+        .pick-row2-card {
+            min-height: 250px;
+        }
+    }
+
     @media (prefers-reduced-motion: reduce) {
         .vip-crown-card::after, .live-dot-vip, .live-dot-sky { animation: none !important; }
     }
@@ -1320,9 +1335,9 @@ with tab1:
 
     col_st1, col_st2, col_st3, col_st4, col_st5 = st.columns(5)
     with col_st1:
-        st.markdown('<div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">Venue</div><div class="data-value" style="color:#ffffff; font-weight:800;">{}</div></div>'.format(meeting.get('venue')), unsafe_allow_html=True)
+        st.markdown('<div class="tech-panel border-accent-blue meta-stat-panel"><div class="data-label" style="color:#38bdf8; font-weight:800;">Venue</div><div class="data-value" style="color:#ffffff; font-weight:800;">{}</div></div>'.format(meeting.get('venue')), unsafe_allow_html=True)
     with col_st2:
-        st.markdown('<div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">Date</div><div class="data-value" style="color:#ffffff; font-weight:800;">{}</div></div>'.format(meeting.get('date')), unsafe_allow_html=True)
+        st.markdown('<div class="tech-panel border-accent-blue meta-stat-panel"><div class="data-label" style="color:#38bdf8; font-weight:800;">Date</div><div class="data-value" style="color:#ffffff; font-weight:800;">{}</div></div>'.format(meeting.get('date')), unsafe_allow_html=True)
     with col_st3:
         going_display = meeting.get('going') or 'GOOD'
         course_display = meeting.get('course') or ''
@@ -1330,12 +1345,12 @@ with tab1:
             cond_label = f"{going_display} ({course_display} Course)" if not any(w in course_display.upper() for w in ["COURSE", "TRACK", "AWT"]) else f"{going_display} ({course_display})"
         else:
             cond_label = going_display
-        st.markdown('<div class="tech-panel border-accent-gold"><div class="data-label" style="color:#38bdf8; font-weight:800;">Track Conditions</div><div class="data-value" style="color:#ffffff; font-weight:800;">{}</div></div>'.format(cond_label), unsafe_allow_html=True)
+        st.markdown('<div class="tech-panel border-accent-gold meta-stat-panel"><div class="data-label" style="color:#38bdf8; font-weight:800;">Track Conditions</div><div class="data-value" style="color:#ffffff; font-weight:800;">{}</div></div>'.format(cond_label), unsafe_allow_html=True)
     with col_st4:
-        st.markdown('<div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">Weather</div><div class="data-value" style="color:#ffffff; font-weight:800;">{}</div></div>'.format(meeting.get('weather')), unsafe_allow_html=True)
+        st.markdown('<div class="tech-panel border-accent-blue meta-stat-panel"><div class="data-label" style="color:#38bdf8; font-weight:800;">Weather</div><div class="data-value" style="color:#ffffff; font-weight:800;">{}</div></div>'.format(meeting.get('weather')), unsafe_allow_html=True)
     with col_st5:
         post_label = f"{hkt_fp}<br><span style='font-size:0.80rem; color:#94a3b8;'>({est_fp})</span>" if hkt_fp != "TBD" else "TBD"
-        st.markdown('<div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">🕒 Race 1 Post</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:1.0rem; line-height:1.2;">{}</div></div>'.format(post_label), unsafe_allow_html=True)
+        st.markdown('<div class="tech-panel border-accent-blue meta-stat-panel"><div class="data-label" style="color:#38bdf8; font-weight:800;">🕒 Race 1 Post</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:1.0rem; line-height:1.2;">{}</div></div>'.format(post_label), unsafe_allow_html=True)
 
     # Veterinary Data Staleness Banner (warns if vet_records.json scraped_at is older than 24h on race day or older than latest declarations)
     try:
@@ -3130,14 +3145,14 @@ with tab1:
             _p1_ev_mult = safe_num(best.get('model_prob'), 0.0) * safe_num(best.get('win_odds'), 0.0)
 
             if p1_is_win_active:
-                stake_badge = '<span style="background:#10b981; color:#ffffff; padding:4px 10px; border-radius:6px; font-weight:700; font-size:0.85rem; letter-spacing:0.5px;">🟢 WIN STAKE ACTIVE (Half Unit Win + Place)</span>'
+                stake_badge = '<span style="display:inline-block; background:#10b981; color:#ffffff; padding:5px 11px; border-radius:7px; font-weight:800; font-size:0.82rem; letter-spacing:0.4px; line-height:1.35;">🟢 WIN STAKE ACTIVE (Half Unit Win + Place)</span>'
                 if 0.0 < _p1_ev_mult < 1.0:
-                    stake_badge += f' &nbsp; <span style="background:rgba(245,158,11,0.18); color:#fde68a; border:1px solid rgba(245,158,11,0.45); padding:3px 8px; border-radius:6px; font-weight:600; font-size:0.78rem;">ℹ️ ≤6.0 favorite rule (EV {_p1_ev_mult:.2f}x &lt; 1.0)</span>'
+                    stake_badge += f' <span style="display:inline-block; background:rgba(245,158,11,0.18); color:#fde68a; border:1px solid rgba(245,158,11,0.45); padding:4px 8px; border-radius:6px; font-weight:700; font-size:0.78rem; line-height:1.3;">ℹ️ ≤6.0 favorite rule (EV {_p1_ev_mult:.2f}x &lt; 1.0)</span>'
             else:
-                stake_badge = '<span style="background:#334155; color:#cbd5e1; padding:4px 10px; border-radius:6px; font-weight:600; font-size:0.82rem;">⚪ EXOTIC KEY ONLY</span>'
+                stake_badge = '<span style="display:inline-block; background:#334155; color:#cbd5e1; padding:5px 11px; border-radius:7px; font-weight:700; font-size:0.82rem; line-height:1.35;">⚪ EXOTIC KEY ONLY</span>'
 
             if _p1_vet_rec:
-                stake_badge += f' &nbsp; <span style="background:rgba(245,158,11,0.22); color:#fef3c7; border:1px solid #f59e0b; padding:3px 8px; border-radius:6px; font-weight:700; font-size:0.78rem;" title="{_p1_vet_rec.get("recurrence_reason", "")}">🩺 VET-RISK RECURRENCE</span>'
+                stake_badge += f' <span style="display:inline-block; background:rgba(245,158,11,0.22); color:#fef3c7; border:1px solid #f59e0b; padding:4px 8px; border-radius:6px; font-weight:700; font-size:0.78rem; line-height:1.3;" title="{_p1_vet_rec.get("recurrence_reason", "")}">🩺 VET-RISK RECURRENCE</span>'
 
             trio_box_nos = []
             for p_cand in [best, second, third, fourth, fifth]:
@@ -3252,9 +3267,9 @@ with tab1:
             )
             if hasattr(st, "popover"):
                 with st.popover("📋 Copy Window Slips"):
-                    st.code(_slip_copy_txt, language=None)
+                    st.code(_slip_copy_txt, language=None, wrap_lines=True)
             else:
-                st.code(_slip_copy_txt, language=None)
+                st.code(_slip_copy_txt, language=None, wrap_lines=True)
             
             def _pick_card_vet_summary(pick_row):
                 try:
@@ -3267,7 +3282,8 @@ with tab1:
                     return "Vet data unavailable"
 
             def _render_pick_card_html(pick_row, rank_num, role_title, show_ev=False):
-                card_cls = "tech-panel vip-crown-card" if rank_num == 1 else f"tech-panel pick-card-{rank_num}"
+                row_sym_cls = "pick-row1-card" if rank_num <= 2 else "pick-row2-card"
+                card_cls = f"tech-panel vip-crown-card {row_sym_cls}" if rank_num == 1 else f"tech-panel pick-card-{rank_num} {row_sym_cls}"
                 label_col = "#fde047" if rank_num == 1 else ("#cbd5e1" if rank_num == 4 else "#38bdf8")
                 title_size = "1.22rem" if rank_num <= 2 else "1.06rem"
                 p_no_int = safe_int(pick_row.get("no"), 0)
@@ -3336,9 +3352,9 @@ with tab1:
             with row_bot1:
                 st.markdown(_render_pick_card_html(third, 3, "💠 PICK 3 — TRIO PODIUM"), unsafe_allow_html=True)
             with row_bot2:
-                st.markdown(_render_pick_card_html(fourth, 4, "🎯 PICK 4 — Q-BOX (1–4) KEY"), unsafe_allow_html=True)
+                st.markdown(_render_pick_card_html(fourth, 4, "🎯 PICK 4 — Q-BOX KEY"), unsafe_allow_html=True)
             with row_bot3:
-                st.markdown(_render_pick_card_html(fifth, 5, "💣 PICK 5 — DUAL-STAKE SLEEPER", show_ev=True), unsafe_allow_html=True)
+                st.markdown(_render_pick_card_html(fifth, 5, "💣 PICK 5 — SLEEPER", show_ev=True), unsafe_allow_html=True)
 
             # Expandable Official HKJC Veterinary Records block immediately under the 5 predicted pick cards
             try:
