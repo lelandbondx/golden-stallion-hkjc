@@ -67,7 +67,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2022_H455 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H455"
  },
  "HK_2024_K073": {
@@ -119,7 +119,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J332 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J332"
  },
  "HK_2024_K112": {
@@ -206,31 +206,20 @@
   "horse_id": "HK_2025_L142",
   "horse_code": "L142",
   "horse_name": "LIVE WIRE",
-  "status": "active_requirement",
+  "status": "cleared",
   "latest_entry": {
-   "record_id": "2159e85dcb5c467ac281d2bcbb9efdb60fb18e6f",
-   "record_type": "flag",
-   "category": "cardiac",
+   "record_id": "e8657b959229304d79bd8ada9059a06940ac3201",
+   "record_type": "clearance",
+   "category": "administrative",
    "event_date": "2026-11-04",
    "meeting_id": "HV-20261104",
-   "finding_verbatim": "A veterinary inspection immediately following the race revealed that the horse was displaying an irregular heart rhythm.",
-   "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261104"
+   "finding_verbatim": "Official veterinary examination: HKJC vet record Passed Date 07/12/2026 for the 2026-11-04 entry.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L142"
   },
   "passed_on": "2026-12-07",
-  "open_requirements": [
-   {
-    "record_id": "be5e77d24a61a83395a7dbffa4f18fe90d41a458",
-    "meeting_id": "HV-20261104",
-    "event_date": "2026-11-04",
-    "requirement": "barrier trial + official vet exam",
-    "remaining": [
-     "official vet exam"
-    ],
-    "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261104"
-   }
-  ],
+  "open_requirements": [],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L142 (4 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L142"
  },
  "HK_2025_L193": {
@@ -262,7 +251,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L193 (4 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L193"
  },
  "HK_2023_J294": {
@@ -293,7 +282,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J294 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J294"
  },
  "HK_2025_L305": {
@@ -324,7 +313,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L305 (4 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L305"
  },
  "HK_2025_L265": {
@@ -396,7 +385,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K238 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K238"
  },
  "HK_2024_K032": {
@@ -428,7 +417,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K032 (5 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K032"
  },
  "HK_2025_L016": {
@@ -479,7 +468,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K308 (6 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K308"
  },
  "HK_2025_L339": {
@@ -560,7 +549,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J050 (5 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J050"
  },
  "HK_2025_L104": {
@@ -611,7 +600,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L028 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L028"
  },
  "HK_2025_L177": {
@@ -802,7 +791,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K228 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K228"
  },
  "HK_2024_K334": {
@@ -834,7 +823,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K334 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K334"
  },
  "HK_2024_K356": {
@@ -1006,7 +995,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L235 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L235"
  },
  "HK_2025_L005": {
@@ -1266,7 +1255,7 @@
   "passed_on": "2026-09-21",
   "open_requirements": [],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L154 (5 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L154"
  },
  "HK_2023_J545": {
@@ -1498,7 +1487,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J501 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J501"
  },
  "HK_2025_L060": {
@@ -1549,7 +1538,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K399 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K399"
  },
  "HK_2023_J224": {
@@ -1581,7 +1570,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J224 (4 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J224"
  },
  "HK_2020_E356": {
@@ -1633,7 +1622,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K527 (5 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K527"
  },
  "HK_2025_L398": {
@@ -1704,7 +1693,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2019_D241 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2019_D241"
  },
  "HK_2024_K203": {
@@ -1736,7 +1725,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K203 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K203"
  },
  "HK_2025_L248": {
@@ -1828,7 +1817,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L328 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L328"
  },
  "HK_2024_K456": {
@@ -1859,7 +1848,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K456 (1 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K456"
  },
  "HK_2025_L458": {
@@ -1890,7 +1879,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L458 (1 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L458"
  },
  "HK_2025_L533": {
@@ -1921,7 +1910,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L533 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L533"
  },
  "HK_2023_J116": {
@@ -1952,7 +1941,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J116 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J116"
  },
  "HK_2025_L434": {
@@ -1983,7 +1972,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L434 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L434"
  },
  "HK_2025_L419": {
@@ -2015,7 +2004,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L419 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L419"
  },
  "HK_2026_M010": {
@@ -2068,7 +2057,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L347 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L347"
  },
  "HK_2026_M035": {
@@ -2099,69 +2088,47 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2026_M035 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M035"
  },
  "HK_2024_K458": {
   "horse_id": "HK_2024_K458",
   "horse_code": "K458",
   "horse_name": "SUPER GOLDENDRAGON",
-  "status": "active_requirement",
+  "status": "cleared",
   "latest_entry": {
-   "record_id": "7c0b92dba19fb3b57514ffa6ce2fef10bd9f518b",
-   "record_type": "flag",
-   "category": "other",
+   "record_id": "a6022c6cbc2d58759fe80341da0e0d52789fb390",
+   "record_type": "clearance",
+   "category": "administrative",
    "event_date": "2026-11-22",
    "meeting_id": "ST-20261122",
-   "finding_verbatim": "A veterinary inspection immediately following the race did not show any significant findings. The performance of SUPER GOLDENDRAGON was considered disappointing.",
-   "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261122"
+   "finding_verbatim": "Official veterinary examination: HKJC vet record Passed Date 07/12/2026 for the 2026-11-22 entry.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K458"
   },
   "passed_on": "2026-12-07",
-  "open_requirements": [
-   {
-    "record_id": "e8ce2ffe83b1e34bb6a2d3f19957f0f82e744ba1",
-    "meeting_id": "ST-20261122",
-    "event_date": "2026-11-22",
-    "requirement": "barrier trial + official vet exam",
-    "remaining": [
-     "official vet exam"
-    ],
-    "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261122"
-   }
-  ],
+  "open_requirements": [],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K458 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K458"
  },
  "HK_2024_K902": {
   "horse_id": "HK_2024_K902",
   "horse_code": "K902",
   "horse_name": "DOCKLANDS",
-  "status": "active_requirement",
+  "status": "cleared",
   "latest_entry": {
-   "record_id": "c86c7bad004fb9c5f6267d715972a10a3464462c",
-   "record_type": "flag",
-   "category": "lameness",
+   "record_id": "c4c00166a1fa294d08771a73ffbc066a59466ea6",
+   "record_type": "clearance",
+   "category": "administrative",
    "event_date": "2026-11-21",
    "meeting_id": "ST-20261122",
-   "finding_verbatim": "Withdrawn on 21.11.26 by order of the Stewards acting on veterinary advice (lame right hind).",
-   "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261122"
+   "finding_verbatim": "Official veterinary examination: HKJC vet record Passed Date 07/12/2026 for the 2026-11-21 entry.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K902"
   },
-  "passed_on": null,
-  "open_requirements": [
-   {
-    "record_id": "197a0b5bfd45fb5e0eedb60163982192ff8110e8",
-    "meeting_id": "ST-20261122",
-    "event_date": "2026-11-21",
-    "requirement": "official vet exam",
-    "remaining": [
-     "official vet exam"
-    ],
-    "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261122"
-   }
-  ],
+  "passed_on": "2026-12-07",
+  "open_requirements": [],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K902 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K902"
  },
  "HK_2024_K180": {
@@ -2193,7 +2160,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K180 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K180"
  },
  "HK_2025_L409": {
@@ -2224,7 +2191,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L409 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L409"
  },
  "HK_2024_K122": {
@@ -2256,7 +2223,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K122 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K122"
  },
  "HK_2025_L563": {
@@ -2288,7 +2255,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L563 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L563"
  },
  "HK_2025_L445": {
@@ -2360,7 +2327,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L074 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L074"
  },
  "HK_2024_K517": {
@@ -2392,7 +2359,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K517 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K517"
  },
  "HK_2025_L221": {
@@ -2424,7 +2391,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L221 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L221"
  },
  "HK_2023_J231": {
@@ -2456,7 +2423,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J231 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J231"
  },
  "HK_2024_K252": {
@@ -2487,7 +2454,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K252 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K252"
  },
  "HK_2024_K397": {
@@ -2518,7 +2485,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K397 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K397"
  },
  "HK_2024_K379": {
@@ -2610,7 +2577,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K306 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K306"
  },
  "HK_2024_K189": {
@@ -2721,7 +2688,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2022_H392 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H392"
  },
  "HK_2024_K480": {
@@ -2752,7 +2719,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K480 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K480"
  },
  "HK_2025_L119": {
@@ -2783,7 +2750,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L119 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L119"
  },
  "HK_2025_L280": {
@@ -2814,7 +2781,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L280 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L280"
  },
  "HK_2025_L169": {
@@ -2845,7 +2812,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L169 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L169"
  },
  "HK_2025_L529": {
@@ -2876,7 +2843,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L529 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L529"
  },
  "HK_2024_K061": {
@@ -2907,7 +2874,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K061 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K061"
  },
  "HK_2025_L230": {
@@ -2939,7 +2906,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L230 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L230"
  },
  "HK_2025_L004": {
@@ -2971,7 +2938,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L004 (5 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L004"
  },
  "HK_2023_J157": {
@@ -3002,7 +2969,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J157 (4 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J157"
  },
  "HK_2023_J427": {
@@ -3033,7 +3000,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J427 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J427"
  },
  "HK_2026_M072": {
@@ -3064,7 +3031,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2026_M072 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M072"
  },
  "HK_2025_L171": {
@@ -3115,7 +3082,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L302 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L302"
  },
  "HK_2026_M068": {
@@ -3146,7 +3113,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2026_M068 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M068"
  },
  "HK_2024_K476": {
@@ -3373,31 +3340,20 @@
   "horse_id": "HK_2025_L448",
   "horse_code": "L448",
   "horse_name": "MR INVINCIBLE",
-  "status": "active_requirement",
+  "status": "cleared",
   "latest_entry": {
-   "record_id": "f9b449ec605362dbaf71ff16a5dd3462df50ab98",
-   "record_type": "flag",
-   "category": "lameness",
+   "record_id": "dcf64b1ab5e22c28f6553ebda75ba82607d7a33c",
+   "record_type": "clearance",
+   "category": "administrative",
    "event_date": "2026-12-02",
    "meeting_id": "HV-20261202",
-   "finding_verbatim": "Was examined by the Veterinary Officer at the Start and found to be lame in its left hind leg. Acting on veterinary advice that MR INVINCIBLE was not suitable to race the horse was withdrawn by order of the Stewards.",
-   "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?RaceDate=20261202"
+   "finding_verbatim": "Official veterinary examination: HKJC vet record Passed Date 07/12/2026 for the 2026-12-02 entry.",
+   "source_url": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L448"
   },
-  "passed_on": null,
-  "open_requirements": [
-   {
-    "record_id": "cfd730b7289148474028313a665530c5fa8336e1",
-    "meeting_id": "HV-20261202",
-    "event_date": "2026-12-02",
-    "requirement": "official vet exam",
-    "remaining": [
-     "official vet exam"
-    ],
-    "source_url": "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?RaceDate=20261202"
-   }
-  ],
+  "passed_on": "2026-12-07",
+  "open_requirements": [],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L448 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L448"
  },
  "HK_2025_L241": {
@@ -3528,7 +3484,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2022_H219 (3 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H219"
  },
  "HK_2025_L023": {
@@ -3580,7 +3536,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2022_H376 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2022_H376"
  },
  "HK_2023_J158": {
@@ -3632,7 +3588,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K336 (4 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K336"
  },
  "HK_2025_L041": {
@@ -3664,7 +3620,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L041 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L041"
  },
  "HK_2022_H173": {
@@ -3756,7 +3712,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2026_M055 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2026_M055"
  },
  "HK_2025_L345": {
@@ -3828,7 +3784,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K005 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K005"
  },
  "HK_2025_L277": {
@@ -3860,7 +3816,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L277 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L277"
  },
  "HK_2024_K473": {
@@ -3891,7 +3847,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2024_K473 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K473"
  },
  "HK_2025_L510": {
@@ -3923,7 +3879,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2025_L510 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L510"
  },
  "HK_2021_G209": {
@@ -4054,7 +4010,7 @@
    }
   ],
   "history_pointer": "records.jsonl rows with horse_id=HK_2023_J532 (2 rows)",
-  "last_checked": "2026-12-07T04:39:33-08:00",
+  "last_checked": "2026-12-07T09:37:10-08:00",
   "vet_page": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2023_J532"
  },
  "HK_2025_L278": {
