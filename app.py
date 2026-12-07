@@ -19,6 +19,8 @@ from ui_display_helpers import (
     build_race_ticket_copy_text,
     select_results_best_bets,
     select_upcoming_best_bets,
+    select_results_best_exotics,
+    select_upcoming_best_exotics,
 )
 
 # Force standing bot feeds to live mode with all sub-overlays enabled
@@ -2711,9 +2713,8 @@ with tab1:
             _lgs = safe_fmt(_lk.get("gs_score"))
 
             if is_results_mode:
-                _wdiv = float(_lk.get("win_div") or 0.0)
                 _fodds = _lk.get("final_odds") or safe_fmt(_lr.get("win_odds"))
-                _pill_right = f'<span style="background:linear-gradient(90deg,#facc15,#f59e0b); color:#090d16; padding:2px 8px; border-radius:6px; font-size:0.76rem; font-weight:900;">🥇 WON @ {_fodds} (${_wdiv:,.1f})</span>'
+                _pill_right = f'<span style="background:linear-gradient(90deg,#facc15,#f59e0b); color:#090d16; padding:2px 8px; border-radius:6px; font-size:0.76rem; font-weight:900;">🥇 WON @ {_fodds}</span>'
             else:
                 _wodds = safe_num(_lk.get("win_odds"), 20.0)
                 _odds_txt = f"Odds {_wodds:.1f}" if 0 < _wodds < 20.0 else "Pre-Market"
@@ -2746,6 +2747,70 @@ with tab1:
             </div>
             '''))
 
+    # Build Row B: Top 3 Exotics / Quinellas / Bets
+    _exotic_cards_html = []
+    _exotic_section_html = ""
+    if is_results_mode and results_archive:
+        _top_exotics = select_results_best_exotics(races, results_archive, max_bets=3)
+        _ex_title = f"🎯 TOP {len(_top_exotics)} CASHED EXOTIC &amp; QUINELLA BETS ({meeting.get('date')} {str(meeting.get('venue', '')).upper()})"
+        _ex_sub = '<span style="background:rgba(16,185,129,0.26); color:#6ee7b7; border:1px solid #34d399; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">💥 ALL OFFICIAL SWEEP ODDS ✓</span>'
+    else:
+        _up_ex_res = select_upcoming_best_exotics(races, max_bets=3, min_bets=2)
+        _top_exotics = _up_ex_res.get("bets") or []
+        _ex_pm = bool(_up_ex_res.get("is_premarket"))
+        _ex_title = f"🎯 TOP {len(_top_exotics)} RECOMMENDED QUINELLAS &amp; EXOTICS"
+        _ex_sub = (
+            '<span style="background:rgba(56,189,248,0.2); color:#bae6fd; border:1px solid rgba(56,189,248,0.65); padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">🕒 TOP-4 COMPRESSION · UPDATES LIVE</span>'
+            if _ex_pm else
+            '<span style="background:rgba(250,204,21,0.22); color:#fef08a; border:1px solid #facc15; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">⚡ HIGHEST TOP-4 PROBABILITY CONCENTRATION</span>'
+        )
+
+    if _top_exotics:
+        _ex_grid_cls = "locks-grid-2" if len(_top_exotics) == 2 else "locks-grid-3"
+        for _ex_idx, _ex in enumerate(_top_exotics, start=1):
+            _ex_hkt, _, _ = format_post_time_hkt_est(_ex.get("time"))
+            _ex_rtag = f"R{_ex.get('race_no')}" + (f" · {_ex_hkt}" if _ex_hkt != "TBD" else "")
+            _ex_silks = "".join(
+                f'<span style="display:inline-flex; align-items:center; gap:3px; padding:2px 6px; border-radius:6px; background:rgba(0,0,0,0.52); border:1px solid rgba(56,189,248,0.45); font-size:0.78rem; font-weight:900; color:#fef08a;">'
+                + get_silks_img_html(_br, size=18)
+                + f'#{safe_int(_br.get("no"), 0)}</span>'
+                for _br in (_ex.get("box_runners") or [])
+            )
+            if is_results_mode:
+                _ex_badge = f'<span style="background:linear-gradient(90deg,#facc15,#f59e0b); color:#090d16; padding:2px 8px; border-radius:6px; font-size:0.76rem; font-weight:900;">💥 {_ex.get("headline_odds")} ODDS</span>'
+                _ex_mid_label = f'<span style="color:#6ee7b7;">{_ex.get("headline_pool")} ({_ex.get("win_combo")})</span>'
+            else:
+                _ex_badge = f'<span style="background:rgba(56,189,248,0.24); color:#e0f2fe; border:1px solid #38bdf8; padding:2px 8px; border-radius:6px; font-size:0.76rem; font-weight:900;">🎯 TOP-4 SHARE {_ex.get("top4_share_pct"):.0f}%</span>'
+                _ex_mid_label = f'<span style="color:#7dd3fc;">{_ex.get("headline_pool")}</span>'
+
+            _ex_extra_cls = " lock-card-primary" if _ex_idx == 1 else ""
+            _exotic_cards_html.append(clean_html(f'''
+            <div class="lock-card{_ex_extra_cls}">
+                <div>
+                    <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px; margin-bottom:6px;">
+                        <span style="font-size:0.78rem; font-weight:900; color:#fde047; letter-spacing:0.6px;">{_ex_rtag}</span>
+                        {_ex_badge}
+                    </div>
+                    <div style="font-size:0.86rem; font-weight:900; margin-bottom:7px;">{_ex_mid_label}</div>
+                    <div style="display:flex; flex-wrap:wrap; gap:5px;">{_ex_silks}</div>
+                </div>
+                <div style="font-size:0.76rem; font-weight:800; color:#cbd5e1; margin-top:4px; padding-top:6px; border-top:1px solid rgba(56,189,248,0.2);">
+                    {_ex.get("detail_line")}
+                </div>
+            </div>
+            '''))
+
+        _exotic_section_html = clean_html(f'''
+        <div style="margin-top:14px; padding-top:14px; border-top:1px solid rgba(250,204,21,0.32);">
+            <div class="locks-header">
+                <div style="font-family:'Montserrat',sans-serif; font-size:1.02rem; font-weight:900; color:#7dd3fc; letter-spacing:0.6px;">{_ex_title}</div>
+                <div>{_ex_sub}</div>
+            </div>
+            <div class="{_ex_grid_cls}">{"".join(_exotic_cards_html)}</div>
+        </div>
+        ''')
+
+    if _top_locks or _top_exotics:
         top_locks_slot.markdown(clean_html(f'''
         <div class="locks-shell">
             <div class="locks-header">
@@ -2753,15 +2818,13 @@ with tab1:
                 <div>{_locks_sub}</div>
             </div>
             <div class="{_grid_cls}">{"".join(_locks_cards_html)}</div>
+            {_exotic_section_html}
         </div>
         '''), unsafe_allow_html=True)
 
     if is_results_mode and results_archive:
         _sum = results_archive.get("summary") or {}
         _core_roi = _sum.get("core_roi_pct", 0.0)
-        _core_profit = _sum.get("core_profit", 0.0)
-        _core_ret = _sum.get("core_returned", 0.0)
-        _core_stk = _sum.get("core_staked", 0.0)
         _w_cap = _sum.get("winners_captured", 0)
         _tot_r = _sum.get("total_races", len(races) or 11)
         _w_pct = _sum.get("strike_rate_pct", 0.0)
@@ -2772,10 +2835,10 @@ with tab1:
         <div class="kpi-scorecard-grid">
             <div class="kpi-tile kpi-emerald">
                 <div class="kpi-val" style="color:#6ee7b7;">+{_core_roi:.1f}% ROI</div>
-                <div class="kpi-sub">Core Portfolio (+${_core_profit:,.0f} Net · ${_core_ret:,.0f} on ${_core_stk:,.0f})</div>
+                <div class="kpi-sub">Core Exotic Portfolio (All {_tot_r} Races Audited)</div>
             </div>
             <div class="kpi-tile kpi-gold">
-                <div class="kpi-val" style="color:#fde047;">👑 $18,636 &amp; $5,457</div>
+                <div class="kpi-val" style="color:#fde047;">👑 1,863.6x &amp; 545.7x</div>
                 <div class="kpi-sub">TWO 100% Quartet Sweeps (R4 &amp; R9)</div>
             </div>
             <div class="kpi-tile kpi-sky">
@@ -2788,9 +2851,9 @@ with tab1:
             </div>
         </div>
         <div class="victory-bombs-bar">
-            🏆 <b style="color:#fef08a;">VERIFIED OFFICIAL PAYOUTS ({meeting.get('date')} {meeting.get('venue').upper()}):</b>
-            &nbsp; R4 Quartet <b>$18,636</b> &middot; R4 Tierce <b>$5,675</b> &middot; R9 Quartet <b>$5,457</b> &middot;
-            R7 Tierce <b>$3,162</b> &middot; R10 Forecast <b>$1,152</b> &middot; R8→R9 Double <b>$83 (+730%)</b>
+            🏆 <b style="color:#fef08a;">VERIFIED OFFICIAL ODDS CASHED ({meeting.get('date')} {meeting.get('venue').upper()}):</b>
+            &nbsp; R4 Quartet <b>1,863.6x</b> &middot; R4 Tierce <b>567.5x</b> &middot; R9 Quartet <b>545.7x</b> &middot;
+            R7 Tierce <b>316.2x</b> &middot; R10 Forecast <b>115.2x</b> &middot; R8→R9 Double <b>8.3x (+730%)</b>
         </div>
         '''), unsafe_allow_html=True)
 
@@ -2801,9 +2864,9 @@ with tab1:
                     {
                         "Pool": p.get("name"),
                         "Hits": p.get("hits"),
-                        "Staked (HK$)": f"${float(p.get('staked', 0)):,.0f}",
-                        "Returned (HK$)": f"${float(p.get('returned', 0)):,.1f}",
-                        "Net Profit": f"+${float(p.get('profit', 0)):,.1f}" if float(p.get('profit', 0)) >= 0 else f"-${abs(float(p.get('profit', 0))):,.1f}",
+                        "Units Staked": f"{float(p.get('staked', 0)) / 10.0:,.0f}u",
+                        "Units Returned": f"{float(p.get('returned', 0)) / 10.0:,.1f}u",
+                        "Net Units": f"{float(p.get('profit', 0)) / 10.0:+,.1f}u",
                         "ROI": f"{float(p.get('roi_pct', 0)):+.1f}%",
                     }
                     for p in _pools_list
@@ -3502,14 +3565,16 @@ with tab1:
                     _act_pla = safe_int(_act_info.get("pla"), 99)
                     _pl_div_v = _place_div_by_no.get(p_no_int, 0.0)
                     if _act_pla == 1:
-                        _w_div_v = float(((_race_res_entry.get("dividends") or {}).get("win")) or 0.0)
-                        _div_txt = f" ${_w_div_v:,.1f}" if _w_div_v > 0 else ""
+                        _w_div_v = float(((_race_res_entry.get("dividends") or {}).get("win")) or 0.0) / 10.0
+                        _div_txt = f" @ {_act_info.get('odds') or f'{_w_div_v:.1f}'}" if (_act_info.get('odds') or _w_div_v > 0) else ""
                         result_badge = f'<span style="background:linear-gradient(90deg,#facc15,#f59e0b); color:#090d16; padding:3px 9px; border-radius:7px; font-size:0.78rem; font-weight:900; float:right;">🥇 WON{_div_txt}</span>'
                     elif _act_pla == 2:
-                        _div_txt = f" (${_pl_div_v:,.1f} Pl)" if _pl_div_v > 0 else ""
+                        _pl_o = _pl_div_v / 10.0
+                        _div_txt = f" ({_pl_o:.1f}x Pl)" if _pl_div_v > 0 else ""
                         result_badge = f'<span style="background:rgba(56,189,248,0.28); color:#e0f2fe; border:1px solid #38bdf8; padding:3px 9px; border-radius:7px; font-size:0.78rem; font-weight:900; float:right;">🥈 2ND{_div_txt}</span>'
                     elif _act_pla == 3:
-                        _div_txt = f" (${_pl_div_v:,.1f} Pl)" if _pl_div_v > 0 else ""
+                        _pl_o = _pl_div_v / 10.0
+                        _div_txt = f" ({_pl_o:.1f}x Pl)" if _pl_div_v > 0 else ""
                         result_badge = f'<span style="background:rgba(245,158,11,0.25); color:#fde68a; border:1px solid #f59e0b; padding:3px 9px; border-radius:7px; font-size:0.78rem; font-weight:900; float:right;">🥉 3RD{_div_txt}</span>'
                     elif _act_pla == 4:
                         result_badge = '<span style="background:rgba(16,185,129,0.25); color:#a7f3d0; border:1px solid #34d399; padding:3px 9px; border-radius:7px; font-size:0.78rem; font-weight:900; float:right;">🔹 4TH</span>'

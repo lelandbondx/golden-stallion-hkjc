@@ -224,6 +224,70 @@ class TestUiDisplayHelpers(unittest.TestCase):
         self.assertGreaterEqual(len(res_pm["picks"]), 2)
         self.assertLessEqual(len(res_pm["picks"]), 3)
 
+    def test_results_best_exotics_returns_pure_odds_without_dollar_signs(self):
+        arch = udh.load_archived_meeting_results("data")[("2026-12-06", "SHA TIN")]
+        mtg = udh.reconstruct_meeting_from_archive(arch, "data")
+        with open(os.path.join(PROJECT_ROOT, "data", "frozen_predictions_20261206.json"), "r", encoding="utf-8") as f:
+            frozen = json.load(f)
+        for race in mtg["races"]:
+            race["processed_runners"] = frozen[f"Sha Tin_R{race['race_no']}"]
+
+        locks = udh.select_results_best_bets(mtg["races"], arch, max_picks=3)
+        exotics = udh.select_results_best_exotics(mtg["races"], arch, max_bets=3)
+        self.assertEqual(len(exotics), 3)
+        # Top 3 cashed exotics on Dec 6 are R4 (1,863.6x Quartet), R9 (545.7x Quartet), R7 (316.2x Tierce)
+        self.assertEqual([e["race_no"] for e in exotics], [4, 9, 7])
+        self.assertEqual(exotics[0]["headline_odds"], "1,863.6x")
+        self.assertEqual(exotics[1]["headline_odds"], "545.7x")
+        self.assertEqual(exotics[2]["headline_odds"], "316.2x")
+
+        # Strict zero '$' sign enforcement across top cards & archive pills
+        for l in locks:
+            self.assertNotIn("$", l["reason"])
+        for e in exotics:
+            self.assertNotIn("$", e["headline_odds"])
+            self.assertNotIn("$", e["detail_line"])
+        for rno_s, r_res in arch["races"].items():
+            self.assertNotIn("$", r_res.get("pill_label", ""))
+            for cb in r_res.get("cashed_badges", []):
+                self.assertNotIn("$", cb.get("label", ""))
+
+    def test_upcoming_best_exotics_ranks_by_top4_compression(self):
+        def mk_ex_race(rno, p_probs, p_odds, vet1=False):
+            return {
+                "race_no": rno,
+                "class_dist": "Class 3 - 1200m",
+                "time": f"2026-12-09T19:{10+rno}:00+08:00",
+                "processed_runners": [
+                    {
+                        "no": i + 1,
+                        "name": f"H{rno}_{i+1}",
+                        "card_rank": i + 1,
+                        "model_prob": pr,
+                        "gs_score": pr * 100.0,
+                        "win_odds": od,
+                        "odds_missing": False,
+                        "has_health_risk": (vet1 and i == 0),
+                    }
+                    for i, (pr, od) in enumerate(zip(p_probs, p_odds))
+                ],
+            }
+
+        races = [
+            mk_ex_race(1, [0.22, 0.16, 0.14, 0.12, 0.04], [2.8, 5.2, 6.5, 8.0, 18.0]),  # compression = 64 - 4 = 60
+            mk_ex_race(2, [0.25, 0.20, 0.15, 0.10, 0.03], [2.1, 4.0, 6.0, 9.0, 22.0], vet1=True),  # vet risk Top2
+            mk_ex_race(3, [0.18, 0.15, 0.12, 0.11, 0.08], [4.5, 6.0, 7.5, 9.0, 12.0]),  # compression = 56 - 8 = 48
+            mk_ex_race(4, [0.24, 0.18, 0.14, 0.11, 0.05], [2.9, 4.8, 6.8, 8.8, 16.0]),  # compression = 67 - 5 = 62
+        ]
+        res = udh.select_upcoming_best_exotics(races, max_bets=3, min_bets=2)
+        self.assertFalse(res["is_premarket"])
+        self.assertEqual(len(res["bets"]), 3)
+        # Healthy races ordered by compression: R4 (62), R1 (60), R3 (48); vet-risk R2 excluded!
+        self.assertEqual([b["race_no"] for b in res["bets"]], [4, 1, 3])
+        for b in res["bets"]:
+            self.assertNotIn("$", b["detail_line"])
+            self.assertEqual(len(b["box_runners"]), 4)
+
 
 if __name__ == "__main__":
     unittest.main()
