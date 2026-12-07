@@ -1,0 +1,1190 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "venue": "Sha Tin",
+  "venue_code": "ST",
+  "going": "GOOD",
+  "course": "C+3 & AWT",
+  "weather": "Official HKJC Dividends Verified",
+  "status": "CLOSED",
+  "final_race_post_hkt": "2026-12-06T18:20:00+08:00",
+  "races_meta": [
+    {
+      "race_no": 1,
+      "time": "2026-12-06T12:45:00+08:00",
+      "class_dist": "Class 5 - 1200m",
+      "track": "ALL WEATHER TRACK",
+      "course": "ALL WEATHER TRACK",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 2,
+      "time": "2026-12-06T13:15:00+08:00",
+      "class_dist": "Class 5 - 1650m",
+      "track": "ALL WEATHER TRACK",
+      "course": "ALL WEATHER TRACK",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 3,
+      "time": "2026-12-06T13:45:00+08:00",
+      "class_dist": "Class 4 - 1200m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 4,
+      "time": "2026-12-06T14:15:00+08:00",
+      "class_dist": "Class 4 - 1200m",
+      "track": "ALL WEATHER TRACK",
+      "course": "ALL WEATHER TRACK",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 5,
+      "time": "2026-12-06T15:05:00+08:00",
+      "class_dist": "Class 4 - 1400m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 6,
+      "time": "2026-12-06T15:35:00+08:00",
+      "class_dist": "Class 3 - 1000m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 7,
+      "time": "2026-12-06T16:05:00+08:00",
+      "class_dist": "Class 4 - 1650m",
+      "track": "ALL WEATHER TRACK",
+      "course": "ALL WEATHER TRACK",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 8,
+      "time": "2026-12-06T16:35:00+08:00",
+      "class_dist": "Class 4 - 1400m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 9,
+      "time": "2026-12-06T17:10:00+08:00",
+      "class_dist": "Class 2 - 1200m",
+      "track": "ALL WEATHER TRACK",
+      "course": "ALL WEATHER TRACK",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 10,
+      "time": "2026-12-06T17:45:00+08:00",
+      "class_dist": "Class 3 - 1650m",
+      "track": "ALL WEATHER TRACK",
+      "course": "ALL WEATHER TRACK",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 11,
+      "time": "2026-12-06T18:20:00+08:00",
+      "class_dist": "Class 3 - 1400m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    }
+  ],
+  "summary": {
+    "total_races": 11,
+    "winners_captured": 7,
+    "pick1_wins": 3,
+    "pick1_places": 7,
+    "q4_hits": 6,
+    "trio5_hits": 3,
+    "tierce5_hits": 3,
+    "f4_hits": 2,
+    "quartet5_hits": 2,
+    "strike_rate_pct": 63.6,
+    "p1_place_rate_pct": 63.6,
+    "core_staked": 3740,
+    "core_returned": 8422.0,
+    "core_profit": 4682.0,
+    "core_roi_pct": 125.2,
+    "pools": [
+      {
+        "name": "Forecast Box (Top 1–4)",
+        "hits": "6/11",
+        "staked": 1320,
+        "returned": 3831.0,
+        "profit": 2511.0,
+        "roi_pct": 190.2
+      },
+      {
+        "name": "First 4 Box (Top 1–5)",
+        "hits": "2/11",
+        "staked": 550,
+        "returned": 1391.0,
+        "profit": 841.0,
+        "roi_pct": 152.9
+      },
+      {
+        "name": "Quinella Box (Top 1–4)",
+        "hits": "6/11",
+        "staked": 660,
+        "returned": 1597.0,
+        "profit": 937.0,
+        "roi_pct": 142.0
+      },
+      {
+        "name": "Quartet Box (Top 1–5)",
+        "hits": "2/11",
+        "staked": 13200,
+        "returned": 24093.0,
+        "profit": 10893.0,
+        "roi_pct": 82.5
+      },
+      {
+        "name": "Tierce Box (Top 1–5)",
+        "hits": "3/11",
+        "staked": 6600,
+        "returned": 9292.0,
+        "profit": 2692.0,
+        "roi_pct": 40.8
+      },
+      {
+        "name": "Trio Box (Top 1–5)",
+        "hits": "3/11",
+        "staked": 1100,
+        "returned": 1485.0,
+        "profit": 385.0,
+        "roi_pct": 35.0
+      },
+      {
+        "name": "Pick 1 Place Anchor",
+        "hits": "7/11",
+        "staked": 110,
+        "returned": 118.0,
+        "profit": 8.0,
+        "roi_pct": 7.3
+      },
+      {
+        "name": "8th Daily Double (R8 #3 → R9 #5)",
+        "hits": "1/1",
+        "staked": 10.0,
+        "returned": 83.0,
+        "profit": 73.0,
+        "roi_pct": 730.0
+      }
+    ]
+  },
+  "races": {
+    "1": {
+      "race_no": 1,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 8,
+          "name": "WINNING NOW",
+          "code": "K532",
+          "odds": "12",
+          "pick_rank": null
+        },
+        {
+          "pla": 2,
+          "no": 10,
+          "name": "SWAGGER BRO",
+          "code": "K089",
+          "odds": "19",
+          "pick_rank": 5
+        },
+        {
+          "pla": 3,
+          "no": 5,
+          "name": "WAVE GARDEN",
+          "code": "K209",
+          "odds": "10",
+          "pick_rank": null
+        },
+        {
+          "pla": 4,
+          "no": 9,
+          "name": "COLOURFUL WINNER",
+          "code": "J312",
+          "odds": "4.3",
+          "pick_rank": 1
+        }
+      ],
+      "dividends": {
+        "win": 123.0,
+        "place": [
+          {
+            "no": 8,
+            "div": 40.0
+          },
+          {
+            "no": 10,
+            "div": 45.5
+          },
+          {
+            "no": 5,
+            "div": 33.5
+          }
+        ],
+        "quinella": 1169.5,
+        "forecast": 1651.0,
+        "trio": 3293.0,
+        "tierce": 18665.0,
+        "first4": 2284.0,
+        "quartet": 70416.0,
+        "double": {}
+      },
+      "hits": {
+        "winner_pick_rank": null,
+        "p1_place": false,
+        "q4_hit": false,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "💠 PICK 5 PLACED ($45.5)",
+          "tier": "blue"
+        }
+      ],
+      "pill_label": "R1 ✓",
+      "pill_tier": "muted"
+    },
+    "2": {
+      "race_no": 2,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 11,
+          "name": "ORIENTAL SURPRISE",
+          "code": "K028",
+          "odds": "2.2",
+          "pick_rank": 1
+        },
+        {
+          "pla": 2,
+          "no": 6,
+          "name": "RATTAN GALAXY",
+          "code": "K143",
+          "odds": "51",
+          "pick_rank": null
+        },
+        {
+          "pla": 3,
+          "no": 14,
+          "name": "GO GO GO",
+          "code": "H196",
+          "odds": "16",
+          "pick_rank": null
+        },
+        {
+          "pla": 4,
+          "no": 12,
+          "name": "MAZING GRACE",
+          "code": "K166",
+          "odds": "11",
+          "pick_rank": null
+        }
+      ],
+      "dividends": {
+        "win": 22.0,
+        "place": [
+          {
+            "no": 11,
+            "div": 11.5
+          },
+          {
+            "no": 6,
+            "div": 148.0
+          },
+          {
+            "no": 14,
+            "div": 40.5
+          }
+        ],
+        "quinella": 654.5,
+        "forecast": 963.0,
+        "trio": 2801.0,
+        "tierce": 10998.0,
+        "first4": 4820.0,
+        "quartet": 83041.0,
+        "double": {
+          "pool": "1ST DOUBLE",
+          "comb": "8/11",
+          "div": 373.5
+        }
+      },
+      "hits": {
+        "winner_pick_rank": 1,
+        "p1_place": true,
+        "q4_hit": false,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "🏆 PICK 1 WON ($22.0)",
+          "tier": "win"
+        }
+      ],
+      "pill_label": "R2 🏆 P1",
+      "pill_tier": "emerald"
+    },
+    "3": {
+      "race_no": 3,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 8,
+          "name": "SPIRITED STEED",
+          "code": "L278",
+          "odds": "9.6",
+          "pick_rank": 4
+        },
+        {
+          "pla": 2,
+          "no": 1,
+          "name": "PRIME ACE",
+          "code": "L443",
+          "odds": "3.1",
+          "pick_rank": 1
+        },
+        {
+          "pla": 3,
+          "no": 3,
+          "name": "JOY N FUN WONDER",
+          "code": "M019",
+          "odds": "17",
+          "pick_rank": null
+        },
+        {
+          "pla": 4,
+          "no": 2,
+          "name": "AURORA PHOENIX",
+          "code": "L452",
+          "odds": "10",
+          "pick_rank": 2
+        }
+      ],
+      "dividends": {
+        "win": 96.5,
+        "place": [
+          {
+            "no": 8,
+            "div": 30.0
+          },
+          {
+            "no": 1,
+            "div": 12.5
+          },
+          {
+            "no": 3,
+            "div": 55.0
+          }
+        ],
+        "quinella": 159.0,
+        "forecast": 431.0,
+        "trio": 622.0,
+        "tierce": 4865.0,
+        "first4": 858.0,
+        "quartet": 27851.0,
+        "double": {
+          "pool": "2ND DOUBLE",
+          "comb": "11/8",
+          "div": 200.0
+        }
+      },
+      "hits": {
+        "winner_pick_rank": 4,
+        "p1_place": true,
+        "q4_hit": true,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "⚡ PICK 4 WON ($96.5)",
+          "tier": "win"
+        },
+        {
+          "label": "🎯 FORECAST $431",
+          "tier": "emerald"
+        },
+        {
+          "label": "🎯 QUINELLA $159.0",
+          "tier": "emerald"
+        },
+        {
+          "label": "🟢 PICK 1 PLACED ($12.5)",
+          "tier": "emerald"
+        }
+      ],
+      "pill_label": "R3 🎯 Q $159",
+      "pill_tier": "emerald"
+    },
+    "4": {
+      "race_no": 4,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 11,
+          "name": "KA YING RADIANCE",
+          "code": "K134",
+          "odds": "9.6",
+          "pick_rank": 4
+        },
+        {
+          "pla": 2,
+          "no": 6,
+          "name": "SAINT JOSE PATCH",
+          "code": "L509",
+          "odds": "8.4",
+          "pick_rank": 2
+        },
+        {
+          "pla": 3,
+          "no": 4,
+          "name": "SPARKLING FELLOW",
+          "code": "K175",
+          "odds": "4.5",
+          "pick_rank": 1
+        },
+        {
+          "pla": 4,
+          "no": 1,
+          "name": "ARMOUR WAR EAGLE",
+          "code": "J039",
+          "odds": "4.8",
+          "pick_rank": 3
+        }
+      ],
+      "dividends": {
+        "win": 96.5,
+        "place": [
+          {
+            "no": 11,
+            "div": 27.0
+          },
+          {
+            "no": 6,
+            "div": 29.0
+          },
+          {
+            "no": 4,
+            "div": 22.5
+          }
+        ],
+        "quinella": 417.5,
+        "forecast": 1074.0,
+        "trio": 951.0,
+        "tierce": 5675.0,
+        "first4": 606.0,
+        "quartet": 18636.0,
+        "double": {
+          "pool": "3RD DOUBLE",
+          "comb": "8/11",
+          "div": 790.0
+        }
+      },
+      "hits": {
+        "winner_pick_rank": 4,
+        "p1_place": true,
+        "q4_hit": true,
+        "trio5_hit": true,
+        "f4_5_hit": true
+      },
+      "cashed_badges": [
+        {
+          "label": "⚡ PICK 4 WON ($96.5)",
+          "tier": "win"
+        },
+        {
+          "label": "👑 100% QUARTET $18,636",
+          "tier": "jackpot"
+        },
+        {
+          "label": "💥 FIRST 4 $606",
+          "tier": "jackpot"
+        },
+        {
+          "label": "🔥 TIERCE $5,675",
+          "tier": "gold"
+        },
+        {
+          "label": "💠 TRIO $951",
+          "tier": "gold"
+        },
+        {
+          "label": "🎯 FORECAST $1,074",
+          "tier": "emerald"
+        },
+        {
+          "label": "🎯 QUINELLA $417.5",
+          "tier": "emerald"
+        },
+        {
+          "label": "🟢 PICK 1 PLACED ($22.5)",
+          "tier": "emerald"
+        }
+      ],
+      "pill_label": "R4 👑 $18,636",
+      "pill_tier": "jackpot"
+    },
+    "5": {
+      "race_no": 5,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 7,
+          "name": "SUNNY DA BEST",
+          "code": "J118",
+          "odds": "8.8",
+          "pick_rank": null
+        },
+        {
+          "pla": 2,
+          "no": 1,
+          "name": "BEAUTY AWARD",
+          "code": "L326",
+          "odds": "4.6",
+          "pick_rank": 1
+        },
+        {
+          "pla": 3,
+          "no": 10,
+          "name": "MIGHTY FIGHTER",
+          "code": "L132",
+          "odds": "3.7",
+          "pick_rank": 2
+        },
+        {
+          "pla": 4,
+          "no": 9,
+          "name": "LUCKY YEAR",
+          "code": "K443",
+          "odds": "5.9",
+          "pick_rank": 4
+        }
+      ],
+      "dividends": {
+        "win": 88.5,
+        "place": [
+          {
+            "no": 7,
+            "div": 29.5
+          },
+          {
+            "no": 1,
+            "div": 17.0
+          },
+          {
+            "no": 10,
+            "div": 14.5
+          }
+        ],
+        "quinella": 225.5,
+        "forecast": 586.0,
+        "trio": 173.0,
+        "tierce": 1978.0,
+        "first4": 223.0,
+        "quartet": 9363.0,
+        "double": {
+          "pool": "4TH DOUBLE",
+          "comb": "11/7",
+          "div": 744.0
+        }
+      },
+      "hits": {
+        "winner_pick_rank": null,
+        "p1_place": true,
+        "q4_hit": false,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "🟢 PICK 1 PLACED ($17.0)",
+          "tier": "emerald"
+        },
+        {
+          "label": "🔹 QP (1,10) $31.5",
+          "tier": "blue"
+        },
+        {
+          "label": "💠 PICK 2 PLACED ($14.5)",
+          "tier": "blue"
+        }
+      ],
+      "pill_label": "R5 🔹 Pl",
+      "pill_tier": "blue"
+    },
+    "6": {
+      "race_no": 6,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 10,
+          "name": "WAVE TREADER",
+          "code": "M140",
+          "odds": "9.8",
+          "pick_rank": null
+        },
+        {
+          "pla": 2,
+          "no": 1,
+          "name": "TYCOON STAR",
+          "code": "M141",
+          "odds": "3.2",
+          "pick_rank": 2
+        },
+        {
+          "pla": 3,
+          "no": 4,
+          "name": "GLOWING PRAISES",
+          "code": "L223",
+          "odds": "16",
+          "pick_rank": 3
+        },
+        {
+          "pla": 4,
+          "no": 6,
+          "name": "THE BLAZING BOLT",
+          "code": "L531",
+          "odds": "33",
+          "pick_rank": 5
+        }
+      ],
+      "dividends": {
+        "win": 98.0,
+        "place": [
+          {
+            "no": 10,
+            "div": 30.5
+          },
+          {
+            "no": 1,
+            "div": 16.0
+          },
+          {
+            "no": 4,
+            "div": 44.0
+          }
+        ],
+        "quinella": 173.5,
+        "forecast": 465.0,
+        "trio": 1051.0,
+        "tierce": 6772.0,
+        "first4": 4373.0,
+        "quartet": 107358.0,
+        "double": {
+          "pool": "5TH DOUBLE",
+          "comb": "7/10",
+          "div": 880.5
+        }
+      },
+      "hits": {
+        "winner_pick_rank": null,
+        "p1_place": false,
+        "q4_hit": false,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "🔹 QP (1,4) $120.5",
+          "tier": "blue"
+        },
+        {
+          "label": "💠 PICK 2 PLACED ($16.0)",
+          "tier": "blue"
+        },
+        {
+          "label": "💠 PICK 3 PLACED ($44.0)",
+          "tier": "blue"
+        }
+      ],
+      "pill_label": "R6 🔹 Pl",
+      "pill_tier": "blue"
+    },
+    "7": {
+      "race_no": 7,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 7,
+          "name": "CHILL KAKA",
+          "code": "J486",
+          "odds": "12",
+          "pick_rank": 4
+        },
+        {
+          "pla": 2,
+          "no": 2,
+          "name": "QUANTUM LEGEND",
+          "code": "L268",
+          "odds": "4",
+          "pick_rank": 2
+        },
+        {
+          "pla": 3,
+          "no": 4,
+          "name": "YODA'S CHOICE",
+          "code": "J146",
+          "odds": "7.9",
+          "pick_rank": 1
+        },
+        {
+          "pla": 4,
+          "no": 12,
+          "name": "CALIFORNIA STAR",
+          "code": "J123",
+          "odds": "9.7",
+          "pick_rank": null
+        }
+      ],
+      "dividends": {
+        "win": 122.0,
+        "place": [
+          {
+            "no": 7,
+            "div": 35.0
+          },
+          {
+            "no": 2,
+            "div": 18.5
+          },
+          {
+            "no": 4,
+            "div": 25.5
+          }
+        ],
+        "quinella": 289.0,
+        "forecast": 844.0,
+        "trio": 360.0,
+        "tierce": 3162.0,
+        "first4": 1421.0,
+        "quartet": 41674.0,
+        "double": {
+          "pool": "6TH DOUBLE",
+          "comb": "10/7",
+          "div": 1004.5
+        }
+      },
+      "hits": {
+        "winner_pick_rank": 4,
+        "p1_place": true,
+        "q4_hit": true,
+        "trio5_hit": true,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "⚡ PICK 4 WON ($122.0)",
+          "tier": "win"
+        },
+        {
+          "label": "🔥 TIERCE $3,162",
+          "tier": "gold"
+        },
+        {
+          "label": "💠 TRIO $360",
+          "tier": "gold"
+        },
+        {
+          "label": "🎯 FORECAST $844",
+          "tier": "emerald"
+        },
+        {
+          "label": "🎯 QUINELLA $289.0",
+          "tier": "emerald"
+        },
+        {
+          "label": "🟢 PICK 1 PLACED ($25.5)",
+          "tier": "emerald"
+        }
+      ],
+      "pill_label": "R7 💥 $3,162",
+      "pill_tier": "gold"
+    },
+    "8": {
+      "race_no": 8,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 3,
+          "name": "GRAND PATCH",
+          "code": "L293",
+          "odds": "6",
+          "pick_rank": 1
+        },
+        {
+          "pla": 2,
+          "no": 1,
+          "name": "MASTER LUCKY",
+          "code": "K582",
+          "odds": "4.5",
+          "pick_rank": 4
+        },
+        {
+          "pla": 3,
+          "no": 14,
+          "name": "HIGH RISE VICTORY",
+          "code": "L128",
+          "odds": "23",
+          "pick_rank": null
+        },
+        {
+          "pla": 4,
+          "no": 6,
+          "name": "NEVER SETTLE",
+          "code": "K417",
+          "odds": "10",
+          "pick_rank": 3
+        }
+      ],
+      "dividends": {
+        "win": 60.0,
+        "place": [
+          {
+            "no": 3,
+            "div": 17.5
+          },
+          {
+            "no": 1,
+            "div": 19.0
+          },
+          {
+            "no": 14,
+            "div": 62.0
+          }
+        ],
+        "quinella": 124.0,
+        "forecast": 270.0,
+        "trio": 1047.0,
+        "tierce": 5091.0,
+        "first4": 2019.0,
+        "quartet": 37997.0,
+        "double": {
+          "pool": "7TH DOUBLE",
+          "comb": "7/3",
+          "div": 609.0
+        }
+      },
+      "hits": {
+        "winner_pick_rank": 1,
+        "p1_place": true,
+        "q4_hit": true,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "🏆 PICK 1 WON ($60.0)",
+          "tier": "win"
+        },
+        {
+          "label": "🎯 FORECAST $270",
+          "tier": "emerald"
+        },
+        {
+          "label": "🎯 QUINELLA $124.0",
+          "tier": "emerald"
+        }
+      ],
+      "pill_label": "R8 🎯 Q $124",
+      "pill_tier": "emerald"
+    },
+    "9": {
+      "race_no": 9,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 5,
+          "name": "BUSTLING CITY",
+          "code": "L210",
+          "odds": "1.7",
+          "pick_rank": 1
+        },
+        {
+          "pla": 2,
+          "no": 2,
+          "name": "TURQUOISE VELOCITY",
+          "code": "K533",
+          "odds": "5.4",
+          "pick_rank": 4
+        },
+        {
+          "pla": 3,
+          "no": 1,
+          "name": "VICTOR THE WINNER",
+          "code": "G404",
+          "odds": "18",
+          "pick_rank": 3
+        },
+        {
+          "pla": 4,
+          "no": 10,
+          "name": "GORGEOUS WIN",
+          "code": "J008",
+          "odds": "22",
+          "pick_rank": 5
+        }
+      ],
+      "dividends": {
+        "win": 17.5,
+        "place": [
+          {
+            "no": 5,
+            "div": 11.5
+          },
+          {
+            "no": 2,
+            "div": 16.0
+          },
+          {
+            "no": 1,
+            "div": 36.5
+          }
+        ],
+        "quinella": 41.0,
+        "forecast": 60.0,
+        "trio": 174.0,
+        "tierce": 455.0,
+        "first4": 785.0,
+        "quartet": 5457.0,
+        "double": {
+          "pool": "8TH DOUBLE",
+          "comb": "3/5",
+          "div": 83.0
+        }
+      },
+      "hits": {
+        "winner_pick_rank": 1,
+        "p1_place": true,
+        "q4_hit": true,
+        "trio5_hit": true,
+        "f4_5_hit": true
+      },
+      "cashed_badges": [
+        {
+          "label": "🏆 PICK 1 WON ($17.5)",
+          "tier": "win"
+        },
+        {
+          "label": "👑 100% QUARTET $5,457",
+          "tier": "jackpot"
+        },
+        {
+          "label": "💥 FIRST 4 $785",
+          "tier": "jackpot"
+        },
+        {
+          "label": "🔥 TIERCE $455",
+          "tier": "gold"
+        },
+        {
+          "label": "💠 TRIO $174",
+          "tier": "gold"
+        },
+        {
+          "label": "🎯 FORECAST $60",
+          "tier": "emerald"
+        },
+        {
+          "label": "🎯 QUINELLA $41.0",
+          "tier": "emerald"
+        },
+        {
+          "label": "⚡ 8TH DOUBLE (3/5) $83.0",
+          "tier": "emerald"
+        }
+      ],
+      "pill_label": "R9 👑 $5,457",
+      "pill_tier": "jackpot"
+    },
+    "10": {
+      "race_no": 10,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 1,
+          "name": "SKY VINO",
+          "code": "K054",
+          "odds": "9.3",
+          "pick_rank": 2
+        },
+        {
+          "pla": 2,
+          "no": 12,
+          "name": "NEZHA",
+          "code": "K494",
+          "odds": "15",
+          "pick_rank": 4
+        },
+        {
+          "pla": 3,
+          "no": 11,
+          "name": "ANOTHER ZONDA",
+          "code": "K176",
+          "odds": "22",
+          "pick_rank": null
+        },
+        {
+          "pla": 4,
+          "no": 3,
+          "name": "ENDEARED",
+          "code": "H161",
+          "odds": "37",
+          "pick_rank": null
+        }
+      ],
+      "dividends": {
+        "win": 93.5,
+        "place": [
+          {
+            "no": 1,
+            "div": 29.5
+          },
+          {
+            "no": 12,
+            "div": 41.5
+          },
+          {
+            "no": 11,
+            "div": 61.0
+          }
+        ],
+        "quinella": 566.5,
+        "forecast": 1152.0,
+        "trio": 2358.0,
+        "tierce": 18204.0,
+        "first4": 24781.0,
+        "quartet": 354826.0,
+        "double": {
+          "pool": "9TH DOUBLE",
+          "comb": "5/1",
+          "div": 132.5
+        }
+      },
+      "hits": {
+        "winner_pick_rank": 2,
+        "p1_place": false,
+        "q4_hit": true,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "⚡ PICK 2 WON ($93.5)",
+          "tier": "win"
+        },
+        {
+          "label": "🎯 FORECAST $1,152",
+          "tier": "emerald"
+        },
+        {
+          "label": "🎯 QUINELLA $566.5",
+          "tier": "emerald"
+        }
+      ],
+      "pill_label": "R10 🎯 Q $566",
+      "pill_tier": "emerald"
+    },
+    "11": {
+      "race_no": 11,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 5,
+          "name": "RIDING TOGETHER",
+          "code": "K081",
+          "odds": "6.7",
+          "pick_rank": null
+        },
+        {
+          "pla": 2,
+          "no": 3,
+          "name": "CELESTIAL HERO",
+          "code": "K363",
+          "odds": "15",
+          "pick_rank": 5
+        },
+        {
+          "pla": 3,
+          "no": 9,
+          "name": "THUNDER KIT",
+          "code": "L121",
+          "odds": "10",
+          "pick_rank": 2
+        },
+        {
+          "pla": 4,
+          "no": 7,
+          "name": "EVERYONE'S STAR",
+          "code": "K172",
+          "odds": "9.1",
+          "pick_rank": null
+        }
+      ],
+      "dividends": {
+        "win": 67.0,
+        "place": [
+          {
+            "no": 5,
+            "div": 25.5
+          },
+          {
+            "no": 3,
+            "div": 50.5
+          },
+          {
+            "no": 9,
+            "div": 32.0
+          }
+        ],
+        "quinella": 504.5,
+        "forecast": 874.0,
+        "trio": 1888.0,
+        "tierce": 5738.0,
+        "first4": 2250.0,
+        "quartet": 48492.0,
+        "double": {
+          "pool": "10TH DOUBLE",
+          "comb": "1/5",
+          "div": 552.5
+        }
+      },
+      "hits": {
+        "winner_pick_rank": null,
+        "p1_place": false,
+        "q4_hit": false,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "🔹 QP (3,9) $216.0",
+          "tier": "blue"
+        },
+        {
+          "label": "💠 PICK 2 PLACED ($32.0)",
+          "tier": "blue"
+        },
+        {
+          "label": "💠 PICK 5 PLACED ($50.5)",
+          "tier": "blue"
+        }
+      ],
+      "pill_label": "R11 🔹 Pl",
+      "pill_tier": "blue"
+    }
+  }
+}
