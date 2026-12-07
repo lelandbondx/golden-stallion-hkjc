@@ -2,12 +2,12 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-07T20:39:52+08:00",
-  "run_time_utc": "2026-12-07T12:39:52+00:00",
-  "source_last_run": "2026-12-07T04:39:33-08:00",
+  "run_time_hkt": "2026-12-08T01:37:19+08:00",
+  "run_time_utc": "2026-12-07T17:37:19+00:00",
+  "source_last_run": "2026-12-07T09:37:10-08:00",
   "row_counts": {
-    "records.jsonl": 391,
-    "records.csv": 391,
+    "records.jsonl": 395,
+    "records.csv": 395,
     "horses_latest.json": 168,
     "schema.md": 1,
     "meetings/HV-20261104.json": 1,
@@ -25,7 +25,7 @@
   "meetings_covered": [
     {
       "meeting_id": "HV-20261104",
-      "records_in_jsonl": 33,
+      "records_in_jsonl": 34,
       "has_meeting_file": true
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "meeting_id": "HV-20261202",
-      "records_in_jsonl": 20,
+      "records_in_jsonl": 21,
       "has_meeting_file": true
     },
     {
@@ -60,7 +60,7 @@
     },
     {
       "meeting_id": "ST-20261122",
-      "records_in_jsonl": 38,
+      "records_in_jsonl": 40,
       "has_meeting_file": true
     },
     {
@@ -115,7 +115,7 @@
     "horses_snapshot_count": 168,
     "meeting_files": 11,
     "reviewed_meetings_in_state": 10,
-    "open_items": 67,
+    "open_items": 63,
     "records_without_meeting": 114,
     "meeting_ids_in_records_missing_file": [
       "ST-20261028"
@@ -224,9 +224,9 @@
       }
     ],
     "last_open_item_recheck": {
-      "at": "2026-12-07T04:39:33-08:00",
+      "at": "2026-12-07T09:37:10-08:00",
       "horses_rechecked": 68,
-      "result": "Re-read HKJC ovehorse pages for all 68 open/pending horses (HTTP 200 all; 20 show 'No information is found', unchanged from 6 Dec). No new Passed Dates, no new vet flags. Barrier trial 07/12/2026 (Conghua): LIVE WIRE (L142, Batch 2) Passed and SUPER GOLDENDRAGON (K458, Batch 7) Passed -> barrier trial requirement_met recorded; both still owe official vet exam. 04/12, 03/12, 01/12 trial pages: no new open-item results (SUPER STRONG KID 04/12 fail already in ledger). Awesome Fluke stalls test still unpublished."
+      "result": "Re-read ovehorse for all 68; new Passed Date 07/12/2026 for K458, K902, L142, L448 -> vet exam clearances recorded (all requirements closed). Awesome Fluke stalls test still unpublished."
     },
     "next_meeting": {
       "id": "HV-20261209",
@@ -264,14 +264,6 @@
       "horse_name": "TELECOM POWER",
       "remaining": [
         "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-04"
-    },
-    {
-      "horse_id": "HK_2025_L142",
-      "horse_name": "LIVE WIRE",
-      "remaining": [
         "official vet exam"
       ],
       "since": "2026-11-04"
@@ -487,22 +479,6 @@
         "official vet exam"
       ],
       "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2024_K458",
-      "horse_name": "SUPER GOLDENDRAGON",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2024_K902",
-      "horse_name": "DOCKLANDS",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-21"
     },
     {
       "horse_id": "HK_2024_K180",
@@ -724,14 +700,6 @@
       "since": "2026-12-02"
     },
     {
-      "horse_id": "HK_2025_L448",
-      "horse_name": "MR INVINCIBLE",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-02"
-    },
-    {
       "horse_id": "HK_2025_L041",
       "horse_name": "LUCKY CANDY",
       "remaining": [
@@ -820,9 +788,9 @@
     }
   ],
   "sha256": {
-    "records.jsonl": "08a1b97bcada2a22c3a3d21c7d6f1019e9312528996df28e8935ca69c46b98d6",
-    "records.csv": "3b28950bd86c773b5f8c31b7f16a3309c4df05e68ad7a75aa4afed66166a88d8",
-    "horses_latest.json": "6245dbc52bbce1ffbccec8315d4060d86a53aec9253d6356939d7c48c61c9f83",
+    "records.jsonl": "2f83f08aa58609fa7bf8380e3e01f3ee59a5b97d222b56e76392005590d378c9",
+    "records.csv": "05bbd689aa9432939f279ead3ef62231061b4ee665622e75e6fe7e105cf77d4f",
+    "horses_latest.json": "d9d06109518f85dd73bb44a436e8490fff20b35afa4702c256cd14d547cb0106",
     "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
     "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
     "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
