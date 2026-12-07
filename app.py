@@ -555,18 +555,73 @@ st.markdown("""
         box-shadow: 0 0 22px rgba(250, 204, 21, 0.16), 0 10px 26px rgba(0, 0, 0, 0.5);
     }
 
-    @media (min-width: 769px) {
-        .meta-stat-panel {
-            min-height: 118px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
+    .ticket-group {
+        display: inline-flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+        margin: 3px 12px 3px 0;
+        vertical-align: middle;
+    }
+
+    .ticket-lbl {
+        color: #cbd5e1 !important;
+        font-weight: 800;
+        white-space: nowrap;
+        font-size: 0.92rem;
+    }
+
+    .meta-stat-grid {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 12px;
+        align-items: stretch;
+        margin: 8px 0 12px 0;
+    }
+
+    .meta-stat-grid .tech-panel {
+        margin: 0 !important;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 16px 14px !important;
+    }
+
+    .picks-row1-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        align-items: stretch;
+        margin: 6px 0 14px 0;
+    }
+
+    .picks-row2-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+        align-items: stretch;
+        margin: 0 0 14px 0;
+    }
+
+    .picks-row1-grid .tech-panel,
+    .picks-row2-grid .tech-panel {
+        margin: 0 !important;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    @media (max-width: 768px) {
+        .meta-stat-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
         }
-        .pick-row1-card {
-            min-height: 258px;
-        }
-        .pick-row2-card {
-            min-height: 250px;
+        .picks-row1-grid,
+        .picks-row2-grid {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 10px;
         }
     }
 
@@ -1254,7 +1309,13 @@ def format_horse_link(runner, prefix="", show_arrow=True, show_silks=True, silks
         prefix_str = prefix
     arrow_html = '<span class="hkjc-link-arrow">↗</span>' if show_arrow else ''
     silks_html = get_silks_img_html(runner, size=silks_size) if show_silks else ''
-    return f'{silks_html}<a href="{url}" target="_blank" rel="noopener noreferrer" class="horse-profile-link" title="View Official HKJC Horse Profile">{prefix_str}{name}{arrow_html}</a>'
+    full_label = f"{prefix_str}{name}"
+    if show_arrow and " " in full_label:
+        head_lbl, tail_lbl = full_label.rsplit(" ", 1)
+        linked_text = f'{head_lbl} <span style="white-space:nowrap;">{tail_lbl}{arrow_html}</span>'
+    else:
+        linked_text = f'<span style="white-space:nowrap;">{full_label}{arrow_html}</span>' if show_arrow else full_label
+    return f'{silks_html}<a href="{url}" target="_blank" rel="noopener noreferrer" class="horse-profile-link" title="View Official HKJC Horse Profile">{linked_text}</a>'
 
 def format_post_time_hkt_est(iso_str):
     """
@@ -1333,24 +1394,23 @@ with tab1:
     first_post_time = races[0].get('time') if races and len(races) > 0 else None
     hkt_fp, est_fp, comb_fp = format_post_time_hkt_est(first_post_time)
 
-    col_st1, col_st2, col_st3, col_st4, col_st5 = st.columns(5)
-    with col_st1:
-        st.markdown('<div class="tech-panel border-accent-blue meta-stat-panel"><div class="data-label" style="color:#38bdf8; font-weight:800;">Venue</div><div class="data-value" style="color:#ffffff; font-weight:800;">{}</div></div>'.format(meeting.get('venue')), unsafe_allow_html=True)
-    with col_st2:
-        st.markdown('<div class="tech-panel border-accent-blue meta-stat-panel"><div class="data-label" style="color:#38bdf8; font-weight:800;">Date</div><div class="data-value" style="color:#ffffff; font-weight:800;">{}</div></div>'.format(meeting.get('date')), unsafe_allow_html=True)
-    with col_st3:
-        going_display = meeting.get('going') or 'GOOD'
-        course_display = meeting.get('course') or ''
-        if course_display and course_display not in going_display:
-            cond_label = f"{going_display} ({course_display} Course)" if not any(w in course_display.upper() for w in ["COURSE", "TRACK", "AWT"]) else f"{going_display} ({course_display})"
-        else:
-            cond_label = going_display
-        st.markdown('<div class="tech-panel border-accent-gold meta-stat-panel"><div class="data-label" style="color:#38bdf8; font-weight:800;">Track Conditions</div><div class="data-value" style="color:#ffffff; font-weight:800;">{}</div></div>'.format(cond_label), unsafe_allow_html=True)
-    with col_st4:
-        st.markdown('<div class="tech-panel border-accent-blue meta-stat-panel"><div class="data-label" style="color:#38bdf8; font-weight:800;">Weather</div><div class="data-value" style="color:#ffffff; font-weight:800;">{}</div></div>'.format(meeting.get('weather')), unsafe_allow_html=True)
-    with col_st5:
-        post_label = f"{hkt_fp}<br><span style='font-size:0.80rem; color:#94a3b8;'>({est_fp})</span>" if hkt_fp != "TBD" else "TBD"
-        st.markdown('<div class="tech-panel border-accent-blue meta-stat-panel"><div class="data-label" style="color:#38bdf8; font-weight:800;">🕒 Race 1 Post</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:1.0rem; line-height:1.2;">{}</div></div>'.format(post_label), unsafe_allow_html=True)
+    going_display = meeting.get('going') or 'GOOD'
+    course_display = meeting.get('course') or ''
+    if course_display and course_display not in going_display:
+        cond_label = f"{going_display} ({course_display} Course)" if not any(w in course_display.upper() for w in ["COURSE", "TRACK", "AWT"]) else f"{going_display} ({course_display})"
+    else:
+        cond_label = going_display
+    post_label = f"{hkt_fp}<br><span style='font-size:0.80rem; color:#94a3b8;'>({est_fp})</span>" if hkt_fp != "TBD" else "TBD"
+
+    st.markdown(clean_html(f'''
+    <div class="meta-stat-grid">
+        <div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">Venue</div><div class="data-value" style="color:#ffffff; font-weight:800;">{meeting.get('venue')}</div></div>
+        <div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">Date</div><div class="data-value" style="color:#ffffff; font-weight:800;">{meeting.get('date')}</div></div>
+        <div class="tech-panel border-accent-gold"><div class="data-label" style="color:#38bdf8; font-weight:800;">Track Conditions</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:1.06rem; line-height:1.25;">{cond_label}</div></div>
+        <div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">Weather</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:1.06rem; line-height:1.25;">{meeting.get('weather')}</div></div>
+        <div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">🕒 Race 1 Post</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:1.0rem; line-height:1.2;">{post_label}</div></div>
+    </div>
+    '''), unsafe_allow_html=True)
 
     # Veterinary Data Staleness Banner (warns if vet_records.json scraped_at is older than 24h on race day or older than latest declarations)
     try:
@@ -3198,7 +3258,7 @@ with tab1:
                     except Exception:
                         pass
                 if t_cd_nos:
-                    tierce_cd_pill = f' &nbsp; <span style="color:#cbd5e1; font-weight:700;">💎 Tierce Class-Dropper:</span> <span class="ticket-pill">{", ".join(_ticket_no_pill(n) for n in t_cd_nos)}</span>'
+                    tierce_cd_pill = f'<span class="ticket-group"><span class="ticket-lbl">💎 Tierce Class-Dropper:</span> <span class="ticket-pill">{", ".join(_ticket_no_pill(n) for n in t_cd_nos)}</span></span>'
 
             _race_res_entry = _archive_races_map.get(str(race.get("race_no"))) if is_results_mode else None
             _actual_by_no = {}
@@ -3245,15 +3305,18 @@ with tab1:
             st.markdown(clean_html(f'''
             <div class="ticket-bar-vip">
                 <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
-                    <div style="color:#f8fafc; line-height:1.9;">
-                        <b style="font-size:1.02rem; color:#fde047; letter-spacing:0.5px;">🎫 OFFICIAL WINDOW TICKETS:</b> &nbsp;
-                        <span style="color:#cbd5e1; font-weight:700;">⚡ Direct 1–2 Q:</span> <span class="ticket-pill">{q_direct_str}</span> &nbsp;
-                        <span style="color:#cbd5e1; font-weight:700;">🎯 Quinella Box (1–4):</span> <span class="ticket-pill">{q_box4_str}</span> &nbsp;
-                        <span style="color:#cbd5e1; font-weight:700;">✨ Core 1–3:</span> <span class="ticket-pill">{q_box3_str}</span> &nbsp;
-                        <span style="color:#cbd5e1; font-weight:700;">💠 Trio / First 4 Box (1–5):</span> <span class="ticket-pill">{trio_pill_str}</span> &nbsp;
-                        <span style="color:#cbd5e1; font-weight:700;">💣 Dual-Stake:</span> <span class="ticket-pill">Anchor {_ticket_runner_pill(best)} + Sleeper {_ticket_runner_pill(fifth)}</span>{tierce_cd_pill}
+                    <div style="color:#f8fafc; line-height:1.6;">
+                        <div style="font-size:1.02rem; font-weight:900; color:#fde047; letter-spacing:0.5px; margin-bottom:6px;">🎫 OFFICIAL WINDOW TICKETS</div>
+                        <div style="display:flex; flex-wrap:wrap; align-items:center;">
+                            <span class="ticket-group"><span class="ticket-lbl">⚡ Direct 1–2 Q:</span> <span class="ticket-pill">{q_direct_str}</span></span>
+                            <span class="ticket-group"><span class="ticket-lbl">🎯 Quinella Box (1–4):</span> <span class="ticket-pill">{q_box4_str}</span></span>
+                            <span class="ticket-group"><span class="ticket-lbl">✨ Core 1–3:</span> <span class="ticket-pill">{q_box3_str}</span></span>
+                            <span class="ticket-group"><span class="ticket-lbl">💠 Trio / First 4 (1–5):</span> <span class="ticket-pill">{trio_pill_str}</span></span>
+                            <span class="ticket-group"><span class="ticket-lbl">💣 Dual-Stake:</span> <span class="ticket-pill">Anchor {_ticket_runner_pill(best)} + Sleeper {_ticket_runner_pill(fifth)}</span></span>
+                            {tierce_cd_pill}
+                        </div>
                     </div>
-                    <div>{stake_badge}</div>
+                    <div style="margin-top:4px;">{stake_badge}</div>
                 </div>
             </div>
             '''), unsafe_allow_html=True)
@@ -3326,35 +3389,40 @@ with tab1:
 
                 return clean_html(f'''
                 <div class="{card_cls}" style="{check_highlight(pick_row, search_term)}">
-                    {result_badge}{get_match_badge(pick_row, search_term)}
-                    <div class="data-label" style="color:{label_col}; font-size:0.84rem; font-weight:800;">{role_title}</div>
-                    <div style="display:flex; align-items:center; gap:12px; margin-top:6px;">
-                        {silk_pod_html}
-                        <div class="data-value" style="font-size:{title_size}; line-height:1.25; color:#ffffff; font-weight:900; word-break:normal; overflow-wrap:break-word;">{format_horse_link(pick_row, '', show_silks=False)}</div>
+                    <div>
+                        {result_badge}{get_match_badge(pick_row, search_term)}
+                        <div class="data-label" style="color:{label_col}; font-size:0.84rem; font-weight:800;">{role_title}</div>
+                        <div style="display:flex; align-items:center; gap:12px; margin-top:6px;">
+                            {silk_pod_html}
+                            <div class="data-value" style="font-size:{title_size}; line-height:1.25; color:#ffffff; font-weight:900; word-break:normal; overflow-wrap:break-word;">{format_horse_link(pick_row, '', show_silks=False)}</div>
+                        </div>
+                        <div class="data-value" style="font-size:0.92rem; color:#cbd5e1; margin-top:10px;">
+                            J: <span style="color:#ffffff; font-weight:800;">{pick_row.get('jockey', 'Unknown')}</span> &middot; T: <span style="color:#ffffff; font-weight:800;">{pick_row.get('trainer', 'Unknown')}</span>
+                            <br><span style="color:#94a3b8;">Odds:</span> <span style="color:{label_col}; font-weight:900;">{safe_fmt(pick_row.get('win_odds'))}</span>{get_shift_badge(pick_row)}
+                        </div>
                     </div>
-                    <div class="data-value" style="font-size:0.92rem; color:#cbd5e1; margin-top:10px;">
-                        J: <span style="color:#ffffff; font-weight:800;">{pick_row.get('jockey', 'Unknown')}</span> &middot; T: <span style="color:#ffffff; font-weight:800;">{pick_row.get('trainer', 'Unknown')}</span>
-                        <br><span style="color:#94a3b8;">Odds:</span> <span style="color:{label_col}; font-weight:900;">{safe_fmt(pick_row.get('win_odds'))}</span>{get_shift_badge(pick_row)}
+                    <div>
+                        <div class="data-value" style="font-size:0.94rem; margin-top:10px; color:{label_col}; font-weight:800;">{stat_line}</div>
+                        <div class="conf-bar-track"><div class="{bar_fill_cls}" style="width:{conf_val}%;"></div></div>
+                        <div style="font-size:0.78rem; margin-top:8px; padding-top:6px; border-top:1px solid rgba(56,189,248,0.25); color:#cbd5e1; line-height:1.35;">🏥 <b>Vet:</b> {_pick_card_vet_summary(pick_row)}</div>
                     </div>
-                    <div class="data-value" style="font-size:0.94rem; margin-top:10px; color:{label_col}; font-weight:800;">{stat_line}</div>
-                    <div class="conf-bar-track"><div class="{bar_fill_cls}" style="width:{conf_val}%;"></div></div>
-                    <div style="font-size:0.78rem; margin-top:8px; padding-top:6px; border-top:1px solid rgba(56,189,248,0.25); color:#cbd5e1; line-height:1.35;">🏥 <b>Vet:</b> {_pick_card_vet_summary(pick_row)}</div>
                 </div>
                 ''')
 
-            row_top1, row_top2 = st.columns(2)
-            with row_top1:
-                st.markdown(_render_pick_card_html(best, 1, "👑 PICK 1 — WINNING HORSE"), unsafe_allow_html=True)
-            with row_top2:
-                st.markdown(_render_pick_card_html(second, 2, "⚡ PICK 2 — EXACTA / QUINELLA"), unsafe_allow_html=True)
-
-            row_bot1, row_bot2, row_bot3 = st.columns(3)
-            with row_bot1:
-                st.markdown(_render_pick_card_html(third, 3, "💠 PICK 3 — TRIO PODIUM"), unsafe_allow_html=True)
-            with row_bot2:
-                st.markdown(_render_pick_card_html(fourth, 4, "🎯 PICK 4 — Q-BOX KEY"), unsafe_allow_html=True)
-            with row_bot3:
-                st.markdown(_render_pick_card_html(fifth, 5, "💣 PICK 5 — SLEEPER", show_ev=True), unsafe_allow_html=True)
+            row1_html = (
+                '<div class="picks-row1-grid">'
+                + _render_pick_card_html(best, 1, "👑 PICK 1 — WINNING HORSE")
+                + _render_pick_card_html(second, 2, "⚡ PICK 2 — EXACTA / QUINELLA")
+                + '</div>'
+            )
+            row2_html = (
+                '<div class="picks-row2-grid">'
+                + _render_pick_card_html(third, 3, "💠 PICK 3 — TRIO PODIUM")
+                + _render_pick_card_html(fourth, 4, "🎯 PICK 4 — Q-BOX KEY")
+                + _render_pick_card_html(fifth, 5, "💣 PICK 5 — SLEEPER", show_ev=True)
+                + '</div>'
+            )
+            st.markdown(row1_html + row2_html, unsafe_allow_html=True)
 
             # Expandable Official HKJC Veterinary Records block immediately under the 5 predicted pick cards
             try:
