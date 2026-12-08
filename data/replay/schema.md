@@ -207,3 +207,10 @@ Appended 2026-12-06 (HKT) with the Sha Tin 6 Dec 2026 meeting (`2026-12-06_ST`, 
 - **Protest (R11).** `finish` holds the official amended placings: RIDING TOGETHER `1` and CELESTIAL HERO `2`. Celestial Hero crossed the line first and was relegated on a sustained protest/objection, and `note` says so. `win_odds` and the LBW-derived margins in `note` are copied as published.
 - **Dead heat / non-finisher.** `finish` = `11 DH` for the R11 dead heat. `finish` = `PU` for R7 ANOTHER WORLD (pulled up). Its `horse_last_400m_sec` is blank because the last DisplaySectionalTime segment of a non-finisher is partial.
 - **Vet wording.** "Substantial amount of blood in the trachea" (endoscopy) is not a bled-from-both-nostrils finding. "Roarer ... previously reported", irregular heart rhythm, and unacceptable or disappointing performance appear in `vet_finding`/`clearance_required` as the official text only. No diagnosis or restriction is inferred from video, flags or surface.
+
+## 2026-12-09 audit: manifest checksums and added rows
+
+Appended 2026-12-09 (HKT) ahead of the Happy Valley meeting of 9 Dec 2026. No columns changed (schema_version 2).
+
+- **`manifest.json` → `sha256`**: object mapping each data file name in `data/replay/` (`all_trip_notes.csv`, every per-meeting CSV and JSON, `latest.json`) to the lowercase hex SHA-256 of the file bytes exactly as stored on `trial-data`. It's verified after push by re-downloading from the branch. Documentation files (`schema.md`, `schema.json`, `README.md`) are not listed.
+- **18 rows added** for horses declared on 9 Dec HV whose latest run in the stored window had no row: 16 had no row at all, and 2 (ALWAYS FLUKE 2026-11-18, HAPPY BRETHREN 2026-11-22) had only an older row. They use the same method and markers as the 2026-12-06 audit, with `[2026-12-09 audit: ...]` in `note`. The 2026-12-06 rules (canonical flags, own-entry official tokens, `strong_closer` sectional rule, blank `clearance_required` unless officially mandated) apply unchanged.
