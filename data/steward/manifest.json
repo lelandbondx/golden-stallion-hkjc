@@ -2,12 +2,12 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-08T01:37:19+08:00",
-  "run_time_utc": "2026-12-07T17:37:19+00:00",
-  "source_last_run": "2026-12-07T09:37:10-08:00",
+  "run_time_hkt": "2026-12-08T20:51:37+08:00",
+  "run_time_utc": "2026-12-08T12:51:37+00:00",
+  "source_last_run": "2026-12-08T04:51:01-08:00",
   "row_counts": {
-    "records.jsonl": 395,
-    "records.csv": 395,
+    "records.jsonl": 396,
+    "records.csv": 396,
     "horses_latest.json": 168,
     "schema.md": 1,
     "meetings/HV-20261104.json": 1,
@@ -60,7 +60,7 @@
     },
     {
       "meeting_id": "ST-20261122",
-      "records_in_jsonl": 40,
+      "records_in_jsonl": 41,
       "has_meeting_file": true
     },
     {
@@ -115,7 +115,7 @@
     "horses_snapshot_count": 168,
     "meeting_files": 11,
     "reviewed_meetings_in_state": 10,
-    "open_items": 63,
+    "open_items": 62,
     "records_without_meeting": 114,
     "meeting_ids_in_records_missing_file": [
       "ST-20261028"
@@ -224,20 +224,20 @@
       }
     ],
     "last_open_item_recheck": {
-      "at": "2026-12-07T09:37:10-08:00",
-      "horses_rechecked": 68,
-      "result": "Re-read ovehorse for all 68; new Passed Date 07/12/2026 for K458, K902, L142, L448 -> vet exam clearances recorded (all requirements closed). Awesome Fluke stalls test still unpublished."
+      "at": "2026-12-08T04:51:01-08:00",
+      "horses_rechecked": 64,
+      "result": "Mandatory 07:30 ET recheck. No new meeting since ST-20261206 (fixture: no 07/12 or 08/12 meeting; next HV night Wed 09/12/2026). Barrier trial 08/12/2026 Sha Tin AWT Batch 3: REBORN HERO (L458) Result Passed -> requirement_met, cleared (only requirement was barrier trial). No other open-item horse in 07/12 or 08/12 barrier trials. Vet database as at Tue 08/12/2026: no new Passed On for open horses that are listed. 16 per-horse ovehorse URLs redirect to otherhorse (form records) and 2 ovehorse pages say No information is found (L458, L529); those horses are also absent from the vet database, so their vet Passed On could not be re-read (known gap). Awesome Fluke stalls test still unpublished."
     },
     "next_meeting": {
       "id": "HV-20261209",
       "date": "2026-12-09",
       "venue": "HV",
       "session": "night",
-      "verified_at": "2026-12-07T04:39:33-08:00",
-      "source": "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=12 (9 Dec: HV night, calendar cell alt HV/N) + RaceCard.aspx?RaceDate=2026/12/09&Racecourse=HV (R1 18:30 ... R9 22:55)",
+      "verified_at": "2026-12-08T04:51:01-08:00",
+      "source": "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=12 (9 Dec: HV night) + RaceCard.aspx?RaceDate=2026/12/09&Racecourse=HV (R1-R9) + starter PDF data as at 11:30 on 08 Dec 2026",
       "card_published": true,
       "verified": true,
-      "declared_cross_match": "Racecard published (9 races, 12 runners each; RaceNo 10/11 empty). Cross-match by brand code vs horses_latest.json at 2026-12-07T04:39:33-08:00: declared runners with open items: AWESOME FLUKE J050 (R9 no.6; stalls test, result still unpublished) and ON THE WAY L154 (R8 no.1; pending epiglottic entrapment 14/11/2026, vet page Passed Date '-'). No standbys on racecard; vet-records page lists STBY 1 MASSIVE CONTENDER (L113, R9; no open item). Declared-starter vet page (overecord) read."
+      "declared_cross_match": "HV 09/12/2026 racecard re-read (9 races, 12 declared each). Declared with open/pending ledger items: AWESOME FLUKE J050 (R9 no.6, stalls test, result still unpublished) and ON THE WAY L154 (R8 no.1, pending epiglottic entrapment 14/11/2026, Passed On -). Standbys from starter PDF (R1 MAJESTIC DELIGHT; R2 LOVELY MILES, STURDY RUBY; R4 DUKE ATREIDES, NOTTHESILLYONE; R5 STORMI, WELL ENOUGH; R6 PERFECT ONE, FREE PONY; R7 ARMOR GOLDEN EAGLE, KA YING GENERATION; R8 SOVEREIGN FUND, BRAVE STAR; R9 MASSIVE CONTENDER, STUNNING PEACH): none has an open ledger requirement. Declared-starter vet page (overecord) re-read; ON THE WAY epiglottic entrapment still unpassed."
     },
     "upcoming_known": [
       "Awesome Fluke (J050) stalls test ST 16/11/2026: result not published on any page checked (gap)",
@@ -418,14 +418,6 @@
       "horse_name": "SO MY FOLKS",
       "remaining": [
         "compulsory retirement"
-      ],
-      "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2025_L458",
-      "horse_name": "REBORN HERO",
-      "remaining": [
-        "barrier trial"
       ],
       "since": "2026-11-22"
     },
@@ -788,9 +780,9 @@
     }
   ],
   "sha256": {
-    "records.jsonl": "2f83f08aa58609fa7bf8380e3e01f3ee59a5b97d222b56e76392005590d378c9",
-    "records.csv": "05bbd689aa9432939f279ead3ef62231061b4ee665622e75e6fe7e105cf77d4f",
-    "horses_latest.json": "d9d06109518f85dd73bb44a436e8490fff20b35afa4702c256cd14d547cb0106",
+    "records.jsonl": "cc7212439c0a359f8dc8e684487a9b766d373926989c4855386c83696d3022c8",
+    "records.csv": "67a88867dd1aa035a924ac5aed0b18e71d3f1e23d7a801416048223f93009573",
+    "horses_latest.json": "60a9bca56185a625fd2e71da4f1f07adab09c5e72b68e4fde851f6c60fa03016",
     "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
     "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
     "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
@@ -806,5 +798,10 @@
   },
   "repo": "lelandbondx/golden-stallion-hkjc",
   "branch": "trial-data",
-  "remote_folder": "data/steward"
+  "remote_folder": "data/steward",
+  "git": {
+    "branch": "trial-data",
+    "data_commit": "bc956634bbd6b3aba49b96c13ba5de682ef35d85",
+    "note": "Data files records.jsonl, records.csv, horses_latest.json pushed to trial-data data/steward/ only. Manifest follows in its own commit."
+  }
 }
