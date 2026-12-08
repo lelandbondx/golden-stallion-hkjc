@@ -2,8 +2,8 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-08T20:51:37+08:00",
-  "run_time_utc": "2026-12-08T12:51:37+00:00",
+  "run_time_hkt": "2026-12-09T07:42:15+08:00",
+  "run_time_utc": "2026-12-08T23:42:15+00:00",
   "source_last_run": "2026-12-08T04:51:01-08:00",
   "row_counts": {
     "records.jsonl": 396,
@@ -20,7 +20,14 @@
     "meetings/ST-20261114.json": 1,
     "meetings/ST-20261122.json": 1,
     "meetings/ST-20261129.json": 1,
-    "meetings/ST-20261206.json": 1
+    "meetings/ST-20261206.json": 1,
+    "prerace/README.md": 1,
+    "prerace/HV-20261202.json": 1,
+    "prerace/HV-20261202.csv": 126,
+    "prerace/ST-20261206.json": 1,
+    "prerace/ST-20261206.csv": 163,
+    "prerace/HV-20261209.json": 1,
+    "prerace/HV-20261209.csv": 123
   },
   "meetings_covered": [
     {
@@ -794,7 +801,14 @@
     "meetings/ST-20261114.json": "03e8e097d89e42742754e36416b8ddcb2cb75c20c362ffd470bff535723b221b",
     "meetings/ST-20261122.json": "83210239f34da834efad84c2c68bf0ce9ae1814d0ec6133b1ef29bbfd6e5bf23",
     "meetings/ST-20261129.json": "b1632714c09e0e5a0611a052e6a4ef5e3e10bc22e463c9213f346755053118cc",
-    "meetings/ST-20261206.json": "883c8b79c632b008c2678510fb84b0456f7ac361a0e855c081a7fb13f54db118"
+    "meetings/ST-20261206.json": "883c8b79c632b008c2678510fb84b0456f7ac361a0e855c081a7fb13f54db118",
+    "prerace/README.md": "96a5658b969d18a04edb306856212f2c2749e31c9a237574816e5313629bb6ae",
+    "prerace/HV-20261202.json": "bc6ee6eaa2a5936d1efc073777293e77ad55013dbc9b9d950641643dfea7ef05",
+    "prerace/HV-20261202.csv": "f7b1691e5f0fcca678bac5ec5ab43992fcd22963795ca3b665d3ff60bac9a890",
+    "prerace/ST-20261206.json": "ece02636c5bc716b8e18fc4b0a44e48971d76cb54c1e51468ff2c58caf6c2fce",
+    "prerace/ST-20261206.csv": "ba63bdfaa7dc264e315972022c02913bcbae7958411767984a3cb574815bf198",
+    "prerace/HV-20261209.json": "7c1a73c62deef006fbb4f3103b84e24eb1f1ebb415f8742482980f034855710c",
+    "prerace/HV-20261209.csv": "2aaf5f404c878b936b4ff276df20024546eef51cd863684ab73f8534deb30ad1"
   },
   "repo": "lelandbondx/golden-stallion-hkjc",
   "branch": "trial-data",
@@ -803,5 +817,19 @@
     "branch": "trial-data",
     "data_commit": "bc956634bbd6b3aba49b96c13ba5de682ef35d85",
     "note": "Data files records.jsonl, records.csv, horses_latest.json pushed to trial-data data/steward/ only. Manifest follows in its own commit."
+  },
+  "prerace_hv_20261209": {
+    "data_commit": "3f86e5dec5a17e1a8541a9bb570651602250abc9",
+    "rows": 123,
+    "declared": 108,
+    "standbys": 15,
+    "count_note": "HKJC HV 09/12/2026 racecards R1-R9 list 123 unique horses (108 declared + 15 standbys). Withdrawn BOLTZ (R3 #9, scratched 07/12 15:29 HKT; standby GALLANT DESIGN promoted to #9) is recorded only in prerace meta.race_morning_check.withdrawn, not as a row.",
+    "recommended_has_health_risk": 7,
+    "active_requirement_on_card": 1,
+    "ledger_pending_on_card": 1,
+    "official_vet_page_no_information_pending": 48,
+    "new_vet_clearance_or_scratch_since_2026-12-08T20:51:00+08:00": false,
+    "ledger_records_changed": false,
+    "changes_page": "09/12/2026 Happy Valley: R3 BOLTZ scratched / GALLANT DESIGN promoted (07/12 15:29); R1, R2, R4-R9 all --"
   }
 }
