@@ -2759,11 +2759,11 @@ with tab1:
         _up_ex_res = select_upcoming_best_exotics(races, max_bets=3, min_bets=2)
         _top_exotics = _up_ex_res.get("bets") or []
         _ex_pm = bool(_up_ex_res.get("is_premarket"))
-        _ex_title = f"🎯 TOP {len(_top_exotics)} RECOMMENDED QUINELLAS &amp; EXOTICS"
+        _ex_title = f"🎯 TOP {len(_top_exotics)} STRUCTURED EXOTICS — SAFE QPL · CORE QIN · 10x+ FORECAST"
         _ex_sub = (
-            '<span style="background:rgba(56,189,248,0.2); color:#bae6fd; border:1px solid rgba(56,189,248,0.65); padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">🕒 TOP-4 COMPRESSION · UPDATES LIVE</span>'
+            '<span style="background:rgba(56,189,248,0.2); color:#bae6fd; border:1px solid rgba(56,189,248,0.65); padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">🕒 SAFE QPL · CORE QIN · 10x+ FORECAST · UPDATES LIVE</span>'
             if _ex_pm else
-            '<span style="background:rgba(250,204,21,0.22); color:#fef08a; border:1px solid #facc15; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">⚡ HIGHEST TOP-4 PROBABILITY CONCENTRATION</span>'
+            '<span style="background:rgba(250,204,21,0.22); color:#fef08a; border:1px solid #facc15; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">🛡️ SAFE QPL · 🎯 CORE QIN · 🔥 10x+ FORECAST</span>'
         )
 
     if _top_exotics:
@@ -2771,20 +2771,48 @@ with tab1:
         for _ex_idx, _ex in enumerate(_top_exotics, start=1):
             _ex_hkt, _, _ = format_post_time_hkt_est(_ex.get("time"))
             _ex_rtag = f"R{_ex.get('race_no')}" + (f" · {_ex_hkt}" if _ex_hkt != "TBD" else "")
-            _ex_silks = "".join(
-                f'<span style="display:inline-flex; align-items:center; gap:3px; padding:2px 6px; border-radius:6px; background:rgba(0,0,0,0.52); border:1px solid rgba(56,189,248,0.45); font-size:0.78rem; font-weight:900; color:#fef08a;">'
-                + get_silks_img_html(_br, size=18)
-                + f'#{safe_int(_br.get("no"), 0)}</span>'
-                for _br in (_ex.get("box_runners") or [])
-            )
+            _btype = str(_ex.get("bet_type") or "")
+
+            if (not is_results_mode) and _btype == "forecast_10x" and _ex.get("anchor_runner"):
+                _anc = _ex["anchor_runner"]
+                _anc_pill = (
+                    '<span style="display:inline-flex; align-items:center; gap:4px; padding:2px 7px; border-radius:6px; background:linear-gradient(90deg,rgba(250,204,21,0.28),rgba(245,158,11,0.2)); border:1.5px solid #facc15; font-size:0.78rem; font-weight:900; color:#fef08a;">'
+                    + '<span>1ST</span>'
+                    + get_silks_img_html(_anc, size=18)
+                    + f'#{safe_int(_anc.get("no"), 0)}</span>'
+                )
+                _arrow_pill = '<span style="display:inline-flex; align-items:center; font-size:0.76rem; font-weight:900; color:#facc15; padding:0 2px;">➔ 2ND:</span>'
+                _part_pills = "".join(
+                    f'<span style="display:inline-flex; align-items:center; gap:3px; padding:2px 6px; border-radius:6px; background:rgba(0,0,0,0.52); border:1px solid rgba(56,189,248,0.45); font-size:0.78rem; font-weight:900; color:#e0f2fe;">'
+                    + get_silks_img_html(_pr, size=18)
+                    + f'#{safe_int(_pr.get("no"), 0)}</span>'
+                    for _pr in (_ex.get("partner_runners") or [])
+                )
+                _ex_silks = _anc_pill + _arrow_pill + _part_pills
+            else:
+                _ex_silks = "".join(
+                    f'<span style="display:inline-flex; align-items:center; gap:3px; padding:2px 6px; border-radius:6px; background:rgba(0,0,0,0.52); border:1px solid rgba(56,189,248,0.45); font-size:0.78rem; font-weight:900; color:#fef08a;">'
+                    + get_silks_img_html(_br, size=18)
+                    + f'#{safe_int(_br.get("no"), 0)}</span>'
+                    for _br in (_ex.get("box_runners") or [])
+                )
+
             if is_results_mode:
                 _ex_badge = f'<span style="background:linear-gradient(90deg,#facc15,#f59e0b); color:#090d16; padding:2px 8px; border-radius:6px; font-size:0.76rem; font-weight:900;">💥 {_ex.get("headline_odds")} ODDS</span>'
                 _ex_mid_label = f'<span style="color:#6ee7b7;">{_ex.get("headline_pool")} ({_ex.get("win_combo")})</span>'
             else:
-                _ex_badge = f'<span style="background:rgba(56,189,248,0.24); color:#e0f2fe; border:1px solid #38bdf8; padding:2px 8px; border-radius:6px; font-size:0.76rem; font-weight:900;">🎯 TOP-4 SHARE {_ex.get("top4_share_pct"):.0f}%</span>'
-                _ex_mid_label = f'<span style="color:#7dd3fc;">{_ex.get("headline_pool")}</span>'
+                _b_txt = _ex.get("badge_text") or f'🎯 TOP-4 SHARE {_ex.get("top4_share_pct"):.0f}%'
+                if _btype == "qpl_safe":
+                    _ex_badge = f'<span style="background:rgba(16,185,129,0.24); color:#6ee7b7; border:1px solid #34d399; padding:2px 8px; border-radius:6px; font-size:0.76rem; font-weight:900;">{_b_txt}</span>'
+                    _ex_mid_label = f'<span style="color:#6ee7b7;">{_ex.get("headline_pool")}</span>'
+                elif _btype == "forecast_10x":
+                    _ex_badge = f'<span style="background:linear-gradient(90deg,#facc15,#f59e0b); color:#090d16; padding:2px 8px; border-radius:6px; font-size:0.76rem; font-weight:900;">{_b_txt}</span>'
+                    _ex_mid_label = f'<span style="color:#fde047;">{_ex.get("headline_pool")}</span>'
+                else:
+                    _ex_badge = f'<span style="background:rgba(56,189,248,0.24); color:#e0f2fe; border:1px solid #38bdf8; padding:2px 8px; border-radius:6px; font-size:0.76rem; font-weight:900;">{_b_txt}</span>'
+                    _ex_mid_label = f'<span style="color:#7dd3fc;">{_ex.get("headline_pool")}</span>'
 
-            _ex_extra_cls = " lock-card-primary" if _ex_idx == 1 else ""
+            _ex_extra_cls = " lock-card-primary" if (_ex_idx == 1 or _btype == "forecast_10x") else ""
             _exotic_cards_html.append(clean_html(f'''
             <div class="lock-card{_ex_extra_cls}">
                 <div>

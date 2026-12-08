@@ -252,7 +252,7 @@ class TestUiDisplayHelpers(unittest.TestCase):
             for cb in r_res.get("cashed_badges", []):
                 self.assertNotIn("$", cb.get("label", ""))
 
-    def test_upcoming_best_exotics_ranks_by_top4_compression(self):
+    def test_upcoming_best_exotics_builds_safe_qpl_core_qin_and_10x_forecast(self):
         def mk_ex_race(rno, p_probs, p_odds, vet1=False):
             return {
                 "race_no": rno,
@@ -274,19 +274,40 @@ class TestUiDisplayHelpers(unittest.TestCase):
             }
 
         races = [
-            mk_ex_race(1, [0.22, 0.16, 0.14, 0.12, 0.04], [2.8, 5.2, 6.5, 8.0, 18.0]),  # compression = 64 - 4 = 60
-            mk_ex_race(2, [0.25, 0.20, 0.15, 0.10, 0.03], [2.1, 4.0, 6.0, 9.0, 22.0], vet1=True),  # vet risk Top2
-            mk_ex_race(3, [0.18, 0.15, 0.12, 0.11, 0.08], [4.5, 6.0, 7.5, 9.0, 12.0]),  # compression = 56 - 8 = 48
-            mk_ex_race(4, [0.24, 0.18, 0.14, 0.11, 0.05], [2.9, 4.8, 6.8, 8.8, 16.0]),  # compression = 67 - 5 = 62
+            mk_ex_race(1, [0.22, 0.16, 0.14, 0.12, 0.04], [2.8, 5.2, 6.5, 8.0, 18.0]),  # Q-comp=60, FCT P1(2.8)->P2(5.2)=10.5x, P3=13.1x, P4=16.1x
+            mk_ex_race(2, [0.25, 0.20, 0.15, 0.10, 0.03], [2.1, 4.0, 6.0, 9.0, 22.0], vet1=True),  # vet risk Top2 -> excluded
+            mk_ex_race(3, [0.18, 0.15, 0.12, 0.11, 0.08], [4.5, 6.0, 7.5, 9.0, 12.0]),
+            mk_ex_race(4, [0.24, 0.18, 0.14, 0.11, 0.05], [2.9, 4.8, 6.8, 8.8, 16.0]),  # highest Top-3 (56%) & Top-2 (42%)
         ]
         res = udh.select_upcoming_best_exotics(races, max_bets=3, min_bets=2)
         self.assertFalse(res["is_premarket"])
         self.assertEqual(len(res["bets"]), 3)
-        # Healthy races ordered by compression: R4 (62), R1 (60), R3 (48); vet-risk R2 excluded!
-        self.assertEqual([b["race_no"] for b in res["bets"]], [4, 1, 3])
+        self.assertEqual([b["bet_type"] for b in res["bets"]], ["qpl_safe", "quinella_core", "forecast_10x"])
+
+        # Bet 1: Safe Quinella Place (QPL) on R4 (highest Top-3/Top-2 safety; vet-risk R2 excluded)
+        b1 = res["bets"][0]
+        self.assertEqual(b1["race_no"], 4)
+        self.assertEqual(len(b1["box_runners"]), 3)
+        self.assertIn("QPL", b1["headline_pool"])
+
+        # Bet 2: Core Quinella on R1 (distinct from R4, highest remaining Top-4 compression)
+        b2 = res["bets"][1]
+        self.assertEqual(b2["race_no"], 1)
+        self.assertEqual(len(b2["box_runners"]), 4)
+        self.assertIn("QUINELLA", b2["headline_pool"])
+
+        # Bet 3: 10x+ Banker Forecast anchored on most confident Win Lock (P1 1st -> 2-3 horses for 2nd)
+        b3 = res["bets"][2]
+        self.assertNotEqual(b3["race_no"], 2)  # vet-risk R2 excluded
+        self.assertIn("FORECAST", b3["headline_pool"])
+        self.assertIn("anchor_runner", b3)
+        self.assertGreaterEqual(len(b3["partner_runners"]), 2)
+        self.assertLessEqual(len(b3["partner_runners"]), 3)
+        self.assertIn("Est.", b3["detail_line"])
+
         for b in res["bets"]:
             self.assertNotIn("$", b["detail_line"])
-            self.assertEqual(len(b["box_runners"]), 4)
+            self.assertNotIn("$", b["badge_text"])
 
     def test_shimmer_only_on_pick1_prorace_and_winner_postrace(self):
         # Pre-race / Upcoming: only Pick 1 shines
