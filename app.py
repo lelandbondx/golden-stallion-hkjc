@@ -1610,19 +1610,31 @@ with tab1:
         weather_tile_cls = "border-accent-blue"
         weather_label_txt = "Weather"
         weather_html = f"{meeting.get('weather') or 'Archived Meeting'}<br><span style='font-size:0.74rem; color:#94a3b8;'>Official Results Archive</span>"
+        weather_tile_html = f'<div class="tech-panel {weather_tile_cls}"><div class="data-label" style="color:#38bdf8; font-weight:800;">{weather_label_txt}</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:0.96rem; line-height:1.25;">{weather_html}</div></div>'
     else:
         _wx = _cached_hko_weather(str(meeting.get('venue') or ''))
         weather_tile_cls = "border-accent-gold" if _wx.get("is_wet_or_warn") else "border-accent-blue"
-        weather_label_txt = f"Track Weather ({_wx.get('station', 'HK')})"
+        _wx_station = _wx.get('station', 'Hong Kong')
+        weather_label_txt = f"Track Weather ({_wx_station}) ↗"
         _sub_col = "#fde047" if _wx.get("is_wet_or_warn") else "#94a3b8"
         weather_html = f"{_wx.get('headline')}<br><span style='font-size:0.74rem; color:{_sub_col};'>{_wx.get('subline')}</span>"
+        _wx_query = "Happy+Valley+Hong+Kong+weather" if "happy valley" in _wx_station.lower() else "Sha+Tin+Hong+Kong+weather"
+        _wx_url = f"https://www.google.com/search?q={_wx_query}"
+        weather_tile_html = (
+            f'<a href="{_wx_url}" target="_blank" rel="noopener noreferrer" title="Open Live Google Weather for {_wx_station}, Hong Kong" '
+            f'style="text-decoration:none !important; display:block; color:inherit;">'
+            f'<div class="tech-panel {weather_tile_cls}" style="cursor:pointer; height:100%; transition:transform 0.15s ease, box-shadow 0.15s ease;">'
+            f'<div class="data-label" style="color:#38bdf8; font-weight:800;">{weather_label_txt}</div>'
+            f'<div class="data-value" style="color:#ffffff; font-weight:800; font-size:0.96rem; line-height:1.25;">{weather_html}</div>'
+            f'</div></a>'
+        )
 
     st.markdown(clean_html(f'''
     <div class="meta-stat-grid">
         <div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">Venue</div><div class="data-value" style="color:#ffffff; font-weight:800;">{meeting.get('venue')}</div></div>
         <div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">Date</div><div class="data-value" style="color:#ffffff; font-weight:800;">{meeting.get('date')}</div></div>
         <div class="tech-panel border-accent-gold"><div class="data-label" style="color:#38bdf8; font-weight:800;">Track Conditions</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:1.06rem; line-height:1.25;">{cond_label}</div></div>
-        <div class="tech-panel {weather_tile_cls}"><div class="data-label" style="color:#38bdf8; font-weight:800;">{weather_label_txt}</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:0.96rem; line-height:1.25;">{weather_html}</div></div>
+        {weather_tile_html}
         <div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">🕒 Race 1 Post</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:1.0rem; line-height:1.2;">{post_label}</div></div>
     </div>
     '''), unsafe_allow_html=True)
