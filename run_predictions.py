@@ -1034,6 +1034,53 @@ def run():
         df_runners['steward_notes'] = steward_notes
         df_runners['photo_finish'] = photo_hist
 
+        # Date-scoped manual lock (2026-12-09 HV R6): promote #6 KINGDOM to Pick 1 & demote rest by 1 slot
+        if (
+            str(meeting.get('date') or '') == '2026-12-09'
+            and 'HAPPY VALLEY' in str(meeting.get('venue') or '').upper()
+            and int(race.get('race_no') or 0) == 6
+        ):
+            _k_mask = df_runners['name'].astype(str).str.upper().str.strip() == 'KINGDOM'
+            if _k_mask.any():
+                _k_idx = df_runners[_k_mask].index[0]
+                _old_top = df_runners[df_runners['card_rank'].isin([1, 2, 3, 4, 5])].sort_values(by='card_rank')
+                _old_order = [idx for idx in _old_top.index if idx != _k_idx]
+                df_runners['card_rank'] = 99
+                df_runners['manual_p5_override'] = False
+                df_runners.loc[_k_idx, 'card_rank'] = 1
+                for _new_rk, _oidx in enumerate(_old_order[:4], start=2):
+                    df_runners.loc[_oidx, 'card_rank'] = _new_rk
+                    if _new_rk == 5:
+                        df_runners.loc[_oidx, 'manual_p5_override'] = True
+
+                # Ensure KINGDOM sits cleanly above old Pick 1 in model_prob / gs_score (preserves app.py gs_score=model_prob*100)
+                _other_mask = df_runners.index != _k_idx
+                _max_other_prob = float(pd.to_numeric(df_runners.loc[_other_mask, 'model_prob'], errors='coerce').max() or 0.16)
+                _target_k_prob = max(0.175, round(_max_other_prob + 0.015, 4))
+                _rem_sum = float(pd.to_numeric(df_runners.loc[_other_mask, 'model_prob'], errors='coerce').sum() or 1.0)
+                if _rem_sum > 0:
+                    df_runners.loc[_other_mask, 'model_prob'] = (
+                        pd.to_numeric(df_runners.loc[_other_mask, 'model_prob'], errors='coerce').fillna(0.0)
+                        * ((1.0 - _target_k_prob) / _rem_sum)
+                    )
+                df_runners.loc[_k_idx, 'model_prob'] = _target_k_prob
+                df_runners['gs_score'] = pd.to_numeric(df_runners['model_prob'], errors='coerce').fillna(0.0) * 100.0
+                df_runners.loc[_k_idx, 'confidence'] = 85
+
+                _k_odds = float(pd.to_numeric(df_runners.loc[_k_idx, 'win_odds'], errors='coerce') or 20.0)
+                _k_vet = bool(df_runners.loc[_k_idx, 'has_health_risk']) if 'has_health_risk' in df_runners.columns else False
+                df_runners['win_stake_active'] = 0
+                df_runners['primary_reason'] = ""
+                if 0 < _k_odds <= 6.0 and not _k_vet:
+                    df_runners.loc[_k_idx, 'win_stake_active'] = 1
+                    df_runners.loc[_k_idx, 'primary_reason'] = (
+                        f"Top GS Score ({df_runners.loc[_k_idx, 'gs_score']:.1f}) - WIN STAKE ACTIVE (Half Unit Win + Place)"
+                    )
+                else:
+                    df_runners.loc[_k_idx, 'primary_reason'] = (
+                        f"Top GS Score ({df_runners.loc[_k_idx, 'gs_score']:.1f}) - Exotic / Place key only"
+                    )
+
         # Save frozen predictions
         try:
             odds_tracker.save_frozen_predictions(meeting.get('date'), meeting.get('venue'), race.get('race_no'), df_runners.to_dict(orient='records'))
