@@ -3,13 +3,13 @@
  "producer": "grok_rising",
  "status": "ok",
  "branch": "trial-data",
- "run_time_hkt": "2026-12-07T02:12:47+08:00",
- "run_time_utc": "2026-12-06T18:12:47+00:00",
- "manifest_written_at_hkt": "2026-12-07T02:14:01+08:00",
- "manifest_written_at_utc": "2026-12-06T18:14:01+00:00",
+ "run_time_hkt": "2026-12-09T08:20:25+08:00",
+ "run_time_utc": "2026-12-09T00:20:25+00:00",
+ "manifest_written_at_hkt": "2026-12-09T08:21:51+08:00",
+ "manifest_written_at_utc": "2026-12-09T00:21:51+00:00",
  "data_commits": [
-  "af482cc4db132445fbaff72d996fe2b72c487f5e",
-  "8042936c8301ca50744eaea609aff45fcd825d0f"
+  "8042936c8301ca50744eaea609aff45fcd825d0f",
+  "de71db64e70ad516135193ab64ded885af3d809a"
  ],
  "meetings": [
   {
@@ -206,6 +206,30 @@
    "clearance_required_true": 9,
    "verified_true": 115,
    "verified_false": 5
+  },
+  {
+   "meeting_date": "2026-12-09",
+   "venue": "HV",
+   "rows": 117,
+   "source_record_count": 117,
+   "flag_type_counts": {
+    "trip_excuse": 34,
+    "medical": 7,
+    "trial": 75,
+    "regulatory": 1
+   },
+   "direction_counts": {
+    "caution": 42,
+    "neutral": 23,
+    "upgrade_candidate": 52
+   },
+   "priority_counts": {
+    "high": 33,
+    "normal": 84
+   },
+   "clearance_required_true": 2,
+   "verified_true": 114,
+   "verified_false": 3
   }
  ],
  "row_counts": {
@@ -224,7 +248,9 @@
   "2026-12-02_HV.csv": 70,
   "2026-12-02_HV.json": 70,
   "2026-12-06_ST.csv": 120,
-  "2026-12-06_ST.json": 120
+  "2026-12-06_ST.json": 120,
+  "2026-12-09_HV.csv": 117,
+  "2026-12-09_HV.json": 117
  },
  "completeness": {
   "2026-11-11_HV": {
@@ -441,6 +467,15 @@
     }
    ],
    "row_count_matches_source": true
+  },
+  "2026-12-09_HV": {
+   "rows": 117,
+   "rows_with_horse_code": 117,
+   "rows_with_race_no": 117,
+   "rows_with_source_url": 117,
+   "missing_horse_code": [],
+   "missing_race_no": [],
+   "row_count_matches_source": true
   }
  },
  "validation": {
@@ -489,6 +524,11 @@
    "json": "/workspace/silks_ev_summaries/2026-12-06_ST.json",
    "md": "/workspace/silks_ev_summaries/2026-12-06_ST.md",
    "source_record_count": 120
+  },
+  "2026-12-09_HV": {
+   "json": "/workspace/silks_ev_summaries/2026-12-09_HV.json",
+   "md": "/workspace/silks_ev_summaries/2026-12-09_HV.md",
+   "source_record_count": 117
   }
  },
  "files": [
@@ -516,7 +556,10 @@
   "data/grok_rising/2026-12-02_HV.md",
   "data/grok_rising/2026-12-06_ST.csv",
   "data/grok_rising/2026-12-06_ST.json",
-  "data/grok_rising/2026-12-06_ST.md"
+  "data/grok_rising/2026-12-06_ST.md",
+  "data/grok_rising/2026-12-09_HV.csv",
+  "data/grok_rising/2026-12-09_HV.json",
+  "data/grok_rising/2026-12-09_HV.md"
  ],
  "sha256": {
   "2026-11-11_HV.csv": "c433fbb37a2e0395ec28712968dbd28533026e32f857f3c3aaeca92ed0074e6b",
@@ -543,7 +586,10 @@
   "2026-12-06_ST.csv": "ac0e0b31f79178188d9a83ece53532f98a3c97245a48685318342704f138b740",
   "2026-12-06_ST.json": "44d42f481e8bc82e4058f9fbfb53d12f93709c925f0cdc61d507b692e4eb5828",
   "2026-12-06_ST.md": "6707ec0d9c6680a264e3e988880353be3b55d8d3d4c76a4e53c00f307e2185ac",
-  "schema.md": "0556d948e452dc9be2932e53fe3a989b2aabc5ecfda9ccc6d2ec332aeb9ed542"
+  "2026-12-09_HV.csv": "7d7148ff595e4dc491cc669af06dd107ac1c63acbc88106bec371f81a71249e5",
+  "2026-12-09_HV.json": "5d2a8fda45be9a3feff523d83229a1a9a9d7416391f4b84d0d7ea09dcf7b4ebf",
+  "2026-12-09_HV.md": "fe01e7137e7b48c00641c212878477ed861690ed37ce19de107240060ea75694",
+  "schema.md": "0b0cbbf3cafaf3594f58c760ad9e7543095768765ee36605ae19c1f29827ad50"
  },
  "size_bytes": {
   "2026-11-11_HV.csv": 11928,
@@ -570,7 +616,10 @@
   "2026-12-06_ST.csv": 109730,
   "2026-12-06_ST.json": 155220,
   "2026-12-06_ST.md": 21303,
-  "schema.md": 6822
+  "2026-12-09_HV.csv": 112407,
+  "2026-12-09_HV.json": 156550,
+  "2026-12-09_HV.md": 19120,
+  "schema.md": 8032
  },
  "superseded": {
   "2026-12-06_ST": "pre-race flags (145 rows) committed at af482cc (manifest ac09dae) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-06_ST_prerace.*"
