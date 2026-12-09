@@ -25,6 +25,7 @@ from ui_display_helpers import (
     compute_vip_session_token,
     verify_vip_password,
     verify_vip_session_token,
+    fetch_live_track_weather,
 )
 
 # Force standing bot feeds to live mode with all sub-overlays enabled
@@ -1601,12 +1602,27 @@ with tab1:
         cond_label = going_display
     post_label = f"{hkt_fp}<br><span style='font-size:0.80rem; color:#94a3b8;'>({est_fp})</span>" if hkt_fp != "TBD" else "TBD"
 
+    @st.cache_data(ttl=300, show_spinner=False)
+    def _cached_hko_weather(_venue_name: str):
+        return fetch_live_track_weather(_venue_name)
+
+    if is_results_mode:
+        weather_tile_cls = "border-accent-blue"
+        weather_label_txt = "Weather"
+        weather_html = f"{meeting.get('weather') or 'Archived Meeting'}<br><span style='font-size:0.74rem; color:#94a3b8;'>Official Results Archive</span>"
+    else:
+        _wx = _cached_hko_weather(str(meeting.get('venue') or ''))
+        weather_tile_cls = "border-accent-gold" if _wx.get("is_wet_or_warn") else "border-accent-blue"
+        weather_label_txt = f"Track Weather ({_wx.get('station', 'HK')})"
+        _sub_col = "#fde047" if _wx.get("is_wet_or_warn") else "#94a3b8"
+        weather_html = f"{_wx.get('headline')}<br><span style='font-size:0.74rem; color:{_sub_col};'>{_wx.get('subline')}</span>"
+
     st.markdown(clean_html(f'''
     <div class="meta-stat-grid">
         <div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">Venue</div><div class="data-value" style="color:#ffffff; font-weight:800;">{meeting.get('venue')}</div></div>
         <div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">Date</div><div class="data-value" style="color:#ffffff; font-weight:800;">{meeting.get('date')}</div></div>
         <div class="tech-panel border-accent-gold"><div class="data-label" style="color:#38bdf8; font-weight:800;">Track Conditions</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:1.06rem; line-height:1.25;">{cond_label}</div></div>
-        <div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">Weather</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:1.06rem; line-height:1.25;">{meeting.get('weather')}</div></div>
+        <div class="tech-panel {weather_tile_cls}"><div class="data-label" style="color:#38bdf8; font-weight:800;">{weather_label_txt}</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:0.96rem; line-height:1.25;">{weather_html}</div></div>
         <div class="tech-panel border-accent-blue"><div class="data-label" style="color:#38bdf8; font-weight:800;">🕒 Race 1 Post</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:1.0rem; line-height:1.2;">{post_label}</div></div>
     </div>
     '''), unsafe_allow_html=True)

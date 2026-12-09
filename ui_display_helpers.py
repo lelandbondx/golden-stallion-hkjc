@@ -1101,3 +1101,166 @@ def verify_vip_session_token(token: str | None, expected: str | None = None) -> 
         return False
     exp_tok = compute_vip_session_token(expected)
     return hmac.compare_digest(tok.strip().lower(), exp_tok.lower())
+
+
+HKO_RHRREAD_URL = "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=en"
+
+_HKO_ICON_MAP: dict[int, tuple[str, str]] = {
+    50: ("☀️", "Sunny"),
+    51: ("🌤️", "Sunny Periods"),
+    52: ("⛅", "Sunny Intervals"),
+    53: ("🌦️", "Sunny & Showers"),
+    54: ("🌦️", "Showers"),
+    60: ("☁️", "Cloudy"),
+    61: ("☁️", "Overcast"),
+    62: ("🌧️", "Light Rain"),
+    63: ("🌧️", "Rain"),
+    64: ("⛈️", "Heavy Rain"),
+    65: ("⛈️", "Thunderstorms"),
+    70: ("🌙", "Fine Night"),
+    71: ("🌙", "Fine Night"),
+    72: ("🌙", "Fine Night"),
+    73: ("🌙", "Fine Night"),
+    74: ("🌙", "Fine Night"),
+    75: ("🌙", "Fine Night"),
+    76: ("☁️", "Cloudy Night"),
+    77: ("🌙", "Mainly Fine"),
+    80: ("💨", "Windy"),
+    81: ("☀️", "Dry"),
+    82: ("💧", "Humid"),
+    83: ("🌫️", "Fog"),
+    84: ("🌫️", "Mist"),
+    85: ("🌫️", "Haze"),
+}
+
+
+def parse_hko_track_weather(payload: dict | None, venue: str | None) -> dict:
+    """
+    Parse official Hong Kong Observatory `rhrread` JSON for the exact racecourse:
+      - Happy Valley -> `Happy Valley` temperature station + `Wan Chai` rainfall district
+      - Sha Tin      -> `Sha Tin` temperature station + `Sha Tin` rainfall district
+    Pure display helper; zero effect on AI predictions.
+    """
+    v_up = str(venue or "").upper()
+    is_hv = ("HAPPY VALLEY" in v_up) or (v_up.strip() == "HV")
+    station_target = "Happy Valley" if is_hv else "Sha Tin"
+    district_target = "Wan Chai" if is_hv else "Sha Tin"
+
+    if not isinstance(payload, dict) or not payload:
+        return {
+            "ok": False,
+            "station": station_target,
+            "headline": "Live Weather Syncing",
+            "subline": f"{station_target} · HKO",
+            "is_wet_or_warn": False,
+            "rain_mm": 0.0,
+            "temp_c": None,
+            "humidity_pct": None,
+            "warning": "",
+        }
+
+    # 1. Exact track temperature (fallback to Hong Kong Observatory HQ if station temporarily absent)
+    temp_c = None
+    fallback_temp = None
+    for item in ((payload.get("temperature") or {}).get("data") or []):
+        place = str(item.get("place") or "")
+        val = item.get("value")
+        if val is None:
+            continue
+        if place.lower() == station_target.lower():
+            temp_c = int(round(float(val)))
+            break
+        if "hong kong observatory" in place.lower():
+            fallback_temp = int(round(float(val)))
+    if temp_c is None:
+        temp_c = fallback_temp
+
+    # 2. Exact district rainfall over past hour (mm)
+    rain_mm = 0.0
+    for item in ((payload.get("rainfall") or {}).get("data") or []):
+        place = str(item.get("place") or "")
+        if district_target.lower() in place.lower():
+            try:
+                rain_mm = float(item.get("max") or 0.0)
+            except Exception:
+                rain_mm = 0.0
+            break
+
+    # 3. Relative humidity
+    humidity_pct = None
+    hum_list = (payload.get("humidity") or {}).get("data") or []
+    if hum_list and isinstance(hum_list[0], dict) and hum_list[0].get("value") is not None:
+        try:
+            humidity_pct = int(round(float(hum_list[0]["value"])))
+        except Exception:
+            humidity_pct = None
+
+    # 4. Official weather icon description
+    icons = payload.get("icon") or []
+    icon_code = int(icons[0]) if (isinstance(icons, list) and icons and str(icons[0]).isdigit()) else None
+    emoji, cond = _HKO_ICON_MAP.get(icon_code, ("🌦️" if rain_mm > 0 else "☁️", "Rain" if rain_mm > 0 else "Live"))
+    if rain_mm >= 10.0 and cond not in ("Heavy Rain", "Thunderstorms"):
+        emoji, cond = "⛈️", "Heavy Rain"
+    elif rain_mm > 0.0 and cond in ("Sunny", "Fine Night", "Cloudy", "Overcast", "Mainly Fine", "Live"):
+        emoji, cond = "🌧️", "Rain"
+
+    # 5. Severe warnings (Rainstorm / Thunderstorm / Typhoon)
+    warnings_raw = payload.get("warningMessage") or []
+    if isinstance(warnings_raw, str):
+        warnings_raw = [warnings_raw]
+    warn_blob = " ".join(str(w) for w in warnings_raw).lower()
+    warn_short = ""
+    if "black rainstorm" in warn_blob:
+        warn_short = "Black Rainstorm"
+    elif "red rainstorm" in warn_blob:
+        warn_short = "Red Rainstorm"
+    elif "amber rainstorm" in warn_blob:
+        warn_short = "Amber Rainstorm"
+    elif "thunderstorm" in warn_blob:
+        warn_short = "Thunderstorm Warning"
+    elif "tropical cyclone" in warn_blob or "gale" in warn_blob or "standby signal" in warn_blob:
+        warn_short = "Typhoon Signal"
+    elif "monsoon" in warn_blob:
+        warn_short = "Strong Monsoon"
+
+    if warn_short == "Thunderstorm Warning" and rain_mm > 0:
+        emoji = "⛈️"
+
+    temp_str = f"{temp_c}°C" if temp_c is not None else ""
+    rain_str = f" ({rain_mm:.0f}mm/h)" if rain_mm >= 1.0 else (" (<1mm)" if rain_mm > 0 else " · Dry")
+    headline_parts = [p for p in (f"{emoji} {temp_str}".strip(), f"{cond}{rain_str}") if p]
+    headline = " · ".join(headline_parts)
+
+    sub_parts = []
+    if warn_short:
+        sub_parts.append(f"⚠️ {warn_short}")
+    else:
+        sub_parts.append(f"{station_target} Track")
+    if humidity_pct is not None:
+        sub_parts.append(f"{humidity_pct}% RH")
+    sub_parts.append("HKO Live")
+
+    return {
+        "ok": True,
+        "station": station_target,
+        "headline": headline,
+        "subline": " · ".join(sub_parts),
+        "is_wet_or_warn": bool(rain_mm > 0 or warn_short),
+        "rain_mm": rain_mm,
+        "temp_c": temp_c,
+        "humidity_pct": humidity_pct,
+        "warning": warn_short,
+    }
+
+
+def fetch_live_track_weather(venue: str | None, timeout_s: float = 5.0) -> dict:
+    """Fetch live racecourse weather directly from the Hong Kong Observatory Open Data API."""
+    import urllib.request
+
+    try:
+        req = urllib.request.Request(HKO_RHRREAD_URL, headers={"User-Agent": "SilksAI-Weather/1.0"})
+        with urllib.request.urlopen(req, timeout=timeout_s) as resp:
+            payload = json.loads(resp.read().decode("utf-8"))
+        return parse_hko_track_weather(payload, venue)
+    except Exception:
+        return parse_hko_track_weather(None, venue)

@@ -339,6 +339,43 @@ class TestUiDisplayHelpers(unittest.TestCase):
         self.assertFalse(udh.verify_vip_session_token("00000000000000000000"))
         self.assertFalse(udh.verify_vip_session_token(""))
 
+    def test_hko_track_weather_parser_happy_valley_and_shatin(self):
+        sample_storm = {
+            "temperature": {"data": [{"place": "Happy Valley", "value": 24}, {"place": "Sha Tin", "value": 23}]},
+            "rainfall": {"data": [{"place": "Wan Chai", "max": 7}, {"place": "Sha Tin", "max": 0}]},
+            "humidity": {"data": [{"value": 96}]},
+            "icon": [63],
+            "warningMessage": ["The Thunderstorm Warning has been issued."],
+        }
+        hv = udh.parse_hko_track_weather(sample_storm, "Happy Valley")
+        self.assertTrue(hv["ok"])
+        self.assertEqual(hv["station"], "Happy Valley")
+        self.assertEqual(hv["temp_c"], 24)
+        self.assertEqual(hv["rain_mm"], 7.0)
+        self.assertTrue(hv["is_wet_or_warn"])
+        self.assertIn("24°C", hv["headline"])
+        self.assertIn("7mm/h", hv["headline"])
+        self.assertIn("Thunderstorm Warning", hv["subline"])
+
+        sample_dry = {
+            "temperature": {"data": [{"place": "Happy Valley", "value": 22}, {"place": "Sha Tin", "value": 21}]},
+            "rainfall": {"data": [{"place": "Wan Chai", "max": 0}, {"place": "Sha Tin", "max": 0}]},
+            "humidity": {"data": [{"value": 65}]},
+            "icon": [50],
+            "warningMessage": [],
+        }
+        st_wx = udh.parse_hko_track_weather(sample_dry, "Sha Tin")
+        self.assertTrue(st_wx["ok"])
+        self.assertEqual(st_wx["station"], "Sha Tin")
+        self.assertEqual(st_wx["temp_c"], 21)
+        self.assertFalse(st_wx["is_wet_or_warn"])
+        self.assertIn("21°C", st_wx["headline"])
+        self.assertIn("Dry", st_wx["headline"])
+
+        fb = udh.parse_hko_track_weather(None, "Happy Valley")
+        self.assertFalse(fb["ok"])
+        self.assertEqual(fb["station"], "Happy Valley")
+
 
 if __name__ == "__main__":
     unittest.main()
