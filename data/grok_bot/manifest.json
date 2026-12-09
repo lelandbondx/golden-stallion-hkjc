@@ -1,6 +1,6 @@
 {
  "bot": "grok_bot",
- "built_at": "2026-12-06T13:05:14.174714-08:00",
+ "built_at": "2026-12-08T16:54:53.080577-08:00",
  "schema_version": "1",
  "meetings": [
   {
@@ -98,9 +98,21 @@
    ],
    "records_missing_keys": 21,
    "records_missing_horse_code": 0
+  },
+  {
+   "meeting_date": "2026-12-09",
+   "venue": "HV",
+   "generated_at": "2026-12-08T16:20:25-08:00",
+   "records": 117,
+   "files": [
+    "2026-12-09_HV.json",
+    "2026-12-09_HV.md"
+   ],
+   "records_missing_keys": 0,
+   "records_missing_horse_code": 0
   }
  ],
- "total_rows": 532,
+ "total_rows": 649,
  "files": [
   "2026-11-11_HV.json",
   "2026-11-11_HV.md",
@@ -118,8 +130,10 @@
   "2026-12-02_HV.md",
   "2026-12-06_ST.json",
   "2026-12-06_ST.md",
+  "2026-12-09_HV.json",
+  "2026-12-09_HV.md",
   "all_ev_records.csv",
   "schema.md"
  ],
- "notes": "Blank race_no is by design for non-race records: 1 in 2026-11-11 HV, 6 in 2026-12-02 HV, and 21 in 2026-12-06 ST (evidence outside the meeting's races, per grok_rising schema addendum 2026-12-07). 2026-12-06 ST replaced with grok_rising's post-meeting flags (120 records); the pre-race 145-record version is superseded and stays in git history. All meetings mirror data/grok_rising one-to-one at trial-data c61964a (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). CSV booleans are lowercase true/false."
+ "notes": "Blank race_no is by design for non-race records: 1 in 2026-11-11 HV, 6 in 2026-12-02 HV, and 21 in 2026-12-06 ST (evidence outside the meeting's races, per grok_rising schema addendum 2026-12-07). 2026-12-06 ST is grok_rising's post-meeting flags (120 records). 2026-12-09 HV added in this run (117 records, pre-race). All meetings mirror data/grok_rising one-to-one at trial-data 4723c6a (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). For 2026-12-09 HV, the trip_excuse rows for Turin Champions, Looking Bright and Danica's Choice are verified=false as in grok_rising; their separate trial rows are verified=true in grok_rising. CSV booleans are lowercase true/false."
 }
