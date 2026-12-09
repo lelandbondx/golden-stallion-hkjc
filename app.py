@@ -22,6 +22,9 @@ from ui_display_helpers import (
     select_results_best_exotics,
     select_upcoming_best_exotics,
     should_use_crown_shimmer,
+    compute_vip_session_token,
+    verify_vip_password,
+    verify_vip_session_token,
 )
 
 # Force standing bot feeds to live mode with all sub-overlays enabled
@@ -119,6 +122,138 @@ def get_hero_banner_b64():
             except Exception:
                 pass
     return ""
+
+
+# --- VIP PASSWORD GATE (Pure UI presentation layer; zero effect on AI predictions or health checks) ---
+def _enforce_vip_access_gate():
+    if st.session_state.get("silks_vip_authenticated", False):
+        return
+
+    # Seamless mobile sleep/wake reconnect via signed HMAC token (never exposes password in URL)
+    try:
+        _qp = st.query_params if hasattr(st, "query_params") else st.experimental_get_query_params()
+        _vip_tok = _qp.get("vip", "")
+        if verify_vip_session_token(_vip_tok):
+            st.session_state["silks_vip_authenticated"] = True
+            return
+    except Exception:
+        pass
+
+    _b64 = get_hero_banner_b64()
+    _banner_img = (
+        f'<img src="data:image/jpeg;base64,{_b64}" alt="SILKS.AI" style="width:100%; height:auto; display:block; border-radius:12px; border:1.5px solid rgba(250,204,21,0.75); box-shadow:0 0 24px rgba(250,204,21,0.22); margin-bottom:14px;" />'
+        if _b64 else ""
+    )
+
+    st.markdown(
+        clean_html(f"""
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;600;700&display=swap');
+            html, body, .stApp, [data-testid="stAppViewContainer"] {{
+                background: radial-gradient(circle at top center, #3b0714 0%, #140308 55%, #070204 100%) !important;
+                color: #f8fafc !important;
+            }}
+            header[data-testid="stHeader"], #MainMenu, footer, [data-testid="stToolbar"] {{
+                display: none !important;
+            }}
+            .block-container, [data-testid="stMainBlockContainer"] {{
+                max-width: 460px !important;
+                padding: 1.4rem 1rem 2.5rem 1rem !important;
+                margin: 0 auto !important;
+            }}
+            .vip-gate-shell {{
+                background: linear-gradient(155deg, rgba(45, 7, 16, 0.96), rgba(12, 5, 11, 0.98));
+                border: 2px solid rgba(250, 204, 21, 0.85);
+                border-radius: 16px;
+                padding: 20px 18px 14px 18px;
+                box-shadow: 0 0 32px rgba(250, 204, 21, 0.2), 0 14px 36px rgba(0, 0, 0, 0.72);
+                text-align: center;
+                margin-bottom: 12px;
+            }}
+            .vip-gate-title {{
+                font-family: 'Montserrat', sans-serif;
+                font-size: 1.25rem;
+                font-weight: 900;
+                letter-spacing: 1.4px;
+                color: #fef08a;
+                margin: 2px 0 4px 0;
+            }}
+            .vip-gate-sub {{
+                font-family: 'Inter', sans-serif;
+                font-size: 0.84rem;
+                color: #cbd5e1;
+                margin-bottom: 4px;
+            }}
+            /* Prevent iOS Safari auto-zoom on mobile tap (>=16px) */
+            div[data-testid="stTextInput"] input {{
+                font-size: 16px !important;
+                min-height: 46px !important;
+                background: rgba(10, 14, 24, 0.95) !important;
+                color: #ffffff !important;
+                border: 1.5px solid rgba(56, 189, 248, 0.7) !important;
+                border-radius: 10px !important;
+                padding: 10px 12px !important;
+            }}
+            div[data-testid="stTextInput"] label {{
+                color: #7dd3fc !important;
+                font-weight: 800 !important;
+                font-size: 0.82rem !important;
+                letter-spacing: 0.7px !important;
+            }}
+            div[data-testid="stFormSubmitButton"] button {{
+                background: linear-gradient(90deg, #facc15, #f59e0b) !important;
+                color: #090d16 !important;
+                font-family: 'Montserrat', sans-serif !important;
+                font-weight: 900 !important;
+                font-size: 0.95rem !important;
+                letter-spacing: 0.8px !important;
+                min-height: 48px !important;
+                border: none !important;
+                border-radius: 10px !important;
+                box-shadow: 0 4px 16px rgba(250, 204, 21, 0.35) !important;
+            }}
+            div[data-testid="stForm"] {{
+                background: rgba(16, 6, 12, 0.92) !important;
+                border: 1.5px solid rgba(56, 189, 248, 0.45) !important;
+                border-radius: 14px !important;
+                padding: 16px !important;
+            }}
+        </style>
+        <div class="vip-gate-shell">
+            {_banner_img}
+            <div class="vip-gate-title">🔒 SILKS.AI VIP TERMINAL</div>
+            <div class="vip-gate-sub">Authorized Clients Only · 香港賽馬會智能預測終端</div>
+        </div>
+        """),
+        unsafe_allow_html=True,
+    )
+
+    with st.form("silks_vip_auth_form", clear_on_submit=False):
+        entered_pw = st.text_input(
+            "VIP ACCESS PASSWORD",
+            type="password",
+            placeholder="Enter access password...",
+            key="silks_vip_pw_input",
+        )
+        submitted = st.form_submit_button("🔓 UNLOCK SILKS.AI TERMINAL", use_container_width=True)
+
+    if submitted:
+        if verify_vip_password(entered_pw):
+            st.session_state["silks_vip_authenticated"] = True
+            try:
+                if hasattr(st, "query_params"):
+                    st.query_params["vip"] = compute_vip_session_token()
+            except Exception:
+                pass
+            st.rerun()
+        else:
+            st.error("🔒 Incorrect password. Please check and try again.")
+
+    st.stop()
+
+
+_enforce_vip_access_gate()
+
 
 def render_hero_banner_html(overlay_data=None):
     b64 = get_hero_banner_b64()

@@ -321,6 +321,23 @@ class TestUiDisplayHelpers(unittest.TestCase):
         self.assertTrue(udh.should_use_crown_shimmer(4, is_results_mode=True, actual_pla=1))
         self.assertTrue(udh.should_use_crown_shimmer(1, is_results_mode=True, actual_pla=1))
 
+    def test_vip_password_gate_helpers(self):
+        self.assertEqual(udh.DEFAULT_VIP_ACCESS_PASSWORD, "SILKYSMOOTH")
+        self.assertTrue(udh.verify_vip_password("SILKYSMOOTH"))
+        self.assertTrue(udh.verify_vip_password("silkysmooth"))
+        self.assertTrue(udh.verify_vip_password("  SilkySmooth  "))
+        self.assertFalse(udh.verify_vip_password("WRONGPASS"))
+        self.assertFalse(udh.verify_vip_password(""))
+        self.assertFalse(udh.verify_vip_password(None))
+
+        tok = udh.compute_vip_session_token()
+        self.assertEqual(len(tok), 20)
+        self.assertNotIn("SILKY", tok.upper())
+        self.assertTrue(udh.verify_vip_session_token(tok))
+        self.assertTrue(udh.verify_vip_session_token([tok]))
+        self.assertFalse(udh.verify_vip_session_token("00000000000000000000"))
+        self.assertFalse(udh.verify_vip_session_token(""))
+
 
 if __name__ == "__main__":
     unittest.main()

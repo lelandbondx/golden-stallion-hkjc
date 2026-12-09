@@ -8,6 +8,8 @@ Zero effect on AI model inference, rankings, or staking math.
 from __future__ import annotations
 
 import glob
+import hashlib
+import hmac
 import html
 import json
 import os
@@ -1050,3 +1052,43 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
         )
 
     return {"bets": out_bets[:max_bets], "is_premarket": not has_live_market}
+
+
+DEFAULT_VIP_ACCESS_PASSWORD = "SILKYSMOOTH"
+_VIP_HMAC_KEY = b"silks-ai-vip-access-gate-v1"
+
+
+def get_vip_access_password() -> str:
+    """Return the active VIP access password (env SILKS_ACCESS_PASSWORD or default)."""
+    raw = os.environ.get("SILKS_ACCESS_PASSWORD")
+    if raw is not None and str(raw).strip():
+        return str(raw).strip()
+    return DEFAULT_VIP_ACCESS_PASSWORD
+
+
+def compute_vip_session_token(password: str | None = None) -> str:
+    """Compute a short HMAC-SHA256 token so mobile sleep/wake reloads stay unlocked without exposing the password."""
+    pw = (password if password is not None else get_vip_access_password()).strip().upper()
+    return hmac.new(_VIP_HMAC_KEY, pw.encode("utf-8"), hashlib.sha256).hexdigest()[:20]
+
+
+def verify_vip_password(entered: str | None, expected: str | None = None) -> bool:
+    """Constant-time password check tolerant of mobile auto-cap / accidental trailing spaces."""
+    if not entered or not isinstance(entered, str):
+        return False
+    exp = (expected if expected is not None else get_vip_access_password()).strip().upper()
+    cand = entered.strip().upper()
+    if not exp or not cand:
+        return False
+    return hmac.compare_digest(cand, exp)
+
+
+def verify_vip_session_token(token: str | None, expected: str | None = None) -> bool:
+    """Constant-time check for the signed `?vip=` reconnect token."""
+    if not token:
+        return False
+    tok = token[0] if isinstance(token, (list, tuple)) and token else token
+    if not isinstance(tok, str) or not tok.strip():
+        return False
+    exp_tok = compute_vip_session_token(expected)
+    return hmac.compare_digest(tok.strip().lower(), exp_tok.lower())
