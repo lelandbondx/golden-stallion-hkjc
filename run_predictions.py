@@ -82,10 +82,26 @@ def run():
         for rn in (rc.get("runners") or [])
     ]
     try:
-        from bot_feeds_import import merge_bot_features, get_bot_feeds_mode
+        from bot_feeds_import import merge_bot_features, get_bot_feeds_mode, get_bot_feeds_health_summary
         trial_features = merge_bot_features(trial_features, meeting, all_meeting_runners)
         if get_bot_feeds_mode() != "off":
             print(f"[Bot Feeds] Mode={get_bot_feeds_mode()} merged for {target_meeting_label}")
+            _bf_sum = get_bot_feeds_health_summary()
+            if _bf_sum.get("gate_status") == "ok" and int(_bf_sum.get("declared_runners") or 0) > 0:
+                from monitoring.health import record as _record_bf_health
+                _decl = int(_bf_sum.get("declared_runners") or 0)
+                _matched = int(_bf_sum.get("trial_bot_matched") or 0)
+                _record_bf_health(
+                    "bot_feed_coverage",
+                    "ok",
+                    metrics={
+                        "meeting_date": _bf_sum.get("meeting_date"),
+                        "venue": _bf_sum.get("venue"),
+                        "matched": _matched,
+                        "declared": _decl,
+                        "coverage_ratio": round(_matched / float(_decl), 4) if _decl else 1.0,
+                    },
+                )
     except Exception as e:
         print("Warning in merge_bot_features:", e)
 

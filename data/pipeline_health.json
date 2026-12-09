@@ -1,11 +1,11 @@
 {
-  "overall_status": "fail",
-  "updated_at": "2026-12-08T21:54:11Z",
+  "overall_status": "ok",
+  "updated_at": "2026-12-09T01:01:58Z",
   "components": {
     "scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-12-08T21:51:07Z",
-      "last_success_at": "2026-12-08T21:51:07Z",
+      "last_attempt_at": "2026-12-09T01:00:21Z",
+      "last_success_at": "2026-12-09T01:00:21Z",
       "metrics": {
         "source": "live_html_racecard",
         "feed_status": "ok",
@@ -27,8 +27,8 @@
     },
     "run_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-08T21:54:11Z",
-      "last_success_at": "2026-12-08T21:54:11Z",
+      "last_attempt_at": "2026-12-09T01:01:58Z",
+      "last_success_at": "2026-12-09T01:01:58Z",
       "metrics": {
         "meeting_date": "2026-12-09",
         "venue": "Happy Valley",
@@ -176,8 +176,8 @@
     },
     "frozen_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-08T21:54:11Z",
-      "last_success_at": "2026-12-08T21:54:11Z",
+      "last_attempt_at": "2026-12-09T01:01:58Z",
+      "last_success_at": "2026-12-09T01:01:58Z",
       "metrics": {
         "file": "frozen_predictions_20261209.json",
         "races_cached": 9
@@ -196,17 +196,17 @@
       "error": null
     },
     "bot_feed_coverage": {
-      "status": "fail",
-      "last_attempt_at": "2026-12-08T21:54:09Z",
-      "last_success_at": "2026-12-05T22:40:26Z",
+      "status": "ok",
+      "last_attempt_at": "2026-12-09T01:01:57Z",
+      "last_success_at": "2026-12-09T01:01:57Z",
       "metrics": {
         "meeting_date": "2026-12-09",
         "venue": "HV",
-        "matched": 0,
+        "matched": 108,
         "declared": 108,
-        "coverage_ratio": 0.0
+        "coverage_ratio": 1.0
       },
-      "error": "No trial_bot rows for target meeting 2026-12-09 HV"
+      "error": null
     }
   },
   "feed_status": "ok"
