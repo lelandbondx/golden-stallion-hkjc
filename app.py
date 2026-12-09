@@ -274,6 +274,21 @@ def render_hero_banner_html(overlay_data=None):
         tone_cls = "banner-status-live"
         dot_html = '<span class="live-dot-vip"></span>'
 
+    yt_live_bar = (
+        '<div style="display:flex; justify-content:center; margin:6px 0 12px 0;">'
+        '<a href="https://www.youtube.com/@HKJC/live" target="_blank" rel="noopener noreferrer" '
+        'title="Watch Official HKJC Live Race Broadcast on YouTube" '
+        'style="display:inline-flex; align-items:center; gap:9px; padding:8px 18px; min-height:40px; border-radius:999px; '
+        'background:linear-gradient(90deg, rgba(185,28,28,0.92), rgba(127,29,29,0.96)); '
+        'border:1.5px solid rgba(250,204,21,0.78); color:#ffffff !important; text-decoration:none !important; '
+        'font-family:\'Montserrat\',\'Inter\',sans-serif; font-size:0.84rem; font-weight:900; letter-spacing:0.7px; '
+        'box-shadow:0 4px 16px rgba(220,38,38,0.38), 0 0 14px rgba(250,204,21,0.18);">'
+        '<span style="display:inline-flex; align-items:center; justify-content:center; width:22px; height:16px; border-radius:4px; background:#ff0000; color:#ffffff; font-size:0.68rem; line-height:1;">▶</span>'
+        '<span style="color:#ffffff !important;">WATCH LIVE HKJC RACE BROADCAST</span>'
+        '<span style="color:#fde047 !important; font-size:0.82rem;">↗</span>'
+        '</a></div>'
+    )
+
     if b64:
         return clean_html(f'''
         <div class="banner-outer-hero">
@@ -289,8 +304,9 @@ def render_hero_banner_html(overlay_data=None):
             </div>
         </div>
         <div class="hero-chinese-subtitle">香港賽馬會智能預測終端</div>
+        {yt_live_bar}
         ''')
-    return '<div class="hero-chinese-subtitle">香港賽馬會智能預測終端</div>'
+    return f'<div class="hero-chinese-subtitle">香港賽馬會智能預測終端</div>{yt_live_bar}'
 
 
 def render_hero_banner(overlay_data=None):
