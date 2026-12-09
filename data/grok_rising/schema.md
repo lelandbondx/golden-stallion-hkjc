@@ -75,3 +75,13 @@ Conventions used from the `2026-12-06_ST` files onward. No columns, allowed valu
   - `verified=false` marks claims that are replay-only (not in official data).
 - Rows with empty `race_no` carry evidence outside this meeting's races, published or checked at this meeting: newer official barrier trials, carry-over open requirements, and whip offences from an earlier meeting published in this report. `meeting_date` is still the meeting the summary covers.
 - No columns, allowed values or file names change.
+
+## Addendum 2026-12-09 (append-only; no earlier text changed)
+
+Conventions used in `2026-12-09_HV` (pre-race file, same conventions as the 2026-12-06 pre-race addendum unless stated). No columns, allowed values or file names change.
+
+- `trip_excuse` rows use the runner's most recent replay-ledger run. They are withheld when the horse has a later official start in the ledger meetings, or when the horse is a health-risk runner in the Steward Bot pre-race audit or has an active requirement.
+- `verified=false` is used on a `trip_excuse` row when the excuse is a replay observation only and the cited stewards report does not corroborate it. Such rows keep their `upgrade_candidate` direction and priority, and say so in `evidence`.
+- `regulatory` rows are used for an open stalls-test or other steward requirement (`clearance_required=true` while the requirement is not shown as passed on HKJC pages).
+- `medical` rows for the Steward Bot health-risk runners carry `priority=high` and no upgrade rows are written for those horses. `clearance_required=true` only where the ledger status is pending or open and no clearance is recorded.
+- Only declared runners get rows; standbys and withdrawn horses do not.
