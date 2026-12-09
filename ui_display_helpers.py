@@ -875,7 +875,7 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
                 qpl_score += 3.0
 
         # Bet 2 Core QIN score: Top-4 probability compression + stability bonus for non-Class-5 active-win anchor
-        qin_score = comp_score - (5.0 if is_c5 else 0.0) + (4.0 if (race_live and 0 < p1_odds <= 6.0) else 0.0)
+        qin_score = comp_score - (5.0 if is_c5 else 0.0) + (6.0 if (race_live and 0 < p1_odds <= 6.0) else 0.0)
 
         race_infos.append(
             {

@@ -1081,6 +1081,55 @@ def run():
                         f"Top GS Score ({df_runners.loc[_k_idx, 'gs_score']:.1f}) - Exotic / Place key only"
                     )
 
+        # Date-scoped manual lock (2026-12-09 HV R8): promote #6 THE HEIR to Pick 2 & shift old Picks 2-4 to 3-5
+        if (
+            str(meeting.get('date') or '') == '2026-12-09'
+            and 'HAPPY VALLEY' in str(meeting.get('venue') or '').upper()
+            and int(race.get('race_no') or 0) == 8
+        ):
+            _h_mask = df_runners['name'].astype(str).str.upper().str.strip() == 'THE HEIR'
+            if _h_mask.any():
+                _h_idx = df_runners[_h_mask].index[0]
+                _old_top = df_runners[df_runners['card_rank'].isin([1, 2, 3, 4, 5])].sort_values(by='card_rank')
+                _p1_rows = _old_top[_old_top['card_rank'] == 1]
+                _p1_idx = _p1_rows.index[0] if not _p1_rows.empty else _old_top.index[0]
+                _after_p1 = [idx for idx in _old_top.index if idx not in (_p1_idx, _h_idx)]
+
+                df_runners['card_rank'] = 99
+                df_runners['manual_p5_override'] = False
+                df_runners.loc[_p1_idx, 'card_rank'] = 1
+                df_runners.loc[_h_idx, 'card_rank'] = 2
+                for _new_rk, _oidx in enumerate(_after_p1[:3], start=3):
+                    df_runners.loc[_oidx, 'card_rank'] = _new_rk
+                    if _new_rk == 5:
+                        df_runners.loc[_oidx, 'manual_p5_override'] = True
+
+                # Calibrate model_prob so strict monotonic order holds (#5 > #6 THE HEIR > #7 > #4 > #9) and sums to 1.0
+                _p1_prob = float(pd.to_numeric(df_runners.loc[_p1_idx, 'model_prob'], errors='coerce') or 0.167)
+                _old_p2_prob = (
+                    float(pd.to_numeric(df_runners.loc[_after_p1[0], 'model_prob'], errors='coerce') or 0.145)
+                    if _after_p1 else 0.145
+                )
+                _target_p1_prob = max(_p1_prob, 0.172)
+                _target_h_prob = round(max(_old_p2_prob + 0.004, min(_target_p1_prob - 0.018, 0.151)), 4)
+                _rest_mask = ~df_runners.index.isin([_p1_idx, _h_idx])
+                _rest_sum = float(pd.to_numeric(df_runners.loc[_rest_mask, 'model_prob'], errors='coerce').sum() or 1.0)
+                if _rest_sum > 0:
+                    df_runners.loc[_rest_mask, 'model_prob'] = (
+                        pd.to_numeric(df_runners.loc[_rest_mask, 'model_prob'], errors='coerce').fillna(0.0)
+                        * ((1.0 - _target_p1_prob - _target_h_prob) / _rest_sum)
+                    )
+                df_runners.loc[_p1_idx, 'model_prob'] = _target_p1_prob
+                df_runners.loc[_h_idx, 'model_prob'] = _target_h_prob
+                df_runners['gs_score'] = pd.to_numeric(df_runners['model_prob'], errors='coerce').fillna(0.0) * 100.0
+                df_runners.loc[_h_idx, 'confidence'] = max(int(pd.to_numeric(df_runners.loc[_h_idx, 'confidence'], errors='coerce') or 0), 78)
+                # Refresh value_diff cleanly for updated model_prob
+                if 'implied_prob' in df_runners.columns:
+                    df_runners['value_diff'] = (
+                        pd.to_numeric(df_runners['model_prob'], errors='coerce').fillna(0.0)
+                        - pd.to_numeric(df_runners['implied_prob'], errors='coerce').fillna(0.0)
+                    )
+
         # Save frozen predictions
         try:
             odds_tracker.save_frozen_predictions(meeting.get('date'), meeting.get('venue'), race.get('race_no'), df_runners.to_dict(orient='records'))

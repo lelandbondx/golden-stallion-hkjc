@@ -32,3 +32,15 @@
 {"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-09T01:18:27Z", "metrics": {"file": "frozen_predictions_20261209.json", "races_cached": 9}, "error": null}
 {"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-09T01:18:27Z", "metrics": {"file": "frozen_predictions_20261209.json", "races_cached": 9}, "error": null}
 {"component": "run_predictions", "status": "ok", "timestamp": "2026-12-09T01:18:27Z", "metrics": {"meeting_date": "2026-12-09", "venue": "Happy Valley", "races_predicted": 9}, "error": null}
+{"component": "scraper", "status": "ok", "timestamp": "2026-12-09T03:33:43Z", "metrics": {"source": "live_html_racecard", "feed_status": "ok", "meeting_date": "2026-12-09", "meetings_count": 2, "races_count": 9}, "error": null}
+{"component": "bot_feed_coverage", "status": "ok", "timestamp": "2026-12-09T03:34:00Z", "metrics": {"meeting_date": "2026-12-09", "venue": "HV", "matched": 108, "declared": 108, "coverage_ratio": 1.0}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-09T03:34:01Z", "metrics": {"file": "frozen_predictions_20261209.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-09T03:34:01Z", "metrics": {"file": "frozen_predictions_20261209.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-09T03:34:01Z", "metrics": {"file": "frozen_predictions_20261209.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-09T03:34:01Z", "metrics": {"file": "frozen_predictions_20261209.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-09T03:34:01Z", "metrics": {"file": "frozen_predictions_20261209.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-09T03:34:02Z", "metrics": {"file": "frozen_predictions_20261209.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-09T03:34:02Z", "metrics": {"file": "frozen_predictions_20261209.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-09T03:34:02Z", "metrics": {"file": "frozen_predictions_20261209.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-09T03:34:02Z", "metrics": {"file": "frozen_predictions_20261209.json", "races_cached": 9}, "error": null}
+{"component": "run_predictions", "status": "ok", "timestamp": "2026-12-09T03:34:02Z", "metrics": {"meeting_date": "2026-12-09", "venue": "Happy Valley", "races_predicted": 9}, "error": null}
