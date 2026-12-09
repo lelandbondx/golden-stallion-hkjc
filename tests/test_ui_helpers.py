@@ -204,14 +204,14 @@ class TestUiDisplayHelpers(unittest.TestCase):
         self.assertEqual([p["race_no"] for p in res_2["picks"]], [1, 2])
         self.assertNotIn(4, [p["race_no"] for p in res_2["picks"]])
 
-        # When 4 Tier-A runners qualify, cap strictly at 3
+        # When 4 Tier-A runners qualify, cap strictly at 3 (ranked by GS + separation gap + price: R1, R6, R7)
         races_4 = races_2 + [
             mk_race(6, "Class 3 - 1000m", 2.9, 19.0, 14.0, vet=False),
             mk_race(7, "Class 4 - 1200m", 3.8, 17.5, 13.0, vet=False),
         ]
         res_3 = udh.select_upcoming_best_bets(races_4, max_picks=3, min_picks=2)
         self.assertEqual(len(res_3["picks"]), 3)
-        self.assertEqual({p["race_no"] for p in res_3["picks"]}, {1, 2, 6})
+        self.assertEqual({p["race_no"] for p in res_3["picks"]}, {1, 6, 7})
 
         # Pre-market mode (all placeholder 20.0 odds) flags cleanly
         races_pm = [
@@ -284,25 +284,26 @@ class TestUiDisplayHelpers(unittest.TestCase):
         self.assertEqual(len(res["bets"]), 3)
         self.assertEqual([b["bet_type"] for b in res["bets"]], ["qpl_safe", "quinella_core", "forecast_10x"])
 
-        # Bet 1: Safe Quinella Place (QPL) on R4 (highest Top-3/Top-2 safety; vet-risk R2 excluded)
+        # Healthy races diversified across all 3 distinct bets; vet-risk R2 strictly excluded!
+        self.assertNotIn(2, [b["race_no"] for b in res["bets"]])
+        self.assertEqual(len({b["race_no"] for b in res["bets"]}), 3)
+
+        # Bet 1: Safe Quinella Place (QPL) — Top 3 runners
         b1 = res["bets"][0]
-        self.assertEqual(b1["race_no"], 4)
         self.assertEqual(len(b1["box_runners"]), 3)
         self.assertIn("QPL", b1["headline_pool"])
 
-        # Bet 2: Core Quinella on R1 (distinct from R4, highest remaining Top-4 compression)
+        # Bet 2: Core Quinella — Top 4 runners
         b2 = res["bets"][1]
-        self.assertEqual(b2["race_no"], 1)
         self.assertEqual(len(b2["box_runners"]), 4)
         self.assertIn("QUINELLA", b2["headline_pool"])
 
-        # Bet 3: 10x+ Banker Forecast anchored on most confident Win Lock (P1 1st -> 2-3 horses for 2nd)
+        # Bet 3: 10x+ Banker Forecast anchored on #1 Win Lock (R4, GS 24, +6 gap) -> Picks 2, 3, 4 (never skips Pick 2!)
         b3 = res["bets"][2]
-        self.assertNotEqual(b3["race_no"], 2)  # vet-risk R2 excluded
+        self.assertEqual(b3["race_no"], 4)
         self.assertIn("FORECAST", b3["headline_pool"])
         self.assertIn("anchor_runner", b3)
-        self.assertGreaterEqual(len(b3["partner_runners"]), 2)
-        self.assertLessEqual(len(b3["partner_runners"]), 3)
+        self.assertEqual([r["no"] for r in b3["partner_runners"]], [2, 3, 4])
         self.assertIn("Est.", b3["detail_line"])
 
         for b in res["bets"]:

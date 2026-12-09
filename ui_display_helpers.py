@@ -636,9 +636,10 @@ def select_upcoming_best_bets(
         is_c5 = "class 5" in class_dist.lower()
 
         if has_live_market:
-            score = (100.0 - min(odds, 20.0)) + gs * 0.30
+            # Syndicate conviction score: prioritize GS strength + separation gap + active win price (<=6.0)
+            score = gs * 1.4 + gap * 1.5 + max(0.0, 7.0 - min(odds, 7.0)) * 1.2 - (4.0 if is_c5 else 0.0)
             if (not vet_risk) and (not odds_missing):
-                if odds <= 5.5 and gs >= 15.0:
+                if (not is_c5) and odds <= 6.0 and gs >= 15.0:
                     tier_a.append((score, race, p1, gap, odds, gs, conf, win_active, is_c5))
                 elif odds <= 6.0 and gs >= 13.0:
                     tier_b.append((score, race, p1, gap, odds, gs, conf, win_active, is_c5))
@@ -859,12 +860,22 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
 
         p1_odds = _sf(top4[0].get("win_odds"), 20.0)
         p2_odds = _sf(top4[1].get("win_odds"), 20.0)
+        p3_odds = _sf(top4[2].get("win_odds"), 20.0)
         race_live = (not bool(top4[0].get("odds_missing", False))) and (0.0 < p1_odds < 20.0)
+        is_c5 = "class 5" in str(race.get("class_dist") or "").lower()
 
-        # Safe QPL score favors concentrated Top-2/Top-3 podium probability & clean short-to-mid anchors
-        qpl_score = p_sum3 + 0.5 * p_sum2 - 0.25 * probs_pct[3]
-        if race_live and 0 < p1_odds <= 6.5 and 0 < p2_odds <= 10.0:
-            qpl_score += 4.0
+        # Bet 1 Safe QPL score: favors dominant, short-to-mid priced Top-2/Top-3 podium anchors (non-Class 5)
+        qpl_score = p_sum3 + 0.6 * p_sum2 - (6.0 if is_c5 else 0.0)
+        if race_live:
+            if 0 < p1_odds <= 4.5 and 0 < p2_odds <= 6.0:
+                qpl_score += 8.0
+                if 0 < p3_odds <= 7.5:
+                    qpl_score += 3.0
+            elif 0 < p1_odds <= 6.0 and 0 < p2_odds <= 8.5:
+                qpl_score += 3.0
+
+        # Bet 2 Core QIN score: Top-4 probability compression + stability bonus for non-Class-5 active-win anchor
+        qin_score = comp_score - (5.0 if is_c5 else 0.0) + (4.0 if (race_live and 0 < p1_odds <= 6.0) else 0.0)
 
         race_infos.append(
             {
@@ -879,12 +890,14 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
                 "p_sum4": p_sum4,
                 "comp_score": comp_score,
                 "qpl_score": qpl_score,
+                "qin_score": qin_score,
                 "gs_top2": gs_top2,
                 "healthy_top2": healthy_top2,
                 "healthy_p1": healthy_p1,
                 "p1_odds": p1_odds,
                 "p2_odds": p2_odds,
                 "race_live": race_live,
+                "is_c5": is_c5,
             }
         )
 
@@ -893,13 +906,101 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
 
     healthy_pool = [ri for ri in race_infos if ri["healthy_top2"]]
     fallback_pool = [ri for ri in race_infos if not ri["healthy_top2"]]
+    info_by_rno = {ri["race_no"]: ri for ri in race_infos}
+
+    # --- STEP A: Identify BET 3 (10x+ STRIKE — BANKER FORECAST) first from our MOST CONFIDENT WIN LOCK ---
+    # Syndicate rule: NEVER skip Pick 2 to manufacture a 10x+ ticket! Pick the highest-conviction Win Lock
+    # whose natural Picks 2, 3, 4 (all 2-3 true dangers behind Anchor P1) genuinely clear >= 10.0x exact Forecast.
+    bet3_entry = None
+    bet3_rno = None
+    if max_bets >= 3:
+        win_locks = (select_upcoming_best_bets(races, max_picks=3, min_picks=2).get("picks") or [])
+        fc_order = []
+        seen_fc = set()
+        for lk in win_locks:
+            rno = lk.get("race_no")
+            if rno in info_by_rno and rno not in seen_fc:
+                fc_order.append(info_by_rno[rno])
+                seen_fc.add(rno)
+        rem = [ri for ri in race_infos if ri["race_no"] not in seen_fc and ri["healthy_p1"] and not ri["is_c5"]]
+        rem.sort(key=lambda x: _sf(x["top4"][0].get("gs_score")), reverse=True)
+        fc_order.extend(rem)
+        if not fc_order:
+            fc_order = list(race_infos)
+
+        def _build_forecast_legs(ri: dict) -> tuple[list[dict], list[float], bool]:
+            """
+            Build a 2-3 combo Banker Forecast (`1st: P1 -> 2nd: P2/P3/P4`) that NEVER drops Pick 2.
+            Returns `(partners, est_multipliers, all_clear_10x)`.
+            """
+            p1 = ri["ordered"][0]
+            p1_o = _sf(p1.get("win_odds"), 20.0)
+            live_ok = ri["race_live"] and (0.0 < p1_o < 20.0)
+            top_partners = ri["ordered"][1:4]  # True Picks 2, 3, 4
+            if not live_ok:
+                return top_partners, [], False
+
+            ests = []
+            for cand in top_partners:
+                co = _sf(cand.get("win_odds"), 20.0)
+                est_x = max(2.0, p1_o * co * 0.72) if (0.0 < co < 99.0) else 10.0
+                ests.append(est_x)
+
+            # Clean syndicate 10x+ Forecast: ALL of Picks 2-4 clear >= 10.0x (never skips Pick 2!)
+            all_clear = bool(ests) and (min(ests) >= 10.0)
+            return top_partners, ests, all_clear
+
+        best_fc_ri = fc_order[0]
+        best_partners, best_ests, best_all_10x = _build_forecast_legs(best_fc_ri)
+        if has_live_market and not best_all_10x:
+            for cand_ri in fc_order[1:]:
+                p_list, e_list, h10 = _build_forecast_legs(cand_ri)
+                if h10:
+                    best_fc_ri, best_partners, best_ests, best_all_10x = cand_ri, p_list, e_list, h10
+                    break
+
+        ri = best_fc_ri
+        bet3_rno = ri["race_no"]
+        r = ri["race"]
+        p1 = ri["ordered"][0]
+        p1_no = _sno(p1)
+        p_nos = [_sno(x) for x in best_partners]
+        p_str = "/".join(f"#{n}" for n in p_nos)
+        n_combos = len(p_nos)
+
+        if best_ests:
+            lo_x = min(best_ests)
+            hi_x = max(best_ests)
+            badge_txt = f"🔥 FORECAST {lo_x:.0f}x–{hi_x:.0f}x"
+            est_lbl = f"Est. {lo_x:.0f}x–{hi_x:.0f}x"
+        else:
+            badge_txt = "🔥 FORECAST 10x+ TARGET"
+            est_lbl = "Target 10.0x+ · Updates Live"
+
+        bet3_entry = {
+            "rank": 3,
+            "bet_type": "forecast_10x",
+            "race_no": ri["race_no"],
+            "time": r.get("time"),
+            "class_dist": str(r.get("class_dist") or ""),
+            "headline_pool": "BANKER FORECAST (1st ➔ 2nd · 10x+)",
+            "badge_text": badge_txt,
+            "top4_share_pct": round(ri["p_sum4"], 1),
+            "comp_score": round(ri["comp_score"], 1),
+            "anchor_runner": p1,
+            "partner_runners": best_partners,
+            "box_runners": [p1] + list(best_partners),
+            "detail_line": f"1st: #{p1_no} (Top Win Lock) ➔ 2nd: {p_str} ({n_combos} Combos · {est_lbl})",
+        }
+
     out_bets = []
     used_races: set = set()
+    if bet3_rno is not None and len(healthy_pool) >= 3:
+        used_races.add(bet3_rno)
 
     # --- BET 1 (SAFE): QUINELLA PLACE (QPL) ---
-    qpl_ranked = sorted(healthy_pool, key=lambda x: x["qpl_score"], reverse=True) or sorted(
-        fallback_pool, key=lambda x: x["qpl_score"], reverse=True
-    )
+    qpl_pool = [ri for ri in healthy_pool if ri["race_no"] not in used_races] or list(healthy_pool) or list(fallback_pool)
+    qpl_ranked = sorted(qpl_pool, key=lambda x: x["qpl_score"], reverse=True)
     if qpl_ranked and len(out_bets) < max_bets:
         ri = qpl_ranked[0]
         used_races.add(ri["race_no"])
@@ -926,8 +1027,8 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
     # --- BET 2 (CORE): QUINELLA (QIN / Q-BOX 1-4) ---
     qin_candidates = [ri for ri in healthy_pool if ri["race_no"] not in used_races]
     if not qin_candidates:
-        qin_candidates = list(healthy_pool) or list(fallback_pool)
-    qin_candidates.sort(key=lambda x: x["comp_score"], reverse=True)
+        qin_candidates = [ri for ri in healthy_pool if ri["race_no"] != (out_bets[0]["race_no"] if out_bets else None)] or list(healthy_pool) or list(fallback_pool)
+    qin_candidates.sort(key=lambda x: x["qin_score"], reverse=True)
     if qin_candidates and len(out_bets) < max_bets:
         ri = qin_candidates[0]
         used_races.add(ri["race_no"])
@@ -955,101 +1056,9 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
             }
         )
 
-    # --- BET 3 (10x+ STRIKE): BANKER FORECAST (Exact 1st -> 2nd) ---
-    # Anchored on our MOST CONFIDENT WINNING BET (from select_upcoming_best_bets) for 1st,
-    # coupled with 2-3 danger runners for 2nd targeting >= 10.0x (10-to-1+) payout.
-    if len(out_bets) < max_bets:
-        win_locks = (select_upcoming_best_bets(races, max_picks=3, min_picks=2).get("picks") or [])
-        info_by_rno = {ri["race_no"]: ri for ri in race_infos}
-
-        # Order candidate Forecast races: Top Win Locks first (#1 most confident win bet first!),
-        # then remaining healthy-P1 races by Pick 1 GS score.
-        fc_order = []
-        seen_fc = set()
-        for lk in win_locks:
-            rno = lk.get("race_no")
-            if rno in info_by_rno and rno not in seen_fc:
-                fc_order.append(info_by_rno[rno])
-                seen_fc.add(rno)
-        rem = [ri for ri in race_infos if ri["race_no"] not in seen_fc and ri["healthy_p1"]]
-        rem.sort(key=lambda x: _sf(x["top4"][0].get("gs_score")), reverse=True)
-        fc_order.extend(rem)
-        if not fc_order:
-            fc_order = list(race_infos)
-
-        def _build_forecast_legs(ri: dict) -> tuple[list[dict], list[float], bool]:
-            """Select 2-3 partner horses for 2nd behind Anchor P1 targeting >= 10.0x exact Forecast."""
-            p1 = ri["ordered"][0]
-            p1_o = _sf(p1.get("win_odds"), 20.0)
-            live_ok = ri["race_live"] and (0.0 < p1_o < 20.0)
-            pool = ri["ordered"][1:5]  # Picks 2..5
-            if not live_ok:
-                # Pre-market: default to Picks 2, 3, 4 (3 combos)
-                return ri["ordered"][1:4], [], False
-
-            # Estimate HKJC Forecast multiplier (~0.72 * odds_1 * odds_2 after takeout/conditional factor)
-            qual = []
-            all_legs = []
-            for cand in pool:
-                co = _sf(cand.get("win_odds"), 20.0)
-                if 0.0 < co < 99.0:
-                    est_x = max(2.0, p1_o * co * 0.72)
-                    all_legs.append((cand, est_x))
-                    if est_x >= 10.0:
-                        qual.append((cand, est_x))
-
-            # Prefer Picks 2-4 that clear 10.0x; if fewer than 2 clear 10.0x, pull from Picks 2-5
-            if len(qual) >= 2:
-                chosen_legs = qual[:3]
-                return [c for c, _ in chosen_legs], [x for _, x in chosen_legs], True
-            # Fallback: top 3 partners by order even if short-priced
-            fallback_legs = all_legs[:3]
-            return [c for c, _ in fallback_legs], [x for _, x in fallback_legs], False
-
-        # Pick the highest-conviction Win Lock that genuinely delivers >= 10.0x Forecast combos
-        best_fc_ri = fc_order[0]
-        best_partners, best_ests, best_hits_10x = _build_forecast_legs(best_fc_ri)
-        if has_live_market and not best_hits_10x:
-            for cand_ri in fc_order[1:]:
-                p_list, e_list, h10 = _build_forecast_legs(cand_ri)
-                if h10:
-                    best_fc_ri, best_partners, best_ests, best_hits_10x = cand_ri, p_list, e_list, h10
-                    break
-
-        ri = best_fc_ri
-        r = ri["race"]
-        p1 = ri["ordered"][0]
-        p1_no = _sno(p1)
-        p_nos = [_sno(x) for x in best_partners]
-        p_str = "/".join(f"#{n}" for n in p_nos)
-        n_combos = len(p_nos)
-
-        if best_ests:
-            lo_x = min(best_ests)
-            hi_x = max(best_ests)
-            badge_txt = f"🔥 FORECAST {lo_x:.0f}x–{hi_x:.0f}x"
-            est_lbl = f"Est. {lo_x:.0f}x–{hi_x:.0f}x"
-        else:
-            badge_txt = "🔥 FORECAST 10x+ TARGET"
-            est_lbl = "Target 10.0x+ · Updates Live"
-
-        out_bets.append(
-            {
-                "rank": 3,
-                "bet_type": "forecast_10x",
-                "race_no": ri["race_no"],
-                "time": r.get("time"),
-                "class_dist": str(r.get("class_dist") or ""),
-                "headline_pool": "BANKER FORECAST (1st ➔ 2nd · 10x+)",
-                "badge_text": badge_txt,
-                "top4_share_pct": round(ri["p_sum4"], 1),
-                "comp_score": round(ri["comp_score"], 1),
-                "anchor_runner": p1,
-                "partner_runners": best_partners,
-                "box_runners": [p1] + list(best_partners),
-                "detail_line": f"1st: #{p1_no} (Top Win Lock) ➔ 2nd: {p_str} ({n_combos} Combos · {est_lbl})",
-            }
-        )
+    if bet3_entry is not None and len(out_bets) < max_bets:
+        bet3_entry["rank"] = len(out_bets) + 1
+        out_bets.append(bet3_entry)
 
     return {"bets": out_bets[:max_bets], "is_premarket": not has_live_market}
 
