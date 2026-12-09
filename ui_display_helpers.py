@@ -1264,3 +1264,40 @@ def fetch_live_track_weather(venue: str | None, timeout_s: float = 5.0) -> dict:
         return parse_hko_track_weather(payload, venue)
     except Exception:
         return parse_hko_track_weather(None, venue)
+
+
+WHR_YT_LIVE_URL = "https://www.youtube.com/@WHR-HK/live"
+WHR_YT_VIDEOS_URL = "https://www.youtube.com/@WHR-HK/videos"
+
+
+def parse_youtube_live_status(html_text: str | None) -> dict:
+    """
+    Parse YouTube `/live` page HTML:
+    - If a live stream is active (`canonical` is `/watch?v=...` and `isLive`/`isLiveNow` is true),
+      returns `{"is_live": True, "url": <watch_url>}`.
+    - Otherwise returns `{"is_live": False, "url": WHR_YT_VIDEOS_URL}`.
+    """
+    if not html_text:
+        return {"is_live": False, "url": WHR_YT_VIDEOS_URL}
+    can_m = re.search(r'<link\s+rel="canonical"\s+href="([^"]+)"', html_text, re.I)
+    can_url = can_m.group(1).strip() if can_m else ""
+    is_live_flag = ('"isLive":true' in html_text) or ('"isLiveNow":true' in html_text)
+    if is_live_flag and "youtube.com/watch?v=" in can_url:
+        return {"is_live": True, "url": can_url}
+    return {"is_live": False, "url": WHR_YT_VIDEOS_URL}
+
+
+def resolve_whr_youtube_url(timeout_s: float = 3.5) -> dict:
+    """
+    Resolve @WHR-HK to the active live race stream if currently broadcasting,
+    or directly to https://www.youtube.com/@WHR-HK/videos when no stream is live.
+    """
+    import urllib.request
+
+    try:
+        req = urllib.request.Request(WHR_YT_LIVE_URL, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=timeout_s) as resp:
+            body = resp.read().decode("utf-8", errors="ignore")
+        return parse_youtube_live_status(body)
+    except Exception:
+        return {"is_live": False, "url": WHR_YT_VIDEOS_URL}

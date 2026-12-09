@@ -26,6 +26,7 @@ from ui_display_helpers import (
     verify_vip_password,
     verify_vip_session_token,
     fetch_live_track_weather,
+    resolve_whr_youtube_url,
 )
 
 # Force standing bot feeds to live mode with all sub-overlays enabled
@@ -274,17 +275,26 @@ def render_hero_banner_html(overlay_data=None):
         tone_cls = "banner-status-live"
         dot_html = '<span class="live-dot-vip"></span>'
 
+    @st.cache_data(ttl=60, show_spinner=False)
+    def _cached_whr_yt():
+        return resolve_whr_youtube_url()
+
+    _whr_yt = _cached_whr_yt()
+    _yt_href = _whr_yt.get("url") or "https://www.youtube.com/@WHR-HK/videos"
+    _yt_is_live = bool(_whr_yt.get("is_live"))
+    _yt_label = "WATCH LIVE HKJC RACE BROADCAST (LIVE NOW)" if _yt_is_live else "WATCH LIVE RACE STREAM / VIDEOS (@WHR-HK)"
+
     yt_live_bar = (
         '<div style="display:flex; justify-content:center; margin:6px 0 12px 0;">'
-        '<a href="https://www.youtube.com/@HKJC/live" target="_blank" rel="noopener noreferrer" '
-        'title="Watch Official HKJC Live Race Broadcast on YouTube" '
+        f'<a href="{_yt_href}" target="_blank" rel="noopener noreferrer" '
+        'title="Watch Live Race Broadcast on @WHR-HK YouTube (opens live stream when active, or channel videos)" '
         'style="display:inline-flex; align-items:center; gap:9px; padding:8px 18px; min-height:40px; border-radius:999px; '
         'background:linear-gradient(90deg, rgba(185,28,28,0.92), rgba(127,29,29,0.96)); '
         'border:1.5px solid rgba(250,204,21,0.78); color:#ffffff !important; text-decoration:none !important; '
         'font-family:\'Montserrat\',\'Inter\',sans-serif; font-size:0.84rem; font-weight:900; letter-spacing:0.7px; '
         'box-shadow:0 4px 16px rgba(220,38,38,0.38), 0 0 14px rgba(250,204,21,0.18);">'
         '<span style="display:inline-flex; align-items:center; justify-content:center; width:22px; height:16px; border-radius:4px; background:#ff0000; color:#ffffff; font-size:0.68rem; line-height:1;">▶</span>'
-        '<span style="color:#ffffff !important;">WATCH LIVE HKJC RACE BROADCAST</span>'
+        f'<span style="color:#ffffff !important;">{_yt_label}</span>'
         '<span style="color:#fde047 !important; font-size:0.82rem;">↗</span>'
         '</a></div>'
     )

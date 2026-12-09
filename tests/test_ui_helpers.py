@@ -376,6 +376,21 @@ class TestUiDisplayHelpers(unittest.TestCase):
         self.assertFalse(fb["ok"])
         self.assertEqual(fb["station"], "Happy Valley")
 
+    def test_whr_youtube_live_vs_videos_resolver(self):
+        live_html = '<link rel="canonical" href="https://www.youtube.com/watch?v=abc123XYZ"> "isLive":true'
+        res_live = udh.parse_youtube_live_status(live_html)
+        self.assertTrue(res_live["is_live"])
+        self.assertEqual(res_live["url"], "https://www.youtube.com/watch?v=abc123XYZ")
+
+        offline_html = '<link rel="canonical" href="https://www.youtube.com/channel/UCSuzEzGo0zIK0wcpr8j46QQ"> "isLive":false'
+        res_off = udh.parse_youtube_live_status(offline_html)
+        self.assertFalse(res_off["is_live"])
+        self.assertEqual(res_off["url"], "https://www.youtube.com/@WHR-HK/videos")
+
+        res_none = udh.parse_youtube_live_status(None)
+        self.assertFalse(res_none["is_live"])
+        self.assertEqual(res_none["url"], "https://www.youtube.com/@WHR-HK/videos")
+
 
 if __name__ == "__main__":
     unittest.main()
