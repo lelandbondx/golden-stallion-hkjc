@@ -1053,8 +1053,14 @@ st.markdown("""
         transition: color 0.15s ease, text-shadow 0.15s ease;
         cursor: pointer;
     }
+    .horse-profile-link span:not(.hkjc-link-arrow) {
+        color: inherit !important;
+        transition: color 0.15s ease, text-shadow 0.15s ease;
+    }
     .horse-profile-link:hover,
-    .horse-profile-link:active {
+    .horse-profile-link:active,
+    .horse-profile-link:hover span,
+    .horse-profile-link:active span {
         color: #38bdf8 !important;
         text-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
         text-decoration: none !important;
