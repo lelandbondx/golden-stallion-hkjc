@@ -1,0 +1,152 @@
+{
+  "meeting_id": "HV-20261209",
+  "meeting_date": "2026-12-09",
+  "venue": "HV",
+  "description": "Happy Valley night, 9 races. First race 18:30 HKT, Race 9 posted 22:55 HKT. Official results for all 9 races and the full stewards' report are published. The interim banner in the stewards HTML is commented out, so the report is not labelled interim. Reviewed 2026-12-09T09:51:22-08:00 (2026-12-10T01:51:22+08:00), more than 2 hours after the last race.",
+  "status": "FLAGGED",
+  "reviewed_at": "2026-12-09T09:51:22-08:00",
+  "records_count": 157,
+  "horses_with_records": 72,
+  "summary": {
+    "bleeding": [
+      "AUDACIOUS PURSUIT (K398, R7, 8th): bled from both nostrils. Stewards summary lists Bleeder. Requirement: barrier trial + official vet exam.",
+      "FOREVER FANCY (K354, R1, 8th): substantial blood in trachea on endoscopy (tracheal, not nostril). Official vet exam.",
+      "BUCEPHALAS (K096, R2, 11th): substantial blood in trachea on endoscopy (tracheal). Official vet exam.",
+      "ENJOY GOLF (J222, R3, 12th): substantial blood in trachea on endoscopy (tracheal). Official vet exam. Pre-race left hind plate refitted and small abrasion right hind; passed suitable to race.",
+      "MASTER CHAMPION (K266, R4, 11th): substantial blood in trachea on endoscopy (tracheal). Official vet exam.",
+      "TURIN CHAMPIONS (L024, R7, 10th): substantial blood in trachea on endoscopy (tracheal). Official vet exam. Per-horse vet page: No information; absent from Veterinary Records Database."
+    ],
+    "irregular_heart": [],
+    "lameness": [
+      "YEE CHEONG RAIDER (J176, R1 standby): withdrawn 8.12.26 on veterinary advice (lame left fore). Official vet exam. No finishing position."
+    ],
+    "injury": [
+      "WATCH LEGEND (L313, R3): withdrawn 7.12.26 on veterinary advice (right fore tendon injury). Official vet exam. No finishing position."
+    ],
+    "disappointing_performance": [
+      "TACTICAL COMMAND (H197, R1, 12th, tailed out): unacceptable performance. Post-race veterinary inspection did not show any significant findings. Requirement: barrier trial + official vet exam."
+    ],
+    "stalls_test_requirements": [],
+    "barrier_trial_requirements": [
+      "TACTICAL COMMAND",
+      "AUDACIOUS PURSUIT"
+    ],
+    "vet_exam_requirements": [
+      "FOREVER FANCY",
+      "TACTICAL COMMAND",
+      "YEE CHEONG RAIDER",
+      "BUCEPHALAS",
+      "ENJOY GOLF",
+      "WATCH LEGEND",
+      "MASTER CHAMPION",
+      "AUDACIOUS PURSUIT",
+      "TURIN CHAMPIONS"
+    ],
+    "airway_noted_non_material": [
+      "VIVA FIRECRACKER (L065, R5, 12th): previously reported roarer. No requirement stated."
+    ],
+    "transport_non_material": [
+      "MARVEL AND GOLD (K109, R1, 10th): minor abrasions left hip and right hock in transport; passed suitable to race.",
+      "KINGDOM (L366, R6, 7th): skin laceration above left eye in transport; passed suitable to race."
+    ],
+    "withdrawals_non_vet": [
+      "BOLTZ (L385, R3): withdrawn 7.12.26 by order of the Stewards (stable transfer) and replaced by GALLANT DESIGN. Not a veterinary withdrawal."
+    ],
+    "suspensions": [
+      "C L Chau (HARMONY FIRE E175, R4, 12th): careless riding Rule 100(1) near the 200 Metres vs GOLDEN FRIENDSHIP, pleaded guilty. Suspended from Wednesday 20 January 2027 until Monday 25 January 2027, on which day he may resume race riding (2 Hong Kong racedays). Fine $120,000."
+    ],
+    "integrity": [
+      "Severe reprimand: C L Chau (GRIT SPIRIT, R2, 10th), shifting in near the 1500 Metres.",
+      "Severe reprimand: A Badel (FORZA LEADER, R6, 1st), shifting in near the 1000 Metres.",
+      "Severe reprimand: K C Leung (PROVIDENCE, R9, 1st), shifting in for some distance after the 1400 Metres.",
+      "Reprimand: M Barzalona (ROAD TO GLORY, R2, 6th), whip on two consecutive occasions near the 150 Metres.",
+      "Reprimand: H Bentley (ENJOY GOLF, R3, 12th), shifting in near the 1000 Metres.",
+      "Warning: M Guyon (DARYL FLASH, R2, 4th), shifting in over the concluding stages.",
+      "Warning: A Atzeni (BEAUTY SHOW, R6, 11th), shifting in after the 900 Metres.",
+      "Caution: W Buick (CHEERFUL WONGCHOY, R5, 7th), whip in a forehand manner forward of the saddle near the 250 Metres. In race text, not in the summary Warnings list.",
+      "Fine: H Doyle (SILVERY KNIGHT, R2, 12th), $2,000, incorrect colours.",
+      "Whip rule from ST 6 Dec 2026 Race 4, published in this report: R Ryan (HIGH PRAISE) warned, whip hand above shoulder height near the 250 Metres.",
+      "Adjourned inquiry R6: CLOUD NINE (L050, 5th) steadied near the 900 Metres when crossed by HAPPY BRETHREN (L049, 3rd). Adjourned until Sha Tin Sunday 13 December 2026. Not a concluded finding.",
+      "No disqualification and no protest."
+    ],
+    "winners": [
+      "R1 CASA PRIMO",
+      "R2 YOU ARE MINE",
+      "R3 GALLANT DESIGN",
+      "R4 COUNTRY PRIDE",
+      "R5 FLYING BOOM",
+      "R6 FORZA LEADER",
+      "R7 POWER OF VITAM",
+      "R8 TYCOON RESOURCES",
+      "R9 PROVIDENCE"
+    ]
+  },
+  "open_items_from_meeting": [
+    {
+      "horse_id": "HK_2024_K354",
+      "horse_name": "FOREVER FANCY",
+      "requirement": "official vet exam"
+    },
+    {
+      "horse_id": "HK_2022_H197",
+      "horse_name": "TACTICAL COMMAND",
+      "requirement": "barrier trial + official vet exam"
+    },
+    {
+      "horse_id": "HK_2023_J176",
+      "horse_name": "YEE CHEONG RAIDER",
+      "requirement": "official vet exam"
+    },
+    {
+      "horse_id": "HK_2024_K096",
+      "horse_name": "BUCEPHALAS",
+      "requirement": "official vet exam"
+    },
+    {
+      "horse_id": "HK_2023_J222",
+      "horse_name": "ENJOY GOLF",
+      "requirement": "official vet exam"
+    },
+    {
+      "horse_id": "HK_2025_L313",
+      "horse_name": "WATCH LEGEND",
+      "requirement": "official vet exam"
+    },
+    {
+      "horse_id": "HK_2024_K266",
+      "horse_name": "MASTER CHAMPION",
+      "requirement": "official vet exam"
+    },
+    {
+      "horse_id": "HK_2024_K398",
+      "horse_name": "AUDACIOUS PURSUIT",
+      "requirement": "barrier trial + official vet exam"
+    },
+    {
+      "horse_id": "HK_2025_L024",
+      "horse_name": "TURIN CHAMPIONS",
+      "requirement": "official vet exam"
+    }
+  ],
+  "sources_checked": [
+    "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=20261209",
+    "https://racing.hkjc.com/en-us/local/information/localresults?racedate=2026/12/09&Racecourse=HV&RaceNo=1..9",
+    "https://racing.hkjc.com/en-us/local/information/veterinaryrecord?racedate=2026/12/09&Racecourse=HV&RaceNo=1..9",
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=<id> (111 meeting horses; 43 pages HTTP 200 with no Date/Details/Passed Date table)",
+    "https://racing.hkjc.com/en-us/local/information/ovedatabase?SelDate=full (as at Thursday, 10 December 2026)",
+    "https://racing.hkjc.com/en-us/local/information/changes",
+    "https://racing.hkjc.com/en-us/local/information/btresult (newest listed date 08/12/2026)",
+    "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=12",
+    "https://racing.hkjc.com/en-us/local/information/entries",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/13&Racecourse=ST (No information)"
+  ],
+  "source_gaps": [
+    "Per-race veterinary record pages and the Veterinary Records Database do not yet list the 09/12/2026 post-race stewards' veterinary findings. The stewards' report is the source for those findings.",
+    "43 of 111 per-horse veterinary pages returned HTTP 200 but had no veterinary table, including TURIN CHAMPIONS (No information). Not an all-clear for those horses.",
+    "Barrier-trial results newest date remains 08/12/2026. No 09/12/2026 barrier trial published.",
+    "Next meeting Sunday 13 Dec 2026 Sha Tin day race card: No information. Declared-runner pre-meeting cross-match not possible yet."
+  ],
+  "replay_bot_coverage": "Replay Bot trip_notes.csv for 2026-12-09 has 111 rows (108 starters + 3 withdrawn). The vet_blocked flag is on exactly the 9 horses with official requirements: Forever Fancy, Tactical Command, Yee Cheong Raider, Bucephalas, Enjoy Golf, Watch Legend, Master Champion, Audacious Pursuit, Turin Champions. Notes distinguish nostril bleeding (Audacious Pursuit) from tracheal blood, record the two veterinary withdrawals, the C L Chau suspension, the adjourned Race 6 inquiry, and Viva Firecracker as a previously reported roarer with no requirement. No material medical or integrity miss or contradiction found. Replay commentary is kept separate from official facts.",
+  "replay_bot_agent_id": "dd4ab063-c9a5-4d02-b1f8-1c38a0de8980",
+  "notes": "CLEARED is not used: material flags exist, and some veterinary pages lag the stewards' report. History rows from official per-horse veterinary records were added for horses named in this stewards' report when that history was not already in the ledger. Open-item changes not from this meeting: S AND S GLORY 20/11/2026 vet text now adds Update: Left fore radial bone injury, Passed Date dash, open official vet exam remains. ALABAMA SONG horse-page header now reads (Retired) and the horse is absent from the full veterinary database; no Passed On for the 29/11/2026 tracheal-blood requirement; not treated as a clearance."
+}
