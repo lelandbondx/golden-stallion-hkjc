@@ -2,12 +2,12 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-10T20:41:51+08:00",
-  "run_time_utc": "2026-12-10T12:41:51+00:00",
-  "source_last_run": "2026-12-10T04:41:47-08:00",
+  "run_time_hkt": "2026-12-12T20:47:23+08:00",
+  "run_time_utc": "2026-12-12T12:47:23+00:00",
+  "source_last_run": "2026-12-12T04:47:20-08:00",
   "row_counts": {
-    "records.jsonl": 555,
-    "records.csv": 555,
+    "records.jsonl": 559,
+    "records.csv": 559,
     "horses_latest.json": 231,
     "schema.md": 1,
     "meetings/HV-20261104.json": 1,
@@ -42,7 +42,7 @@
     },
     {
       "meeting_id": "HV-20261125",
-      "records_in_jsonl": 23,
+      "records_in_jsonl": 24,
       "has_meeting_file": true
     },
     {
@@ -62,12 +62,12 @@
     },
     {
       "meeting_id": "ST-20261114",
-      "records_in_jsonl": 34,
+      "records_in_jsonl": 35,
       "has_meeting_file": true
     },
     {
       "meeting_id": "ST-20261122",
-      "records_in_jsonl": 44,
+      "records_in_jsonl": 46,
       "has_meeting_file": true
     },
     {
@@ -129,7 +129,7 @@
     "horses_snapshot_count": 231,
     "meeting_files": 13,
     "reviewed_meetings_in_state": 11,
-    "open_items": 71,
+    "open_items": 67,
     "records_without_meeting": 236,
     "meeting_ids_in_records_missing_file": [
       "ST-20261028"
@@ -247,9 +247,9 @@
       }
     ],
     "last_open_item_recheck": {
-      "at": "2026-12-10T04:41:24-08:00",
-      "horses_rechecked": 73,
-      "result": "07:30 ET run (04:41 PT 10 Dec). No completed meeting to review: last reviewed HV-20261209; next is Sun 13/12 Sha Tin. Re-read ovehorse for all 73 open/pending horses (1 pass had Access Denied for 22; refetched with redirects/referer, all 73 returned pages). 19 pages have no vet table (known gap, not all-clear). Only changes vs 9 Dec snapshots: S AND S GLORY L533 radial-bone update and ALABAMA SONG K480 '(Retired)' header/no table, both already noted 9 Dec pm, neither has a Passed On. No new Passed On for any open horse. Veterinary Records Database as at Thursday 10 Dec 2026 identical to 9 Dec pm snapshot. Barrier trials: new date 10/12/2026 (Conghua, 5 batches). Open-item horses in it: FIRE DRAGON L563 Batch 2 Passed (barrier trial requirement met; official vet exam still open, vet page no table) and SUPER STRONG KID K180 Batch 5 Failed (second Failed, requirement stays open). 2 records appended (555 total). Stalls-test result for AWESOME FLUKE J050 still unpublished."
+      "at": "2026-12-12T04:47:20-08:00",
+      "horses_rechecked": 72,
+      "result": "07:30 ET run 12 Dec. No completed meeting since HV-20261209. Re-read ovehorse for all 72 open/pending horses (HTTP 200 after following redirects; 18 have no vet table via redirect to otherhorse as before) and the Veterinary Records Database (as at 12 Dec). New Passed On 11/12/2026: FLYING TING LOK K228 and AUTUMN KING M035 (substantial blood in trachea, vet exam only) -> cleared. FOREST KING K527 now shown '(Retired)' and dropped from the database: recorded as administrative, requirement moot, not cleared. Ten open horses (H197,K266,K354,K398,K473,L024,L050,L313,L510,M055) now show a Conghua (11/12/2026) movement entry: not a clearance. No other new Passed On. Barrier-trial page unchanged (latest 10/12/2026). AWESOME FLUKE J050 stalls-test result still unpublished (no stalls-test source located; vet page has no entry)."
     },
     "next_meeting": {
       "id": "ST-20261213",
@@ -257,12 +257,12 @@
       "venue": "ST",
       "session": "day",
       "verified": true,
-      "verified_at": "2026-12-09T09:51:22-08:00",
+      "verified_at": "2026-12-12T04:47:20-08:00",
       "card_published": true,
-      "source": "HKJC fixture calendar month 12/2026: 13 Dec images st.gif + day.gif. Entries page: '09 Dec - Happy Valley' and '13 Dec - Sha Tin'; content heading 'Race Meeting: 13/12/2026 Sha Tin'. Racecard https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/13&Racecourse=ST : No information. Declared-runner pre-meeting cross-match not done. | 10 Dec: racecard published, 10 races; entries page also lists 16 Dec Happy Valley.",
-      "racecard_checked_at": "2026-12-10T04:41:24-08:00",
+      "source": "HKJC fixture calendar month 12/2026: 13 Dec images st.gif + day.gif. Entries page lists '13 Dec - Sha Tin' and '16 Dec - Happy Valley'; entries heading currently 'Race Meeting: 16/12/2026 Happy Valley'. Racecard https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/13&Racecourse=ST is published: Race 1 Sunday, December 13, 2026, Sha Tin, 12:25; 10 races. Results index latest completed meeting remains 09/12/2026 Happy Valley; 10/12/2026 results page says No information.",
+      "racecard_checked_at": "2026-12-12T04:47:20-08:00",
       "races": 10,
-      "note": "13/12/2026 Sha Tin day racecard now published (10 races, 12:25 first). Cross-match done 10 Dec 04:41 PT."
+      "note": "Re-verified 12/12/2026: fixture calendar shows 13 Dec Sha Tin day; entries page lists '13 Dec - Sha Tin' and '16 Dec - Happy Valley'; racecard published, 10 races, R1 12:25 HKT (Golden Sixty Handicap). Declared runners/standbys unchanged (143 HK ids). Results index latest completed meeting remains 09/12/2026 Happy Valley."
     },
     "upcoming_known": [
       "Awesome Fluke (J050) stalls test ST 16/11/2026: result not published on any page checked (gap)",
@@ -270,7 +270,7 @@
       "Replay Bot had no 06/12 notes on the box at review time"
     ],
     "publication_retries": {
-      "HV-20261209_vet_pages": "Post-race 09/12/2026 veterinary findings are in the stewards' report but not yet copied onto per-race veterinary pages or the Veterinary Records Database. Stewards' report itself is published and not labelled interim.",
+      "HV-20261209_vet_pages": "Per-horse vet pages and the Veterinary Records Database as at Friday, 11 December 2026 now include the HV 09/12/2026 findings (and 07/12 and 08/12 withdrawals) with Passed Date '-'. Per-race veterinary pages for 09/12/2026 HV RaceNo 1-9 still say No information. Findings were already in the ledger from the stewards' report; no new Passed On on those 09/12 rows.",
       "push_trial_data": 1
     },
     "notes": [
@@ -364,14 +364,6 @@
       "since": "2026-11-05"
     },
     {
-      "horse_id": "HK_2024_K228",
-      "horse_name": "FLYING TING LOK",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-25"
-    },
-    {
       "horse_id": "HK_2024_K334",
       "horse_name": "LUNAR DASH",
       "remaining": [
@@ -400,15 +392,6 @@
     {
       "horse_id": "HK_2023_J224",
       "horse_name": "GOOD GOOD",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-14"
-    },
-    {
-      "horse_id": "HK_2024_K527",
-      "horse_name": "FOREST KING",
       "remaining": [
         "barrier trial",
         "official vet exam"
@@ -494,14 +477,6 @@
       "since": "2026-11-22"
     },
     {
-      "horse_id": "HK_2026_M035",
-      "horse_name": "AUTUMN KING",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-22"
-    },
-    {
       "horse_id": "HK_2024_K180",
       "horse_name": "SUPER STRONG KID",
       "remaining": [
@@ -523,14 +498,6 @@
       "horse_name": "EMBLAZON",
       "remaining": [
         "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2025_L563",
-      "horse_name": "FIRE DRAGON",
-      "remaining": [
         "official vet exam"
       ],
       "since": "2026-11-22"
@@ -883,9 +850,9 @@
     }
   ],
   "sha256": {
-    "records.jsonl": "933f4ad32ee41206f88e77bb228418b69812f28d4c741a2715ac6e31e9f7c8b2",
-    "records.csv": "4675d7019df106d263f9b6ff152fbc4612dc58d0ea1694f74457f762586301bc",
-    "horses_latest.json": "d4f066615877326cc0f512d8c6dafb4dc3fb817414e8a84d5e1618ea1b4ce673",
+    "records.jsonl": "946e03300f2d8ffb6579c9efcc0ded2a69bf04d37c417b5a881804ef7a876612",
+    "records.csv": "e43a78a278dab79017cd71fd0ef27581ea461da7a1019a95956c82be80cac07d",
+    "horses_latest.json": "025481233b74b11101241cc3e53d50d32653b39f7d317b55df43bb2439e0f95e",
     "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
     "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
     "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
