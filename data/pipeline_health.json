@@ -1,11 +1,11 @@
 {
-  "overall_status": "fail",
-  "updated_at": "2026-12-12T00:07:08Z",
+  "overall_status": "ok",
+  "updated_at": "2026-12-12T00:11:23Z",
   "components": {
     "scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:32:11Z",
-      "last_success_at": "2026-12-11T20:32:11Z",
+      "last_attempt_at": "2026-12-12T00:11:05Z",
+      "last_success_at": "2026-12-12T00:11:05Z",
       "metrics": {
         "source": "live_html_racecard",
         "feed_status": "ok",
@@ -17,8 +17,8 @@
     },
     "incident_memory": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:32:06Z",
-      "last_success_at": "2026-12-11T20:32:06Z",
+      "last_attempt_at": "2026-12-12T00:10:59Z",
+      "last_success_at": "2026-12-12T00:10:59Z",
       "metrics": {
         "horses": 2648,
         "flagged_horses": 1354
@@ -27,8 +27,8 @@
     },
     "run_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:32:27Z",
-      "last_success_at": "2026-12-11T20:32:27Z",
+      "last_attempt_at": "2026-12-12T00:11:23Z",
+      "last_success_at": "2026-12-12T00:11:23Z",
       "metrics": {
         "meeting_date": "2026-12-13",
         "venue": "Sha Tin",
@@ -38,8 +38,8 @@
     },
     "incident_engine": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:32:06Z",
-      "last_success_at": "2026-12-11T20:32:06Z",
+      "last_attempt_at": "2026-12-12T00:10:59Z",
+      "last_success_at": "2026-12-12T00:10:59Z",
       "metrics": {
         "ingested_incidents": 1626,
         "flagged_horses": 1354
@@ -48,8 +48,8 @@
     },
     "barrier_trials_scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:28:12Z",
-      "last_success_at": "2026-12-11T20:28:12Z",
+      "last_attempt_at": "2026-12-12T00:07:36Z",
+      "last_success_at": "2026-12-12T00:07:36Z",
       "metrics": {
         "meeting_date": "2026/12/13",
         "venue": "ST",
@@ -62,8 +62,8 @@
     },
     "trial_features": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:28:12Z",
-      "last_success_at": "2026-12-11T20:28:12Z",
+      "last_attempt_at": "2026-12-12T00:07:37Z",
+      "last_success_at": "2026-12-12T00:07:37Z",
       "metrics": {
         "total_horses": 372,
         "updated_horses": 372,
@@ -73,8 +73,8 @@
     },
     "veterinary_records": {
       "status": "ok",
-      "last_attempt_at": "2026-12-12T00:07:08Z",
-      "last_success_at": "2026-12-12T00:07:08Z",
+      "last_attempt_at": "2026-12-12T00:08:46Z",
+      "last_success_at": "2026-12-12T00:08:46Z",
       "metrics": {
         "status": "ok",
         "horses_scraped": 949,
@@ -85,15 +85,15 @@
         "overecord_disagreements_count": 0,
         "overecord_disagreements": [],
         "latest_stats_rows_updated": 934,
-        "last_successful_commit_at": "2026-12-12T00:07:08Z",
+        "last_successful_commit_at": "2026-12-12T00:08:46Z",
         "source_url": "https://racing.hkjc.com/en-us/local/information/ovehorse"
       },
       "error": null
     },
     "horse_profiles_and_vet": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:29:05Z",
-      "last_success_at": "2026-12-11T20:29:05Z",
+      "last_attempt_at": "2026-12-12T00:08:46Z",
+      "last_success_at": "2026-12-12T00:08:46Z",
       "metrics": {
         "total_profiles": 1127,
         "updated_this_run": 131,
@@ -105,11 +105,11 @@
     },
     "trackwork_telemetry": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:32:04Z",
-      "last_success_at": "2026-12-11T20:32:04Z",
+      "last_attempt_at": "2026-12-12T00:10:57Z",
+      "last_success_at": "2026-12-12T00:10:57Z",
       "metrics": {
         "horses_harvested": 200,
-        "horses_with_30d_gallops": 194,
+        "horses_with_30d_gallops": 197,
         "horses_in_conghua": 26,
         "horses_with_body_weight": 165
       },
@@ -117,8 +117,8 @@
     },
     "precomputed_features": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:32:05Z",
-      "last_success_at": "2026-12-11T20:32:05Z",
+      "last_attempt_at": "2026-12-12T00:10:58Z",
+      "last_success_at": "2026-12-12T00:10:58Z",
       "metrics": {
         "winning_gears_horses": 1134,
         "running_styles_horses": 2863,
@@ -129,8 +129,8 @@
     },
     "telemetry_master_sync": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:32:06Z",
-      "last_success_at": "2026-12-11T20:32:06Z",
+      "last_attempt_at": "2026-12-12T00:10:59Z",
+      "last_success_at": "2026-12-12T00:10:59Z",
       "metrics": {
         "target_meeting": "2026-12-13",
         "venue": "ST",
@@ -142,8 +142,8 @@
     },
     "baseline_odds": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:32:11Z",
-      "last_success_at": "2026-12-11T20:32:11Z",
+      "last_attempt_at": "2026-12-12T00:11:05Z",
+      "last_success_at": "2026-12-12T00:11:05Z",
       "metrics": {
         "meeting_date": "2026-12-13",
         "venue": "Sha Tin",
@@ -176,8 +176,8 @@
     },
     "frozen_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:32:27Z",
-      "last_success_at": "2026-12-11T20:32:27Z",
+      "last_attempt_at": "2026-12-12T00:11:23Z",
+      "last_success_at": "2026-12-12T00:11:23Z",
       "metrics": {
         "file": "frozen_predictions_20261213.json",
         "races_cached": 10
@@ -186,27 +186,27 @@
     },
     "model_training": {
       "status": "ok",
-      "last_attempt_at": "2026-12-11T20:32:15Z",
-      "last_success_at": "2026-12-11T20:32:15Z",
+      "last_attempt_at": "2026-12-12T00:11:09Z",
+      "last_success_at": "2026-12-12T00:11:09Z",
       "metrics": {
-        "trained_at": "2026-12-11T20:32:13Z",
+        "trained_at": "2026-12-12T00:11:07Z",
         "feature_list_hash": "ff60299a1e20fd8e",
         "train_rows": 93659
       },
       "error": null
     },
     "bot_feed_coverage": {
-      "status": "fail",
-      "last_attempt_at": "2026-12-11T20:32:25Z",
-      "last_success_at": "2026-12-09T03:34:00Z",
+      "status": "ok",
+      "last_attempt_at": "2026-12-12T00:11:21Z",
+      "last_success_at": "2026-12-12T00:11:21Z",
       "metrics": {
         "meeting_date": "2026-12-13",
         "venue": "ST",
-        "matched": 0,
+        "matched": 131,
         "declared": 131,
-        "coverage_ratio": 0.0
+        "coverage_ratio": 1.0
       },
-      "error": "No trial_bot rows for target meeting 2026-12-13 ST"
+      "error": null
     }
   },
   "feed_status": "ok"
