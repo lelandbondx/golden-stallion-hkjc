@@ -1,14 +1,14 @@
 {
  "schema_version": "1.0",
- "run_id": "2026-12-12_0600HKT_ST_20261213",
+ "run_id": "2026-12-13_0600HKT_ST_20261213",
  "status": "ok",
- "run_time_hkt": "2026-12-12T06:14:50+08:00",
- "retrieved_at_hkt": "2026-12-12T06:14:50+08:00",
- "retrieved_at_utc": "2026-12-11T22:14:50+00:00",
- "manifest_written_at_hkt": "2026-12-12T06:26:21+08:00",
+ "run_time_hkt": "2026-12-13T06:13:59+08:00",
+ "retrieved_at_hkt": "2026-12-13T06:13:59+08:00",
+ "retrieved_at_utc": "2026-12-12T22:13:59+00:00",
+ "manifest_written_at_hkt": "2026-12-13T06:15:53+08:00",
  "window_hkt": [
-  "2026-12-12T06:14:50+08:00",
-  "2026-12-14T06:14:50+08:00"
+  "2026-12-13T06:13:59+08:00",
+  "2026-12-15T06:13:59+08:00"
  ],
  "meetings": [
   {
@@ -22,11 +22,11 @@
   }
  ],
  "meetings_checked_without_card": [
-  "HV 2026-12-12",
-  "ST 2026-12-12",
   "HV 2026-12-13",
   "HV 2026-12-14",
-  "ST 2026-12-14"
+  "ST 2026-12-14",
+  "HV 2026-12-15",
+  "ST 2026-12-15"
  ],
  "row_counts": {
   "declared_trials_latest_csv": 143,
@@ -35,7 +35,7 @@
   "meeting_json": 143,
   "trials_history": 1001,
   "trials_history_seeded_this_run": 0,
-  "trials_history_new_this_run": 46
+  "trials_history_new_this_run": 0
  },
  "coverage": {
   "runners": 143,
@@ -86,10 +86,10 @@
   "csv_json_counts_match": true
  },
  "sha256": {
-  "declared_trials_latest.csv": "e1d259290c205b5e3141b8c6a041bfed8577bd3a933845d07103bba519f66aea",
-  "declared_trials_latest.json": "69b2970cfbc1e75cbfe3bc7db9530554a4685d93d065256271bd818a1aa423d3",
-  "meeting_2026-12-13_ST.csv": "e1d259290c205b5e3141b8c6a041bfed8577bd3a933845d07103bba519f66aea",
-  "meeting_2026-12-13_ST.json": "728b43e2f60050d3f080919506de51223d09bdd9736137da179503707c1c9df5",
+  "declared_trials_latest.csv": "ed77cef4ac8dbb6f2ca77229e18dedbbd5f6e76ab55e2b14cfcf61bed88f81f2",
+  "declared_trials_latest.json": "c54028097597884bb6f2ca333085df435592831150353b21e96ad8c849d2034a",
+  "meeting_2026-12-13_ST.csv": "ed77cef4ac8dbb6f2ca77229e18dedbbd5f6e76ab55e2b14cfcf61bed88f81f2",
+  "meeting_2026-12-13_ST.json": "e47ec382d275ebeb8e192268acfff1d7deef11e73f187a77a25cc74320636878",
   "schema.md": "6ac00f3856e3407d7a880aae595d79958a25127261c366a44790506f2e1aa01f",
   "trials_history.csv": "9befabee39b846a46db6f2a23ade2998b77068354491e76b93c5b5c65c12b6f9"
  }
