@@ -3,8 +3,8 @@
  "feed": "data/replay",
  "branch": "trial-data",
  "schema_version": 2,
- "run_time_hkt": "2026-12-10T01:24:40+08:00",
- "run_time_utc": "2026-12-09T17:24:40Z",
+ "run_time_hkt": "2026-12-13T09:27:55+08:00",
+ "run_time_utc": "2026-12-13T01:27:55Z",
  "meetings": [
   {
    "date": "2026-11-08",
@@ -23,10 +23,10 @@
     10,
     11
    ],
-   "row_count": 98,
+   "row_count": 104,
    "csv": "2026-11-08_ST.csv",
    "json": "2026-11-08_ST.json",
-   "generated_at": "2026-12-09T07:30:37+08:00",
+   "generated_at": "2026-12-13T09:25:23+08:00",
    "source_fetched_at": "2026-11-12T13:04:59+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -51,10 +51,10 @@
     8,
     9
    ],
-   "row_count": 69,
+   "row_count": 70,
    "csv": "2026-11-11_HV.csv",
    "json": "2026-11-11_HV.json",
-   "generated_at": "2026-12-09T07:30:37+08:00",
+   "generated_at": "2026-12-13T09:25:23+08:00",
    "source_fetched_at": "2026-11-12T13:05:17+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -81,10 +81,10 @@
     10,
     11
    ],
-   "row_count": 119,
+   "row_count": 120,
    "csv": "2026-11-14_ST.csv",
    "json": "2026-11-14_ST.json",
-   "generated_at": "2026-12-09T07:30:37+08:00",
+   "generated_at": "2026-12-13T09:25:24+08:00",
    "source_fetched_at": "2026-11-14T20:28:22+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -116,10 +116,10 @@
     8,
     9
    ],
-   "row_count": 92,
+   "row_count": 94,
    "csv": "2026-11-18_HV.csv",
    "json": "2026-11-18_HV.json",
-   "generated_at": "2026-12-09T07:30:37+08:00",
+   "generated_at": "2026-12-13T09:25:24+08:00",
    "source_fetched_at": "2026-11-19T01:05:54+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -152,10 +152,10 @@
     10,
     11
    ],
-   "row_count": 121,
+   "row_count": 126,
    "csv": "2026-11-22_ST.csv",
    "json": "2026-11-22_ST.json",
-   "generated_at": "2026-12-09T07:30:38+08:00",
+   "generated_at": "2026-12-13T09:25:24+08:00",
    "source_fetched_at": "2026-11-22T20:55:51+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -353,7 +353,7 @@
    ]
   }
  ],
- "total_rows": 1117,
+ "total_rows": 1132,
  "completeness_notes": [
   "2026-11-14 ST R6 abandoned (no result, no replay); R1-R5 and R7-R11 reviewed.",
   "2026-11-18 HV: all 9 races (198-206) reviewed from official replays + stewards report; R6 PRESTIGE WIN withdrawn 17.11.26 (stewards-only row, blank finish).",
@@ -366,7 +366,8 @@
   "2026-12-06 race-morning audit for ST 6 Dec (145 declared runners): 87 runners have a latest-run row in the stored window (8 Nov to 2 Dec); 58 last ran before 8 Nov or are unraced, so they have no row (blank = no data). Added 23 rows (all 23 previously missing declared runners, from official results, the stewards' report, DisplaySectionalTime sectionals and the prior meeting-level replay reviews; 23/23 horse_last_400m_sec filled). Flags normalised to canonical tokens only: 216 rows had non-canonical review tags moved into note; 1 legacy 'wide' converted to wide_no_cover (replay review basis). 10 existing rows gained an official token quoted from their own stewards entry; 4 gained strong_closer by the sectional rule (see schema.md). clearance_required audited: 0 placeholders (None/N/A/nan) found; 69 non-blank cells are verbatim official stewards requirements. No video was re-reviewed in this run.",
   "2026-12-06 ST (post-meeting, phase 2): all 11 races (247-257) reviewed from the official replay-full broadcast files (720p re-encodes; no drone/patrol footage) + full stewards report (R1-R11, General, Summary) + DisplaySectionalTime R1-R11; every starter has a row (145 starters, no withdrawals). R11 protest sustained: finish uses the official amended placings (RIDING TOGETHER 1st, CELESTIAL HERO 2nd after crossing the line first); R11 dead heat for 11th; R7 ANOTHER WORLD pulled up (PU, horse_last_400m_sec blank: partial segment). horse_last_400m_sec filled 144/145, race_last_400m_sec 145/145. Flags canonical tokens only, set from each horse's own stewards entry; strong_closer by the 2026-12-06 sectional rule; replay-only observations are in note and not flagged; conflicting replay claims were dropped and are listed in limitations. No official finish clock: R11 advertised 18:20 HKT, R11 replay CDN Last-Modified 18:30:56 HKT, review started 20:47 HKT.",
   "2026-12-09 race-morning audit for HV 9 Dec (108 declared runners, 9 races): 86 runners now have a row for their latest run in the stored window (8 Nov to 6 Dec); 22 last ran before 8 Nov or are unraced (blank = no data). Added 18 rows: 16 runners with no row (the user's 15 plus HARMONY FIRE, R4 #10, not on the user's list) and 2 stale runners (ALWAYS FLUKE 2026-11-18, HAPPY BRETHREN 2026-11-22), from official results, the stewards' report, sectionals and the prior meeting-level replay reviews; 18/18 horse_last_400m_sec filled. 5 existing rows gained an official token from their own stewards entry; 8 gained strong_closer by the sectional rule. clearance_required: 0 placeholders; 76 non-blank cells are verbatim official requirements. No video was re-reviewed in this run.",
-  "2026-12-09 HV (post-meeting, phase 2): all 9 races (258-266) reviewed from the official replay-full broadcast files (720p re-encodes, one review per race, reviewer given only the official runner list; no patrol films or multi-angle footage reviewed) + full stewards report (R1-R9, General, Summary) + DisplaySectionalTime R1-R9; every runner has a row (108 starters + 3 withdrawn stewards-only rows with blank finish: R1 YEE CHEONG RAIDER, R3 BOLTZ, R3 WATCH LEGEND = 111 rows). horse_last_400m_sec filled 108/111 (blank only for the 3 withdrawn), race_last_400m_sec 111/111. Flags canonical tokens only, set from each horse's own stewards entry (2026-12-06 convention); strong_closer by the 2026-12-06 sectional rule; replay-only observations are in note and not flagged; 13 replay claim items conflicting with official data were dropped/corrected and are listed in limitations. PENDING: the R6 inquiry into CLOUD NINE having to be steadied near the 900 Metres when crossed by HAPPY BRETHREN was adjourned until the Sha Tin racemeeting on Sunday, 13 December 2026; recorded as pending, not a finding; neither horse flagged for it. Check the official outcome after 13 Dec 2026. Vet: R7 AUDACIOUS PURSUIT 'found that horse to have bled from both nostrils' (bleeder; barrier trial + official veterinary examination). Substantial amount of blood in the trachea (endoscopic, not a bleeder): R1 FOREVER FANCY, R2 BUCEPHALAS, R3 ENJOY GOLF, R4 MASTER CHAMPION, R7 TURIN CHAMPIONS (official veterinary examination). clearance_required: 9 verbatim official requirements, 0 placeholders. Suspension: C L Chau (R4 HARMONY FIRE) 2 HK racedays (20-25 Jan 2027) + $120,000. No protests. No official finish clock: R9 post 22:55 HKT, est. finish ~22:57 HKT if on time; R9 replay creation_time 23:03:50 / Last-Modified 23:05:00 HKT; review started after 01:05 HKT 10 Dec. Upsert replaced only the 2026-12-09 HV rows: all_trip_notes 1006 -> 1117 rows, no earlier row dropped, changed or duplicated."
+  "2026-12-09 HV (post-meeting, phase 2): all 9 races (258-266) reviewed from the official replay-full broadcast files (720p re-encodes, one review per race, reviewer given only the official runner list; no patrol films or multi-angle footage reviewed) + full stewards report (R1-R9, General, Summary) + DisplaySectionalTime R1-R9; every runner has a row (108 starters + 3 withdrawn stewards-only rows with blank finish: R1 YEE CHEONG RAIDER, R3 BOLTZ, R3 WATCH LEGEND = 111 rows). horse_last_400m_sec filled 108/111 (blank only for the 3 withdrawn), race_last_400m_sec 111/111. Flags canonical tokens only, set from each horse's own stewards entry (2026-12-06 convention); strong_closer by the 2026-12-06 sectional rule; replay-only observations are in note and not flagged; 13 replay claim items conflicting with official data were dropped/corrected and are listed in limitations. PENDING: the R6 inquiry into CLOUD NINE having to be steadied near the 900 Metres when crossed by HAPPY BRETHREN was adjourned until the Sha Tin racemeeting on Sunday, 13 December 2026; recorded as pending, not a finding; neither horse flagged for it. Check the official outcome after 13 Dec 2026. Vet: R7 AUDACIOUS PURSUIT 'found that horse to have bled from both nostrils' (bleeder; barrier trial + official veterinary examination). Substantial amount of blood in the trachea (endoscopic, not a bleeder): R1 FOREVER FANCY, R2 BUCEPHALAS, R3 ENJOY GOLF, R4 MASTER CHAMPION, R7 TURIN CHAMPIONS (official veterinary examination). clearance_required: 9 verbatim official requirements, 0 placeholders. Suspension: C L Chau (R4 HARMONY FIRE) 2 HK racedays (20-25 Jan 2027) + $120,000. No protests. No official finish clock: R9 post 22:55 HKT, est. finish ~22:57 HKT if on time; R9 replay creation_time 23:03:50 / Last-Modified 23:05:00 HKT; review started after 01:05 HKT 10 Dec. Upsert replaced only the 2026-12-09 HV rows: all_trip_notes 1006 -> 1117 rows, no earlier row dropped, changed or duplicated.",
+  "2026-12-13 ST race-morning audit: 15 rows added for declared runners whose latest HKJC domestic run was missing (14) or stale (1, GENTLEMEN LEGACY 2026-11-22 ST R9): 2026-11-08 ST CALL ME SPARKLE, GOLDEN TRIUMPH, GLORYSPEED, PAPAYA BROSE, HOT DELIGHT, AEROINVINCIBLE; 2026-11-11 HV FORERUNNER; 2026-11-14 ST WILLIE OPPA; 2026-11-18 HV MATZDEN, WROTE A NEW PAGE; 2026-11-22 ST LET'S HAVE FUN, CAMELOT KNIGHT, GENTLEMEN LEGACY, THE AUSPICIOUS, HELIOS EXPRESS. Built from official LocalResults, stewards report and DisplaySectionalTime; no new video watched; source=replay+stewards only where an existing replay review mentions the horse, otherwise stewards. Flags: MATZDEN strong_closer, HELIOS EXPRESS strong_closer (sectional rule), WROTE A NEW PAGE slow_away (jumped only fairly, official). clearance_required blank on all 15. all_trip_notes 1117 -> 1132 rows, no earlier row dropped, changed or duplicated."
  ],
  "appended_csv_columns": [
   "meeting_date",
@@ -375,20 +376,20 @@
   "retrieved_at_hkt",
   "retrieved_at_utc"
  ],
- "validation_status": "PASS (tools/validate.py OVERALL PASS for all 10 meetings including 2026-12-09 HV phase 2; sha256 verified against trial-data)",
+ "validation_status": "PASS (tools/validate.py OVERALL PASS for all 10 meetings after the 2026-12-13 race-morning backfill; sha256 verified against trial-data)",
  "sha256": {
-  "all_trip_notes.csv": "0db4d99c67940e95aad6cddc51684eaf05780425314793e2517651d55b3a1336",
+  "all_trip_notes.csv": "e4d35512ebfb2d00f58327e3262db117807f0c2e8b44c8b23621df789d5f83b0",
   "latest.json": "729d6d582a21a07d92292c0bf75d81b7129a95491bc10dbc385b82c521b755e7",
-  "2026-11-08_ST.csv": "9d9646448dd174bba780ba0e376990ca12d3501d1da316b5e60456ab3ab68e2e",
-  "2026-11-08_ST.json": "f83c4bca0666901c933ca09bf752be9ee625ac731a049710c0c5e8409e9f7758",
-  "2026-11-11_HV.csv": "ebea4a9077d85159a3a0febf47519de6d45eaf7a85b2507ffec654da498b440d",
-  "2026-11-11_HV.json": "08d8da7fe8dfe597c82fbb29bed8851329c1e5eef6747830a24bbcc25633fb0b",
-  "2026-11-14_ST.csv": "816d4f1f6d058450822e58b106b62d9fd3ddda7186ea76e1523b780deb01953e",
-  "2026-11-14_ST.json": "9de875fe684e098cb0c1b4f37870f826bf817d917cea46247a4a4891b43797e7",
-  "2026-11-18_HV.csv": "801e02d843ffda3db1695a0bf53bf5d40300293d472fbb07b4a4b5dac4f79f1d",
-  "2026-11-18_HV.json": "e44d055fc22c00a5c0b57ff130929024e538b994826cf8d8914f0edd99c00c28",
-  "2026-11-22_ST.csv": "8eabe6fbc29bed672523994cf84d4924645be6abb15688d965a20d8b8f80f072",
-  "2026-11-22_ST.json": "ebd139edb0678a1d02a8a597a79ca46bc9fcb92ba8825132d06440f7f2bf3f32",
+  "2026-11-08_ST.csv": "ee81555169049b6016b7e303b4875a789025bab95e5359c358f7321af3531751",
+  "2026-11-08_ST.json": "e82d4d1a77435146dc0f5f66d97f406ab19e672c86a42b7fea0b77a7115f81f6",
+  "2026-11-11_HV.csv": "d2ecf10eb28e3c0b4091ce391a6264cb0350253bb13e6c2d0397c170155e1e88",
+  "2026-11-11_HV.json": "54ff851a35cc9733956fe228625fb3535c6493af236214c743559ffacab1dc42",
+  "2026-11-14_ST.csv": "7a4bff0a82b673acf7caf71fffbe60a669c47b8ccc5ff694974b439d40816f9b",
+  "2026-11-14_ST.json": "cf667939b3c073b701ce547b11375ea814b052a258a75dbee8103b4440c71600",
+  "2026-11-18_HV.csv": "2723e7ec2dd837afa7609b913bb00912555b93df8e31667c49e2b4cb3d7ca9fb",
+  "2026-11-18_HV.json": "a72e811ecc00d529eeb61b288b9aae90ddab19b53170b5125df22c1239df77c1",
+  "2026-11-22_ST.csv": "ce37d5461da488db177d4111aa55b9b021919d3d0067acbad983493f59c4c8ec",
+  "2026-11-22_ST.json": "71bca2ab36426e3aeefb248ecc4963179da817da43f734c8d824ee0ac7c51df5",
   "2026-11-25_HV.csv": "ba1bb35d385d1e55d60be162ef6d0896950abec44a22886117e2da57500e931c",
   "2026-11-25_HV.json": "cb2f3869c32794d28a845f71a0f54f891ef1d92092c9687e5fe0812e7eddba73",
   "2026-11-29_ST.csv": "2fc0ba098a3949533c92d92ca2f8423815ae307154d6be15b62bae1abde702b1",
@@ -400,5 +401,5 @@
   "2026-12-09_HV.csv": "43820b6797665ebead80ac2fe5f02939007e5ed42fc5441cbce3f81a37a98047",
   "2026-12-09_HV.json": "dcdcdc13697355150ad3731860fcccf6a2758efa674e8893b6d48d9148cdce2c"
  },
- "sha256_note": "sha256 of each file as stored on trial-data, computed from a re-download (sparse clone of trial-data at data commit 83f9d258) after the data commit; documentation files not listed."
+ "sha256_note": "sha256 of each file as stored on trial-data, computed from a re-download (sparse clone of trial-data at data commit 821fd651) after the data commits; documentation files not listed."
 }
