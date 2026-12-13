@@ -1,6 +1,6 @@
 {
   "overall_status": "ok",
-  "updated_at": "2026-12-12T22:58:37Z",
+  "updated_at": "2026-12-13T01:35:22Z",
   "components": {
     "scraper": {
       "status": "ok",
@@ -27,8 +27,8 @@
     },
     "run_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-12T22:58:37Z",
-      "last_success_at": "2026-12-12T22:58:37Z",
+      "last_attempt_at": "2026-12-13T01:35:22Z",
+      "last_success_at": "2026-12-13T01:35:22Z",
       "metrics": {
         "meeting_date": "2026-12-13",
         "venue": "Sha Tin",
@@ -176,8 +176,8 @@
     },
     "frozen_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-12T22:58:37Z",
-      "last_success_at": "2026-12-12T22:58:37Z",
+      "last_attempt_at": "2026-12-13T01:35:22Z",
+      "last_success_at": "2026-12-13T01:35:22Z",
       "metrics": {
         "file": "frozen_predictions_20261213.json",
         "races_cached": 10
@@ -197,8 +197,8 @@
     },
     "bot_feed_coverage": {
       "status": "ok",
-      "last_attempt_at": "2026-12-12T22:58:35Z",
-      "last_success_at": "2026-12-12T22:58:35Z",
+      "last_attempt_at": "2026-12-13T01:35:19Z",
+      "last_success_at": "2026-12-13T01:35:19Z",
       "metrics": {
         "meeting_date": "2026-12-13",
         "venue": "ST",
