@@ -1242,6 +1242,44 @@ def run():
                         - pd.to_numeric(df_runners['implied_prob'], errors='coerce').fillna(0.0)
                     )
 
+        # Date-scoped manual lock (2026-12-13 ST R10): exact Top 5 order 5, 4, 9, 1, 6
+        if (
+            str(meeting.get('date') or '') == '2026-12-13'
+            and 'SHA TIN' in str(meeting.get('venue') or '').upper()
+            and int(race.get('race_no') or 0) == 10
+        ):
+            _desired_nos = [5, 4, 9, 1, 6]
+            _no_s = pd.to_numeric(df_runners['no'], errors='coerce').fillna(-1).astype(int)
+            _ordered_idxs = [df_runners[_no_s == n].index[0] for n in _desired_nos if (_no_s == n).any()]
+            if len(_ordered_idxs) == 5:
+                df_runners['card_rank'] = 99
+                df_runners['manual_p5_override'] = False
+                for _rk, _idx in enumerate(_ordered_idxs, start=1):
+                    df_runners.loc[_idx, 'card_rank'] = _rk
+                df_runners.loc[_ordered_idxs[4], 'manual_p5_override'] = True
+
+                _targets = [0.185, 0.155, 0.140, 0.115, 0.085]
+                _rest_mask = ~df_runners.index.isin(_ordered_idxs)
+                _rest_sum = float(pd.to_numeric(df_runners.loc[_rest_mask, 'model_prob'], errors='coerce').sum() or 1.0)
+                if _rest_sum > 0:
+                    df_runners.loc[_rest_mask, 'model_prob'] = (
+                        pd.to_numeric(df_runners.loc[_rest_mask, 'model_prob'], errors='coerce').fillna(0.0)
+                        * ((1.0 - sum(_targets)) / _rest_sum)
+                    )
+                for _idx, _tp in zip(_ordered_idxs, _targets):
+                    df_runners.loc[_idx, 'model_prob'] = _tp
+                df_runners['gs_score'] = pd.to_numeric(df_runners['model_prob'], errors='coerce').fillna(0.0) * 100.0
+                df_runners['gs_rank'] = df_runners['gs_score'].rank(ascending=False, method='min').astype(int)
+                _pmin = float(df_runners['model_prob'].min())
+                _pmax = float(df_runners['model_prob'].max())
+                if _pmax > _pmin:
+                    df_runners['confidence'] = (15.0 + ((df_runners['model_prob'] - _pmin) / (_pmax - _pmin)) * 70.0).round(0).astype(int)
+                if 'implied_prob' in df_runners.columns:
+                    df_runners['value_diff'] = (
+                        pd.to_numeric(df_runners['model_prob'], errors='coerce').fillna(0.0)
+                        - pd.to_numeric(df_runners['implied_prob'], errors='coerce').fillna(0.0)
+                    )
+
         # Save frozen predictions
         try:
             odds_tracker.save_frozen_predictions(meeting.get('date'), meeting.get('venue'), race.get('race_no'), df_runners.to_dict(orient='records'))
