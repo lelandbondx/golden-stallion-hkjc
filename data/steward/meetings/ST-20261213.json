@@ -1,0 +1,216 @@
+{
+ "meeting_id": "ST-20261213",
+ "meeting_date": "2026-12-13",
+ "venue": "ST",
+ "description": "Sha Tin Turf A+3, 10 races (267-276), going GOOD TO YIELDING R1-R5 then GOOD R6-R10 (retrospective change after R6), penetrometer 2.72 (08:00) / 2.74 (11:25), first race 12:25 HKT; official results for all 10 races and stewards report (not labelled interim on page) published; reviewed ~20:40 HKT, more than 2h after last race",
+ "status": "FLAGGED",
+ "reviewed_at": "2026-12-13T04:50:23-08:00",
+ "records_count": 44,
+ "horses_with_records": 34,
+ "summary": {
+  "bleeding": [
+   "LET'S HAVE FUN (R1, 3rd): bled from both nostrils (nostril, listed as Bleeder): barrier trial + official vet exam",
+   "KA YING GENERATION (R3, 12th): substantial blood in trachea (tracheal, endoscopy): official vet exam",
+   "TRUE LOVE (R7, 12th): substantial blood in trachea (tracheal): no requirement stated (pending vet page)",
+   "MAP OF STARS (R8, 10th): substantial blood in trachea (tracheal): no requirement stated (pending vet page)",
+   "GRAND EAGLE (R10, 11th): blood in mouth only: no requirement"
+  ],
+  "irregular_heart": [],
+  "lameness": [
+   "MY WISH (R7, 7th): lame right front leg on post-race vet inspection: official vet exam",
+   "MINNIE HAUK (R8, 13th): lame right front leg: no requirement stated (pending vet page)"
+  ],
+  "injury": [
+   "DUREZZA (R8, 5th): abrasion to right hock: no requirement stated"
+  ],
+  "heat_stress": [],
+  "disappointing_unacceptable_performance": [
+   "VICTORY MOMENTUM (R1, 14th, unacceptable, tailed out, 1st start): barrier trial + official vet exam",
+   "CAVAMAZING (R2, 14th, unacceptable, tailed out): barrier trial + official vet exam",
+   "SUPERB SPIRIT (R6, 11th, disappointing; jockey felt something amiss): barrier trial + official vet exam",
+   "PACKING SMART (R9, 10th, disappointing performance + unacceptable racing manners): barrier trial around a bend + official vet exam",
+   "KA YING ATTACK (R10, 14th, disappointing): barrier trial + official vet exam"
+  ],
+  "barrier_manners": [
+   "LITTLE GUT (R1, 7th, reared at start): barrier trial",
+   "FAST TOP SEARCH (R1, 8th, difficult to load second time): barrier trial on TWO consecutive occasions"
+  ],
+  "stalls_test_requirements": [],
+  "compulsory_retirement": [],
+  "vet_scratchings": [],
+  "failed_vet_exams": [],
+  "non_material_vet_notes": [
+   "WINNING WING rail contact on way to start (VO passed); NITOI left front plate refit (VO passed); NEVER SO BRAVE left hind plate refit (VO passed); COME FAST FAY FAY contact with starting gate (vet NSF)"
+  ],
+  "riding_integrity": {
+   "suspensions": [
+    "K C Leung (NUMBERS R4, careless riding): 20/12/2026 to 24/12/2026, resumes 24/12 (2 racedays), plus fine $120,000 as printed",
+    "H Doyle (AMILOC R4, careless riding): 01/01/2027 to 07/01/2027, resumes 07/01/2027 (2 racedays)",
+    "Apprentice P N Wong (CIRCUIT GRAND SLAM R9, careless riding): 01/01/2027 to 11/01/2027, resumes 11/01/2027 (3 racedays)"
+   ],
+   "fines": [
+    "A Badel $2,000 (FULL MONTY R1, late to Parade Ring)",
+    "K C Leung $120,000 (see suspension)",
+    "A Atzeni $4,000 (A AMERIC TE SPECSO, HV 09/12 R2 whip, consecutive strides)"
+   ],
+   "severe_reprimand": [
+    "J Moreira (PAPAYA BROSE R9, shifting out near 250m)"
+   ],
+   "reprimand": [
+    "B Avdulla (TOP TALENT R2)"
+   ],
+   "warnings": [
+    "M Chadwick (M M CONCORD R2)",
+    "R Ryan (LADY'S LOVE R2)",
+    "B Avdulla (TOP TALENT R2, near 200m)",
+    "J Moreira (MONARCH COUNTY R6)",
+    "M Guyon (DARYL FLASH, HV 09/12 whip above shoulder height)"
+   ],
+   "advised": [
+    "Y Take (SOUND MORYANA R5, fully test mounts to the finish)",
+    "Z Purton/others: tactics questioned, no charge (FLYING LUCK R3 D B McMonagle; LAND LEGEND R4 D B McMonagle; SO YOU IMAGINE R6 A Badel: tactics found reasonable)"
+   ],
+   "inquiries": [
+    "Stewards' Inquiries R4 (BENVENUTO CELLINI) and R5 (PAIR POLLUX): weighed-in deferred, no protest lodged, weighed-in declared; placings unchanged",
+    "No protest sustained; no disqualification; no amended placings",
+    "Adjourned HV 09/12 R6 inquiry (CLOUD NINE steadied when crossed by HAPPY BRETHREN): no finding in the 13/12 report: still PENDING"
+   ],
+   "riding_changes": [
+    "B Loughnane indisposed: J McDonald on SURVIE (R4), O Murphy on DOCKLANDS (R8) (report text says 'on 12 December 2026')"
+   ],
+   "other": [
+    "Going: GOOD TO YIELDING R1-R5, changed retrospectively to GOOD for R6 onward; R8-R10 put back 5 minutes; track rolled after R6",
+    "Racing Laboratory tests of 22 horses from 02/12/2026 proved negative"
+   ]
+  }
+ },
+ "winners": {
+  "1": "MABUBU",
+  "2": "GOLDEN TRIUMPH",
+  "3": "BIG RETURN",
+  "4": "NUMBERS",
+  "5": "KA YING RISING",
+  "6": "AKASHVANI",
+  "7": "LITTLE PARADISE",
+  "8": "MASSIVE SOVEREIGN",
+  "9": "KA YING LIGHTNING",
+  "10": "SOLID STATE"
+ },
+ "open_items": [
+  {
+   "horse_id": "HK_2026_M010",
+   "horse_name": "FAST TOP SEARCH",
+   "remaining": [
+    "barrier trial"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2023_J391",
+   "horse_name": "KA YING ATTACK",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2025_L491",
+   "horse_name": "VICTORY MOMENTUM",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2025_L447",
+   "horse_name": "LITTLE GUT",
+   "remaining": [
+    "barrier trial"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2025_L344",
+   "horse_name": "CAVAMAZING",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2023_J075",
+   "horse_name": "KA YING GENERATION",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2025_L040",
+   "horse_name": "SUPERB SPIRIT",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2025_L536",
+   "horse_name": "PACKING SMART",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2023_J256",
+   "horse_name": "MY WISH",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2025_L118",
+   "horse_name": "LET'S HAVE FUN",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  }
+ ],
+ "pending_no_requirement_stated": [
+  "CLOUD NINE (L050)",
+  "MAP OF STARS (M913)",
+  "MINNIE HAUK (M918)",
+  "ON THE WAY (L154)",
+  "TRUE LOVE (M911)"
+ ],
+ "sources_checked": [
+  "https://racing.hkjc.com/racing/information/English/Racing/RaceReportFull.aspx?date=20261213",
+  "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/12/13&Racecourse=ST&RaceNo=1..10 (finishing positions verified against stewards table: placing and horse number columns are in the order Pla., Horse No.)",
+  "https://racing.hkjc.com/en-us/local/information/veterinaryrecord?racedate=2026/12/13&Racecourse=ST&RaceNo=1..10",
+  "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=... (200 horses: 131 runners + 69 open/pending)",
+  "https://racing.hkjc.com/en-us/local/information/overecord (now shows declared starters 13/12 only)",
+  "https://racing.hkjc.com/en-us/local/information/btresult (newest 10/12/2026)",
+  "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=12",
+  "https://racing.hkjc.com/en-us/local/information/entries (16/12 HV)",
+  "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/16&Racecourse=HV&RaceNo=1..11 (No information)",
+  "Replay Bot /workspace/replays/2026-12-13 (read only)"
+ ],
+ "source_gaps": [
+  "HKJC per-horse vet pages, per-race vet pages and overecord had NO 13/12/2026 rows for any runner at review time: every new finding rests on the stewards' report only; Passed On dates unknown for all.",
+  "16/12 Happy Valley racecard (declared runners) not published ('No information'): cross-match done against entries page (171 horse ids) only, not declarations.",
+  "Awesome Fluke (J050) stalls test 16/11: result still unpublished.",
+  "Barrier trial page newest 10/12/2026: no trial result for any open-item horse since last check.",
+  "HV 09/12 R6 adjourned inquiry (CLOUD NINE): no outcome published."
+ ],
+ "replay_bot_coverage": "Replay Bot 2026-12-13 trip_notes.csv: 131 rows. It captured the 10 official requirement horses (vet_blocked) and the official quotes for TRUE LOVE, MAP OF STARS, MINNIE HAUK, DUREZZA, GRAND EAGLE (without requirement flags, matching the report). Not carried in its notes: suspension/fine detail beyond per-horse entries and the HV 09/12 whip offences and the CLOUD NINE adjourned inquiry outcome (it notes it as unpublished). No medical item missed.",
+ "replay_bot_agent_id": "dd4ab063-c9a5-4d02-b1f8-1c38a0de8980",
+ "notes": "Facts only. FLAGGED (not an all-clear): 10 new open requirement horses (9 new + FAST TOP SEARCH reopened), 3 pending medical findings with no requirement stated, 3 suspensions. Findings from stewards' report only; vet pages not yet updated. Finishing positions from official results pages."
+}
