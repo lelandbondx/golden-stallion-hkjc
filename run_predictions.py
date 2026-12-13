@@ -204,7 +204,18 @@ def run():
         elif "Class 4" in class_str: class_int = 4
         elif "Class 5" in class_str: class_int = 5
         elif "Group" in class_str or "G" in class_str: class_int = 0
-            
+
+        # Overseas Group Raiders (HKJC brand codes [A-Z]9xx, e.g. M926/K923/L922) have no local HK rating
+        # and default to rtg=50 in the racecard scraper. Impute them to the local Group field median so
+        # the ML model and rating-dominance rules do not treat G1 international runners as Class 4 horses.
+        code_series_pre = df_runners.get('code', pd.Series('', index=df_runners.index)).fillna('').astype(str).str.strip().str.upper()
+        is_overseas_group_raider = (class_int == 0) & code_series_pre.str.match(r'^[A-Z]9\d{2}$')
+        if is_overseas_group_raider.any() and 'rtg' in df_runners.columns:
+            rtg_num_pre = pd.to_numeric(df_runners['rtg'], errors='coerce')
+            local_rated = rtg_num_pre[(~is_overseas_group_raider) & (rtg_num_pre > 70)]
+            g_median_rtg = int(round(float(local_rated.median()))) if len(local_rated) > 0 else 115
+            df_runners.loc[is_overseas_group_raider & (rtg_num_pre.isna() | (rtg_num_pre <= 55)), 'rtg'] = g_median_rtg
+
         race_going = race.get('going', meeting.get('going', 'GOOD'))
         probs, df_runners = predict_probabilities(df_runners, venue=meeting.get('venue'), going=race_going, race_date=meeting.get('date'), race_class_int=class_int, track_type=race.get('track', 'TURF'))
         
@@ -264,8 +275,8 @@ def run():
         standout_boost = np.where(is_super_standout, 0.02, 0.0) # 2% boost for true standouts
         standout_boost += np.where(is_class_dropper_standout, 0.05, 0.0) # 5% boost for dangerous class droppers
         
-        # Scale debutant penalty (strictly zero race starts; never flag horses with an actual last_run_summary/last_run_date):
-        is_debutant = (recent_pos == 7.0) & (recent_win == 0.0) & (~has_actual_last_run)
+        # Scale debutant penalty (strictly zero race starts; never flag horses with an actual last_run_summary/last_run_date or overseas Group raiders):
+        is_debutant = (recent_pos == 7.0) & (recent_win == 0.0) & (~has_actual_last_run) & (~is_overseas_group_raider)
         debutant_penalty_val = np.where(is_debutant, -0.05, 0.0)
         if class_int == 5:
             debutant_penalty_val = debutant_penalty_val * 0.5
@@ -349,12 +360,13 @@ def run():
             df_runners, race_horse_memory = apply_live_bot_runner_overlays(df_runners, trial_features, None)
         except Exception as e:
             print("Warning in apply_live_bot_runner_overlays:", e)
-        # False Favorite Penalty: -3.0% only if odds < 5.0 / implied > 20%, recent_pos > 6.0, no class drop, and run is not excused
+        # False Favorite Penalty: -3.0% only if odds < 5.0 / implied > 20%, recent_pos > 6.0, no class drop, and run is not excused (exclude overseas Group raiders with no HK starts)
         false_fav_penalty = np.where(
             ((df_runners['implied_prob'] > 0.20) | ((df_runners['win_odds'] > 0) & (df_runners['win_odds'] < 5.0))) & 
             (recent_pos > 6.0) & 
             (class_drop <= 0) & 
-            (~df_runners['had_excuse']), 
+            (~df_runners['had_excuse']) &
+            (~is_overseas_group_raider), 
             -0.03, 
             0.0
         )
@@ -734,6 +746,32 @@ def run():
         total_b = df_runners['model_prob'].sum()
         if total_b > 0:
             df_runners['model_prob'] = df_runners['model_prob'] / total_b
+
+        # Mixed International Group Race Calibration:
+        # Overseas raiders ([A-Z]9xx) lack HK C&D/recent-start history, so HK-trained ML features systematically
+        # under-allocate probability mass to them. When live odds are active, calibrate overseas raiders with
+        # market-implied probability and balance local vs. overseas group probability mass while preserving
+        # Silks.AI's exact internal ranking among local Hong Kong runners.
+        if class_int == 0 and is_overseas_group_raider.any() and (~is_overseas_group_raider).any():
+            odds_s = pd.to_numeric(df_runners['win_odds'], errors='coerce').fillna(0.0)
+            has_live_market = (odds_s > 0).all() and (odds_s.nunique() > 1)
+            if has_live_market:
+                os_mask = is_overseas_group_raider.values.astype(bool)
+                loc_mask = ~os_mask
+                mp_arr = df_runners['model_prob'].values.astype(float).copy()
+                imp_arr = df_runners['implied_prob'].values.astype(float)
+                mp_arr = np.where(os_mask, 0.85 * imp_arr + 0.15 * mp_arr, mp_arr)
+                os_imp_share = imp_arr[os_mask].sum()
+                loc_imp_share = imp_arr[loc_mask].sum()
+                os_cur = mp_arr[os_mask].sum()
+                loc_cur = mp_arr[loc_mask].sum()
+                if os_cur > 0 and os_imp_share > 0:
+                    mp_arr[os_mask] = mp_arr[os_mask] * (os_imp_share / os_cur)
+                if loc_cur > 0 and loc_imp_share > 0:
+                    mp_arr[loc_mask] = mp_arr[loc_mask] * (loc_imp_share / loc_cur)
+                tot_cal = mp_arr.sum()
+                if tot_cal > 0:
+                    df_runners['model_prob'] = mp_arr / tot_cal
             
         df_runners['value_diff'] = df_runners['model_prob'] - df_runners['implied_prob']
         
