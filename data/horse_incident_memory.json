@@ -2510,11 +2510,20 @@
         "final_section_time": 23.64,
         "final_section_rank": 4,
         "field_size": 12,
-        "incident_flags": [],
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "From a wide barrier was shifted across behind runners in the early stages.  Leaving the 350 Metres contested a position ",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
         "ground_saved_score": 0.5,
-        "interference_severity": 0,
+        "interference_severity": 2,
         "gate_speed_proven": false,
-        "steward_comment": "No report. Last Run (11/11/26 HV / Turf / \"B\" 1200m): Fin 03 (LBW 3) | RunPos: 6 5 3 12/11/2025: Heart irregularity noted after racing. (Passed: 23/12/2025)"
+        "steward_comment": "From a wide barrier was shifted across behind runners in the early stages.  Leaving the 350 Metres contested a position with CAVAMAZING between GOOD LUCK BABE and LADY’S LOVE when there was not sufficient room and as a result FORERUNNER made contact with CAVAMAZING for some distance thereafter when it had difficulty obtaining clear running. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 05 (LBW 4-3/4) | RunPos: 11 8 7 5 12/11/2025: Heart irregularity noted after racing. (Passed: 23/12/2025)"
       }
     ],
     "trial_note": null
@@ -6232,7 +6241,7 @@
             "flag": "vet_or_merit",
             "severity": 2,
             "marker": "mid",
-            "snippet": "No report. Last Run (01/11/26 HV / Turf / \"C+3\" 1200m): Fin 12 (LBW 9-1/4) | RunPos: 2 2 12 13/06/2026: Unacceptable per",
+            "snippet": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 12 (LBW 6-1/2) | RunPos: 1 1 12 13/06/2026: Unacceptable per",
             "vet_blocked": true,
             "is_victim": false
           }
@@ -6240,7 +6249,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": true,
-        "steward_comment": "No report. Last Run (01/11/26 HV / Turf / \"C+3\" 1200m): Fin 12 (LBW 9-1/4) | RunPos: 2 2 12 13/06/2026: Unacceptable performance. (Passed: 18/09/2026)"
+        "steward_comment": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 12 (LBW 6-1/2) | RunPos: 1 1 12 13/06/2026: Unacceptable performance. (Passed: 18/09/2026)"
       }
     ],
     "trial_note": null
@@ -7344,23 +7353,15 @@
             "flag": "vet_or_merit",
             "severity": 2,
             "marker": "mid",
-            "snippet": "Near the 300 Metres was steadied to avoid TURQUOISE VELOCITY (K Teetan) which shifted out and away from ON THE WAY.  K T",
+            "snippet": "Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 02 (LBW HD) | RunPos: 4 5 5 2 12/02/2025: ",
             "vet_blocked": true,
             "is_victim": false
-          },
-          {
-            "flag": "wide_no_cover",
-            "severity": 3,
-            "marker": "mid",
-            "snippet": "Near the 300 Metres was steadied to avoid TURQUOISE VELOCITY (K Teetan) which shifted out and away from ON THE WAY.  K T",
-            "vet_blocked": true,
-            "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Near the 300 Metres was steadied to avoid TURQUOISE VELOCITY (K Teetan) which shifted out and away from ON THE WAY.  K Teetan was reprimanded.  Raced wide and without cover for the majority of the event.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (14/11/26 ST / Turf / \"A\" 1200m): Fin 11 (LBW 6-1/2) | RunPos: 3 3 11 12/02/2025: Heart irregularity noted after racing. Lame right front leg on the day after racing. Update: Right hock injury. (Passed: 25/04/2025)"
+        "steward_comment": "Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 02 (LBW HD) | RunPos: 4 5 5 2 12/02/2025: Heart irregularity noted after racing. Lame right front leg on the day after racing. Update: Right hock injury. (Passed: 25/04/2025)"
       },
       {
         "race_date": "2026-10-25",
@@ -7426,23 +7427,15 @@
             "flag": "vet_or_merit",
             "severity": 2,
             "marker": "mid",
-            "snippet": "Near the 300 Metres was steadied to avoid TURQUOISE VELOCITY (K Teetan) which shifted out and away from ON THE WAY.  K T",
+            "snippet": "Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 02 (LBW HD) | RunPos: 4 5 5 2 12/02/2025: ",
             "vet_blocked": true,
             "is_victim": false
-          },
-          {
-            "flag": "wide_no_cover",
-            "severity": 3,
-            "marker": "mid",
-            "snippet": "Near the 300 Metres was steadied to avoid TURQUOISE VELOCITY (K Teetan) which shifted out and away from ON THE WAY.  K T",
-            "vet_blocked": true,
-            "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Near the 300 Metres was steadied to avoid TURQUOISE VELOCITY (K Teetan) which shifted out and away from ON THE WAY.  K Teetan was reprimanded.  Raced wide and without cover for the majority of the event.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (14/11/26 ST / Turf / \"A\" 1200m): Fin 11 (LBW 6-1/2) | RunPos: 3 3 11 12/02/2025: Heart irregularity noted after racing. Lame right front leg on the day after racing. Update: Right hock injury. (Passed: 25/04/2025)"
+        "steward_comment": "Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 02 (LBW HD) | RunPos: 4 5 5 2 12/02/2025: Heart irregularity noted after racing. Lame right front leg on the day after racing. Update: Right hock injury. (Passed: 25/04/2025)"
       }
     ],
     "trial_note": {
@@ -8498,23 +8491,15 @@
             "flag": "vet_or_merit",
             "severity": 2,
             "marker": "mid",
-            "snippet": "Approaching the 400 Metres was briefly held up when improving into a narrow run between CRIMSON FLASH and SING DRAGON.  ",
+            "snippet": "From a wide barrier was shifted across behind runners in the early stages.  Sent for sampling post-race. Last Run (13/12",
             "vet_blocked": true,
             "is_victim": false
-          },
-          {
-            "flag": "traffic_trouble",
-            "severity": 2,
-            "marker": "mid",
-            "snippet": "Approaching the 400 Metres was briefly held up when improving into a narrow run between CRIMSON FLASH and SING DRAGON.  ",
-            "vet_blocked": true,
-            "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
-        "interference_severity": 2,
+        "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Approaching the 400 Metres was briefly held up when improving into a narrow run between CRIMSON FLASH and SING DRAGON.  Sent for sampling post-race. Last Run (22/11/26 ST / Turf / \"B+2\" 1200m): Fin 02 (LBW 3-3/4) | RunPos: 5 6 2 14/04/2024: Lame right fore. Withdrawn from racing. (Passed: 20/09/2024)"
+        "steward_comment": "From a wide barrier was shifted across behind runners in the early stages.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 02 (LBW 2-1/4) | RunPos: 7 7 2 14/04/2024: Lame right fore. Withdrawn from racing. (Passed: 20/09/2024)"
       }
     ],
     "trial_note": {
@@ -8576,23 +8561,15 @@
             "flag": "vet_or_merit",
             "severity": 2,
             "marker": "mid",
-            "snippet": "Approaching the 400 Metres was briefly held up when improving into a narrow run between CRIMSON FLASH and SING DRAGON.  ",
+            "snippet": "From a wide barrier was shifted across behind runners in the early stages.  Sent for sampling post-race. Last Run (13/12",
             "vet_blocked": true,
             "is_victim": false
-          },
-          {
-            "flag": "traffic_trouble",
-            "severity": 2,
-            "marker": "mid",
-            "snippet": "Approaching the 400 Metres was briefly held up when improving into a narrow run between CRIMSON FLASH and SING DRAGON.  ",
-            "vet_blocked": true,
-            "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
-        "interference_severity": 2,
+        "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Approaching the 400 Metres was briefly held up when improving into a narrow run between CRIMSON FLASH and SING DRAGON.  Sent for sampling post-race. Last Run (22/11/26 ST / Turf / \"B+2\" 1200m): Fin 02 (LBW 3-3/4) | RunPos: 5 6 2 14/04/2024: Lame right fore. Withdrawn from racing. (Passed: 20/09/2024)"
+        "steward_comment": "From a wide barrier was shifted across behind runners in the early stages.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 02 (LBW 2-1/4) | RunPos: 7 7 2 14/04/2024: Lame right fore. Withdrawn from racing. (Passed: 20/09/2024)"
       }
     ],
     "trial_note": {
@@ -10080,8 +10057,8 @@
           {
             "flag": "vet_or_merit",
             "severity": 2,
-            "marker": "mid",
-            "snippet": "Shifted out shortly after the start and was bumped.  Approaching the 250 Metres was steadied to avoid PEGAS when disappo",
+            "marker": "final_400m",
+            "snippet": "D B McMonagle could offer no explanation for the horse’s failure to run on in the Home Straight.  A veterinary inspectio",
             "vet_blocked": true,
             "is_victim": false
           }
@@ -10089,7 +10066,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Shifted out shortly after the start and was bumped.  Approaching the 250 Metres was steadied to avoid PEGAS when disappointed for clear running between PEGAS and CITY GOLD BANNER.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (08/11/26 ST / Turf / \"C+3\" 1200m): Fin 11 (LBW 5-1/2) | RunPos: 9 10 11 29/04/2024: Lame right front leg on the day after racing. (Passed: 11/09/2024)"
+        "steward_comment": "D B McMonagle could offer no explanation for the horse’s failure to run on in the Home Straight.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 13 (LBW 10-1/2) | RunPos: 6 7 13 29/04/2024: Lame right front leg on the day after racing. (Passed: 11/09/2024)"
       }
     ],
     "trial_note": {
@@ -15348,7 +15325,7 @@
             "flag": "vet_or_merit",
             "severity": 2,
             "marker": "mid",
-            "snippet": "Sent for sampling post-race. Last Run (08/11/26 ST / Turf / \"C+3\" 1400m): Fin 02 (LBW 1-1/4) | RunPos: 4 2 2 2 15/06/202",
+            "snippet": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 03 (LBW 1/2) | RunPos: 1 3 4 3 15/06/2024: Disappointing per",
             "vet_blocked": true,
             "is_victim": false
           }
@@ -15356,7 +15333,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Sent for sampling post-race. Last Run (08/11/26 ST / Turf / \"C+3\" 1400m): Fin 02 (LBW 1-1/4) | RunPos: 4 2 2 2 15/06/2024: Disappointing performance. (Passed: 23/08/2024)"
+        "steward_comment": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 03 (LBW 1/2) | RunPos: 1 3 4 3 15/06/2024: Disappointing performance. (Passed: 23/08/2024)"
       }
     ],
     "trial_note": {
@@ -17724,7 +17701,41 @@
   "MY WISH": {
     "horse_name": "MY WISH",
     "horse_code": "J256",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Sha Tin",
+        "course_rail": "A",
+        "surface": "TURF",
+        "going": "GOOD",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 3,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 6.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_400m",
+            "snippet": "Shifted out at the start and was bumped.  Z Purton stated that his mount found it difficult to make up ground in the Hom",
+            "vet_blocked": true,
+            "is_victim": false
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 0,
+        "gate_speed_proven": false,
+        "steward_comment": "Shifted out at the start and was bumped.  Z Purton stated that his mount found it difficult to make up ground in the Home Straight from a midfield position which he attributed to the early and middle stages being run outside of standard time.  Trainer M Newnham advised that the horse had pleased him leading into the race and in particular had worked well in its gallops on 4 December 2026 when ridden by himself and when ridden by Jockey Purton on 8 December 2026.  He agreed that MY WISH was disadvantaged by settling in a midfield position with the early and middle stages being run slightly outside of standard time.  A veterinary inspection immediately following the race found that horse to be lame in its right front leg.  Before being allowed to race again, MY WISH will be subjected to an official veterinary examination.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1600m): Fin 07 (LBW 3-1/4) | RunPos: 9 9 10 7 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "J256": {
@@ -23852,7 +23863,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Near the 100 Metres shifted in, resulting in its rider S Osborne having to stop riding and straighten.  Sent for sampling post-race. Last Run (08/11/26 ST / Turf / \"C+3\" 1400m): Fin 02 (LBW 3/4) | RunPos: 11 9 3 2 No HKJC veterinary records"
+        "steward_comment": "Passing the 250 Metres was eased and shifted to the outside of SO YOU IMAGINE to obtain clear running and in doing so made contact with EMPEROR’S TALENT.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 02 (LBW 4-1/2) | RunPos: 9 7 8 2 No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -28911,7 +28922,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Approaching the 1000 Metres was steadied to avoid BABY SAKURA which shifted in before being corrected by its rider C Y Ho.  Sent for sampling post-race. Last Run (29/11/26 ST / Turf / \"C\" 1600m): Fin 02 (LBW 2-3/4) | RunPos: 7 9 8 2 15/05/2026: Failed vet exam: Substantial blood on scope after barrier trial. (Passed: 24/08/2026)"
+        "steward_comment": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 08 (LBW 4) | RunPos: 9 9 9 8 15/05/2026: Failed vet exam: Substantial blood on scope after barrier trial. (Passed: 24/08/2026)"
       }
     ],
     "trial_note": null
@@ -29368,20 +29379,11 @@
         "final_section_time": 22.56,
         "final_section_rank": 1,
         "field_size": 10,
-        "incident_flags": [
-          {
-            "flag": "slow_start",
-            "severity": 1,
-            "marker": "start",
-            "snippet": "H Doyle reported that as the start was effected her mount became fractious and as a result was slow to begin.  She said ",
-            "vet_blocked": false,
-            "is_victim": true
-          }
-        ],
+        "incident_flags": [],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "H Doyle reported that as the start was effected her mount became fractious and as a result was slow to begin.  She said this resulted in VICTORY SKY settling further back in the field than what had been intended.   A veterinary inspection immediately following the race did not show any significant findings. Last Run (06/12/26 ST / AWT 1200m): Fin 08 (LBW 7) | RunPos: 11 10 8 09/07/2025: Throat surgery to release epiglottic entrapment. (Passed: 12/09/2025)"
+        "steward_comment": "K Teetan stated that with his mount up in distance he was instructed to take up an on-pace position. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 13 (LBW 14) | RunPos: 5 2 3 13 09/07/2025: Throat surgery to release epiglottic entrapment. (Passed: 12/09/2025)"
       },
       {
         "race_date": "2026-10-01",
@@ -29401,20 +29403,11 @@
         "final_section_time": 23.55,
         "final_section_rank": 12,
         "field_size": 12,
-        "incident_flags": [
-          {
-            "flag": "slow_start",
-            "severity": 1,
-            "marker": "start",
-            "snippet": "H Doyle reported that as the start was effected her mount became fractious and as a result was slow to begin.  She said ",
-            "vet_blocked": false,
-            "is_victim": true
-          }
-        ],
+        "incident_flags": [],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "H Doyle reported that as the start was effected her mount became fractious and as a result was slow to begin.  She said this resulted in VICTORY SKY settling further back in the field than what had been intended.   A veterinary inspection immediately following the race did not show any significant findings. Last Run (06/12/26 ST / AWT 1200m): Fin 08 (LBW 7) | RunPos: 11 10 8 09/07/2025: Throat surgery to release epiglottic entrapment. (Passed: 12/09/2025)"
+        "steward_comment": "K Teetan stated that with his mount up in distance he was instructed to take up an on-pace position. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 13 (LBW 14) | RunPos: 5 2 3 13 09/07/2025: Throat surgery to release epiglottic entrapment. (Passed: 12/09/2025)"
       }
     ],
     "trial_note": {
@@ -29557,7 +29550,41 @@
   "THE AUSPICIOUS": {
     "horse_name": "THE AUSPICIOUS",
     "horse_code": "K004",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Happy Valley",
+        "course_rail": "A",
+        "surface": "TURF",
+        "going": "GOOD TO FIRM",
+        "distance": 1200,
+        "class": "Class 3",
+        "barrier": 6,
+        "finish_pos": 8,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 9.333333333333334,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "slow_start",
+            "severity": 1,
+            "marker": "start",
+            "snippet": "Jumped only fairly. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 06 (LBW 8-1/4) | RunPos: 10 11 11 6 No HKJC veterin",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 0,
+        "gate_speed_proven": false,
+        "steward_comment": "Jumped only fairly. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 06 (LBW 8-1/4) | RunPos: 10 11 11 6 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "K004": {
@@ -30759,18 +30786,18 @@
         "field_size": 13,
         "incident_flags": [
           {
-            "flag": "traffic_trouble",
-            "severity": 2,
+            "flag": "wide_no_cover",
+            "severity": 3,
             "marker": "mid",
-            "snippet": "Between the 400 Metres and the 300 Metres had difficulty obtaining clear running. Last Run (14/11/26 ST / Turf / \"A\" 160",
+            "snippet": "Raced wide and without cover for the majority of the event. Last Run (13/12/26 ST / Turf / \"A+3\" 1800m): Fin 08 (LBW 3-1",
             "vet_blocked": false,
             "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
-        "interference_severity": 2,
+        "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Between the 400 Metres and the 300 Metres had difficulty obtaining clear running. Last Run (14/11/26 ST / Turf / \"A\" 1600m): Fin 03 (LBW 1-1/2) | RunPos: 9 8 6 3 21/10/2025: Right fore ligament injury. (Passed: 26/01/2026)"
+        "steward_comment": "Raced wide and without cover for the majority of the event. Last Run (13/12/26 ST / Turf / \"A+3\" 1800m): Fin 08 (LBW 3-1/4) | RunPos: 7 7 5 5 8 21/10/2025: Right fore ligament injury. (Passed: 26/01/2026)"
       }
     ],
     "trial_note": {
@@ -36203,7 +36230,41 @@
   "LIGHT YEARS CHARM": {
     "horse_name": "LIGHT YEARS CHARM",
     "horse_code": "K130",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Sha Tin",
+        "course_rail": "A",
+        "surface": "TURF",
+        "going": "GOOD",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 4,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 8.083333333333334,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "slow_start",
+            "severity": 2,
+            "marker": "start",
+            "snippet": "Jumped awkwardly.  From a wide barrier was shifted across behind runners in the early stages. Last Run (13/12/26 ST / Tu",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 0,
+        "gate_speed_proven": false,
+        "steward_comment": "Jumped awkwardly.  From a wide barrier was shifted across behind runners in the early stages. Last Run (13/12/26 ST / Turf / \"A+3\" 1600m): Fin 09 (LBW 3-3/4) | RunPos: 11 10 8 9 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "K130": {
@@ -36843,7 +36904,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Shifted out at the start and was bumped.  Near the 350 Metres made contact with NATURAL HIGH due to both runners shifting ground.  When placed under pressure in the Home Straight hung in and proved difficult to ride out to the finish of the event.  Sent for sampling post-race. Last Run (14/11/26 ST / Turf / \"A\" 1400m): Fin 01 (LBW 1-1/4) | RunPos: 6 6 8 1 19/09/2025: Right fore tendon injury. (Passed: 30/04/2026)"
+        "steward_comment": "Bumped shortly after the start.  Near the 250 Metres was bumped by GOLDEN TRIUMPH. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 03 (LBW 3-1/4) | RunPos: 8 9 9 3 19/09/2025: Right fore tendon injury. (Passed: 30/04/2026)"
       },
       {
         "race_date": "2026-09-27",
@@ -38192,7 +38253,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "No report. Last Run (22/11/26 ST / Turf / \"B+2\" 1200m): Fin 03 (LBW 4-3/4) | RunPos: 4 3 3 17/06/2025: Arthroscopic surgery to right knee (bone fragment removal). (Passed: 14/10/2025)"
+        "steward_comment": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 03 (LBW 3) | RunPos: 2 3 3 17/06/2025: Arthroscopic surgery to right knee (bone fragment removal). (Passed: 14/10/2025)"
       }
     ],
     "trial_note": null
@@ -41096,7 +41157,7 @@
             "flag": "slow_start",
             "severity": 1,
             "marker": "start",
-            "snippet": "Jumped only fairly.  From a wide barrier was shifted across behind runners in the early stages. Last Run (18/11/26 HV / ",
+            "snippet": "Jumped only fairly.  Near the 1100 Metres made contact with COME FAST FAY FAY due to both runners shifting ground. Last ",
             "vet_blocked": false,
             "is_victim": true
           }
@@ -41104,7 +41165,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Jumped only fairly.  From a wide barrier was shifted across behind runners in the early stages. Last Run (18/11/26 HV / Turf / \"C\" 1650m): Fin 11 (LBW 12-1/2) | RunPos: 12 12 12 11 07/07/2025: Castration. (Passed: -)"
+        "steward_comment": "Jumped only fairly.  Near the 1100 Metres made contact with COME FAST FAY FAY due to both runners shifting ground. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 14 (LBW 15-1/2) | RunPos: 13 12 14 14 07/07/2025: Castration. (Passed: -)"
       }
     ],
     "trial_note": null
@@ -50305,18 +50366,26 @@
         "field_size": 12,
         "incident_flags": [
           {
-            "flag": "wide_no_cover",
-            "severity": 3,
+            "flag": "traffic_trouble",
+            "severity": 2,
             "marker": "mid",
-            "snippet": "J Orman stated that after following MORGAN SUCCESS, near the 750 Metres his mount made contact with LUCKY TOGETHER.  He ",
+            "snippet": "Slow to begin.  Between the 400 Metres and the 150 Metres was held up for clear running.  Passing the 150 Metres improve",
+            "vet_blocked": false,
+            "is_victim": true
+          },
+          {
+            "flag": "slow_start",
+            "severity": 1,
+            "marker": "start",
+            "snippet": "Slow to begin.  Between the 400 Metres and the 150 Metres was held up for clear running.  Passing the 150 Metres improve",
             "vet_blocked": false,
             "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
-        "interference_severity": 0,
+        "interference_severity": 2,
         "gate_speed_proven": false,
-        "steward_comment": "J Orman stated that after following MORGAN SUCCESS, near the 750 Metres his mount made contact with LUCKY TOGETHER.  He said after this incident REFUSETOBEENGLISH, although obliged to race very wide and without cover, failed to respond to his riding from that point.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (18/11/26 HV / Turf / \"C\" 1650m): Fin 09 (LBW 5-3/4) | RunPos: 11 11 11 9 No HKJC veterinary records"
+        "steward_comment": "Slow to begin.  Between the 400 Metres and the 150 Metres was held up for clear running.  Passing the 150 Metres improved into a narrow run to the inside of NATURAL NUMBERS.  Near the 100 Metres K C Leung was accidentally struck across his left arm by the whip of C Y Ho, rider of NATURAL NUMBERS.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 02 (LBW 2-3/4) | RunPos: 13 11 10 2 No HKJC veterinary records"
       },
       {
         "race_date": "2026-09-16",
@@ -51926,11 +51995,20 @@
         "final_section_time": 23.27,
         "final_section_rank": 5,
         "field_size": 13,
-        "incident_flags": [],
+        "incident_flags": [
+          {
+            "flag": "slow_start",
+            "severity": 1,
+            "marker": "start",
+            "snippet": "Became fractious as the start was being effected and as a result was slow to begin. Last Run (13/12/26 ST / Turf / \"A+3\"",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "No report. Last Run (22/11/26 ST / Turf / \"B+2\" 2000m): Fin 04 (LBW 3-3/4) | RunPos: 5 6 6 6 4 No HKJC veterinary records"
+        "steward_comment": "Became fractious as the start was being effected and as a result was slow to begin. Last Run (13/12/26 ST / Turf / \"A+3\" 2400m): Fin 10 (LBW 6-3/4) | RunPos: 11 10 10 11 10 10 No HKJC veterinary records"
       }
     ],
     "trial_note": null
@@ -56632,11 +56710,20 @@
         "final_section_time": 22.8,
         "final_section_rank": 4,
         "field_size": 13,
-        "incident_flags": [],
+        "incident_flags": [
+          {
+            "flag": "slow_start",
+            "severity": 1,
+            "marker": "start",
+            "snippet": "Jumped only fairly.  When questioned regarding his riding out of the horse C Y Ho stated that he had some concerns with ",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "From a wide barrier was shifted across behind runners in the early stages. Last Run (29/11/26 ST / Turf / \"C\" 1600m): Fin 06 (LBW 4-1/4) | RunPos: 14 14 14 6 No HKJC veterinary records"
+        "steward_comment": "Jumped only fairly.  When questioned regarding his riding out of the horse C Y Ho stated that he had some concerns with the horse’s action over the concluding stages and when it made slight contact with SHAMUS STORM approaching the winning post he discontinued from riding his horse out to the finish of the event. Last Run (13/12/26 ST / Turf / \"A+3\" 1800m): Fin 07 (LBW 3) | RunPos: 9 8 8 7 7 No HKJC veterinary records"
       }
     ],
     "trial_note": null
@@ -57543,7 +57630,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Sent for sampling post-race. Last Run (08/11/26 ST / Turf / \"C+3\" 1400m): Fin 01 (LBW 1-1/4) | RunPos: 3 4 4 1 No HKJC veterinary records"
+        "steward_comment": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 04 (LBW 1-1/4) | RunPos: 8 7 7 4 No HKJC veterinary records"
       },
       {
         "race_date": "2026-10-01",
@@ -57567,7 +57654,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Sent for sampling post-race. Last Run (08/11/26 ST / Turf / \"C+3\" 1400m): Fin 01 (LBW 1-1/4) | RunPos: 3 4 4 1 No HKJC veterinary records"
+        "steward_comment": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 04 (LBW 1-1/4) | RunPos: 8 7 7 4 No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -58431,16 +58518,24 @@
           {
             "flag": "vet_or_merit",
             "severity": 2,
-            "marker": "final_400m",
-            "snippet": "Lay in in the Home Straight. Last Run (08/11/26 ST / Turf / \"C+3\" 1200m): Fin 06 (LBW 4-1/2) | RunPos: 3 3 6 30/12/2025:",
+            "marker": "mid",
+            "snippet": "Between the 350 Metres and the 250 Metres was held up for clear running.  When being shifted to the outside of CAMELOT K",
             "vet_blocked": true,
             "is_victim": false
+          },
+          {
+            "flag": "traffic_trouble",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "Between the 350 Metres and the 250 Metres was held up for clear running.  When being shifted to the outside of CAMELOT K",
+            "vet_blocked": true,
+            "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
-        "interference_severity": 0,
+        "interference_severity": 2,
         "gate_speed_proven": false,
-        "steward_comment": "Lay in in the Home Straight. Last Run (08/11/26 ST / Turf / \"C+3\" 1200m): Fin 06 (LBW 4-1/2) | RunPos: 3 3 6 30/12/2025: Lame left fore. (Passed: 24/08/2026)"
+        "steward_comment": "Between the 350 Metres and the 250 Metres was held up for clear running.  When being shifted to the outside of CAMELOT KNIGHT near the 250 Metres made contact with HOT AIR BALLON when racing tight between CAMELOT KNIGHT and HOT AIR BALLON.  C L Chau stated that the intention was to endeavour to hold a midfield position but he was given the option of riding the horse in a conservative manner if the pace of the event was run inside of standard time.  He said when caught wide in the early stages he elected to come back to race towards the rear of the field to avoid covering additional ground and obtain cover.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 01 (LBW 2-3/4) | RunPos: 12 14 11 1 30/12/2025: Lame left fore. (Passed: 24/08/2026)"
       },
       {
         "race_date": "2026-10-01",
@@ -58464,16 +58559,24 @@
           {
             "flag": "vet_or_merit",
             "severity": 2,
-            "marker": "final_400m",
-            "snippet": "Lay in in the Home Straight. Last Run (08/11/26 ST / Turf / \"C+3\" 1200m): Fin 06 (LBW 4-1/2) | RunPos: 3 3 6 30/12/2025:",
+            "marker": "mid",
+            "snippet": "Between the 350 Metres and the 250 Metres was held up for clear running.  When being shifted to the outside of CAMELOT K",
             "vet_blocked": true,
             "is_victim": false
+          },
+          {
+            "flag": "traffic_trouble",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "Between the 350 Metres and the 250 Metres was held up for clear running.  When being shifted to the outside of CAMELOT K",
+            "vet_blocked": true,
+            "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
-        "interference_severity": 0,
+        "interference_severity": 2,
         "gate_speed_proven": false,
-        "steward_comment": "Lay in in the Home Straight. Last Run (08/11/26 ST / Turf / \"C+3\" 1200m): Fin 06 (LBW 4-1/2) | RunPos: 3 3 6 30/12/2025: Lame left fore. (Passed: 24/08/2026)"
+        "steward_comment": "Between the 350 Metres and the 250 Metres was held up for clear running.  When being shifted to the outside of CAMELOT KNIGHT near the 250 Metres made contact with HOT AIR BALLON when racing tight between CAMELOT KNIGHT and HOT AIR BALLON.  C L Chau stated that the intention was to endeavour to hold a midfield position but he was given the option of riding the horse in a conservative manner if the pace of the event was run inside of standard time.  He said when caught wide in the early stages he elected to come back to race towards the rear of the field to avoid covering additional ground and obtain cover.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 01 (LBW 2-3/4) | RunPos: 12 14 11 1 30/12/2025: Lame left fore. (Passed: 24/08/2026)"
       }
     ],
     "trial_note": {
@@ -61552,11 +61655,20 @@
         "final_section_time": 24.71,
         "final_section_rank": 11,
         "field_size": 14,
-        "incident_flags": [],
+        "incident_flags": [
+          {
+            "flag": "wide_no_cover",
+            "severity": 3,
+            "marker": "mid",
+            "snippet": "Prior to the running of the event Trainer K W Lui advised that from a wide barrier the horse would be ridden in a conser",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "J Orman reported that he was instructed to go forward but, in his opinion, the horse may be better suited by being ridden in a more conservative manner as it failed to respond to his riding in the Home Straight.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (08/11/26 ST / Turf / \"C+3\" 1400m): Fin 09 (LBW 5-1/2) | RunPos: 3 2 2 9 03/02/2026: Fractious in the barriers. Withdrawn from barrier trial. (Passed: 24/02/2026)"
+        "steward_comment": "Prior to the running of the event Trainer K W Lui advised that from a wide barrier the horse would be ridden in a conservative manner in the early stages.  Raced wide and without cover for the majority of the event.  D Egan advised that, in his opinion, the horse did not appreciate the \"Good to Yielding” track conditions.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 06 (LBW 3-1/4) | RunPos: 7 5 6 03/02/2026: Fractious in the barriers. Withdrawn from barrier trial. (Passed: 24/02/2026)"
       }
     ],
     "trial_note": {
@@ -62247,7 +62359,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": true,
-        "steward_comment": "Sent for sampling post-race. Last Run (08/11/26 ST / Turf / \"C+3\" 1400m): Fin 03 (LBW 1-3/4) | RunPos: 2 3 3 3 No HKJC veterinary records"
+        "steward_comment": "Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 06 (LBW 2-1/4) | RunPos: 7 8 8 6 No HKJC veterinary records"
       },
       {
         "race_date": "2026-10-01",
@@ -62271,7 +62383,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Sent for sampling post-race. Last Run (08/11/26 ST / Turf / \"C+3\" 1400m): Fin 03 (LBW 1-3/4) | RunPos: 2 3 3 3 No HKJC veterinary records"
+        "steward_comment": "Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 06 (LBW 2-1/4) | RunPos: 7 8 8 6 No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -64759,18 +64871,18 @@
         "field_size": 15,
         "incident_flags": [
           {
-            "flag": "wide_no_cover",
-            "severity": 3,
-            "marker": "mid",
-            "snippet": "Raced wide and without cover for the majority of the event.  Sent for sampling post-race. Last Run (29/11/26 ST / Turf /",
-            "vet_blocked": false,
-            "is_victim": true
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_400m",
+            "snippet": "Z Purton confirmed the instructions were to go forward.  He said after travelling outside the leader AKASHVANI, his moun",
+            "vet_blocked": true,
+            "is_victim": false
           }
         ],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Raced wide and without cover for the majority of the event.  Sent for sampling post-race. Last Run (29/11/26 ST / Turf / \"C\" 1400m): Fin 04 (LBW 2-1/4) | RunPos: 8 7 3 4 No HKJC veterinary records"
+        "steward_comment": "Z Purton confirmed the instructions were to go forward.  He said after travelling outside the leader AKASHVANI, his mount failed to respond to his riding and when he felt there was something amiss in the Home Straight he did not fully test his mount to the finish of the event.  Trainer K W Lui confirmed the instructions issued and stated in hindsight the horse may be better ridden in a more conservative manner.  A veterinary inspection immediately following the race did not show any significant findings.  The performance of SUPERB SPIRIT was considered disappointing.  Before being allowed to race again, SUPERB SPIRIT will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 11 (LBW 10-3/4) | RunPos: 3 2 2 11 No HKJC veterinary records"
       },
       {
         "race_date": "2026-10-01",
@@ -64792,18 +64904,18 @@
         "field_size": 14,
         "incident_flags": [
           {
-            "flag": "wide_no_cover",
-            "severity": 3,
-            "marker": "mid",
-            "snippet": "Raced wide and without cover for the majority of the event.  Sent for sampling post-race. Last Run (29/11/26 ST / Turf /",
-            "vet_blocked": false,
-            "is_victim": true
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_400m",
+            "snippet": "Z Purton confirmed the instructions were to go forward.  He said after travelling outside the leader AKASHVANI, his moun",
+            "vet_blocked": true,
+            "is_victim": false
           }
         ],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Raced wide and without cover for the majority of the event.  Sent for sampling post-race. Last Run (29/11/26 ST / Turf / \"C\" 1400m): Fin 04 (LBW 2-1/4) | RunPos: 8 7 3 4 No HKJC veterinary records"
+        "steward_comment": "Z Purton confirmed the instructions were to go forward.  He said after travelling outside the leader AKASHVANI, his mount failed to respond to his riding and when he felt there was something amiss in the Home Straight he did not fully test his mount to the finish of the event.  Trainer K W Lui confirmed the instructions issued and stated in hindsight the horse may be better ridden in a more conservative manner.  A veterinary inspection immediately following the race did not show any significant findings.  The performance of SUPERB SPIRIT was considered disappointing.  Before being allowed to race again, SUPERB SPIRIT will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 11 (LBW 10-3/4) | RunPos: 3 2 2 11 No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -68581,7 +68693,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "In the Home Straight lay out under pressure. Last Run (22/11/26 ST / Turf / \"B+2\" 2000m): Fin 03 (LBW 2-3/4) | RunPos: 2 2 2 1 3 No HKJC veterinary records"
+        "steward_comment": "K C Leung pleaded guilty to a careless riding charge for causing interference near the 50 Metres (see BENVENUTO CELLINI).  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 2400m): Fin 01 (LBW 3/4) | RunPos: 2 2 2 2 2 1 No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -72431,7 +72543,7 @@
             "flag": "gate_speed",
             "severity": 2,
             "marker": "start",
-            "snippet": "Began speedily, led early along the outside rail over 1000m and won impressively. Last Run (25/10/26 ST / Turf / \"A\" 100",
+            "snippet": "Began speedily, led early along the outside rail over 1000m and won impressively. Last Run (13/12/26 ST / Turf / \"A+3\" 1",
             "vet_blocked": false,
             "is_victim": false
           }
@@ -72439,7 +72551,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": true,
-        "steward_comment": "Began speedily, led early along the outside rail over 1000m and won impressively. Last Run (25/10/26 ST / Turf / \"A\" 1000m): Fin 01 (LBW N) | RunPos: 2 2 1 No HKJC veterinary records"
+        "steward_comment": "Began speedily, led early along the outside rail over 1000m and won impressively. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 01 (LBW SH) | RunPos: 4 3 1 No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -72501,7 +72613,7 @@
             "flag": "gate_speed",
             "severity": 2,
             "marker": "start",
-            "snippet": "Began speedily, led early along the outside rail over 1000m and won impressively. Last Run (25/10/26 ST / Turf / \"A\" 100",
+            "snippet": "Began speedily, led early along the outside rail over 1000m and won impressively. Last Run (13/12/26 ST / Turf / \"A+3\" 1",
             "vet_blocked": false,
             "is_victim": false
           }
@@ -72509,7 +72621,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": true,
-        "steward_comment": "Began speedily, led early along the outside rail over 1000m and won impressively. Last Run (25/10/26 ST / Turf / \"A\" 1000m): Fin 01 (LBW N) | RunPos: 2 2 1 No HKJC veterinary records"
+        "steward_comment": "Began speedily, led early along the outside rail over 1000m and won impressively. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 01 (LBW SH) | RunPos: 4 3 1 No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -74518,24 +74630,24 @@
           {
             "flag": "vet_or_merit",
             "severity": 2,
-            "marker": "mid",
-            "snippet": "Between the 450 Metres and the 350 Metres was held up for clear running.  Near the 300 Metres was shifted to the inside ",
+            "marker": "start",
+            "snippet": "C Y Ho reported that when his mount jumped well and when no other runner showed intent to lead, NATURAL NUMBERS was able",
             "vet_blocked": true,
             "is_victim": false
           },
           {
-            "flag": "traffic_trouble",
+            "flag": "gate_speed",
             "severity": 2,
-            "marker": "mid",
-            "snippet": "Between the 450 Metres and the 350 Metres was held up for clear running.  Near the 300 Metres was shifted to the inside ",
-            "vet_blocked": true,
-            "is_victim": true
+            "marker": "start",
+            "snippet": "C Y Ho reported that when his mount jumped well and when no other runner showed intent to lead, NATURAL NUMBERS was able",
+            "vet_blocked": false,
+            "is_victim": false
           }
         ],
         "ground_saved_score": 0.5,
-        "interference_severity": 2,
-        "gate_speed_proven": false,
-        "steward_comment": "Between the 450 Metres and the 350 Metres was held up for clear running.  Near the 300 Metres was shifted to the inside of GOOD LUCK BABE to obtain clear running.  C L Chau (SHANNON GLOW) pleaded guilty to a charge of careless riding [Rule 100(1)] in that leaving the 200 Metres he allowed his mount to shift out when not clear of NATURAL NUMBERS, resulting in NATURAL NUMBERS losing its rightful running and being checked when crowded between GOOD LUCK BABE and SHANNON GLOW.  C  L Chau was suspended from riding in races for a period to commence on Wednesday, 23 December 2026 and to expire on Wednesday, 30 December 2026 on which day he may resume race riding (3 Hong Kong racedays).  In addition, Jockey Chau was fined $90,000.  In assessing penalty, the Stewards determined the carelessness grade 2 and the consequences grade 2 and also considered his poor race riding record.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (22/11/26 ST / Turf / \"B+2\" 1400m): Fin 09 (LBW 4-1/2) | RunPos: 8 7 7 9 09/06/2026: Bled from both nostrils after barrier trial. (Passed: 04/09/2026)"
+        "interference_severity": 0,
+        "gate_speed_proven": true,
+        "steward_comment": "C Y Ho reported that when his mount jumped well and when no other runner showed intent to lead, NATURAL NUMBERS was able to lead without being pressured to do so. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 06 (LBW 4-3/4) | RunPos: 6 2 1 6 09/06/2026: Bled from both nostrils after barrier trial. (Passed: 04/09/2026)"
       }
     ],
     "trial_note": null
@@ -74640,24 +74752,24 @@
           {
             "flag": "vet_or_merit",
             "severity": 2,
-            "marker": "mid",
-            "snippet": "Between the 450 Metres and the 350 Metres was held up for clear running.  Near the 300 Metres was shifted to the inside ",
+            "marker": "start",
+            "snippet": "C Y Ho reported that when his mount jumped well and when no other runner showed intent to lead, NATURAL NUMBERS was able",
             "vet_blocked": true,
             "is_victim": false
           },
           {
-            "flag": "traffic_trouble",
+            "flag": "gate_speed",
             "severity": 2,
-            "marker": "mid",
-            "snippet": "Between the 450 Metres and the 350 Metres was held up for clear running.  Near the 300 Metres was shifted to the inside ",
-            "vet_blocked": true,
-            "is_victim": true
+            "marker": "start",
+            "snippet": "C Y Ho reported that when his mount jumped well and when no other runner showed intent to lead, NATURAL NUMBERS was able",
+            "vet_blocked": false,
+            "is_victim": false
           }
         ],
         "ground_saved_score": 0.5,
-        "interference_severity": 2,
-        "gate_speed_proven": false,
-        "steward_comment": "Between the 450 Metres and the 350 Metres was held up for clear running.  Near the 300 Metres was shifted to the inside of GOOD LUCK BABE to obtain clear running.  C L Chau (SHANNON GLOW) pleaded guilty to a charge of careless riding [Rule 100(1)] in that leaving the 200 Metres he allowed his mount to shift out when not clear of NATURAL NUMBERS, resulting in NATURAL NUMBERS losing its rightful running and being checked when crowded between GOOD LUCK BABE and SHANNON GLOW.  C  L Chau was suspended from riding in races for a period to commence on Wednesday, 23 December 2026 and to expire on Wednesday, 30 December 2026 on which day he may resume race riding (3 Hong Kong racedays).  In addition, Jockey Chau was fined $90,000.  In assessing penalty, the Stewards determined the carelessness grade 2 and the consequences grade 2 and also considered his poor race riding record.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (22/11/26 ST / Turf / \"B+2\" 1400m): Fin 09 (LBW 4-1/2) | RunPos: 8 7 7 9 09/06/2026: Bled from both nostrils after barrier trial. (Passed: 04/09/2026)"
+        "interference_severity": 0,
+        "gate_speed_proven": true,
+        "steward_comment": "C Y Ho reported that when his mount jumped well and when no other runner showed intent to lead, NATURAL NUMBERS was able to lead without being pressured to do so. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 06 (LBW 4-3/4) | RunPos: 6 2 1 6 09/06/2026: Bled from both nostrils after barrier trial. (Passed: 04/09/2026)"
       }
     ],
     "trial_note": null
@@ -78909,26 +79021,18 @@
         "field_size": 13,
         "incident_flags": [
           {
-            "flag": "traffic_trouble",
-            "severity": 3,
-            "marker": "final_600m",
-            "snippet": "Prior to the running of the event Trainer W K Mo advised that the intention was to ride the horse in a handy position bu",
-            "vet_blocked": false,
-            "is_victim": true
-          },
-          {
-            "flag": "gate_speed",
+            "flag": "slow_start",
             "severity": 2,
             "marker": "start",
-            "snippet": "Prior to the running of the event Trainer W K Mo advised that the intention was to ride the horse in a handy position bu",
+            "snippet": "On jumping was bumped by BIG RETURN which jumped awkwardly and shifted in.  Lay in in the Home Straight and near the 150",
             "vet_blocked": false,
-            "is_victim": false
+            "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
-        "interference_severity": 3,
-        "gate_speed_proven": true,
-        "steward_comment": "Prior to the running of the event Trainer W K Mo advised that the intention was to ride the horse in a handy position but he had instructed K Teetan to ensure that he obtained cover.  When questioned K Teetan stated that although his mount jumped well he was mindful of being required to obtain cover and for this reason he elected to shift behind POWER OF VITAM to comply with his instructions.  He added this resulted in COMPLETE UNKNOWN settling further back than what he had anticipated.  He said making the Home Turn he followed the favourite JOYFUL JOY and near the 400 Metres shifted to JOYFUL JOY’s outside with a view to improving between BEAUTY SWIFT and WILLIE OPPA.  He said when JOYFUL JOY shifted out, this resulted in COMPLETE UNKNOWN being steadied when disappointed for clear running near the 350 Metres.  He further stated that COMPLETE UNKNOWN was held up for clear running between the 350 Metres and the 150 Metres before it finished off strongly once in clear running.  After considering his explanations the Stewards found the tactics adopted by Jockey Teetan were reasonable in the circumstances. Last Run (14/11/26 ST / Turf / \"A\" 1600m): Fin 05 (LBW 2) | RunPos: 10 10 10 5 No HKJC veterinary records"
+        "interference_severity": 0,
+        "gate_speed_proven": false,
+        "steward_comment": "On jumping was bumped by BIG RETURN which jumped awkwardly and shifted in.  Lay in in the Home Straight and near the 150 Metres shifted in and made contact with CALL ME MAGNIFIQUE.  C L Chau reported that when caught wide in the early stages and with the pace of the event being run outside of standard time he elected to allow his mount to stride forward and race outside the lead to avoid covering additional ground. Last Run (13/12/26 ST / Turf / \"A+3\" 1800m): Fin 05 (LBW 1-1/4) | RunPos: 8 3 2 2 5 No HKJC veterinary records"
       }
     ],
     "trial_note": null
@@ -81826,7 +81930,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "E C W Wong stated that from the outside barrier he was instructed to ride the horse in a conservative manner in the early stages.  He added that under pressure in the Home Straight PAPAYA BROSE finished the race off only fairly.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (08/11/26 ST / Turf / \"C+3\" 1400m): Fin 11 (LBW 5-1/4) | RunPos: 14 13 14 11 11/07/2026: Fever. Withdrawn from racing. (Passed: 24/08/2026)"
+        "steward_comment": "On jumping was bumped by KA YING LIGHTNING which shifted in slightly. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 05 (LBW 3-1/2) | RunPos: 7 7 5 11/07/2026: Fever. Withdrawn from racing. (Passed: 24/08/2026)"
       },
       {
         "race_date": "2026-10-01",
@@ -81850,7 +81954,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "E C W Wong stated that from the outside barrier he was instructed to ride the horse in a conservative manner in the early stages.  He added that under pressure in the Home Straight PAPAYA BROSE finished the race off only fairly.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (08/11/26 ST / Turf / \"C+3\" 1400m): Fin 11 (LBW 5-1/4) | RunPos: 14 13 14 11 11/07/2026: Fever. Withdrawn from racing. (Passed: 24/08/2026)"
+        "steward_comment": "On jumping was bumped by KA YING LIGHTNING which shifted in slightly. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 05 (LBW 3-1/2) | RunPos: 7 7 5 11/07/2026: Fever. Withdrawn from racing. (Passed: 24/08/2026)"
       }
     ],
     "trial_note": {
@@ -85597,28 +85701,11 @@
         "final_section_time": 22.8,
         "final_section_rank": 4,
         "field_size": 12,
-        "incident_flags": [
-          {
-            "flag": "traffic_trouble",
-            "severity": 3,
-            "marker": "final_600m",
-            "snippet": "Jumped awkwardly.  In the middle stages raced keenly.  Making the Home Turn was held up behind AMAZING KID and was shift",
-            "vet_blocked": false,
-            "is_victim": true
-          },
-          {
-            "flag": "slow_start",
-            "severity": 2,
-            "marker": "start",
-            "snippet": "Jumped awkwardly.  In the middle stages raced keenly.  Making the Home Turn was held up behind AMAZING KID and was shift",
-            "vet_blocked": false,
-            "is_victim": true
-          }
-        ],
+        "incident_flags": [],
         "ground_saved_score": 0.5,
-        "interference_severity": 3,
+        "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Jumped awkwardly.  In the middle stages raced keenly.  Making the Home Turn was held up behind AMAZING KID and was shifted to the inside of AMAZING KID near the 300 Metres to obtain clear running. Last Run (18/11/26 HV / Turf / \"C\" 1200m): Fin 05 (LBW 3/4) | RunPos: 7 7 5 No HKJC veterinary records"
+        "steward_comment": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 11 (LBW 5-3/4) | RunPos: 5 5 11 No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -86219,20 +86306,11 @@
         "final_section_time": 22.8,
         "final_section_rank": 4,
         "field_size": 13,
-        "incident_flags": [
-          {
-            "flag": "traffic_trouble",
-            "severity": 3,
-            "marker": "final_400m",
-            "snippet": "When questioned Z Purton stated that after following SMART AVENUE into the race, on entering the Home Straight he shifte",
-            "vet_blocked": false,
-            "is_victim": true
-          }
-        ],
+        "incident_flags": [],
         "ground_saved_score": 0.5,
-        "interference_severity": 3,
+        "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "When questioned Z Purton stated that after following SMART AVENUE into the race, on entering the Home Straight he shifted out with a view to improving between BEAUTY SWIFT and WILLIE OPPA.  He said as he commenced to shift out near the 350 Metres he received a call from K Teetan, rider of COMPLETE UNKNOWN, and as a result he was unable to fully commit to improving between BEAUTY SWIFT and WILLIE OPPA.  He added that when his mount then made contact with COMPLETE UNKNOWN he was disappointed for clear running between BEAUTY SWIFT and WILLIE OPPA.  He said his mount experienced difficulty obtaining clear running until near the 200 Metres and in the circumstances he was satisfied with the horse’s finishing effort.  Sent for sampling post-race. Last Run (14/11/26 ST / Turf / \"A\" 1600m): Fin 06 (LBW 2-1/4) | RunPos: 7 6 8 6 No HKJC veterinary records"
+        "steward_comment": "Z Purton stated that after settling his mount to find cover JOYFUL JOY was unable to run on strongly in the Home Straight due to the early and middle stages being run outside of standard time.  Trainer M Newnham confirmed the instructions were to ride the horse in a conservative manner in the early stages and agreed with Jockey Purton that the horse was disadvantaged by settling back in the field with the early and middle stages being run outside of standard time.  A veterinary inspection immediately following the race did not show any significant findings.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1800m): Fin 11 (LBW 4-1/4) | RunPos: 11 12 11 13 11 No HKJC veterinary records"
       },
       {
         "race_date": "2026-09-06",
@@ -87420,7 +87498,7 @@
             "flag": "vet_or_merit",
             "severity": 2,
             "marker": "mid",
-            "snippet": "Sent for sampling post-race. Last Run (02/12/26 HV / Turf / \"A\" 1200m): Fin 01 (LBW N) | RunPos: 7 6 1 27/03/2026: Lame ",
+            "snippet": "Approaching the 800 Metres was steadied to avoid BEAUTY ALLIANCE when racing keenly.  Near the 300 Metres was inconvenie",
             "vet_blocked": true,
             "is_victim": false
           }
@@ -87428,7 +87506,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Sent for sampling post-race. Last Run (02/12/26 HV / Turf / \"A\" 1200m): Fin 01 (LBW N) | RunPos: 7 6 1 27/03/2026: Lame left fore. (Passed: 08/04/2026)"
+        "steward_comment": "Approaching the 800 Metres was steadied to avoid BEAUTY ALLIANCE when racing keenly.  Near the 300 Metres was inconvenienced when taken wider by BEAUTY ALLIANCE which shifted out.  As a result GRAND EAGLE was shifted to the inside of BEAUTY ALLIANCE passing the 250 Metres to obtain clear running.  C Williams stated that the horse raced in a disappointing manner and may not have appreciated the 10-day backup.  A veterinary inspection immediately following the race did not show any significant findings other than it was noted to have blood in its mouth. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 11 (LBW 7-1/2) | RunPos: 13 14 14 11 27/03/2026: Lame left fore. (Passed: 08/04/2026)"
       },
       {
         "race_date": "2026-11-08",
@@ -87453,7 +87531,7 @@
             "flag": "vet_or_merit",
             "severity": 2,
             "marker": "mid",
-            "snippet": "Sent for sampling post-race. Last Run (02/12/26 HV / Turf / \"A\" 1200m): Fin 01 (LBW N) | RunPos: 7 6 1 27/03/2026: Lame ",
+            "snippet": "Approaching the 800 Metres was steadied to avoid BEAUTY ALLIANCE when racing keenly.  Near the 300 Metres was inconvenie",
             "vet_blocked": true,
             "is_victim": false
           }
@@ -87461,7 +87539,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Sent for sampling post-race. Last Run (02/12/26 HV / Turf / \"A\" 1200m): Fin 01 (LBW N) | RunPos: 7 6 1 27/03/2026: Lame left fore. (Passed: 08/04/2026)"
+        "steward_comment": "Approaching the 800 Metres was steadied to avoid BEAUTY ALLIANCE when racing keenly.  Near the 300 Metres was inconvenienced when taken wider by BEAUTY ALLIANCE which shifted out.  As a result GRAND EAGLE was shifted to the inside of BEAUTY ALLIANCE passing the 250 Metres to obtain clear running.  C Williams stated that the horse raced in a disappointing manner and may not have appreciated the 10-day backup.  A veterinary inspection immediately following the race did not show any significant findings other than it was noted to have blood in its mouth. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 11 (LBW 7-1/2) | RunPos: 13 14 14 11 27/03/2026: Lame left fore. (Passed: 08/04/2026)"
       }
     ],
     "trial_note": null
@@ -87913,11 +87991,28 @@
         "final_section_time": 22.8,
         "final_section_rank": 4,
         "field_size": 12,
-        "incident_flags": [],
+        "incident_flags": [
+          {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_600m",
+            "snippet": "Near the 350 Metres CAVAMAZING and FORERUNNER attempted to obtain clear running between GOOD LUCK BABE and LADY’S LOVE w",
+            "vet_blocked": true,
+            "is_victim": false
+          },
+          {
+            "flag": "traffic_trouble",
+            "severity": 3,
+            "marker": "final_600m",
+            "snippet": "Near the 350 Metres CAVAMAZING and FORERUNNER attempted to obtain clear running between GOOD LUCK BABE and LADY’S LOVE w",
+            "vet_blocked": true,
+            "is_victim": true
+          }
+        ],
         "ground_saved_score": 0.5,
-        "interference_severity": 0,
+        "interference_severity": 3,
         "gate_speed_proven": false,
-        "steward_comment": "Bumped at the start. Last Run (25/11/26 HV / Turf / \"C+3\" 1200m): Fin 05 (LBW 1-1/2) | RunPos: 5 5 5 No HKJC veterinary records"
+        "steward_comment": "Near the 350 Metres CAVAMAZING and FORERUNNER attempted to obtain clear running between GOOD LUCK BABE and LADY’S LOVE when there was only sufficient room for one horse to improve.  As a result CAVAMAZING and FORERUNNER made contact for some distance and near the 300 Metres CAVAMAZING was checked when disappointed for clear running.  As the Stewards found that CAVAMAZING and FORERUNNER had endeavoured to obtain the same run simultaneously, they determined that no jockey had ridden carelessly.  Leaving the 250 Metres CAVAMAZING was again checked when crowded between M M CONCORD (M Chadwick) which shifted in and away from CAMELOT KNIGHT and FORERUNNER which was taken out by GOOD LUCK BABE which in turn was taken out by TOP TALENT (B Avdulla) which shifted out before being corrected by its rider.  After considering the evidence, M Chadwick was advised to exercise more care and B Avdulla was reprimanded and advised he would be expected to stop riding and straighten his mounts sooner than what he did no this occasion.  The performance of CAVAMAZING, which finished tailed out, was considered unacceptable.  Before being allowed to race again, CAVAMAZING will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination.  A veterinary inspection immediately following the race did not show any significant findings.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 14 (LBW 28-1/2) | RunPos: 4 7 8 14 No HKJC veterinary records"
       },
       {
         "race_date": "2026-10-25",
@@ -87970,11 +88065,28 @@
         "final_section_time": 21.42,
         "final_section_rank": 3,
         "field_size": 14,
-        "incident_flags": [],
+        "incident_flags": [
+          {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_600m",
+            "snippet": "Near the 350 Metres CAVAMAZING and FORERUNNER attempted to obtain clear running between GOOD LUCK BABE and LADY’S LOVE w",
+            "vet_blocked": true,
+            "is_victim": false
+          },
+          {
+            "flag": "traffic_trouble",
+            "severity": 3,
+            "marker": "final_600m",
+            "snippet": "Near the 350 Metres CAVAMAZING and FORERUNNER attempted to obtain clear running between GOOD LUCK BABE and LADY’S LOVE w",
+            "vet_blocked": true,
+            "is_victim": true
+          }
+        ],
         "ground_saved_score": 0.5,
-        "interference_severity": 0,
+        "interference_severity": 3,
         "gate_speed_proven": false,
-        "steward_comment": "Bumped at the start. Last Run (25/11/26 HV / Turf / \"C+3\" 1200m): Fin 05 (LBW 1-1/2) | RunPos: 5 5 5 No HKJC veterinary records"
+        "steward_comment": "Near the 350 Metres CAVAMAZING and FORERUNNER attempted to obtain clear running between GOOD LUCK BABE and LADY’S LOVE when there was only sufficient room for one horse to improve.  As a result CAVAMAZING and FORERUNNER made contact for some distance and near the 300 Metres CAVAMAZING was checked when disappointed for clear running.  As the Stewards found that CAVAMAZING and FORERUNNER had endeavoured to obtain the same run simultaneously, they determined that no jockey had ridden carelessly.  Leaving the 250 Metres CAVAMAZING was again checked when crowded between M M CONCORD (M Chadwick) which shifted in and away from CAMELOT KNIGHT and FORERUNNER which was taken out by GOOD LUCK BABE which in turn was taken out by TOP TALENT (B Avdulla) which shifted out before being corrected by its rider.  After considering the evidence, M Chadwick was advised to exercise more care and B Avdulla was reprimanded and advised he would be expected to stop riding and straighten his mounts sooner than what he did no this occasion.  The performance of CAVAMAZING, which finished tailed out, was considered unacceptable.  Before being allowed to race again, CAVAMAZING will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination.  A veterinary inspection immediately following the race did not show any significant findings.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 14 (LBW 28-1/2) | RunPos: 4 7 8 14 No HKJC veterinary records"
       }
     ],
     "trial_note": null
@@ -89779,7 +89891,7 @@
             "flag": "vet_or_merit",
             "severity": 2,
             "marker": "mid",
-            "snippet": "Shifted out despite the efforts of its rider and made contact with STANLEY EXPRESS.  A veterinary inspection immediately",
+            "snippet": "A veterinary inspection immediately following the race did not show any significant findings. Last Run (13/12/26 ST / Tu",
             "vet_blocked": true,
             "is_victim": false
           }
@@ -89787,7 +89899,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Shifted out despite the efforts of its rider and made contact with STANLEY EXPRESS.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (29/11/26 ST / Turf / \"C\" 1200m): Fin 12 (LBW 14-1/2) | RunPos: 6 7 12 12/07/2026: Unacceptable performance. (Passed: 05/10/2026)"
+        "steward_comment": "A veterinary inspection immediately following the race did not show any significant findings. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 12 (LBW 9-1/4) | RunPos: 9 10 12 12 12/07/2026: Unacceptable performance. (Passed: 05/10/2026)"
       }
     ],
     "trial_note": {
@@ -94723,7 +94835,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "No report. Last Run (08/11/26 ST / Turf / \"C+3\" 1200m): Fin 06 (LBW 3-1/4) | RunPos: 4 4 6 No HKJC veterinary records"
+        "steward_comment": "From the outside barrier was shifted across behind runners in the early stages.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 14 (LBW 7-1/2) | RunPos: 14 14 14 No HKJC veterinary records"
       },
       {
         "race_date": "2026-10-01",
@@ -94747,7 +94859,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "No report. Last Run (08/11/26 ST / Turf / \"C+3\" 1200m): Fin 06 (LBW 3-1/4) | RunPos: 4 4 6 No HKJC veterinary records"
+        "steward_comment": "From the outside barrier was shifted across behind runners in the early stages.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 14 (LBW 7-1/2) | RunPos: 14 14 14 No HKJC veterinary records"
       }
     ],
     "trial_note": null
@@ -95441,18 +95553,18 @@
         "field_size": 14,
         "incident_flags": [
           {
-            "flag": "vet_or_merit",
-            "severity": 2,
-            "marker": "mid",
-            "snippet": "Bumped after traveling a short distance.  K Teetan stated that his mount travelled well during the early and middle stag",
-            "vet_blocked": true,
-            "is_victim": false
+            "flag": "slow_start",
+            "severity": 1,
+            "marker": "start",
+            "snippet": "Jumped only fairly. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 13 (LBW 6-1/2) | RunPos: 6 6 13 No HKJC veterinary ",
+            "vet_blocked": false,
+            "is_victim": true
           }
         ],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Bumped after traveling a short distance.  K Teetan stated that his mount travelled well during the early and middle stages but over the final 100 Metres did not respond to his riding and was somewhat disappointing.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (14/11/26 ST / Turf / \"A\" 1000m): Fin 10 (LBW 6) | RunPos: 6 4 10 No HKJC veterinary records"
+        "steward_comment": "Jumped only fairly. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 13 (LBW 6-1/2) | RunPos: 6 6 13 No HKJC veterinary records"
       },
       {
         "race_date": "2026-10-25",
@@ -97715,7 +97827,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "No report. Last Run (01/10/26 ST / Turf / \"A\" 1200m): Fin 12 (LBW 8) | RunPos: 11 12 12 No HKJC veterinary records"
+        "steward_comment": "Shortly after the start shifted in and made contact with HOT AIR BALLON. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 13 (LBW 17-1/4) | RunPos: 10 13 13 13 No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -101261,7 +101373,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Sent for sampling post-race. Last Run (14/11/26 ST / Turf / \"A\" 1600m): Fin 01 (LBW 1-1/2) | RunPos: 11 11 12 1 02/01/2026: Inappetence. Withdrawn from racing. (Passed: 16/01/2026)"
+        "steward_comment": "Shortly after the start was bumped by COMPLETE UNKNOWN. Last Run (13/12/26 ST / Turf / \"A+3\" 1800m): Fin 06 (LBW 3) | RunPos: 12 14 14 14 6 02/01/2026: Inappetence. Withdrawn from racing. (Passed: 16/01/2026)"
       }
     ],
     "trial_note": {
@@ -101372,20 +101484,11 @@
         "final_section_time": 22.8,
         "final_section_rank": 4,
         "field_size": 14,
-        "incident_flags": [
-          {
-            "flag": "wide_no_cover",
-            "severity": 3,
-            "marker": "mid",
-            "snippet": "Raced wide and without cover for the majority of the event.  Sent for sampling post-race. Last Run (14/11/26 ST / Turf /",
-            "vet_blocked": false,
-            "is_victim": true
-          }
-        ],
+        "incident_flags": [],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Raced wide and without cover for the majority of the event.  Sent for sampling post-race. Last Run (14/11/26 ST / Turf / \"A\" 1200m): Fin 02 (LBW 3/4) | RunPos: 1 1 2 13/12/2025: Heart irregularity noted during pre-race vet inspection. Withdrawn from racing. (Passed: 20/01/2026)"
+        "steward_comment": "Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 01 (LBW 1/2) | RunPos: 1 1 1 13/12/2025: Heart irregularity noted during pre-race vet inspection. Withdrawn from racing. (Passed: 20/01/2026)"
       }
     ],
     "trial_note": {
@@ -101961,20 +102064,11 @@
         "final_section_time": 22.8,
         "final_section_rank": 4,
         "field_size": 14,
-        "incident_flags": [
-          {
-            "flag": "traffic_trouble",
-            "severity": 2,
-            "marker": "mid",
-            "snippet": "From the 400 Metres until near the 300 Metres was held up for clear running and unable to improve.  Sent for sampling po",
-            "vet_blocked": false,
-            "is_victim": true
-          }
-        ],
+        "incident_flags": [],
         "ground_saved_score": 0.5,
-        "interference_severity": 2,
+        "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "From the 400 Metres until near the 300 Metres was held up for clear running and unable to improve.  Sent for sampling post-race. Last Run (14/11/26 ST / Turf / \"A\" 1200m): Fin 01 (LBW 3/4) | RunPos: 9 12 1 No HKJC veterinary records"
+        "steward_comment": "As the start was effected reared and lost ground simultaneously.  As the Stewards were satisfied that such occurrence occurred simultaneously with the start being effected the horse was declared a runner.  Before being allowed to race again, LITTLE GUT will be required to perform satisfactorily in a barrier trial. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 07 (LBW 4) | RunPos: 14 14 7 No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -102085,7 +102179,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "No report. Last Run (14/11/26 ST / Turf / \"A\" 1600m): Fin 04 (LBW 1-3/4) | RunPos: 5 7 7 4 No HKJC veterinary records"
+        "steward_comment": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1800m): Fin 04 (LBW 1) | RunPos: 1 2 3 3 4 No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -102186,7 +102280,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "No report. Last Run (14/11/26 ST / Turf / \"A\" 1600m): Fin 10 (LBW 7) | RunPos: 1 1 2 10 No HKJC veterinary records"
+        "steward_comment": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1800m): Fin 13 (LBW 5-1/4) | RunPos: 6 9 9 12 13 No HKJC veterinary records"
       }
     ],
     "trial_note": {
@@ -103457,7 +103551,7 @@
             "flag": "vet_or_merit",
             "severity": 2,
             "marker": "mid",
-            "snippet": "No report. Last Run (18/11/26 HV / Turf / \"C\" 1200m): Fin 07 (LBW 3) | RunPos: 8 9 7 23/09/2026: Disappointing performan",
+            "snippet": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 05 (LBW 2-3/4) | RunPos: 3 3 5 23/09/2026: Disappointing per",
             "vet_blocked": true,
             "is_victim": false
           }
@@ -103465,7 +103559,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "No report. Last Run (18/11/26 HV / Turf / \"C\" 1200m): Fin 07 (LBW 3) | RunPos: 8 9 7 23/09/2026: Disappointing performance. (Passed: 12/10/2026)"
+        "steward_comment": "No report. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 05 (LBW 2-3/4) | RunPos: 3 3 5 23/09/2026: Disappointing performance. (Passed: 12/10/2026)"
       },
       {
         "race_date": "2026-10-21",
@@ -104850,7 +104944,41 @@
   "SILENT FORGE": {
     "horse_name": "SILENT FORGE",
     "horse_code": "L517",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 3",
+        "barrier": 6,
+        "finish_pos": 10,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 10.5,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "slow_start",
+            "severity": 1,
+            "marker": "start",
+            "snippet": "Jumped only fairly.  K C Leung reported that his mount did not appear comfortable racing inside other horses. Last Run (",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 0,
+        "gate_speed_proven": false,
+        "steward_comment": "Jumped only fairly.  K C Leung reported that his mount did not appear comfortable racing inside other horses. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 10 (LBW 10-1/2) | RunPos: 8 9 9 10 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "L517": {
@@ -104908,7 +105036,41 @@
   "SO YOU IMAGINE": {
     "horse_name": "SO YOU IMAGINE",
     "horse_code": "L530",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Sha Tin",
+        "course_rail": "A",
+        "surface": "TURF",
+        "going": "GOOD",
+        "distance": 1200,
+        "class": "Class 3",
+        "barrier": 6,
+        "finish_pos": 2,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 2.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "wide_no_cover",
+            "severity": 3,
+            "marker": "start",
+            "snippet": "When questioned regarding his decision not to go forward and lead A Badel stated that he was not given any specific inst",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 0,
+        "gate_speed_proven": false,
+        "steward_comment": "When questioned regarding his decision not to go forward and lead A Badel stated that he was not given any specific instructions but expected to obtain an on-pace position.  He said after jumping well and when positioned to the outside of SOVEREIGN FUND he had anticipated that horse to cross THE RED HARE which would have allowed SO YOU IMAGINE to take a position one-off behind the leaders.  He said when SOVEREIGN FUND remained racing one-off this resulted in SO YOU IMAGINE being caught wide.  He added he was then reluctant to ride his mount forward as SO YOU IMAGINE was stepping up to 1400 Metres and did not travel well during the event.  He said as a consequence SO YOU IMAGINE was obliged to race wide and without cover for the majority of the event but did not travel strongly into the race.  Trainer M Newnham stated that the instructions were to go forward and, in his opinion, SO YOU IMAGINE may have been better suited by continuing forward in the early stages to cross runners to its inside to avoid racing wide and without cover.  After considering his explanation and also taking into account the race times of the early stages to today’s race as compared to the horse’s first race start which was run slower, the Stewards found the tactics adopted by Jockey Badel were reasonable in the circumstances.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 03 (LBW 5-1/2) | RunPos: 2 4 3 3 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "L530": {
@@ -109890,7 +110052,41 @@
   "VICTORY MOMENTUM": {
     "horse_name": "VICTORY MOMENTUM",
     "horse_code": "L491",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 4",
+        "barrier": 6,
+        "finish_pos": 14,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 9.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "M L Yeung stated that his mount, which was having its first race start, raced greenly throughout the event.  A veterinar",
+            "vet_blocked": true,
+            "is_victim": false
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 0,
+        "gate_speed_proven": false,
+        "steward_comment": "M L Yeung stated that his mount, which was having its first race start, raced greenly throughout the event.  A veterinary inspection immediately following the race did not show any significant findings.  The performance of VICTORY MOMENTUM, which finished tailed out, was considered unacceptable.  Before being allowed to race again, VICTORY MOMENTUM will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 14 (LBW 20-1/4) | RunPos: 9 10 14 No HKJC veterinary records"
+      }
+    ],
     "trial_note": {
       "best_trial_pos_ratio": 0.9,
       "best_trial_speed_diff": 0.0,
@@ -109938,7 +110134,41 @@
   "AMAZING BROTHERS": {
     "horse_name": "AMAZING BROTHERS",
     "horse_code": "L578",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 4",
+        "barrier": 6,
+        "finish_pos": 11,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 8.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "On jumping was crowded between SPEEDY PATCH and FULL MONTY which shifted in. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m)",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 2,
+        "gate_speed_proven": false,
+        "steward_comment": "On jumping was crowded between SPEEDY PATCH and FULL MONTY which shifted in. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 11 (LBW 5-1/2) | RunPos: 8 9 11 No HKJC veterinary records"
+      }
+    ],
     "trial_note": {
       "best_trial_pos_ratio": 0.4,
       "best_trial_speed_diff": 0.0,
@@ -109966,7 +110196,41 @@
   "GIOVANNI": {
     "horse_name": "GIOVANNI",
     "horse_code": "L922",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 6,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 3.5,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "wide_no_cover",
+            "severity": 3,
+            "marker": "mid",
+            "snippet": "In the early stages raced wide and without cover until near the 900 Metres when it was ridden forward of VOYAGE BUBBLE t",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 0,
+        "gate_speed_proven": false,
+        "steward_comment": "In the early stages raced wide and without cover until near the 900 Metres when it was ridden forward of VOYAGE BUBBLE to cross to race outside the lead. Last Run (13/12/26 ST / Turf / \"A+3\" 2000m): Fin 07 (LBW 2) | RunPos: 5 2 1 1 7 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "L922": {
@@ -109978,7 +110242,41 @@
   "EMPEROR'S TALENT": {
     "horse_name": "EMPEROR'S TALENT",
     "horse_code": "M037",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 3",
+        "barrier": 6,
+        "finish_pos": 9,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 7.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 1,
+            "marker": "start",
+            "snippet": "Passing the 250 Metres was hampered when bumped by MONARCH COUNTY (J Moreira) which shifted to the outside of SO YOU IMA",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 1,
+        "gate_speed_proven": false,
+        "steward_comment": "Passing the 250 Metres was hampered when bumped by MONARCH COUNTY (J Moreira) which shifted to the outside of SO YOU IMAGINE to obtain clear running.  J Moreira was advised to exercise more care.  C L Chau reported that his mount, which was having its first race start in Hong Kong, raced keenly during the event. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 09 (LBW 9-3/4) | RunPos: 7 8 6 9 01/09/2026: Right front cannon bone injury. (Passed: 09/10/2026)"
+      }
+    ],
     "trial_note": {
       "best_trial_pos_ratio": 0.1,
       "best_trial_speed_diff": 1.5499999999999972,
@@ -110026,7 +110324,41 @@
   "DANDY LION": {
     "horse_name": "DANDY LION",
     "horse_code": "M125",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 2",
+        "barrier": 6,
+        "finish_pos": 12,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 11.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "On jumping became unbalanced when crowded by BEAUTY ALLIANCE which shifted in.  Near the 900 Metres was briefly crowded ",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 2,
+        "gate_speed_proven": false,
+        "steward_comment": "On jumping became unbalanced when crowded by BEAUTY ALLIANCE which shifted in.  Near the 900 Metres was briefly crowded by HOT DELIGHT which lay in when being corrected by its rider.  Passing the 200 Metres was eased and shifted to the inside of VICTORY SKY which was giving ground. Last Run (13/12/26 ST / Turf / \"A+3\" 1400m): Fin 12 (LBW 7-1/2) | RunPos: 11 10 10 12 No HKJC veterinary records"
+      }
+    ],
     "trial_note": {
       "best_trial_pos_ratio": 0.3333333333333333,
       "best_trial_speed_diff": 0.0,
@@ -110088,7 +110420,49 @@
   "PAIR POLLUX": {
     "horse_name": "PAIR POLLUX",
     "horse_code": "M902",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 4,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 5.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "The Stewards deferred the declaration of weighed-in in relation to incidents which occurred near the 300 Metres and agai",
+            "vet_blocked": false,
+            "is_victim": true
+          },
+          {
+            "flag": "slow_start",
+            "severity": 1,
+            "marker": "start",
+            "snippet": "The Stewards deferred the declaration of weighed-in in relation to incidents which occurred near the 300 Metres and agai",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 2,
+        "gate_speed_proven": false,
+        "steward_comment": "The Stewards deferred the declaration of weighed-in in relation to incidents which occurred near the 300 Metres and again near the 200 Metres.  When connections of PAIR POLLUX did not lodge a protest/objection and the Stewards were satisfied there were not sufficient grounds to do so when they found that PAIR POLLUX had not fully established clear running between SOUND MORYANA and CRIMSON FLASH near the 300 Metres and was eased at the 200 Metres principally due to RED MON REVE shifting in, weighed-in was declared on the numbers semaphored by the Judge.  Jumped only fairly.  Held up for clear running for some distance near the 400 Metres.  Then between the 400 Metres and the 250 Metres had difficulty obtaining clear running between SOUND MORYANA and CRIMSON FLASH.  Near the 200 Metres was eased when crowded between CRIMSON FLASH and RED MON REVE, both of which shifted ground slightly. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 04 (LBW 3) | RunPos: 5 6 4 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M902": {
@@ -110100,7 +110474,41 @@
   "TUCO SALAMANCA": {
     "horse_name": "TUCO SALAMANCA",
     "horse_code": "M903",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 7,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 8.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "Between the 400 Metres and the 250 Metres had difficulty obtaining clear running. Last Run (13/12/26 ST / Turf / \"A+3\" 1",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 2,
+        "gate_speed_proven": false,
+        "steward_comment": "Between the 400 Metres and the 250 Metres had difficulty obtaining clear running. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 07 (LBW 4-1/2) | RunPos: 8 8 7 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M903": {
@@ -110112,7 +110520,49 @@
   "PURO MAGIC": {
     "horse_name": "PURO MAGIC",
     "horse_code": "M904",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 8,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 1.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "Jumped only fairly.  After the 1100 Metres was hampered when taken out by SOUND MORYANA. Last Run (13/12/26 ST / Turf / ",
+            "vet_blocked": false,
+            "is_victim": true
+          },
+          {
+            "flag": "slow_start",
+            "severity": 1,
+            "marker": "start",
+            "snippet": "Jumped only fairly.  After the 1100 Metres was hampered when taken out by SOUND MORYANA. Last Run (13/12/26 ST / Turf / ",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 2,
+        "gate_speed_proven": false,
+        "steward_comment": "Jumped only fairly.  After the 1100 Metres was hampered when taken out by SOUND MORYANA. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 08 (LBW 5-3/4) | RunPos: 1 1 8 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M904": {
@@ -110124,7 +110574,41 @@
   "SOUND MORYANA": {
     "horse_name": "SOUND MORYANA",
     "horse_code": "M905",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 9,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 4.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 2,
+            "marker": "final_200m",
+            "snippet": "After being crossed by KA YING RISING near the 1100 Metres commenced to race keenly and shifted out when being steadied ",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 2,
+        "gate_speed_proven": false,
+        "steward_comment": "After being crossed by KA YING RISING near the 1100 Metres commenced to race keenly and shifted out when being steadied to avoid KA YING RISING.  As a consequence PURO MAGIC was hampered when taken out onto RED MON REVE which was steadied.  When questioned regarding his riding out of the horse to the finish of the event Y Take stated that his mount was responding well to his riding over the concluding stages and as he approached the winning post the horse became unbalanced which prevented him from pushing SOUND MORYANA out over the final stride of the event.  Whilst the Stewards acknowledged the explanation provided by Jockey Take, he was advised, wherever possible, he should endeavour to ensure that he fully tests his mounts out to the finish of the race.  A veterinary inspection immediately following the race did not show any significant findings. Last Run (13/12/26 ST / Turf / \"A+3\" 1200m): Fin 09 (LBW 9) | RunPos: 4 4 9 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M905": {
@@ -110148,7 +110632,41 @@
   "NO LUNCH": {
     "horse_name": "NO LUNCH",
     "horse_code": "M907",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 13,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 12.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "slow_start",
+            "severity": 2,
+            "marker": "start",
+            "snippet": "Jumped awkwardly and then was bumped by MY WISH which shifted out. Last Run (13/12/26 ST / Turf / \"A+3\" 1600m): Fin 13 (",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 0,
+        "gate_speed_proven": false,
+        "steward_comment": "Jumped awkwardly and then was bumped by MY WISH which shifted out. Last Run (13/12/26 ST / Turf / \"A+3\" 1600m): Fin 13 (LBW 7-1/2) | RunPos: 12 12 14 13 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M907": {
@@ -110196,7 +110714,41 @@
   "TRUE LOVE": {
     "horse_name": "TRUE LOVE",
     "horse_code": "M911",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 12,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 7.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_400m",
+            "snippet": "R Moore stated that his mount came under pressure mid-way through the event and failed to respond to his riding in the H",
+            "vet_blocked": true,
+            "is_victim": false
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 0,
+        "gate_speed_proven": false,
+        "steward_comment": "R Moore stated that his mount came under pressure mid-way through the event and failed to respond to his riding in the Home Straight but could offer no explanation for its performance.  A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea. Last Run (13/12/26 ST / Turf / \"A+3\" 1600m): Fin 12 (LBW 7) | RunPos: 7 7 9 12 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M911": {
@@ -110220,7 +110772,49 @@
   "MAP OF STARS": {
     "horse_name": "MAP OF STARS",
     "horse_code": "M913",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 10,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 12.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_400m",
+            "snippet": "Jumped awkwardly and lost ground.  Near the 1900 Metres was bumped by MASSIVE SOVEREIGN.  J Doyle stated that his mount ",
+            "vet_blocked": true,
+            "is_victim": false
+          },
+          {
+            "flag": "slow_start",
+            "severity": 2,
+            "marker": "start",
+            "snippet": "Jumped awkwardly and lost ground.  Near the 1900 Metres was bumped by MASSIVE SOVEREIGN.  J Doyle stated that his mount ",
+            "vet_blocked": true,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 0,
+        "gate_speed_proven": false,
+        "steward_comment": "Jumped awkwardly and lost ground.  Near the 1900 Metres was bumped by MASSIVE SOVEREIGN.  J Doyle stated that his mount commenced awkwardly and as a result settled back in the field.  He said MAP OF STARS was disadvantaged by being forced wider on the Home Turn and as a result found it difficult to run on in the Home Straight.  A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 2000m): Fin 10 (LBW 5) | RunPos: 12 13 13 12 10 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M913": {
@@ -110244,7 +110838,49 @@
   "ZAYDANN": {
     "horse_name": "ZAYDANN",
     "horse_code": "M915",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 4,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 11.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 1,
+            "marker": "start",
+            "snippet": "Jumped only fairly.  Briefly held up for clear running approaching the 400 Metres. Last Run (13/12/26 ST / Turf / \"A+3\" ",
+            "vet_blocked": false,
+            "is_victim": true
+          },
+          {
+            "flag": "slow_start",
+            "severity": 1,
+            "marker": "start",
+            "snippet": "Jumped only fairly.  Briefly held up for clear running approaching the 400 Metres. Last Run (13/12/26 ST / Turf / \"A+3\" ",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 1,
+        "gate_speed_proven": false,
+        "steward_comment": "Jumped only fairly.  Briefly held up for clear running approaching the 400 Metres. Last Run (13/12/26 ST / Turf / \"A+3\" 2000m): Fin 04 (LBW 1/2) | RunPos: 11 11 11 11 4 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M915": {
@@ -110256,7 +110892,49 @@
   "DUREZZA": {
     "horse_name": "DUREZZA",
     "horse_code": "M916",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 5,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 10.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 1,
+            "marker": "start",
+            "snippet": "Jumped awkwardly and lost ground.  Between the 400 Metres and the 300 Metres had difficulty obtaining clear running.  Ap",
+            "vet_blocked": false,
+            "is_victim": true
+          },
+          {
+            "flag": "slow_start",
+            "severity": 2,
+            "marker": "start",
+            "snippet": "Jumped awkwardly and lost ground.  Between the 400 Metres and the 300 Metres had difficulty obtaining clear running.  Ap",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 1,
+        "gate_speed_proven": false,
+        "steward_comment": "Jumped awkwardly and lost ground.  Between the 400 Metres and the 300 Metres had difficulty obtaining clear running.  Approaching the finish was shifted to the outside of VOYAGE BUBBLE to continue into clear running.  Noted to have sustained an abrasion to the right hock. Last Run (13/12/26 ST / Turf / \"A+3\" 2000m): Fin 05 (LBW 1) | RunPos: 10 10 10 10 5 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M916": {
@@ -110280,7 +110958,41 @@
   "MINNIE HAUK": {
     "horse_name": "MINNIE HAUK",
     "horse_code": "M918",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 13,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 3.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "final_400m",
+            "snippet": "R Moore stated that the horse enjoyed a comfortable run during the race but failed to respond to his riding in the Home ",
+            "vet_blocked": true,
+            "is_victim": false
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 0,
+        "gate_speed_proven": false,
+        "steward_comment": "R Moore stated that the horse enjoyed a comfortable run during the race but failed to respond to his riding in the Home Straight but could offer no excuse for the performance.  A veterinary inspection immediately following the race found that horse to be lame in its right front leg. Last Run (13/12/26 ST / Turf / \"A+3\" 2000m): Fin 13 (LBW 9-3/4) | RunPos: 3 4 4 4 13 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M918": {
@@ -110316,7 +111028,41 @@
   "NITOI": {
     "horse_name": "NITOI",
     "horse_code": "M924",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 9,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 5.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "Had its left front plate refitted in the saddling stalls, was examined by the Veterinary Officer and passed suitable to ",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 2,
+        "gate_speed_proven": false,
+        "steward_comment": "Had its left front plate refitted in the saddling stalls, was examined by the Veterinary Officer and passed suitable to race.  H Doyle (AMILOC) pleaded guilty to a charge of careless riding [Rule 100(1)] in that near the 1100 Metres she allowed her mount to shift in when not clear of NITOI, resulting in NITOI having to be checked to avoid AMILOC.  H Doyle was suspended from riding in races for a period to commence on Friday, 1 January 2027 and to expire on Thursday, 7 January 2027 on which day she may resume race riding (2 Hong Kong racedays).  In assessing penalty, the Stewards determined the carelessness grade 2 and the consequences grade 2 and also considered her excellent race riding record which mitigated the penalty. Last Run (13/12/26 ST / Turf / \"A+3\" 2400m): Fin 09 (LBW 6-1/2) | RunPos: 5 4 4 4 4 9 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M924": {
@@ -110328,7 +111074,41 @@
   "SURVIE": {
     "horse_name": "SURVIE",
     "horse_code": "M925",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "GOOD TO YIELDING",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 3,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 9.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "Between the 450 Metres and the 300 Metres had difficulty obtaining clear running when positioned behind AMILOC. Last Run",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 2,
+        "gate_speed_proven": false,
+        "steward_comment": "Between the 450 Metres and the 300 Metres had difficulty obtaining clear running when positioned behind AMILOC. Last Run (13/12/26 ST / Turf / \"A+3\" 2400m): Fin 03 (LBW 3/4) | RunPos: 9 8 8 8 9 3 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M925": {
@@ -110340,7 +111120,41 @@
   "BENVENUTO CELLINI": {
     "horse_name": "BENVENUTO CELLINI",
     "horse_code": "M926",
-    "runs": [],
+    "runs": [
+      {
+        "race_date": "2026-12-13",
+        "race_id": "2026-12-13_LAST",
+        "venue": "Neutral",
+        "course_rail": "A",
+        "surface": "NEUTRAL",
+        "going": "Unknown",
+        "distance": 1200,
+        "class": "Class 0",
+        "barrier": 6,
+        "finish_pos": 4,
+        "beaten_lengths": 2.0,
+        "sp": 8.0,
+        "weight_carried": 125.0,
+        "early_pos": 7.0,
+        "final_section_time": 22.8,
+        "final_section_rank": 4,
+        "field_size": 12,
+        "incident_flags": [
+          {
+            "flag": "traffic_trouble",
+            "severity": 2,
+            "marker": "final_400m",
+            "snippet": "The Stewards deferred the declaration of weighed-in in relation to an incident which occurred near the 50 Metres where B",
+            "vet_blocked": false,
+            "is_victim": true
+          }
+        ],
+        "ground_saved_score": 0.5,
+        "interference_severity": 2,
+        "gate_speed_proven": false,
+        "steward_comment": "The Stewards deferred the declaration of weighed-in in relation to an incident which occurred near the 50 Metres where BENVENUTO CELLINI was checked.  When connections of BENVENUTO CELLINI did not lodge a protest/objection and the Stewards were satisfied there were not sufficient grounds to do so, weighed-in was declared on the numbers semaphored by the Judge. After the 600 Metres raced in restricted room between WINNING WING and GIAVELLOTTO which shifted to the outside of AMILOC.  Hung in under pressure in the Home Straight.  K C Leung (NUMBERS) pleaded guilty to a charge of careless riding [Rule 100(1)] in that near the 50 Metres, whilst riding his mount along with the whip, he allowed his mount to shift out when insufficiently clear of BENVENUTO CELLINI, resulting in BENVENUTO CELLINI being checked and losing its rightful running.  K C Leung was suspended from riding in races for a period to commence on Sunday, 20 December 2026 and to expire on Thursday, 24 December 2026 on which day he may resume race riding (2 Hong Kong racedays).  In addition, Jockey Leung was fined $120,000.  In assessing penalty, the Stewards determined the carelessness grade 3 and the consequences grade 2 and also considered his excellent race riding record which mitigated the penalty.  Sent for sampling post-race. Last Run (13/12/26 ST / Turf / \"A+3\" 2400m): Fin 04 (LBW 1-1/2) | RunPos: 7 7 7 7 8 4 No HKJC veterinary records"
+      }
+    ],
     "trial_note": null
   },
   "M926": {

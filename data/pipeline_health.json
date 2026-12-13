@@ -1,27 +1,27 @@
 {
-  "overall_status": "ok",
-  "updated_at": "2026-12-13T18:49:08Z",
+  "overall_status": "warn",
+  "updated_at": "2026-12-13T18:52:37Z",
   "components": {
     "scraper": {
-      "status": "ok",
-      "last_attempt_at": "2026-12-13T01:59:21Z",
+      "status": "warn",
+      "last_attempt_at": "2026-12-13T18:52:33Z",
       "last_success_at": "2026-12-13T01:59:21Z",
       "metrics": {
-        "source": "live_html_racecard",
-        "feed_status": "ok",
+        "source": "degraded_cache",
+        "feed_status": "degraded",
+        "degraded_at_hkt": "2026-12-14 02:52:33 HKT",
         "meeting_date": "2026-12-13",
-        "meetings_count": 2,
-        "races_count": 10
+        "cache_age_s": 198.2
       },
-      "error": null
+      "error": "Live card feed degraded — rebuilt runners from cache with odds refresh (GraphQL (GraphQL returned WHITELIST_ERROR or empty activeMeetings) & HTML racecard error: Could not parse Race 1 header/table from HKJC HTML racecard)"
     },
     "incident_memory": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T01:59:15Z",
-      "last_success_at": "2026-12-13T01:59:15Z",
+      "last_attempt_at": "2026-12-13T18:52:31Z",
+      "last_success_at": "2026-12-13T18:52:31Z",
       "metrics": {
         "horses": 2648,
-        "flagged_horses": 1354
+        "flagged_horses": 1377
       },
       "error": null
     },
@@ -38,18 +38,18 @@
     },
     "incident_engine": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T01:59:15Z",
-      "last_success_at": "2026-12-13T01:59:15Z",
+      "last_attempt_at": "2026-12-13T18:52:31Z",
+      "last_success_at": "2026-12-13T18:52:31Z",
       "metrics": {
-        "ingested_incidents": 1626,
-        "flagged_horses": 1354
+        "ingested_incidents": 1756,
+        "flagged_horses": 1377
       },
       "error": null
     },
     "barrier_trials_scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T01:56:07Z",
-      "last_success_at": "2026-12-13T01:56:07Z",
+      "last_attempt_at": "2026-12-13T18:49:34Z",
+      "last_success_at": "2026-12-13T18:49:34Z",
       "metrics": {
         "meeting_date": "2026/12/13",
         "venue": "ST",
@@ -62,8 +62,8 @@
     },
     "trial_features": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T01:56:08Z",
-      "last_success_at": "2026-12-13T01:56:08Z",
+      "last_attempt_at": "2026-12-13T18:49:34Z",
+      "last_success_at": "2026-12-13T18:49:34Z",
       "metrics": {
         "total_horses": 372,
         "updated_horses": 372,
@@ -73,8 +73,8 @@
     },
     "veterinary_records": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T18:49:08Z",
-      "last_success_at": "2026-12-13T18:49:08Z",
+      "last_attempt_at": "2026-12-13T18:50:43Z",
+      "last_success_at": "2026-12-13T18:50:43Z",
       "metrics": {
         "status": "ok",
         "horses_scraped": 949,
@@ -85,18 +85,18 @@
         "overecord_disagreements_count": 0,
         "overecord_disagreements": [],
         "latest_stats_rows_updated": 934,
-        "last_successful_commit_at": "2026-12-13T18:49:08Z",
+        "last_successful_commit_at": "2026-12-13T18:50:43Z",
         "source_url": "https://racing.hkjc.com/en-us/local/information/ovehorse"
       },
       "error": null
     },
     "horse_profiles_and_vet": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T01:56:56Z",
-      "last_success_at": "2026-12-13T01:56:56Z",
+      "last_attempt_at": "2026-12-13T18:50:43Z",
+      "last_success_at": "2026-12-13T18:50:43Z",
       "metrics": {
         "total_profiles": 1127,
-        "updated_this_run": 131,
+        "updated_this_run": 239,
         "active_vet_flags": 106,
         "horses_with_vet_notes": 1043,
         "declared_starters_vet_records": 13
@@ -105,20 +105,20 @@
     },
     "trackwork_telemetry": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T01:59:13Z",
-      "last_success_at": "2026-12-13T01:59:13Z",
+      "last_attempt_at": "2026-12-13T18:52:28Z",
+      "last_success_at": "2026-12-13T18:52:28Z",
       "metrics": {
         "horses_harvested": 200,
-        "horses_with_30d_gallops": 197,
+        "horses_with_30d_gallops": 198,
         "horses_in_conghua": 26,
-        "horses_with_body_weight": 165
+        "horses_with_body_weight": 200
       },
       "error": null
     },
     "precomputed_features": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T01:59:14Z",
-      "last_success_at": "2026-12-13T01:59:14Z",
+      "last_attempt_at": "2026-12-13T18:52:30Z",
+      "last_success_at": "2026-12-13T18:52:30Z",
       "metrics": {
         "winning_gears_horses": 1134,
         "running_styles_horses": 2863,
@@ -129,8 +129,8 @@
     },
     "telemetry_master_sync": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T01:59:15Z",
-      "last_success_at": "2026-12-13T01:59:15Z",
+      "last_attempt_at": "2026-12-13T18:52:31Z",
+      "last_success_at": "2026-12-13T18:52:31Z",
       "metrics": {
         "target_meeting": "2026-12-13",
         "venue": "ST",
@@ -142,8 +142,8 @@
     },
     "baseline_odds": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T01:59:21Z",
-      "last_success_at": "2026-12-13T01:59:21Z",
+      "last_attempt_at": "2026-12-13T18:52:33Z",
+      "last_success_at": "2026-12-13T18:52:33Z",
       "metrics": {
         "meeting_date": "2026-12-13",
         "venue": "Sha Tin",
@@ -186,10 +186,10 @@
     },
     "model_training": {
       "status": "ok",
-      "last_attempt_at": "2026-12-13T01:59:24Z",
-      "last_success_at": "2026-12-13T01:59:24Z",
+      "last_attempt_at": "2026-12-13T18:52:37Z",
+      "last_success_at": "2026-12-13T18:52:37Z",
       "metrics": {
-        "trained_at": "2026-12-13T01:59:22Z",
+        "trained_at": "2026-12-13T18:52:34Z",
         "feature_list_hash": "ff60299a1e20fd8e",
         "train_rows": 93659
       },
@@ -209,5 +209,6 @@
       "error": null
     }
   },
-  "feed_status": "ok"
+  "feed_status": "degraded",
+  "degraded_at_hkt": "2026-12-14 02:52:33 HKT"
 }
