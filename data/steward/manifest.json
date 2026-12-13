@@ -2,8 +2,8 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-12T20:47:23+08:00",
-  "run_time_utc": "2026-12-12T12:47:23+00:00",
+  "run_time_hkt": "2026-12-13T09:43:41+08:00",
+  "run_time_utc": "2026-12-13T01:43:41+00:00",
   "source_last_run": "2026-12-12T04:47:20-08:00",
   "row_counts": {
     "records.jsonl": 559,
@@ -22,7 +22,16 @@
     "meetings/ST-20261122.json": 1,
     "meetings/ST-20261129.json": 1,
     "meetings/ST-20261206.json": 1,
-    "meetings/ST-20261213-precheck.json": 1
+    "meetings/ST-20261213-precheck.json": 1,
+    "prerace/HV-20261202.json": 1,
+    "prerace/HV-20261202.csv": 126,
+    "prerace/ST-20261206.json": 1,
+    "prerace/ST-20261206.csv": 163,
+    "prerace/HV-20261209.json": 1,
+    "prerace/HV-20261209.csv": 123,
+    "prerace/ST-20261213.json": 1,
+    "prerace/ST-20261213.csv": 143,
+    "prerace/README.md": 1
   },
   "meetings_covered": [
     {
@@ -866,7 +875,16 @@
     "meetings/ST-20261122.json": "83210239f34da834efad84c2c68bf0ce9ae1814d0ec6133b1ef29bbfd6e5bf23",
     "meetings/ST-20261129.json": "b1632714c09e0e5a0611a052e6a4ef5e3e10bc22e463c9213f346755053118cc",
     "meetings/ST-20261206.json": "883c8b79c632b008c2678510fb84b0456f7ac361a0e855c081a7fb13f54db118",
-    "meetings/ST-20261213-precheck.json": "94abbaef5ebae67224a819999b097cf06a28a1e32e7b01b5077ef9f0feb0f4d1"
+    "meetings/ST-20261213-precheck.json": "94abbaef5ebae67224a819999b097cf06a28a1e32e7b01b5077ef9f0feb0f4d1",
+    "prerace/HV-20261202.json": "bc6ee6eaa2a5936d1efc073777293e77ad55013dbc9b9d950641643dfea7ef05",
+    "prerace/HV-20261202.csv": "f7b1691e5f0fcca678bac5ec5ab43992fcd22963795ca3b665d3ff60bac9a890",
+    "prerace/ST-20261206.json": "ece02636c5bc716b8e18fc4b0a44e48971d76cb54c1e51468ff2c58caf6c2fce",
+    "prerace/ST-20261206.csv": "ba63bdfaa7dc264e315972022c02913bcbae7958411767984a3cb574815bf198",
+    "prerace/HV-20261209.json": "7c1a73c62deef006fbb4f3103b84e24eb1f1ebb415f8742482980f034855710c",
+    "prerace/HV-20261209.csv": "2aaf5f404c878b936b4ff276df20024546eef51cd863684ab73f8534deb30ad1",
+    "prerace/ST-20261213.json": "25158abbd8b7b316286101ea2d7ac9cd953780751f52fb55eb27f49d0fb0ad93",
+    "prerace/ST-20261213.csv": "df86bf6f433f51a08d44ac1b274d1904bff58cc4d274b052bad122c803581333",
+    "prerace/README.md": "80d58c6266337351f2648a6975861671ec6a3a50b01657b5a71febe9951275e0"
   },
   "repo": "lelandbondx/golden-stallion-hkjc",
   "branch": "trial-data",
