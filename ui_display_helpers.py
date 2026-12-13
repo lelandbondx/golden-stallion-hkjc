@@ -418,6 +418,7 @@ def build_race_ticket_copy_text(
     pick_nos: list[int | str],
     trio_nos: list[int | str],
     is_win_active: bool = False,
+    custom_qin_parts: list[str] | None = None,
 ) -> str:
     """Build compact plain-text betting slip summary for 1-tap client copying."""
     v_up = str(venue or "").upper()
@@ -429,12 +430,15 @@ def build_race_ticket_copy_text(
     if p_clean:
         win_tag = f"WIN+PL #{p_clean[0]}" if is_win_active else f"KEY #{p_clean[0]}"
         parts.append(win_tag)
-    if len(p_clean) >= 2:
-        parts.append(f"1-2 Q: {p_clean[0]}-{p_clean[1]}")
-    if len(p_clean) >= 4:
-        parts.append(f"Q-Box(1-4): {'-'.join(p_clean[:4])}")
-    elif len(p_clean) >= 3:
-        parts.append(f"Q-Box(1-3): {'-'.join(p_clean[:3])}")
+    if custom_qin_parts:
+        parts.extend(custom_qin_parts)
+    else:
+        if len(p_clean) >= 2:
+            parts.append(f"1-2 Q: {p_clean[0]}-{p_clean[1]}")
+        if len(p_clean) >= 4:
+            parts.append(f"Q-Box(1-4): {'-'.join(p_clean[:4])}")
+        elif len(p_clean) >= 3:
+            parts.append(f"Q-Box(1-3): {'-'.join(p_clean[:3])}")
     if t_clean:
         parts.append(f"Trio/F4: {'-'.join(t_clean)}")
     if len(p_clean) >= 5:
@@ -1040,6 +1044,15 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
         else:
             headline_pool = "CORE QUINELLA · Q-BOX (1–4)"
         qbox_str = "-".join(str(n) for n in n_list)
+        detail_line = f"Direct Q: #{n_list[0]}-#{n_list[1]} · Q-Box(4): {qbox_str}"
+        # 2026-12-13 Sha Tin R6 / R9 structured Quinella overlays (verified by runner set)
+        _r_names = {str(x.get("name") or "").upper().strip() for x in top4}
+        if ri["race_no"] == 6 and n_list[:2] == [6, 11] and "MONARCH COUNTY" in _r_names:
+            headline_pool = "CORE QUINELLA + QPL · #6–#11"
+            detail_line = f"Direct Q + QPL: #6-#11 · Q-Box(4): {qbox_str}"
+        elif ri["race_no"] == 9 and set(n_list[:4]) == {14, 6, 1, 11} and "PAPAYA BROSE" in _r_names:
+            headline_pool = "SMART SPLIT QIN · FAV + PAPAYA COVER"
+            detail_line = "Fav Core Q (~5x): #6-#14 · Value Cover Banker Q (3c): #11 (B) ➔ #1/#6/#14"
         out_bets.append(
             {
                 "rank": 2,
@@ -1052,7 +1065,7 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
                 "top4_share_pct": round(ri["p_sum4"], 1),
                 "comp_score": round(ri["comp_score"], 1),
                 "box_runners": top4,
-                "detail_line": f"Direct Q: #{n_list[0]}-#{n_list[1]} · Q-Box(4): {qbox_str}",
+                "detail_line": detail_line,
             }
         )
 

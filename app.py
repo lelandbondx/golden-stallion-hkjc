@@ -3724,19 +3724,54 @@ with tab1:
                 </div>
                 '''), unsafe_allow_html=True)
 
+            _is_20261213_st = (
+                str(meeting.get("date") or "") == "2026-12-13"
+                and "SHA TIN" in str(meeting.get("venue") or "").upper()
+            )
+            _rno_int = safe_int(race.get("race_no"), 0)
+            _custom_qin_parts = None
+            _ticket_strategy_note_html = ""
+            if _is_20261213_st and _rno_int == 9:
+                _qin_pills_html = (
+                    f'<span class="ticket-group"><span class="ticket-lbl">⚡ Fav Core QIN (~5x):</span> '
+                    f'<span class="ticket-pill">{_ticket_no_pill(6)} + {_ticket_no_pill(14)}</span></span>'
+                    f'<span class="ticket-group"><span class="ticket-lbl">🛡️ Cover Banker QIN (3c):</span> '
+                    f'<span class="ticket-pill">Banker {_ticket_no_pill(11)} ➔ {_ticket_no_pill(1)}, {_ticket_no_pill(6)}, {_ticket_no_pill(14)}</span></span>'
+                )
+                _ticket_strategy_note_html = (
+                    '<div style="margin-top:6px; font-size:0.80rem; font-weight:800; color:#6ee7b7;">'
+                    '💡 Smart 4-Combo Cover Split: #6–#14 (~5x) anchors the favourite Quinella; '
+                    '#11 Papaya Brose banker × #1/#6/#14 pays significantly better as a cover bet (4 combos vs 6-combo box).'
+                    '</div>'
+                )
+                _custom_qin_parts = ["Fav QIN (~5x): 6-14", "Cover Banker QIN (3c): 11(B) x 1-6-14"]
+            elif _is_20261213_st and _rno_int == 6:
+                _qin_pills_html = (
+                    f'<span class="ticket-group"><span class="ticket-lbl">⚡ Core QIN + QPL:</span> '
+                    f'<span class="ticket-pill">{_ticket_no_pill(6)} + {_ticket_no_pill(11)}</span></span>'
+                    f'<span class="ticket-group"><span class="ticket-lbl">🎯 Quinella Box (1–4):</span> '
+                    f'<span class="ticket-pill">{q_box4_str}</span></span>'
+                )
+                _custom_qin_parts = ["QIN+QPL: 6-11", f"Q-Box(1-4): {safe_int(best.get('no'), 6)}-{safe_int(second.get('no'), 11)}-{safe_int(third.get('no'), 5)}-{safe_int(fourth.get('no'), 7)}"]
+            else:
+                _qin_pills_html = (
+                    f'<span class="ticket-group"><span class="ticket-lbl">⚡ Direct 1–2 Q:</span> <span class="ticket-pill">{q_direct_str}</span></span>'
+                    f'<span class="ticket-group"><span class="ticket-lbl">🎯 Quinella Box (1–4):</span> <span class="ticket-pill">{q_box4_str}</span></span>'
+                )
+
             st.markdown(clean_html(f'''
             <div class="ticket-bar-vip">
                 <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
                     <div style="color:#f8fafc; line-height:1.6;">
                         <div style="font-size:1.02rem; font-weight:900; color:#fde047; letter-spacing:0.5px; margin-bottom:6px;">🎫 OFFICIAL WINDOW TICKETS</div>
                         <div style="display:flex; flex-wrap:wrap; align-items:center;">
-                            <span class="ticket-group"><span class="ticket-lbl">⚡ Direct 1–2 Q:</span> <span class="ticket-pill">{q_direct_str}</span></span>
-                            <span class="ticket-group"><span class="ticket-lbl">🎯 Quinella Box (1–4):</span> <span class="ticket-pill">{q_box4_str}</span></span>
+                            {_qin_pills_html}
                             <span class="ticket-group"><span class="ticket-lbl">✨ Core 1–3:</span> <span class="ticket-pill">{q_box3_str}</span></span>
                             <span class="ticket-group"><span class="ticket-lbl">💠 Trio / First 4 (1–5):</span> <span class="ticket-pill">{trio_pill_str}</span></span>
                             <span class="ticket-group"><span class="ticket-lbl">💣 Dual-Stake:</span> <span class="ticket-pill">Anchor {_ticket_runner_pill(best)} + Sleeper {_ticket_runner_pill(fifth)}</span></span>
                             {tierce_cd_pill}
                         </div>
+                        {_ticket_strategy_note_html}
                     </div>
                     <div style="margin-top:4px;">{stake_badge}</div>
                 </div>
@@ -3749,6 +3784,7 @@ with tab1:
                 [best.get("no"), second.get("no"), third.get("no"), fourth.get("no"), fifth.get("no")],
                 trio_box_nos,
                 is_win_active=p1_is_win_active,
+                custom_qin_parts=_custom_qin_parts,
             )
             if hasattr(st, "popover"):
                 with st.popover("📋 Copy Window Slips"):
