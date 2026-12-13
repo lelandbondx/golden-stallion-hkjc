@@ -9,6 +9,7 @@ These files are not picks or probabilities.
 - `HV-20261202.json` / `.csv` — Happy Valley Wed 2 Dec 2026 (126 runners + standbys). Snapshot as at 30 Nov 2026; `silks_vet_status` in that file may be stale after later scrapes.
 - `ST-20261206.json` / `.csv` — Sha Tin Sun 6 Dec 2026. `meta` + `horses` (one object per declared runner and standby).
 - `HV-20261209.json` / `.csv` — Happy Valley Wed 9 Dec 2026. 123 card horses (108 declared + 15 standbys). Withdrawn BOLTZ (R3 #9, scratched 07/12 15:29 HKT; standby GALLANT DESIGN promoted) is recorded only in `meta.race_morning_check.withdrawn`. Appends `runner_status` (declared/standby) and `official_vet_page_state` (`vet_table` / `no_information`) to the CSV; `no_information` = pending, not clear.
+- `ST-20261213.json` / `.csv` — Sha Tin Sun 13 Dec 2026 (HKIR day). 143 card horses (131 declared + 12 standbys), no scratchings at generation. `meta.race_morning_check` adds `jockey_changes` and `gear_changes_racecard`. 28 visiting HKIR runners (codes x9xx); `no_information` = pending, not clear. Same columns as `HV-20261209.csv`.
 - This README.
 
 ## Meta
