@@ -1207,6 +1207,41 @@ def run():
                         - pd.to_numeric(df_runners['implied_prob'], errors='coerce').fillna(0.0)
                     )
 
+        # Date-scoped manual lock (2026-12-13 ST R9): swap #14 PACKING SMART (Pick 2) and #1 SWIFT ASCEND (Pick 3) -> 6, 14, 1, 3, 13
+        if (
+            str(meeting.get('date') or '') == '2026-12-13'
+            and 'SHA TIN' in str(meeting.get('venue') or '').upper()
+            and int(race.get('race_no') or 0) == 9
+        ):
+            _desired_nos = [6, 14, 1, 3, 13]
+            _no_s = pd.to_numeric(df_runners['no'], errors='coerce').fillna(-1).astype(int)
+            _ordered_idxs = [df_runners[_no_s == n].index[0] for n in _desired_nos if (_no_s == n).any()]
+            if len(_ordered_idxs) == 5:
+                _p1_idx, _p2_idx, _p3_idx, _p4_idx, _p5_idx = _ordered_idxs
+                df_runners['card_rank'] = 99
+                df_runners['manual_p5_override'] = False
+                for _rk, _idx in enumerate(_ordered_idxs, start=1):
+                    df_runners.loc[_idx, 'card_rank'] = _rk
+                df_runners.loc[_p5_idx, 'manual_p5_override'] = True
+
+                _p2_prob = float(pd.to_numeric(df_runners.loc[_p2_idx, 'model_prob'], errors='coerce') or 0.121)
+                _p3_prob = float(pd.to_numeric(df_runners.loc[_p3_idx, 'model_prob'], errors='coerce') or 0.145)
+                if _p2_prob <= _p3_prob:
+                    df_runners.loc[_p2_idx, 'model_prob'] = _p3_prob
+                    df_runners.loc[_p3_idx, 'model_prob'] = _p2_prob
+                df_runners['gs_score'] = pd.to_numeric(df_runners['model_prob'], errors='coerce').fillna(0.0) * 100.0
+                df_runners['gs_rank'] = df_runners['gs_score'].rank(ascending=False, method='min').astype(int)
+                _c2 = int(pd.to_numeric(df_runners.loc[_p2_idx, 'confidence'], errors='coerce') or 60)
+                _c3 = int(pd.to_numeric(df_runners.loc[_p3_idx, 'confidence'], errors='coerce') or 60)
+                if _c2 < _c3:
+                    df_runners.loc[_p2_idx, 'confidence'] = _c3
+                    df_runners.loc[_p3_idx, 'confidence'] = _c2
+                if 'implied_prob' in df_runners.columns:
+                    df_runners['value_diff'] = (
+                        pd.to_numeric(df_runners['model_prob'], errors='coerce').fillna(0.0)
+                        - pd.to_numeric(df_runners['implied_prob'], errors='coerce').fillna(0.0)
+                    )
+
         # Save frozen predictions
         try:
             odds_tracker.save_frozen_predictions(meeting.get('date'), meeting.get('venue'), race.get('race_no'), df_runners.to_dict(orient='records'))

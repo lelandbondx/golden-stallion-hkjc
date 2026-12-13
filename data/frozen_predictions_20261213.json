@@ -11544,7 +11544,7 @@
       "had_trouble": 1,
       "raw_model_prob": 0.1438983827829361,
       "raw_rank": 2,
-      "model_prob": 0.1447298875732931,
+      "model_prob": 0.12081374007789723,
       "implied_raw": 0.07692307692307693,
       "best_last_sec": 22.83,
       "has_health_risk": false,
@@ -11557,22 +11557,23 @@
       "tactical_incident_multiplier": 0.02,
       "trackwork_conditioning_multiplier": 0.0,
       "active_vet_risk_penalty": 0.0,
-      "value_diff": 0.08224606053613262,
+      "value_diff": 0.05832991304073674,
       "shift_bonus": 0.0,
-      "gs_score": 14.472988757329311,
-      "gs_rank": 2,
-      "confidence": 65,
+      "gs_score": 12.081374007789723,
+      "gs_rank": 3,
+      "confidence": 56,
       "kelly_stake": 0.0,
       "is_exotic_class_dropper": false,
       "is_tierce_class_dropper": false,
       "pick5_qualifier_reason": "",
-      "card_rank": 2,
+      "card_rank": 3,
       "is_primary": 0,
       "primary_reason": "",
       "win_stake_active": 0,
       "vet_findings": "08/03/2026 \u2014 Lame left front leg after racing. Lame left front and right hind legs on the day after racing. Update: Left fore fetlock injury. Cleared 28/08/2026",
       "steward_notes": "Raced wide and without cover for the majority of the event.",
-      "photo_finish": "\u274c No"
+      "photo_finish": "\u274c No",
+      "manual_p5_override": false
     },
     {
       "no": 2,
@@ -11683,7 +11684,8 @@
       "win_stake_active": 0,
       "vet_findings": "11/05/2026 \u2014 Right fore fetlock bone injury. Update: Surgery to right fore fetlock. Cleared 25/09/2026",
       "steward_notes": "No report.",
-      "photo_finish": "\u274c No"
+      "photo_finish": "\u274c No",
+      "manual_p5_override": false
     },
     {
       "no": 3,
@@ -11794,7 +11796,8 @@
       "win_stake_active": 0,
       "vet_findings": "20/09/2024 \u2014 Arthroscopic surgery to left knee (bone fragment removal). Cleared 17/12/2024 (Latest entry 12/04/2026: Disappointing performance. \u2014 Cleared 27/04/2026)",
       "steward_notes": "No report.",
-      "photo_finish": "\u274c No"
+      "photo_finish": "\u274c No",
+      "manual_p5_override": false
     },
     {
       "no": 4,
@@ -11825,7 +11828,7 @@
       "recent_win_rate": 0.0,
       "last_run_date": null,
       "last_race_class_int": 4.0,
-      "last_horse_rating": null,
+      "last_horse_rating": NaN,
       "last_gear": "--",
       "distance_win_rate": 0.0,
       "prev_run_vet_finding": 0.0,
@@ -11840,14 +11843,14 @@
       "last_workout_type": "Trotting",
       "last_workout_detail": "SmT 1 Round - Fast (R.B.)",
       "is_in_conghua": 0.0,
-      "latest_body_weight": null,
+      "latest_body_weight": NaN,
       "latest_vet_note": "No HKJC veterinary records",
       "photo_finish_hist": "Debutant",
       "last_run_summary": "Unraced HK Debutant",
       "horse_id": "HK_2026_M135",
       "has_surgery_history": 0.0,
       "last_material_date": null,
-      "days_since_material_clearance": null,
+      "days_since_material_clearance": NaN,
       "bleed_count_12m": 0.0,
       "tracheal_bleed_count_12m": 0.0,
       "nostril_bleed_count_12m": 0.0,
@@ -11905,7 +11908,8 @@
       "win_stake_active": 0,
       "vet_findings": "No HKJC veterinary records",
       "steward_notes": "Unraced HK Debutant",
-      "photo_finish": "Debutant"
+      "photo_finish": "Debutant",
+      "manual_p5_override": false
     },
     {
       "no": 5,
@@ -11958,7 +11962,7 @@
       "horse_id": "HK_2024_K514",
       "has_surgery_history": 0.0,
       "last_material_date": null,
-      "days_since_material_clearance": null,
+      "days_since_material_clearance": NaN,
       "bleed_count_12m": 0.0,
       "tracheal_bleed_count_12m": 0.0,
       "nostril_bleed_count_12m": 0.0,
@@ -12016,7 +12020,8 @@
       "win_stake_active": 0,
       "vet_findings": "No HKJC veterinary records",
       "steward_notes": "Overseas Form + Proven HK Winning Gear | Slow to begin.",
-      "photo_finish": "\u274c No"
+      "photo_finish": "\u274c No",
+      "manual_p5_override": false
     },
     {
       "no": 6,
@@ -12069,7 +12074,7 @@
       "horse_id": "HK_2025_L137",
       "has_surgery_history": 0.0,
       "last_material_date": null,
-      "days_since_material_clearance": null,
+      "days_since_material_clearance": NaN,
       "bleed_count_12m": 0.0,
       "tracheal_bleed_count_12m": 0.0,
       "nostril_bleed_count_12m": 0.0,
@@ -12127,7 +12132,8 @@
       "win_stake_active": 1,
       "vet_findings": "No HKJC veterinary records",
       "steward_notes": "Overseas Form + Proven HK Winning Gear | Began speedily, led early along the outside rail over 1000m and won impressively.",
-      "photo_finish": "\u2705 Yes"
+      "photo_finish": "\u2705 Yes",
+      "manual_p5_override": false
     },
     {
       "no": 7,
@@ -12180,7 +12186,7 @@
       "horse_id": "HK_2025_L544",
       "has_surgery_history": 0.0,
       "last_material_date": null,
-      "days_since_material_clearance": null,
+      "days_since_material_clearance": NaN,
       "bleed_count_12m": 0.0,
       "tracheal_bleed_count_12m": 0.0,
       "nostril_bleed_count_12m": 0.0,
@@ -12238,7 +12244,8 @@
       "win_stake_active": 0,
       "vet_findings": "No HKJC veterinary records",
       "steward_notes": "Bumped after traveling a short distance.  K Teetan stated that his mount travelled well during the early and middle stages but over the final 100 Metres did not respond to his riding and was somewhat disappointing.  A veterinary inspection immediately following the race did not show any significant findings.",
-      "photo_finish": "\u274c No"
+      "photo_finish": "\u274c No",
+      "manual_p5_override": false
     },
     {
       "no": 8,
@@ -12291,7 +12298,7 @@
       "horse_id": "HK_2024_K340",
       "has_surgery_history": 0.0,
       "last_material_date": null,
-      "days_since_material_clearance": null,
+      "days_since_material_clearance": NaN,
       "bleed_count_12m": 0.0,
       "tracheal_bleed_count_12m": 0.0,
       "nostril_bleed_count_12m": 0.0,
@@ -12349,7 +12356,8 @@
       "win_stake_active": 0,
       "vet_findings": "No HKJC veterinary records",
       "steward_notes": "Slow to begin.  Approaching the 700 Metres got its head up and shifted out when being steadied to avoid DARYL FLASH.",
-      "photo_finish": "\u2705 Yes"
+      "photo_finish": "\u2705 Yes",
+      "manual_p5_override": false
     },
     {
       "no": 9,
@@ -12402,7 +12410,7 @@
       "horse_id": "HK_2022_H235",
       "has_surgery_history": 0.0,
       "last_material_date": null,
-      "days_since_material_clearance": null,
+      "days_since_material_clearance": NaN,
       "bleed_count_12m": 0.0,
       "tracheal_bleed_count_12m": 0.0,
       "nostril_bleed_count_12m": 0.0,
@@ -12460,7 +12468,8 @@
       "win_stake_active": 0,
       "vet_findings": "No material entry; latest official record: 13/06/2026 \u2014 Unacceptable performance. Cleared 18/09/2026",
       "steward_notes": "Overseas Form + Proven HK Winning Gear | No report.",
-      "photo_finish": "\u2705 Yes"
+      "photo_finish": "\u2705 Yes",
+      "manual_p5_override": false
     },
     {
       "no": 10,
@@ -12513,7 +12522,7 @@
       "horse_id": "HK_2025_L519",
       "has_surgery_history": 0.0,
       "last_material_date": null,
-      "days_since_material_clearance": null,
+      "days_since_material_clearance": NaN,
       "bleed_count_12m": 0.0,
       "tracheal_bleed_count_12m": 0.0,
       "nostril_bleed_count_12m": 0.0,
@@ -12571,7 +12580,8 @@
       "win_stake_active": 0,
       "vet_findings": "No HKJC veterinary records",
       "steward_notes": "No report.",
-      "photo_finish": "\u274c No"
+      "photo_finish": "\u274c No",
+      "manual_p5_override": false
     },
     {
       "no": 11,
@@ -12624,7 +12634,7 @@
       "horse_id": "HK_2025_L264",
       "has_surgery_history": 0.0,
       "last_material_date": null,
-      "days_since_material_clearance": null,
+      "days_since_material_clearance": NaN,
       "bleed_count_12m": 0.0,
       "tracheal_bleed_count_12m": 0.0,
       "nostril_bleed_count_12m": 0.0,
@@ -12682,7 +12692,8 @@
       "win_stake_active": 0,
       "vet_findings": "No material entry; latest official record: 11/07/2026 \u2014 Fever. Withdrawn from racing. Cleared 24/08/2026",
       "steward_notes": "Overseas Form + Proven HK Winning Gear | E C W Wong stated that from the outside barrier he was instructed to ride the horse in a conservative manner in the early stages.  He added that under pressure in the Home Straight PAPAYA BROSE finished the race off only fairly.  A veterinary inspection immediately following the race did not show any significant findings.",
-      "photo_finish": "\u2705 Yes"
+      "photo_finish": "\u2705 Yes",
+      "manual_p5_override": false
     },
     {
       "no": 12,
@@ -12713,7 +12724,7 @@
       "recent_win_rate": 0.0,
       "last_run_date": null,
       "last_race_class_int": 4.0,
-      "last_horse_rating": null,
+      "last_horse_rating": NaN,
       "last_gear": "--",
       "distance_win_rate": 0.0,
       "prev_run_vet_finding": 0.0,
@@ -12728,7 +12739,7 @@
       "last_workout_type": "Trotting",
       "last_workout_detail": "SmT 1 Round - Fast (R.B.)",
       "is_in_conghua": 0.0,
-      "latest_body_weight": null,
+      "latest_body_weight": NaN,
       "latest_vet_note": "16/03/2026: Lame right fore. (Passed: 12/10/2026)",
       "photo_finish_hist": "Debutant",
       "last_run_summary": "Unraced HK Debutant",
@@ -12793,7 +12804,8 @@
       "win_stake_active": 0,
       "vet_findings": "16/03/2026 \u2014 Lame right fore. Cleared 12/10/2026",
       "steward_notes": "Unraced HK Debutant 16/03/2026: Lame right fore. (Passed: 12/10/2026) | Unraced HK Debutant",
-      "photo_finish": "Debutant"
+      "photo_finish": "Debutant",
+      "manual_p5_override": false
     },
     {
       "no": 13,
@@ -12846,7 +12858,7 @@
       "horse_id": "HK_2025_L312",
       "has_surgery_history": 0.0,
       "last_material_date": null,
-      "days_since_material_clearance": null,
+      "days_since_material_clearance": NaN,
       "bleed_count_12m": 0.0,
       "tracheal_bleed_count_12m": 0.0,
       "nostril_bleed_count_12m": 0.0,
@@ -12904,7 +12916,8 @@
       "win_stake_active": 0,
       "vet_findings": "No HKJC veterinary records",
       "steward_notes": "Jumped awkwardly.  In the middle stages raced keenly.  Making the Home Turn was held up behind AMAZING KID and was shifted to the inside of AMAZING KID near the 300 Metres to obtain clear running.",
-      "photo_finish": "\u274c No"
+      "photo_finish": "\u274c No",
+      "manual_p5_override": true
     },
     {
       "no": 14,
@@ -12957,7 +12970,7 @@
       "horse_id": "HK_2025_L536",
       "has_surgery_history": 0.0,
       "last_material_date": null,
-      "days_since_material_clearance": null,
+      "days_since_material_clearance": NaN,
       "bleed_count_12m": 0.0,
       "tracheal_bleed_count_12m": 0.0,
       "nostril_bleed_count_12m": 0.0,
@@ -12987,7 +13000,7 @@
       "had_trouble": 0,
       "raw_model_prob": 0.10757702589035034,
       "raw_rank": 3,
-      "model_prob": 0.12081374007789723,
+      "model_prob": 0.1447298875732931,
       "implied_raw": 0.29411764705882354,
       "best_last_sec": 23.8,
       "has_health_risk": false,
@@ -13000,22 +13013,23 @@
       "tactical_incident_multiplier": 0.005,
       "trackwork_conditioning_multiplier": 0.015,
       "active_vet_risk_penalty": 0.0,
-      "value_diff": -0.11809501035830465,
+      "value_diff": -0.09417886286290877,
       "shift_bonus": 0.0,
-      "gs_score": 12.081374007789723,
-      "gs_rank": 3,
-      "confidence": 56,
+      "gs_score": 14.472988757329311,
+      "gs_rank": 2,
+      "confidence": 65,
       "kelly_stake": 0.0,
       "is_exotic_class_dropper": false,
       "is_tierce_class_dropper": false,
       "pick5_qualifier_reason": "",
-      "card_rank": 3,
+      "card_rank": 2,
       "is_primary": 0,
       "primary_reason": "",
       "win_stake_active": 0,
       "vet_findings": "No HKJC veterinary records",
       "steward_notes": "Overseas Form + Proven HK Winning Gear | Sent for sampling post-race.",
-      "photo_finish": "\u2705 Yes"
+      "photo_finish": "\u2705 Yes",
+      "manual_p5_override": false
     }
   ],
   "Sha Tin_R10": [
