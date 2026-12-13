@@ -3,13 +3,13 @@
  "producer": "grok_rising",
  "status": "ok",
  "branch": "trial-data",
- "run_time_hkt": "2026-12-10T07:04:08+08:00",
- "run_time_utc": "2026-12-09T23:04:08+00:00",
- "manifest_written_at_hkt": "2026-12-10T07:09:02+08:00",
- "manifest_written_at_utc": "2026-12-09T23:09:02+00:00",
+ "run_time_hkt": "2026-12-13T21:06:45+08:00",
+ "run_time_utc": "2026-12-13T13:06:45+00:00",
+ "manifest_written_at_hkt": "2026-12-13T21:07:49+08:00",
+ "manifest_written_at_utc": "2026-12-13T13:07:49+00:00",
  "data_commits": [
-  "de71db64e70ad516135193ab64ded885af3d809a",
-  "388e601c68e2c81fad96e43a48c6ee80e31180fa"
+  "388e601c68e2c81fad96e43a48c6ee80e31180fa",
+  "5cdf3e7de188656620759b9cce90dbf41830b56b"
  ],
  "meetings": [
   {
@@ -231,6 +231,31 @@
    "clearance_required_true": 10,
    "verified_true": 116,
    "verified_false": 0
+  },
+  {
+   "meeting_date": "2026-12-13",
+   "venue": "ST",
+   "rows": 113,
+   "source_record_count": 113,
+   "flag_type_counts": {
+    "trip_excuse": 49,
+    "medical": 18,
+    "regulatory": 15,
+    "gear": 28,
+    "trial": 3
+   },
+   "direction_counts": {
+    "caution": 20,
+    "neutral": 52,
+    "upgrade_candidate": 41
+   },
+   "priority_counts": {
+    "high": 24,
+    "normal": 89
+   },
+   "clearance_required_true": 10,
+   "verified_true": 113,
+   "verified_false": 0
   }
  ],
  "row_counts": {
@@ -251,7 +276,9 @@
   "2026-12-06_ST.csv": 120,
   "2026-12-06_ST.json": 120,
   "2026-12-09_HV.csv": 116,
-  "2026-12-09_HV.json": 116
+  "2026-12-09_HV.json": 116,
+  "2026-12-13_ST.csv": 113,
+  "2026-12-13_ST.json": 113
  },
  "completeness": {
   "2026-11-11_HV": {
@@ -688,6 +715,46 @@
     }
    ],
    "row_count_matches_source": true
+  },
+  "2026-12-13_ST": {
+   "rows": 113,
+   "rows_with_horse_code": 113,
+   "rows_with_race_no": 107,
+   "rows_with_source_url": 113,
+   "missing_horse_code": [],
+   "missing_race_no": [
+    {
+     "horse_name": "A AMERIC TE SPECSO",
+     "horse_code": "H037",
+     "flag_type": "regulatory"
+    },
+    {
+     "horse_name": "CLOUD NINE",
+     "horse_code": "L050",
+     "flag_type": "regulatory"
+    },
+    {
+     "horse_name": "DARYL FLASH",
+     "horse_code": "L168",
+     "flag_type": "regulatory"
+    },
+    {
+     "horse_name": "AMAZING AWARD",
+     "horse_code": "J236",
+     "flag_type": "trial"
+    },
+    {
+     "horse_name": "EVERSTAR",
+     "horse_code": "K264",
+     "flag_type": "trial"
+    },
+    {
+     "horse_name": "LUCKY TOGETHER",
+     "horse_code": "L079",
+     "flag_type": "trial"
+    }
+   ],
+   "row_count_matches_source": true
   }
  },
  "validation": {
@@ -741,6 +808,11 @@
    "json": "/workspace/silks_ev_summaries/2026-12-09_HV.json",
    "md": "/workspace/silks_ev_summaries/2026-12-09_HV.md",
    "source_record_count": 116
+  },
+  "2026-12-13_ST": {
+   "json": "/workspace/silks_ev_summaries/2026-12-13_ST.json",
+   "md": "/workspace/silks_ev_summaries/2026-12-13_ST.md",
+   "source_record_count": 113
   }
  },
  "files": [
@@ -750,7 +822,6 @@
   "data/grok_rising/2026-11-14_ST.csv",
   "data/grok_rising/2026-11-14_ST.json",
   "data/grok_rising/2026-11-14_ST.md",
-  "data/grok_rising/schema.md",
   "data/grok_rising/2026-11-18_HV.csv",
   "data/grok_rising/2026-11-18_HV.json",
   "data/grok_rising/2026-11-18_HV.md",
@@ -771,7 +842,11 @@
   "data/grok_rising/2026-12-06_ST.md",
   "data/grok_rising/2026-12-09_HV.csv",
   "data/grok_rising/2026-12-09_HV.json",
-  "data/grok_rising/2026-12-09_HV.md"
+  "data/grok_rising/2026-12-09_HV.md",
+  "data/grok_rising/2026-12-13_ST.csv",
+  "data/grok_rising/2026-12-13_ST.json",
+  "data/grok_rising/2026-12-13_ST.md",
+  "data/grok_rising/schema.md"
  ],
  "sha256": {
   "2026-11-11_HV.csv": "c433fbb37a2e0395ec28712968dbd28533026e32f857f3c3aaeca92ed0074e6b",
@@ -801,7 +876,10 @@
   "2026-12-09_HV.csv": "1d41f0cfca26ce4f2cf0ae56f62c86b26727b7ce72bded6579b39ea9b29c34b5",
   "2026-12-09_HV.json": "e88009be3af806a54feff1cbbc6c9f8a8cd2a18888db71a8d2a063a4477e74fb",
   "2026-12-09_HV.md": "6d51c768f7ee0ad1faf96d55a01c5e8494ec35fefed99ad8201539b8e9d872e6",
-  "schema.md": "0b0cbbf3cafaf3594f58c760ad9e7543095768765ee36605ae19c1f29827ad50"
+  "2026-12-13_ST.csv": "6be7b5ed37754b3031e870143edce977e779dc4d8ca4d4b9fd93753d871046dd",
+  "2026-12-13_ST.json": "a2442896acb7ef363c27a4d728cf877ebaa89f58d728464ee61593d42735baf0",
+  "2026-12-13_ST.md": "e2e04dffea805cf2d9bd1f6fe47c43a1302fa79f36077d0acfef1e15a459e190",
+  "schema.md": "f720a7d53eebdb8f3c4b20aab3a4b65dac5bbb150b7705e35f09fbc012a82a9a"
  },
  "size_bytes": {
   "2026-11-11_HV.csv": 11928,
@@ -831,7 +909,10 @@
   "2026-12-09_HV.csv": 126106,
   "2026-12-09_HV.json": 170053,
   "2026-12-09_HV.md": 27187,
-  "schema.md": 8032
+  "2026-12-13_ST.csv": 127253,
+  "2026-12-13_ST.json": 170046,
+  "2026-12-13_ST.md": 21503,
+  "schema.md": 9281
  },
  "superseded": {
   "2026-12-06_ST": "pre-race flags (145 rows) committed at af482cc (manifest ac09dae) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-06_ST_prerace.*",
