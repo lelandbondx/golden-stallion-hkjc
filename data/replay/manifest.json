@@ -3,8 +3,8 @@
  "feed": "data/replay",
  "branch": "trial-data",
  "schema_version": 2,
- "run_time_hkt": "2026-12-13T09:27:55+08:00",
- "run_time_utc": "2026-12-13T01:27:55Z",
+ "run_time_hkt": "2026-12-13T20:38:20+08:00",
+ "run_time_utc": "2026-12-13T12:38:20Z",
  "meetings": [
   {
    "date": "2026-11-08",
@@ -351,9 +351,42 @@
     "Opinions from riders, trainers and the video reviewer (e.g. Forever Fancy 'stirred up prior to the running', trainer: better suited with cover; Comet Radiance, Master Champion, Danica's Choice and Savvy Brilliant riders on the 'Good to Yielding' conditions; Bullish Nova rider on the tight Happy Valley circuit; Lucky Sam Gor rider on not running out the 1800 Metres; Soleil Fighter rider on top weight and racing inside; Kingdom trainer on forward positions) are untested hypotheses, attributed in notes only. Win odds in notes are official final odds; margins and positions are official. No surface, draw, rail or bias conclusion is drawn from this single card, and no formula or rating adjustment is implied by any flag.",
     "Every runner has a row (108 starters + 3 withdrawn = 111 rows). Rows for runners with 'No report' or only routine official comments carry official positions and sectionals but may have no flags; no flag means nothing notable was recorded, not a confirmed clean trip. The literal 'traffic' token is not used in flags; the traffic boolean column is derived from checked/blocked/hampered/bumped/crowded."
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "venue": "ST",
+   "venue_name": "Sha Tin",
+   "races_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "row_count": 131,
+   "csv": "2026-12-13_ST.csv",
+   "json": "2026-12-13_ST.json",
+   "generated_at": "2026-12-13T20:37:34+08:00",
+   "source_fetched_at": "2026-12-13T20:21:21+08:00",
+   "validation": "OVERALL PASS",
+   "limitations": [
+    "All 10 races (indices 267-276; Stewards header '13/12/2026 (Sun) 10 races - Meeting Start Time: 12:25', Sha Tin Turf A+3; going GOOD TO YIELDING R1-R5, GOOD R6-R10 after the retrospective change following Race 6) were reviewed. Each race's official HKJC replay-full file (English, 1080p, 124-229 s) was downloaded with HTTP 200 and fully decoded (ffprobe clean, no tail errors); video review used 720p re-encodes, one race per review. 131 starters, no withdrawals = 131 rows. Every replay claim was cross-checked against official running positions, draws, LBW, odds, DisplaySectionalTime sectionals and the stewards' report before use.",
+    "Replays: one official full broadcast replay per race only (side-on tracking plus broadcast head-on/slow-motion replays where shown; R4 reviewer used the head-on replay for the final 100m). No patrol, drone or multi-angle footage was reviewed, so many start contacts, mid-race steadyings and short-lived checks are recorded from the stewards' report only.",
+    "Flags are set only from each horse's own official stewards entry. Replay-only observations (e.g. wide without cover for Camelot Knight, Gallant Dream, Romantic Thor, Red Mon Reve, My Wish, Voyage Bubble, Invincible Steed, Ka Ying Attack, Victory Sky; held up for Lady's Love, Giavellotto, Sovereign Fund, Off Trail, Crown Board, Almaqam, Docklands, Swift Ascend, Beauty Bolt) are described in the note as replay-only and are NOT flagged.",
+    "Blood in the trachea (endoscopic finding) is NOT bleeding from both nostrils: R3 KA YING GENERATION (official veterinary examination required), R7 TRUE LOVE and R8 MAP OF STARS (no clearance stated). The only bleeder (bled from both nostrils) is R1 LET'S HAVE FUN. R10 GRAND EAGLE had blood in its mouth only.",
+    "R1 FAST TOP SEARCH's barrier-trial requirement uses the wording 'prior to being allowed to race again'; build.py's CLEAR_RE was extended on 2026-12-13 so clearance_required captures it (previously only 'before being allowed to race again' matched).",
+    "Stewards' report checked complete (R1-R10, General and Summary all published; the 'interim' sentence exists only inside an HTML comment, not displayed).",
+    "Adjourned inquiry HV 2026-12-09 R6 (CLOUD NINE steadied near the 900 Metres when crossed by HAPPY BRETHREN): the 13 Dec Sha Tin stewards' report contains no finding, penalty or further adjournment for it (its Summary lists Stewards' Inquiries for Races 4 and 5 only), and the live 9 Dec R6 results page still shows only the original adjournment wording as of 2026-12-13 ~20:20-20:25 HKT. Status: unpublished/pending; not recorded as a finding.",
+    "Replay claims dropped or corrected after cross-checking against official data (22): R2 TOP TALENT: rejected - the reviewer's 'relatively clear run in straight' (official: could not be ridden out over the concluding stages in restricted room); R2 RUN RUN SUNRISE: rejected - the reviewer's 'missed start badly, standing in gates' (no slow start in the official entry; official: ridden conservatively and shifted across behind runners from the outside barrier); R2 GOLDEN TRIUMPH: rejected - the reviewer's 'slow out of gates' (official: rider elected to come back towards the rear when caught wide; no slow start recorded); R3 KA YING GENERATION: rejected - the reviewer's 'broke adequately' (official: slow to begin) and 'clear on rail' (official: could not be fully ridden out when positioned close to Shamus Storm); R3 COMPLETE UNKNOWN: corrected - the reviewer's 'outside leader entire trip' (official first call 8th; outside the lead from about the second call); R3 SHAMUS STORM: rejected - the reviewer's 'two wide with cover' (official: raced wide and without cover for the majority of the event); R4 NUMBERS: corrected - the reviewer placed the interference at about the 100m; official: near the 50 Metres. It caused the interference, so it is not flagged; R4 WINNING WING: rejected - the reviewer's 'completely unimpeded' (official: made contact with Benvenuto Cellini near the 450 Metres); R4 BENVENUTO CELLINI: corrected - the reviewer placed the check at about the 100m; official: near the 50 Metres; R5 PAIR POLLUX: corrected - the reviewer's 'jockey forced to check' (official: eased near the 200 Metres); R5 PURO MAGIC: rejected - the reviewer's 'excellent early speed from gates' (official: jumped only fairly); R6 SOVEREIGN FUND: corrected - the reviewer's 'on rail' (official, So You Imagine entry: Sovereign Fund remained racing one-off); R6 SO YOU IMAGINE: rejected - the reviewer's 'third on the rail, economical ground-saving trip' (official: obliged to race wide and without cover for the majority of the event); R6 ROMANTIC GLADIATOR: rejected - the reviewer's 'missed break noticeably' (official: shifted across behind runners from a wide barrier; no slow start recorded); R7 MY WISH: rejected - the reviewer's 'faded final 300m' (official sectional: last 400m quicker than the race's last 400m); R8 MAP OF STARS: corrected - the reviewer's 'taken back immediately after the break' (official: jumped awkwardly and lost ground); R8 GIOVANNI: corrected - the reviewer's 'second outside the leader' (official running positions show it leading at the third and fourth calls); R8 ASK EDINBURGH: rejected - the reviewer's 'perfect ground-saving trip' (official: lay in after the 600 Metres, made contact with the running rail and proved difficult to ride out); its own laying in is not flagged as interference; R9 BURMA STAR: rejected - the reviewer's 'three wide without cover for the entirety' (official: shifted across behind runners from a wide barrier in the early stages); R9 STRAIGHT TO GLORY: rejected - the reviewer's 'on inside' (official: raced wide and without cover for the majority of the event); R10 DANDY LION: corrected - the reviewer's 'slightly slow to begin' (official: became unbalanced when crowded on jumping); R10 BEAUTY ALLIANCE: rejected - the reviewer's 'quiet trip' (official: bumped at the start and steadied near the 450 Metres)"
+   ]
   }
  ],
- "total_rows": 1132,
+ "total_rows": 1263,
  "completeness_notes": [
   "2026-11-14 ST R6 abandoned (no result, no replay); R1-R5 and R7-R11 reviewed.",
   "2026-11-18 HV: all 9 races (198-206) reviewed from official replays + stewards report; R6 PRESTIGE WIN withdrawn 17.11.26 (stewards-only row, blank finish).",
@@ -367,7 +400,8 @@
   "2026-12-06 ST (post-meeting, phase 2): all 11 races (247-257) reviewed from the official replay-full broadcast files (720p re-encodes; no drone/patrol footage) + full stewards report (R1-R11, General, Summary) + DisplaySectionalTime R1-R11; every starter has a row (145 starters, no withdrawals). R11 protest sustained: finish uses the official amended placings (RIDING TOGETHER 1st, CELESTIAL HERO 2nd after crossing the line first); R11 dead heat for 11th; R7 ANOTHER WORLD pulled up (PU, horse_last_400m_sec blank: partial segment). horse_last_400m_sec filled 144/145, race_last_400m_sec 145/145. Flags canonical tokens only, set from each horse's own stewards entry; strong_closer by the 2026-12-06 sectional rule; replay-only observations are in note and not flagged; conflicting replay claims were dropped and are listed in limitations. No official finish clock: R11 advertised 18:20 HKT, R11 replay CDN Last-Modified 18:30:56 HKT, review started 20:47 HKT.",
   "2026-12-09 race-morning audit for HV 9 Dec (108 declared runners, 9 races): 86 runners now have a row for their latest run in the stored window (8 Nov to 6 Dec); 22 last ran before 8 Nov or are unraced (blank = no data). Added 18 rows: 16 runners with no row (the user's 15 plus HARMONY FIRE, R4 #10, not on the user's list) and 2 stale runners (ALWAYS FLUKE 2026-11-18, HAPPY BRETHREN 2026-11-22), from official results, the stewards' report, sectionals and the prior meeting-level replay reviews; 18/18 horse_last_400m_sec filled. 5 existing rows gained an official token from their own stewards entry; 8 gained strong_closer by the sectional rule. clearance_required: 0 placeholders; 76 non-blank cells are verbatim official requirements. No video was re-reviewed in this run.",
   "2026-12-09 HV (post-meeting, phase 2): all 9 races (258-266) reviewed from the official replay-full broadcast files (720p re-encodes, one review per race, reviewer given only the official runner list; no patrol films or multi-angle footage reviewed) + full stewards report (R1-R9, General, Summary) + DisplaySectionalTime R1-R9; every runner has a row (108 starters + 3 withdrawn stewards-only rows with blank finish: R1 YEE CHEONG RAIDER, R3 BOLTZ, R3 WATCH LEGEND = 111 rows). horse_last_400m_sec filled 108/111 (blank only for the 3 withdrawn), race_last_400m_sec 111/111. Flags canonical tokens only, set from each horse's own stewards entry (2026-12-06 convention); strong_closer by the 2026-12-06 sectional rule; replay-only observations are in note and not flagged; 13 replay claim items conflicting with official data were dropped/corrected and are listed in limitations. PENDING: the R6 inquiry into CLOUD NINE having to be steadied near the 900 Metres when crossed by HAPPY BRETHREN was adjourned until the Sha Tin racemeeting on Sunday, 13 December 2026; recorded as pending, not a finding; neither horse flagged for it. Check the official outcome after 13 Dec 2026. Vet: R7 AUDACIOUS PURSUIT 'found that horse to have bled from both nostrils' (bleeder; barrier trial + official veterinary examination). Substantial amount of blood in the trachea (endoscopic, not a bleeder): R1 FOREVER FANCY, R2 BUCEPHALAS, R3 ENJOY GOLF, R4 MASTER CHAMPION, R7 TURIN CHAMPIONS (official veterinary examination). clearance_required: 9 verbatim official requirements, 0 placeholders. Suspension: C L Chau (R4 HARMONY FIRE) 2 HK racedays (20-25 Jan 2027) + $120,000. No protests. No official finish clock: R9 post 22:55 HKT, est. finish ~22:57 HKT if on time; R9 replay creation_time 23:03:50 / Last-Modified 23:05:00 HKT; review started after 01:05 HKT 10 Dec. Upsert replaced only the 2026-12-09 HV rows: all_trip_notes 1006 -> 1117 rows, no earlier row dropped, changed or duplicated.",
-  "2026-12-13 ST race-morning audit: 15 rows added for declared runners whose latest HKJC domestic run was missing (14) or stale (1, GENTLEMEN LEGACY 2026-11-22 ST R9): 2026-11-08 ST CALL ME SPARKLE, GOLDEN TRIUMPH, GLORYSPEED, PAPAYA BROSE, HOT DELIGHT, AEROINVINCIBLE; 2026-11-11 HV FORERUNNER; 2026-11-14 ST WILLIE OPPA; 2026-11-18 HV MATZDEN, WROTE A NEW PAGE; 2026-11-22 ST LET'S HAVE FUN, CAMELOT KNIGHT, GENTLEMEN LEGACY, THE AUSPICIOUS, HELIOS EXPRESS. Built from official LocalResults, stewards report and DisplaySectionalTime; no new video watched; source=replay+stewards only where an existing replay review mentions the horse, otherwise stewards. Flags: MATZDEN strong_closer, HELIOS EXPRESS strong_closer (sectional rule), WROTE A NEW PAGE slow_away (jumped only fairly, official). clearance_required blank on all 15. all_trip_notes 1117 -> 1132 rows, no earlier row dropped, changed or duplicated."
+  "2026-12-13 ST race-morning audit: 15 rows added for declared runners whose latest HKJC domestic run was missing (14) or stale (1, GENTLEMEN LEGACY 2026-11-22 ST R9): 2026-11-08 ST CALL ME SPARKLE, GOLDEN TRIUMPH, GLORYSPEED, PAPAYA BROSE, HOT DELIGHT, AEROINVINCIBLE; 2026-11-11 HV FORERUNNER; 2026-11-14 ST WILLIE OPPA; 2026-11-18 HV MATZDEN, WROTE A NEW PAGE; 2026-11-22 ST LET'S HAVE FUN, CAMELOT KNIGHT, GENTLEMEN LEGACY, THE AUSPICIOUS, HELIOS EXPRESS. Built from official LocalResults, stewards report and DisplaySectionalTime; no new video watched; source=replay+stewards only where an existing replay review mentions the horse, otherwise stewards. Flags: MATZDEN strong_closer, HELIOS EXPRESS strong_closer (sectional rule), WROTE A NEW PAGE slow_away (jumped only fairly, official). clearance_required blank on all 15. all_trip_notes 1117 -> 1132 rows, no earlier row dropped, changed or duplicated.",
+  "2026-12-13 ST post-meeting review (HKIR day): 131 rows (131 starters, no withdrawals), all 10 races replay-reviewed and cross-checked against official results, sectionals and the complete stewards' report; 22 replay claims dropped/corrected (listed in the meeting limitations). Blood in the trachea (KA YING GENERATION, TRUE LOVE, MAP OF STARS) is recorded as distinct from bleeding from both nostrils (bleeder: LET'S HAVE FUN). Adjourned HV 2026-12-09 R6 inquiry (CLOUD NINE / HAPPY BRETHREN): no outcome published on official HKJC pages as of 2026-12-13 ~20:25 HKT. all_trip_notes 1132 -> 1263 rows, no earlier row dropped, changed or duplicated."
  ],
  "appended_csv_columns": [
   "meeting_date",
@@ -376,10 +410,10 @@
   "retrieved_at_hkt",
   "retrieved_at_utc"
  ],
- "validation_status": "PASS (tools/validate.py OVERALL PASS for all 10 meetings after the 2026-12-13 race-morning backfill; sha256 verified against trial-data)",
+ "validation_status": "PASS (tools/validate.py OVERALL PASS for 2026-12-13 ST; earlier meetings byte-identical to trial-data; sha256 verified against trial-data)",
  "sha256": {
-  "all_trip_notes.csv": "e4d35512ebfb2d00f58327e3262db117807f0c2e8b44c8b23621df789d5f83b0",
-  "latest.json": "729d6d582a21a07d92292c0bf75d81b7129a95491bc10dbc385b82c521b755e7",
+  "all_trip_notes.csv": "7042f2807651c8bdf1590fd8977bfe3dd9f6aac098ee1838ede962a4a2095e96",
+  "latest.json": "87b7ec0e8c88a34895f82842f16a6fc07812e92d20141611c168bce694f871b7",
   "2026-11-08_ST.csv": "ee81555169049b6016b7e303b4875a789025bab95e5359c358f7321af3531751",
   "2026-11-08_ST.json": "e82d4d1a77435146dc0f5f66d97f406ab19e672c86a42b7fea0b77a7115f81f6",
   "2026-11-11_HV.csv": "d2ecf10eb28e3c0b4091ce391a6264cb0350253bb13e6c2d0397c170155e1e88",
@@ -399,7 +433,9 @@
   "2026-12-06_ST.csv": "8a515c849197f2651705d05bc7f21981cfaafaebe67f12b721912d3060e5647d",
   "2026-12-06_ST.json": "8326802c1ecc0576afa4274a87e8b80dc4fd6766d46e705b390586fac7dc5a50",
   "2026-12-09_HV.csv": "43820b6797665ebead80ac2fe5f02939007e5ed42fc5441cbce3f81a37a98047",
-  "2026-12-09_HV.json": "dcdcdc13697355150ad3731860fcccf6a2758efa674e8893b6d48d9148cdce2c"
+  "2026-12-09_HV.json": "dcdcdc13697355150ad3731860fcccf6a2758efa674e8893b6d48d9148cdce2c",
+  "2026-12-13_ST.csv": "471740a950c4bdbcdc245da131882e9b6ae72c24ae5921dfa057c520c4734ea6",
+  "2026-12-13_ST.json": "d54184d3495a9faf66f290d6f61079cd6df7eaf6821c0144afca8c573439949e"
  },
- "sha256_note": "sha256 of each file as stored on trial-data, computed from a re-download (sparse clone of trial-data at data commit 821fd651) after the data commits; documentation files not listed."
+ "sha256_note": "sha256 of each data file as stored on trial-data; verified against a re-download of trial-data after the 2026-12-13 ST post-meeting data commits; documentation files not listed unless previously listed."
 }
