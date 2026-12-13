@@ -85,3 +85,12 @@ Conventions used in `2026-12-09_HV` (pre-race file, same conventions as the 2026
 - `regulatory` rows are used for an open stalls-test or other steward requirement (`clearance_required=true` while the requirement is not shown as passed on HKJC pages).
 - `medical` rows for the Steward Bot health-risk runners carry `priority=high` and no upgrade rows are written for those horses. `clearance_required=true` only where the ledger status is pending or open and no clearance is recorded.
 - Only declared runners get rows; standbys and withdrawn horses do not.
+
+## Addendum 2026-12-13 (append-only; no earlier text changed)
+
+Conventions used in `2026-12-13_ST` (post-meeting). They follow the 2026-12-07 post-meeting addendum. No columns, allowed values or file names change.
+
+- `trip_excuse` rows whose only official trouble is at the start, or whose only "trouble" is a rider-reported position with no stewards incident, stay `priority=normal` even when the size rule would make them high. The reason is written in `source_ref` as `priority_basis=`.
+- Horses with an official clearance requirement get a `medical` row (veterinary examination and/or performance-related barrier trial) or a `regulatory` row (barrier-manners trial only), with `clearance_required=true` and `priority=high`. No separate `trip_excuse` row is written for them; any trouble is quoted in `evidence`.
+- `gear` rows use the declared gear from the Trial Bot race-morning file (HKJC racecard), for first-time (`1`) or removed (`-`) items only.
+- `trial` rows with empty `race_no` are official barrier trials newer than the previous summary, for horses on the next meeting's published entries (not declarations). `direction=caution` when the official comment reports no early speed, racing at the rear or weakening; otherwise `neutral`.
