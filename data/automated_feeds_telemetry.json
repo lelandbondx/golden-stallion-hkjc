@@ -1,14 +1,14 @@
 {
-  "updated_at_utc": "2026-12-13T01:59:28Z",
-  "target_meeting": "2026-12-13 Sha Tin",
+  "updated_at_utc": "2026-12-14T01:44:59Z",
+  "target_meeting": "2026-12-16 Happy Valley",
   "first_filtered_meeting": "2026-11-14 Sha Tin",
   "standing_bots": {
     "trial_bot": {
       "duty": "Daily 06:00 HKT (speed_diff, quality opposition, poor-finish flag - recent trials only)",
       "file_used": "engineered_trial_features.json",
       "file_path": "/home/runner/work/golden-stallion-hkjc/golden-stallion-hkjc/data/engineered_trial_features.json",
-      "timestamp_hkt": "2026-12-13 09:56:08 HKT",
-      "timestamp_utc": "2026-12-13T01:56:08Z",
+      "timestamp_hkt": "2026-12-14 09:41:24 HKT",
+      "timestamp_utc": "2026-12-14T01:41:24Z",
       "fields_read": [
         "best_trial_speed_diff",
         "best_trial_pos_ratio",
@@ -17,16 +17,16 @@
         "recent_top2_trials",
         "trial_count_30d"
       ],
-      "record_count": 76,
-      "rejected_incomplete": 296,
+      "record_count": 81,
+      "rejected_incomplete": 314,
       "status": "loaded"
     },
     "replay_bot": {
       "duty": "2h post-meeting (documented excuses: traffic/wide/checked/blocked + 400m sectional rank)",
       "file_used": "grok_trip_notes_resolved.json",
       "file_path": "/home/runner/work/golden-stallion-hkjc/golden-stallion-hkjc/data/grok_trip_notes_resolved.json",
-      "timestamp_hkt": "2026-12-13 09:53:34 HKT",
-      "timestamp_utc": "2026-12-13T01:53:34Z",
+      "timestamp_hkt": "2026-12-14 09:38:49 HKT",
+      "timestamp_utc": "2026-12-14T01:38:49Z",
       "fields_read": [
         "date",
         "excuses",
@@ -42,15 +42,15 @@
       "duty": "2h post-meeting (official vet clearance or active requirement flag)",
       "file_used": "vet_records.json",
       "file_path": "/home/runner/work/golden-stallion-hkjc/golden-stallion-hkjc/data/vet_records.json",
-      "timestamp_hkt": "2026-12-13 09:56:56 HKT",
-      "timestamp_utc": "2026-12-13T01:56:56Z",
+      "timestamp_hkt": "2026-12-14 09:42:20 HKT",
+      "timestamp_utc": "2026-12-14T01:42:20Z",
       "fields_read": [
         "horse_code",
         "status",
         "prev_run_vet_finding",
         "latest_vet_note"
       ],
-      "record_count": 949,
+      "record_count": 970,
       "rejected_incomplete": 0,
       "status": "loaded"
     }
