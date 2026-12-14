@@ -2,13 +2,13 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-13T20:51:20+08:00",
-  "run_time_utc": "2026-12-13T12:51:20+00:00",
-  "source_last_run": "2026-12-13T04:50:23-08:00",
+  "run_time_hkt": "2026-12-15T01:44:58+08:00",
+  "run_time_utc": "2026-12-14T17:44:58+00:00",
+  "source_last_run": "2026-12-14T09:44:29-08:00",
   "row_counts": {
-    "records.jsonl": 603,
-    "records.csv": 603,
-    "horses_latest.json": 260,
+    "records.jsonl": 613,
+    "records.csv": 613,
+    "horses_latest.json": 269,
     "schema.md": 1,
     "meetings/HV-20261104.json": 1,
     "meetings/HV-20261111.json": 1,
@@ -16,6 +16,7 @@
     "meetings/HV-20261125.json": 1,
     "meetings/HV-20261202.json": 1,
     "meetings/HV-20261209.json": 1,
+    "meetings/HV-20261216-precheck.json": 1,
     "meetings/ST-20261108.json": 1,
     "meetings/ST-20261114-precheck.json": 1,
     "meetings/ST-20261114.json": 1,
@@ -57,6 +58,11 @@
       "has_meeting_file": true
     },
     {
+      "meeting_id": "HV-20261216",
+      "records_in_jsonl": 0,
+      "has_meeting_file": true
+    },
+    {
       "meeting_id": "ST-20261108",
       "records_in_jsonl": 25,
       "has_meeting_file": true
@@ -93,7 +99,7 @@
     },
     {
       "meeting_id": null,
-      "records_in_jsonl": 236,
+      "records_in_jsonl": 246,
       "has_meeting_file": false,
       "note": "history-only vet records not tied to a reviewed meeting"
     }
@@ -129,11 +135,11 @@
   "completeness": {
     "records_jsonl_csv_match": true,
     "records_validated": true,
-    "horses_snapshot_count": 260,
-    "meeting_files": 14,
+    "horses_snapshot_count": 269,
+    "meeting_files": 15,
     "reviewed_meetings_in_state": 12,
     "open_items": 77,
-    "records_without_meeting": 236,
+    "records_without_meeting": 246,
     "meeting_ids_in_records_missing_file": [
       "ST-20261028"
     ]
@@ -260,9 +266,9 @@
       }
     ],
     "last_open_item_recheck": {
-      "at": "2026-12-13T04:50:23-08:00",
-      "horses_rechecked": 69,
-      "result": "Re-read ovehorse for all 69 open/pending horses plus 131 runners (all 200 HTTP 200 after retries; 102 have no vet table). No new Passed On dates; no 13/12/2026 rows on any vet page yet. No clearances this run."
+      "at": "2026-12-14T04:50:00-08:00",
+      "horses_rechecked": 81,
+      "result": "Re-read ovehorse for 81 of 82 open/pending horses (1 unreadable, 403). No 12-14/12/2026 rows, no new Passed On dates, no clearances. No new meeting (next HV 16/12). Ledger unchanged; no push."
     },
     "next_meeting": {
       "id": "HV-20261216",
@@ -271,9 +277,10 @@
       "session": "night",
       "verified": true,
       "verified_at": "2026-12-13T04:50:23-08:00",
-      "card_published": false,
-      "source": "HKJC fixture calendar 12/2026: 16 Dec HV night.gif turf.gif; entries page heading Race Meeting 16/12/2026 Happy Valley Turf C Course (9 races, 171 horse ids). Racecard https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/16&Racecourse=HV&RaceNo=1 returned No information at 2026-12-13T04:50:23-08:00.",
-      "declared_cross_match": "PENDING declarations. Entries (171 ids) cross-matched: no entered horse has active_requirement or pending status."
+      "card_published": true,
+      "source": "HKJC fixture calendar 12/2026: 16 Dec HV night.gif turf.gif; entries page heading Race Meeting 16/12/2026 Happy Valley Turf C Course (9 races, 171 horse ids). Racecard https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/16&Racecourse=HV&RaceNo=1 returned No information at 2026-12-13T04:50:23-08:00. | Racecard races 1-9 fetched 2026-12-14T09:44:29-08:00: 108 declared runners (12/race) + 18 standby (2/race); all 126 horses have HKJC ids.",
+      "declared_cross_match": "CHECKED 2026-12-14T09:44:29-08:00: 108 declared + 18 standby cross-matched against ledger and official ovehorse pages (126/126 read). No declared/standby horse has an open/pending requirement.",
+      "card_published_at": "2026-12-14T09:44:29-08:00"
     },
     "upcoming_known": [
       "Awesome Fluke (J050) stalls test ST 16/11/2026: result not published on any page checked (gap)",
@@ -283,7 +290,8 @@
     "publication_retries": {
       "HV-20261209_vet_pages": "Per-horse vet pages and the Veterinary Records Database as at Friday, 11 December 2026 now include the HV 09/12/2026 findings (and 07/12 and 08/12 withdrawals) with Passed Date '-'. Per-race veterinary pages for 09/12/2026 HV RaceNo 1-9 still say No information. Findings were already in the ledger from the stewards' report; no new Passed On on those 09/12 rows.",
       "push_trial_data": 2,
-      "ST-20261213_vet_pages": "At review (HKT ~20:50) per-horse vet pages, per-race vet pages 13/12 RaceNo 1-10 and overecord show no 13/12/2026 findings (all pre-existing history only). Retry next run."
+      "ST-20261213_vet_pages": "At review (HKT ~20:50) per-horse vet pages, per-race vet pages 13/12 RaceNo 1-10 and overecord show no 13/12/2026 findings (all pre-existing history only). Retry next run.",
+      "HV-20261216_card": "Racecard races 1-9 published and read 2026-12-14 (first attempts on R6/R8 returned 403, succeeded on retry)."
     },
     "notes": [
       "Missing or blank sources are pending, not an all-clear.",
@@ -948,9 +956,9 @@
     }
   ],
   "sha256": {
-    "records.jsonl": "2376e1f84e3ef5d385f87bb8c8c287773351d76be2c7a3ad53f62c2a508d5bf2",
-    "records.csv": "0f7a677a6478bd6777a0edbb61a77f918132ebd8bfcea5383313968b8d768d7b",
-    "horses_latest.json": "9fae41f07d38d4a860fd9ad207f51a2a5ea0c57b6cde12006bf0e4345fa2ecdf",
+    "records.jsonl": "811d9ef9cffc9941004331ba94835ebc274c4f9dc7cfea155b0fbc4ad7899cd4",
+    "records.csv": "0b1a8add36bf52d91c95cea553aee16022e28ae99a755355be978d1b7728a057",
+    "horses_latest.json": "40a63545e1d9268b46f4c639a7e01c6cc7e3d09327a685b2942bfafc8ed2759d",
     "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
     "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
     "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
@@ -958,6 +966,7 @@
     "meetings/HV-20261125.json": "8765efe9b11aa00c9f0ad6184f5f89ccc191cc0e9e53cb2379cfb562785ef85c",
     "meetings/HV-20261202.json": "70134fb1f6723600998f2be8f946e6b84282c8b6a5bab8615aa952f89c2fc1e3",
     "meetings/HV-20261209.json": "6723168b682de97b4ae8fe93a9e9fafc60fcf69f34a8cba271412d5023da5680",
+    "meetings/HV-20261216-precheck.json": "5f0790bf4de4a79f5f6a10383de0d8323e7f90ffa4218591d1e73cbc09883482",
     "meetings/ST-20261108.json": "b722dfa48633d18beec7474af859a7e30792ce493588fe9404a1b87e5c634886",
     "meetings/ST-20261114-precheck.json": "bcafee74a8242a858ba50f0cfdca4c75e08f6dfd9f463962072d89810d18b006",
     "meetings/ST-20261114.json": "03e8e097d89e42742754e36416b8ddcb2cb75c20c362ffd470bff535723b221b",
