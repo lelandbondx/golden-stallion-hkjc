@@ -2,12 +2,12 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-15T01:44:58+08:00",
-  "run_time_utc": "2026-12-14T17:44:58+00:00",
-  "source_last_run": "2026-12-14T09:44:29-08:00",
+  "run_time_hkt": "2026-12-15T07:26:50+08:00",
+  "run_time_utc": "2026-12-14T23:26:50+00:00",
+  "source_last_run": "2026-12-14T15:26:50-08:00",
   "row_counts": {
-    "records.jsonl": 613,
-    "records.csv": 613,
+    "records.jsonl": 614,
+    "records.csv": 614,
     "horses_latest.json": 269,
     "schema.md": 1,
     "meetings/HV-20261104.json": 1,
@@ -24,7 +24,18 @@
     "meetings/ST-20261129.json": 1,
     "meetings/ST-20261206.json": 1,
     "meetings/ST-20261213-precheck.json": 1,
-    "meetings/ST-20261213.json": 1
+    "meetings/ST-20261213.json": 1,
+    "prerace/HV-20261202.json": 1,
+    "prerace/HV-20261202.csv": 126,
+    "prerace/ST-20261206.json": 1,
+    "prerace/ST-20261206.csv": 163,
+    "prerace/HV-20261209.json": 1,
+    "prerace/HV-20261209.csv": 123,
+    "prerace/ST-20261213.json": 1,
+    "prerace/ST-20261213.csv": 143,
+    "prerace/HV-20261216.json": 1,
+    "prerace/HV-20261216.csv": 126,
+    "prerace/README.md": 1
   },
   "meetings_covered": [
     {
@@ -79,7 +90,7 @@
     },
     {
       "meeting_id": "ST-20261129",
-      "records_in_jsonl": 44,
+      "records_in_jsonl": 45,
       "has_meeting_file": true
     },
     {
@@ -138,7 +149,7 @@
     "horses_snapshot_count": 269,
     "meeting_files": 15,
     "reviewed_meetings_in_state": 12,
-    "open_items": 77,
+    "open_items": 76,
     "records_without_meeting": 246,
     "meeting_ids_in_records_missing_file": [
       "ST-20261028"
@@ -266,9 +277,9 @@
       }
     ],
     "last_open_item_recheck": {
-      "at": "2026-12-14T04:50:00-08:00",
-      "horses_rechecked": 81,
-      "result": "Re-read ovehorse for 81 of 82 open/pending horses (1 unreadable, 403). No 12-14/12/2026 rows, no new Passed On dates, no clearances. No new meeting (next HV 16/12). Ledger unchanged; no push."
+      "at": "2026-12-14T15:26:50-08:00",
+      "horses_rechecked": 77,
+      "result": "HV-20261216 pre-race audit: re-read ovehorse for all 77 open-item horses (60 vet tables, 17 redirect = retired/removed pages, after retrying 5 initial 403s). 1 clearance: AMAZING DUCK (H392) 29/11/2026 tracheal blood, Passed Date 14/12/2026 (official vet exam met). ST 13/12/2026 findings now on per-horse vet pages (KA YING GENERATION, MY WISH, KA YING ATTACK, SUPERB SPIRIT, LET'S HAVE FUN, CAVAMAZING, VICTORY MOMENTUM, PACKING SMART), all Passed Date \"-\". No other new Passed On dates."
     },
     "next_meeting": {
       "id": "HV-20261216",
@@ -290,7 +301,7 @@
     "publication_retries": {
       "HV-20261209_vet_pages": "Per-horse vet pages and the Veterinary Records Database as at Friday, 11 December 2026 now include the HV 09/12/2026 findings (and 07/12 and 08/12 withdrawals) with Passed Date '-'. Per-race veterinary pages for 09/12/2026 HV RaceNo 1-9 still say No information. Findings were already in the ledger from the stewards' report; no new Passed On on those 09/12 rows.",
       "push_trial_data": 2,
-      "ST-20261213_vet_pages": "At review (HKT ~20:50) per-horse vet pages, per-race vet pages 13/12 RaceNo 1-10 and overecord show no 13/12/2026 findings (all pre-existing history only). Retry next run.",
+      "ST-20261213_vet_pages": "As at 2026-12-14 ~15:20 PT the per-horse vet pages show the ST 13/12/2026 findings (Passed Date \"-\") for the open-item horses rechecked; already in ledger from the stewards report.",
       "HV-20261216_card": "Racecard races 1-9 published and read 2026-12-14 (first attempts on R6/R8 returned 403, succeeded on retry)."
     },
     "notes": [
@@ -573,14 +584,6 @@
         "official vet exam"
       ],
       "since": "2026-11-25"
-    },
-    {
-      "horse_id": "HK_2022_H392",
-      "horse_name": "AMAZING DUCK",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-29"
     },
     {
       "horse_id": "HK_2024_K480",
@@ -956,9 +959,9 @@
     }
   ],
   "sha256": {
-    "records.jsonl": "811d9ef9cffc9941004331ba94835ebc274c4f9dc7cfea155b0fbc4ad7899cd4",
-    "records.csv": "0b1a8add36bf52d91c95cea553aee16022e28ae99a755355be978d1b7728a057",
-    "horses_latest.json": "40a63545e1d9268b46f4c639a7e01c6cc7e3d09327a685b2942bfafc8ed2759d",
+    "records.jsonl": "35da8f6f4f85253b8a1b67c3db1c9185fe41ab7049eaa6ad68247f945eb31ff1",
+    "records.csv": "ff7bf5ac6ae74777b6e45d3c2b0c73f6f48e38785facb9f181b740960efd74f4",
+    "horses_latest.json": "532cb9103f64941096be42b4267b24e6e53f8bcb7e295b1d112ac8ca9d8912b7",
     "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
     "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
     "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
@@ -974,9 +977,29 @@
     "meetings/ST-20261129.json": "b1632714c09e0e5a0611a052e6a4ef5e3e10bc22e463c9213f346755053118cc",
     "meetings/ST-20261206.json": "883c8b79c632b008c2678510fb84b0456f7ac361a0e855c081a7fb13f54db118",
     "meetings/ST-20261213-precheck.json": "94abbaef5ebae67224a819999b097cf06a28a1e32e7b01b5077ef9f0feb0f4d1",
-    "meetings/ST-20261213.json": "e03ff694ee20765bccf7edbfcaf3febf78c6fec46918e7bd98c907869c82e31d"
+    "meetings/ST-20261213.json": "e03ff694ee20765bccf7edbfcaf3febf78c6fec46918e7bd98c907869c82e31d",
+    "prerace/HV-20261202.json": "bc6ee6eaa2a5936d1efc073777293e77ad55013dbc9b9d950641643dfea7ef05",
+    "prerace/HV-20261202.csv": "f7b1691e5f0fcca678bac5ec5ab43992fcd22963795ca3b665d3ff60bac9a890",
+    "prerace/ST-20261206.json": "ece02636c5bc716b8e18fc4b0a44e48971d76cb54c1e51468ff2c58caf6c2fce",
+    "prerace/ST-20261206.csv": "ba63bdfaa7dc264e315972022c02913bcbae7958411767984a3cb574815bf198",
+    "prerace/HV-20261209.json": "7c1a73c62deef006fbb4f3103b84e24eb1f1ebb415f8742482980f034855710c",
+    "prerace/HV-20261209.csv": "2aaf5f404c878b936b4ff276df20024546eef51cd863684ab73f8534deb30ad1",
+    "prerace/ST-20261213.json": "25158abbd8b7b316286101ea2d7ac9cd953780751f52fb55eb27f49d0fb0ad93",
+    "prerace/ST-20261213.csv": "df86bf6f433f51a08d44ac1b274d1904bff58cc4d274b052bad122c803581333",
+    "prerace/HV-20261216.json": "5624e6086eaa68fc59bad04be316ecef5d7c90e73b96f46ffdab52072bfe866a",
+    "prerace/HV-20261216.csv": "b7c931cb5edb5fa499c6b642aa3b4c74f8054ea11f69fd048419a42989c321f2",
+    "prerace/README.md": "3b6595db130f0470e231681c7e7f06e1c217557fc455b796e7ba7458051b462c"
   },
   "repo": "lelandbondx/golden-stallion-hkjc",
   "branch": "trial-data",
-  "remote_folder": "data/steward"
+  "remote_folder": "data/steward",
+  "git": {
+    "branch": "trial-data",
+    "data_commits": [
+      "4999eac5030a8c88dbe7512a91728d4ba555bed7",
+      "86582b7e104b4db00649d81edfaaebbaba6afd73"
+    ],
+    "sha256_verified_against": "86582b7e104b4db00649d81edfaaebbaba6afd73",
+    "note": "HV-20261216 pre-race audit; prerace/ entries restored (HV-20261202, ST-20261206, HV-20261209, ST-20261213, HV-20261216, README.md)"
+  }
 }
