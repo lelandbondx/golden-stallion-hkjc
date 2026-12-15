@@ -94,3 +94,13 @@ Conventions used in `2026-12-13_ST` (post-meeting). They follow the 2026-12-07 p
 - Horses with an official clearance requirement get a `medical` row (veterinary examination and/or performance-related barrier trial) or a `regulatory` row (barrier-manners trial only), with `clearance_required=true` and `priority=high`. No separate `trip_excuse` row is written for them; any trouble is quoted in `evidence`.
 - `gear` rows use the declared gear from the Trial Bot race-morning file (HKJC racecard), for first-time (`1`) or removed (`-`) items only.
 - `trial` rows with empty `race_no` are official barrier trials newer than the previous summary, for horses on the next meeting's published entries (not declarations). `direction=caution` when the official comment reports no early speed, racing at the rear or weakening; otherwise `neutral`.
+
+## Addendum 2026-12-16 (append-only; no earlier text changed)
+
+Conventions used in `2026-12-16_HV` (pre-race file). They follow the 2026-12-09 addendum except for the points below. No columns, allowed values or file names change.
+
+- **Priority rule change.** `trip_excuse` rows are `priority=high` when the run finished in the top 4 (previously top 3), or the official margin was 1.5 lengths or less, or the horse had a top-3 last 400m in the official sectional table of that run (used as the elite-closing test). The basis is written in `source_ref` as `priority_basis=`. This applies from this file on; earlier files are not recalculated.
+- **Trial freshness.** A `trial` row is `upgrade_candidate` only when the latest declared trial is 30 days old or less, it is a fast outlier and/or against quality opposition, and it has no poor-finish, stale or slow flag. Older trials are never upgraded; a stale, poor or slow trial is a `caution`.
+- **Medical rows** are written for every declared runner the Steward Bot pre-race audit marks `recommended_has_health_risk=true` (`priority=high`, `direction=caution`). A runner on an outside list but not flagged by the audit gets no `medical` row; where such a runner has an upgrade row, `evidence` quotes the official vet entries.
+- `clearance_required=false` on a `medical` row when the official record shows Passed dates or states no requirement (EVERSTAR: roarer 20/05/2026, no Passed Date, ledger `no_requirement`).
+- No `regulatory` rows in this file: no declared runner had an open requirement.
