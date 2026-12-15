@@ -624,14 +624,22 @@ st.markdown("""
     .outcome-runner-chip {
         display: inline-flex;
         align-items: center;
-        gap: 6px;
-        background: rgba(0, 0, 0, 0.52);
-        border: 1px solid rgba(255, 255, 255, 0.22);
+        gap: 7px;
+        background: rgba(0, 0, 0, 0.56);
+        border: 1px solid rgba(255, 255, 255, 0.25);
         border-radius: 10px;
-        padding: 5px 10px;
-        font-size: 0.85rem;
+        padding: 6px 12px;
+        font-size: 0.94rem;
         font-weight: 800;
         color: #ffffff;
+    }
+    .outcome-no {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 1.25rem;
+        font-weight: 900;
+        color: #fde047;
+        font-variant-numeric: tabular-nums;
+        letter-spacing: -0.2px;
     }
     .cash-pill {
         display: inline-block;
@@ -667,32 +675,79 @@ st.markdown("""
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        border-radius: 13px;
+        border-radius: 14px;
         background: radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.22), rgba(10, 12, 22, 0.88));
         border: 1.5px solid rgba(250, 204, 21, 0.58);
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
         flex-shrink: 0;
     }
-    .silk-pod-lg { width: 52px; height: 52px; padding: 5px; }
-    .silk-pod-md { width: 44px; height: 44px; padding: 4px; }
+    .silk-pod-lg { width: 64px; height: 64px; padding: 6px; }
+    .silk-pod-md { width: 56px; height: 56px; padding: 5px; }
     .silk-no-pill {
         position: absolute;
-        bottom: -6px;
-        right: -6px;
-        min-width: 22px;
-        height: 19px;
-        padding: 0 4px;
-        border-radius: 6px;
-        font-size: 0.72rem;
+        bottom: -8px;
+        right: -8px;
+        min-width: 34px;
+        height: 28px;
+        padding: 0 7px;
+        border-radius: 8px;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 1.18rem;
         font-weight: 900;
+        font-variant-numeric: tabular-nums;
+        line-height: 1;
         display: flex;
         align-items: center;
         justify-content: center;
-        border: 1.5px solid #090d16;
+        border: 2px solid #090d16;
         background: #38bdf8;
         color: #090d16 !important;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.72);
+    }
+    .silk-no-pill-lg {
+        min-width: 38px;
+        height: 32px;
+        padding: 0 8px;
+        font-size: 1.32rem;
     }
     .silk-no-pill-gold { background: #facc15; color: #090d16 !important; }
+    .card-horse-no {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 1.48rem;
+        font-weight: 900;
+        color: #fde047;
+        font-variant-numeric: tabular-nums;
+        margin-right: 6px;
+        letter-spacing: -0.3px;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+    }
+    .card-horse-no-lg {
+        font-size: 1.65rem;
+    }
+    .exotic-no-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 12px;
+        border-radius: 9px;
+        background: rgba(0, 0, 0, 0.6);
+        border: 1.5px solid rgba(56, 189, 248, 0.58);
+        font-family: 'Montserrat', sans-serif;
+        font-size: 1.36rem;
+        font-weight: 900;
+        font-variant-numeric: tabular-nums;
+        line-height: 1.1;
+        color: #fef08a;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.48);
+    }
+    .exotic-no-chip-anchor {
+        padding: 6px 13px;
+        border-radius: 9px;
+        background: linear-gradient(90deg, rgba(250, 204, 21, 0.30), rgba(245, 158, 11, 0.22));
+        border: 2px solid #facc15;
+        font-size: 1.44rem;
+        color: #fef08a;
+    }
 
     .conf-bar-track {
         width: 100%;
@@ -840,6 +895,11 @@ st.markdown("""
         .locks-shell {
             padding: 12px 12px;
         }
+        .card-horse-no { font-size: 1.52rem; }
+        .card-horse-no-lg { font-size: 1.72rem; }
+        .exotic-no-chip { font-size: 1.40rem; padding: 7px 13px; }
+        .exotic-no-chip-anchor { font-size: 1.48rem; padding: 7px 14px; }
+        .ticket-no { font-size: 1.36rem; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1128,14 +1188,34 @@ st.markdown("""
         box-shadow: -4px 0 14px rgba(125, 211, 252, 0.3), 0 10px 30px rgba(0, 0, 0, 0.45) !important;
     }
     .ticket-pill {
-        background: rgba(56, 189, 248, 0.14);
-        border: 1px solid rgba(56, 189, 248, 0.5);
+        background: rgba(56, 189, 248, 0.16);
+        border: 1.5px solid rgba(56, 189, 248, 0.55);
         color: #ffffff !important;
-        padding: 2px 9px;
-        border-radius: 6px;
+        padding: 5px 12px;
+        border-radius: 8px;
+        font-size: 1.04rem;
         font-weight: 800;
-        display: inline-block;
-        margin: 2px 0;
+        display: inline-flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+        margin: 3px 0;
+    }
+    .ticket-no {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 1.34rem;
+        font-weight: 900;
+        color: #fde047;
+        font-variant-numeric: tabular-nums;
+        letter-spacing: -0.2px;
+    }
+    .horse-link-no {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 1.24em;
+        font-weight: 900;
+        color: #fde047;
+        font-variant-numeric: tabular-nums;
+        margin-right: 2px;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -1525,19 +1605,18 @@ def format_horse_link(runner, prefix="", show_arrow=True, show_silks=True, silks
     name = runner.get('name', 'Unknown') if hasattr(runner, 'get') else str(runner)
     no_val = runner.get('no', '') if hasattr(runner, 'get') else ''
     if prefix == "#":
-        prefix_str = f"#{no_val} "
+        prefix_html = f'<span class="horse-link-no">#{no_val}</span> '
     elif prefix == ".":
-        prefix_str = f"{no_val}. "
+        prefix_html = f'<span class="horse-link-no">{no_val}.</span> '
     else:
-        prefix_str = prefix
+        prefix_html = prefix
     arrow_html = '<span class="hkjc-link-arrow">↗</span>' if show_arrow else ''
     silks_html = get_silks_img_html(runner, size=silks_size) if show_silks else ''
-    full_label = f"{prefix_str}{name}"
-    if show_arrow and " " in full_label:
-        head_lbl, tail_lbl = full_label.rsplit(" ", 1)
-        linked_text = f'{head_lbl} <span style="white-space:nowrap;">{tail_lbl}{arrow_html}</span>'
+    if show_arrow and " " in str(name):
+        head_lbl, tail_lbl = str(name).rsplit(" ", 1)
+        linked_text = f'{prefix_html}{head_lbl} <span style="white-space:nowrap;">{tail_lbl}{arrow_html}</span>'
     else:
-        linked_text = f'<span style="white-space:nowrap;">{full_label}{arrow_html}</span>' if show_arrow else full_label
+        linked_text = f'{prefix_html}<span style="white-space:nowrap;">{name}{arrow_html}</span>' if show_arrow else f'{prefix_html}{name}'
     return f'{silks_html}<a href="{url}" target="_blank" rel="noopener noreferrer" class="horse-profile-link" title="View Official HKJC Horse Profile">{linked_text}</a>'
 
 def format_post_time_hkt_est(iso_str):
@@ -2899,10 +2978,12 @@ with tab1:
             _lno = safe_int(_lr.get("no"), 0)
             _lsilk = get_silks_url(_lr)
             _lsilk_img = (
-                f'<img src="{_lsilk}" alt="#{_lno} silks" loading="lazy" decoding="async" style="width:32px; height:32px; object-fit:contain;" onerror="this.style.display=\'none\';" />'
+                f'<img src="{_lsilk}" alt="#{_lno} silks" loading="lazy" decoding="async" style="width:40px; height:40px; object-fit:contain;" onerror="this.style.display=\'none\';" />'
                 if _lsilk else ""
             )
-            _lpod = f'<div class="silk-pod silk-pod-md">{_lsilk_img}<span class="{"silk-no-pill silk-no-pill-gold" if _lk_idx == 1 else "silk-no-pill"}">#{_lno}</span></div>'
+            _lpod_cls = "silk-pod silk-pod-lg" if _lk_idx == 1 else "silk-pod silk-pod-md"
+            _lpill_cls = "silk-no-pill silk-no-pill-lg silk-no-pill-gold" if _lk_idx == 1 else "silk-no-pill"
+            _lpod = f'<div class="{_lpod_cls}">{_lsilk_img}<span class="{_lpill_cls}">#{_lno}</span></div>'
             _hkt_t, _, _ = format_post_time_hkt_est(_lk.get("time"))
             _race_tag = f"R{_lk.get('race_no')}" + (f" · {_hkt_t}" if _hkt_t != "TBD" else "")
             _lconf = min(100, max(10, safe_int(_lk.get("confidence"), 75)))
@@ -2925,11 +3006,11 @@ with tab1:
                         <span style="font-size:0.78rem; font-weight:900; color:#fde047; letter-spacing:0.6px;">{_race_tag}</span>
                         {_pill_right}
                     </div>
-                    <div style="display:flex; align-items:center; gap:10px;">
+                    <div style="display:flex; align-items:center; gap:14px;">
                         {_lpod}
                         <div style="min-width:0;">
-                            <div style="font-size:1.05rem; font-weight:900; color:#ffffff; line-height:1.25;">{format_horse_link(_lr, '', show_silks=False)}</div>
-                            <div style="font-size:0.78rem; color:#cbd5e1; margin-top:2px;">J: <b style="color:#fff;">{_lr.get('jockey', 'Unknown')}</b> &middot; T: <b style="color:#fff;">{_lr.get('trainer', 'Unknown')}</b></div>
+                            <div style="font-size:1.10rem; font-weight:900; color:#ffffff; line-height:1.25;"><span class="{"card-horse-no card-horse-no-lg" if _lk_idx == 1 else "card-horse-no"}">#{_lno}</span>{format_horse_link(_lr, '', show_silks=False)}</div>
+                            <div style="font-size:0.78rem; color:#cbd5e1; margin-top:3px;">J: <b style="color:#fff;">{_lr.get('jockey', 'Unknown')}</b> &middot; T: <b style="color:#fff;">{_lr.get('trainer', 'Unknown')}</b></div>
                         </div>
                     </div>
                 </div>
@@ -2971,23 +3052,23 @@ with tab1:
             if (not is_results_mode) and _btype == "forecast_10x" and _ex.get("anchor_runner"):
                 _anc = _ex["anchor_runner"]
                 _anc_pill = (
-                    '<span style="display:inline-flex; align-items:center; gap:4px; padding:2px 7px; border-radius:6px; background:linear-gradient(90deg,rgba(250,204,21,0.28),rgba(245,158,11,0.2)); border:1.5px solid #facc15; font-size:0.78rem; font-weight:900; color:#fef08a;">'
-                    + '<span>1ST</span>'
-                    + get_silks_img_html(_anc, size=18)
+                    '<span class="exotic-no-chip exotic-no-chip-anchor">'
+                    + '<span style="font-size:0.72rem; letter-spacing:0.4px; color:#fef08a;">1ST</span>'
+                    + get_silks_img_html(_anc, size=24)
                     + f'#{safe_int(_anc.get("no"), 0)}</span>'
                 )
-                _arrow_pill = '<span style="display:inline-flex; align-items:center; font-size:0.76rem; font-weight:900; color:#facc15; padding:0 2px;">➔ 2ND:</span>'
+                _arrow_pill = '<span style="display:inline-flex; align-items:center; font-size:0.92rem; font-weight:900; color:#facc15; padding:0 3px;">➔ 2ND:</span>'
                 _part_pills = "".join(
-                    f'<span style="display:inline-flex; align-items:center; gap:3px; padding:2px 6px; border-radius:6px; background:rgba(0,0,0,0.52); border:1px solid rgba(56,189,248,0.45); font-size:0.78rem; font-weight:900; color:#e0f2fe;">'
-                    + get_silks_img_html(_pr, size=18)
+                    '<span class="exotic-no-chip" style="color:#e0f2fe;">'
+                    + get_silks_img_html(_pr, size=24)
                     + f'#{safe_int(_pr.get("no"), 0)}</span>'
                     for _pr in (_ex.get("partner_runners") or [])
                 )
                 _ex_silks = _anc_pill + _arrow_pill + _part_pills
             else:
                 _ex_silks = "".join(
-                    f'<span style="display:inline-flex; align-items:center; gap:3px; padding:2px 6px; border-radius:6px; background:rgba(0,0,0,0.52); border:1px solid rgba(56,189,248,0.45); font-size:0.78rem; font-weight:900; color:#fef08a;">'
-                    + get_silks_img_html(_br, size=18)
+                    '<span class="exotic-no-chip">'
+                    + get_silks_img_html(_br, size=24)
                     + f'#{safe_int(_br.get("no"), 0)}</span>'
                     for _br in (_ex.get("box_runners") or [])
                 )
@@ -3193,9 +3274,9 @@ with tab1:
                         </div>
                     </div>
                     <div style="margin-top:10px; padding-top:8px; border-top:1px solid rgba(255,255,255,0.08); font-size:0.85rem; color:#94a3b8; display:flex; flex-wrap:wrap; gap:16px;">
-                        <span>🛡️ <b>Safe Option (PLACE 2x3):</b> R{b1.get('race_no')} #{b1.get('no')} Pl × R{b2.get('race_no')} #{b2.get('no')} Pl</span>
+                        <span>🛡️ <b>Safe Option (PLACE 2x3):</b> R{b1.get('race_no')} <b style="font-size:1.18em; color:#fde047;">#{b1.get('no')}</b> Pl × R{b2.get('race_no')} <b style="font-size:1.18em; color:#fde047;">#{b2.get('no')}</b> Pl</span>
                         <span>⚡ <b>AI Optimal:</b> R{b1.get('race_no')} ({l1['pool']}) × R{b2.get('race_no')} ({l2['pool']})</span>
-                        <span>🚀 <b>Alpha Option (WIN 2x3):</b> R{b1.get('race_no')} #{b1.get('no')} Win ({safe_fmt(b1.get('win_odds'))}) × R{b2.get('race_no')} #{b2.get('no')} Win ({safe_fmt(b2.get('win_odds'))})</span>
+                        <span>🚀 <b>Alpha Option (WIN 2x3):</b> R{b1.get('race_no')} <b style="font-size:1.18em; color:#fde047;">#{b1.get('no')}</b> Win ({safe_fmt(b1.get('win_odds'))}) × R{b2.get('race_no')} <b style="font-size:1.18em; color:#fde047;">#{b2.get('no')}</b> Win ({safe_fmt(b2.get('win_odds'))})</span>
                     </div>
                 </div>
                 '''), unsafe_allow_html=True)
@@ -3657,8 +3738,8 @@ with tab1:
                 if r_cand is None:
                     return ""
                 n = r_cand.get('no', '')
-                silk = get_silks_img_html(r_cand, size=18)
-                return f"{silk}#{n}"
+                silk = get_silks_img_html(r_cand, size=22)
+                return f'<span style="display:inline-flex; align-items:center; gap:3px;">{silk}<span class="ticket-no">#{n}</span></span>'
 
             def _ticket_no_pill(n_val):
                 m = df_runners[df_runners['no'] == n_val]
@@ -3706,7 +3787,7 @@ with tab1:
                     _prk_tag = f'<span style="background:#facc15; color:#090d16; padding:1px 6px; border-radius:5px; font-size:0.72rem; font-weight:900;">P{_aprk}</span>' if _aprk else ""
                     _chips_html += (
                         f'<span class="outcome-runner-chip">{_medals.get(_pla, str(_pla))} {_asilk} '
-                        f'<span>#{_ano} {_anm}</span> <span style="color:#38bdf8;">({_aodds})</span> {_prk_tag}</span>'
+                        f'<span><span class="outcome-no">#{_ano}</span> {_anm}</span> <span style="color:#38bdf8;">({_aodds})</span> {_prk_tag}</span>'
                     )
                 _cashed_html = ""
                 for _cb in (_race_res_entry.get("cashed_badges") or []):
@@ -3814,8 +3895,13 @@ with tab1:
                 title_size = "1.22rem" if rank_num <= 2 else "1.06rem"
                 p_silk_url = get_silks_url(pick_row)
                 pod_cls = "silk-pod silk-pod-lg" if rank_num <= 2 else "silk-pod silk-pod-md"
-                img_px = 38 if rank_num <= 2 else 30
-                pill_cls = "silk-no-pill silk-no-pill-gold" if _use_shimmer else "silk-no-pill"
+                img_px = 46 if rank_num <= 2 else 38
+                pill_cls = (
+                    ("silk-no-pill silk-no-pill-lg silk-no-pill-gold" if _use_shimmer else "silk-no-pill silk-no-pill-lg")
+                    if rank_num <= 2 else
+                    ("silk-no-pill silk-no-pill-gold" if _use_shimmer else "silk-no-pill")
+                )
+                card_no_cls = "card-horse-no card-horse-no-lg" if rank_num <= 2 else "card-horse-no"
                 silk_img = (
                     f'<img src="{p_silk_url}" alt="#{p_no_int} silks" loading="lazy" decoding="async" '
                     f'style="width:{img_px}px; height:{img_px}px; object-fit:contain;" onerror="this.style.display=\'none\';" />'
@@ -3854,9 +3940,9 @@ with tab1:
                     <div>
                         {result_badge}{get_match_badge(pick_row, search_term)}
                         <div class="data-label" style="color:{label_col}; font-size:0.84rem; font-weight:800;">{role_title}</div>
-                        <div style="display:flex; align-items:center; gap:12px; margin-top:6px;">
+                        <div style="display:flex; align-items:center; gap:14px; margin-top:8px;">
                             {silk_pod_html}
-                            <div class="data-value" style="font-size:{title_size}; line-height:1.25; color:#ffffff; font-weight:900; word-break:normal; overflow-wrap:break-word;">{format_horse_link(pick_row, '', show_silks=False)}</div>
+                            <div class="data-value" style="font-size:{title_size}; line-height:1.25; color:#ffffff; font-weight:900; word-break:normal; overflow-wrap:break-word;"><span class="{card_no_cls}">#{p_no_int}</span>{format_horse_link(pick_row, '', show_silks=False)}</div>
                         </div>
                         <div class="data-value" style="font-size:0.92rem; color:#cbd5e1; margin-top:10px;">
                             J: <span style="color:#ffffff; font-weight:800;">{pick_row.get('jockey', 'Unknown')}</span> &middot; T: <span style="color:#ffffff; font-weight:800;">{pick_row.get('trainer', 'Unknown')}</span>
