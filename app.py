@@ -109,12 +109,11 @@ except Exception:
     pass
 
 @st.cache_data
-def get_hero_banner_b64():
-    banner_filename = "silks_ai_banner.jpg"
+def _load_asset_b64(filename: str) -> str:
     candidates = [
-        banner_filename,
-        os.path.join(os.path.dirname(__file__), banner_filename),
-        os.path.join("data", banner_filename),
+        filename,
+        os.path.join(os.path.dirname(__file__), filename),
+        os.path.join("data", filename),
     ]
     for path in candidates:
         if os.path.exists(path):
@@ -127,37 +126,55 @@ def get_hero_banner_b64():
 
 
 @st.cache_data
+def get_hero_banner_b64():
+    return _load_asset_b64("silks_ai_banner.jpg")
+
+
+@st.cache_data
 def get_royal_bg_b64():
-    bg_filename = "silks_royal_bg.jpg"
-    candidates = [
-        bg_filename,
-        os.path.join(os.path.dirname(__file__), bg_filename),
-        os.path.join("data", bg_filename),
-    ]
-    for path in candidates:
-        if os.path.exists(path):
-            try:
-                with open(path, "rb") as f:
-                    return base64.b64encode(f.read()).decode("utf-8")
-            except Exception:
-                pass
-    return ""
+    return _load_asset_b64("silks_royal_bg.jpg")
+
+
+@st.cache_data
+def get_royal_bg_desktop_b64():
+    return _load_asset_b64("silks_royal_bg_desktop.jpg")
 
 
 def _build_royal_silk_bg_css() -> str:
-    """Return shared CSS for Option G royal powder-blue, crimson, and gold silk background."""
-    bg_b64 = get_royal_bg_b64()
-    if bg_b64:
-        before_bg = (
-            "background-image: "
-            "linear-gradient(180deg, rgba(16, 26, 40, 0.22) 0%, rgba(16, 12, 22, 0.20) 52%, rgba(16, 4, 9, 0.28) 100%), "
-            f'url("data:image/jpeg;base64,{bg_b64}"); '
+    """Return responsive CSS for Option G royal powder-blue, crimson, and gold silk background (mobile 9:16 + full-bleed PC 16:9)."""
+    mobile_b64 = get_royal_bg_b64()
+    desktop_b64 = get_royal_bg_desktop_b64() or mobile_b64
+    veil = "linear-gradient(180deg, rgba(14, 22, 34, 0.24) 0%, rgba(16, 12, 22, 0.22) 52%, rgba(16, 4, 9, 0.30) 100%)"
+
+    if mobile_b64:
+        mobile_bg = (
+            f"background-image: {veil}, url(\"data:image/jpeg;base64,{mobile_b64}\"); "
             "background-size: cover; "
             "background-position: center center; "
             "background-repeat: no-repeat;"
         )
     else:
-        before_bg = "background: transparent;"
+        mobile_bg = "background: transparent;"
+
+    if desktop_b64:
+        desktop_bg = (
+            "@media (min-width: 769px) { "
+            ".stApp::before, [data-testid=\"stAppViewContainer\"]::before { "
+            f"background-image: {veil}, url(\"data:image/jpeg;base64,{desktop_b64}\"); "
+            "background-size: cover; "
+            "background-position: center center; "
+            "background-repeat: no-repeat; "
+            "width: 100%; "
+            "inset: 0; "
+            "left: 0; "
+            "transform: none; "
+            "-webkit-mask-image: none; "
+            "mask-image: none; "
+            "} "
+            "} "
+        )
+    else:
+        desktop_bg = ""
 
     return (
         "html, body, .stApp, [data-testid=\"stAppViewContainer\"] { "
@@ -173,19 +190,10 @@ def _build_royal_silk_bg_css() -> str:
         "inset: 0; "
         "z-index: 0; "
         "pointer-events: none; "
-        f"{before_bg} "
+        f"{mobile_bg} "
         "will-change: transform; "
         "} "
-        "@media (min-width: 769px) { "
-        ".stApp::before, [data-testid=\"stAppViewContainer\"]::before { "
-        "width: min(100vw, 560px); "
-        "left: 50%; "
-        "right: auto; "
-        "transform: translateX(-50%); "
-        "-webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.85) 14%, #000 26%, #000 74%, rgba(0,0,0,0.85) 86%, transparent 100%); "
-        "mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.85) 14%, #000 26%, #000 74%, rgba(0,0,0,0.85) 86%, transparent 100%); "
-        "} "
-        "} "
+        f"{desktop_bg}"
         "[data-testid=\"stAppViewContainer\"] > .main, "
         "[data-testid=\"stMain\"], "
         "[data-testid=\"stHeader\"], "
@@ -194,6 +202,9 @@ def _build_royal_silk_bg_css() -> str:
         "position: relative; "
         "z-index: 1; "
         "background: transparent !important; "
+        "} "
+        "h3 { "
+        "text-shadow: 0 2px 10px rgba(0, 0, 0, 0.92), 0 0 18px rgba(0, 0, 0, 0.8) !important; "
         "}"
     )
 
