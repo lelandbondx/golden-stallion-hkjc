@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "feed": "weather_track",
+  "status": "ok",
+  "run_time_hkt": "2026-12-16T01:52:34+08:00",
+  "run_time_utc": "2026-12-15T17:52:34Z",
+  "latest_meeting": "2026-12-16_HV",
+  "row_counts": {
+    "history.csv": 1
+  },
+  "sha256": {
+    "2026-12-16_HV.json": "e0c1e4fe5b007452e2497d56983c091afb14d66b44494a0cc56b7b5d88be48fd",
+    "history.csv": "3b75b19f381131bb3fbec2ec771b5f7ecc31551d29a2e7d026535faeaa7c0855",
+    "latest.json": "e0c1e4fe5b007452e2497d56983c091afb14d66b44494a0cc56b7b5d88be48fd"
+  }
+}
