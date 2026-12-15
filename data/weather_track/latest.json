@@ -4,8 +4,8 @@
   "meeting_date": "2026-12-16",
   "venue": "HV",
   "venue_name": "Happy Valley",
-  "retrieved_at_hkt": "2026-12-16T01:51:20+08:00",
-  "retrieved_at_utc": "2026-12-15T17:51:20Z",
+  "retrieved_at_hkt": "2026-12-16T07:08:53+08:00",
+  "retrieved_at_utc": "2026-12-15T23:08:53Z",
   "hkjc_track": {
     "surface": "TURF",
     "course": "C",
@@ -26,12 +26,12 @@
       "8": "GOOD",
       "9": "GOOD"
     },
-    "rail_bias_note": "HKJC racecard lists the \"C\" Course for races 1-9."
+    "rail_bias_note": "HKJC racecard lists the \"C\" Course for races 1-9. HKJC starter list (Final Version, data as at 11:30 on 15 Dec 2026) header: Turf (\"C\" Course - Worked Back)."
   },
   "hko_weather": {
     "station": "Happy Valley",
-    "temp_c": 21.0,
-    "humidity_pct": 76.0,
+    "temp_c": 20.0,
+    "humidity_pct": 75.0,
     "rain_mm_last_1h": 0.0,
     "rain_mm_24h": null,
     "wind_dir": "East to northeast force 4 to 5, occasionally force 6 offshore and on high ground at first. North force 4 later.",
@@ -39,7 +39,7 @@
     "active_warnings": [],
     "rain_risk_level": "LOW",
     "downgrade_risk_flag": false,
-    "forecast_through_last_race": "HKO local forecast (2026-12-16T01:45:00+08:00): Mainly cloudy with one or two rain patches. Temperatures will linger around 20, 21 degrees at first and fall gradually later. Temperatures in the urban areas will be about 17 degrees at night, and a few degrees lower in the New Territories. Moderate to fresh east to northeasterly winds, occasionally strong offshore and on high ground at first. Becoming moderate northerlies later. 9-day forecast for 2026-12-16: Mainly cloudy with one or two rain patches. Cool at night. Wind: East to northeast force 4 to 5, occasionally force 6 offshore and on high ground at first. North force 4 later. Probability of Significant Rain (PSR): Low. Active warnings: none."
+    "forecast_through_last_race": "HKO local forecast (2026-12-16T06:45:00+08:00): Mainly cloudy with one or two rain patches. Temperatures will linger around 20 degrees at first, falling gradually later to a minimum of about 17 degrees in the urban areas at night, and a few degrees lower in the New Territories. Moderate to fresh east to northeasterly winds, occasionally strong offshore and on high ground at first. Becoming moderate northerlies later. 9-day forecast for 2026-12-16: Mainly cloudy with one or two rain patches. Cool at night. Wind: East to northeast force 4 to 5, occasionally force 6 offshore and on high ground at first. North force 4 later. Probability of Significant Rain (PSR): Low. Active warnings: none."
   },
   "sources": [
     "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/16&Racecourse=HV&RaceNo=1",
@@ -55,14 +55,15 @@
     "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?lang=en&dataType=warnsum",
     "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?lang=en&dataType=flw",
     "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?lang=en&dataType=fnd",
-    "https://data.weather.gov.hk/weatherAPI/opendata/hourlyRainfall.php?lang=en"
+    "https://data.weather.gov.hk/weatherAPI/opendata/hourlyRainfall.php?lang=en",
+    "https://racing.hkjc.com/racing/content/PDF/RaceCard/20261216_starter_all.pdf"
   ],
   "notes": [
     "Going/course are taken from the HKJC racecard race headers; if the meeting has not been raced yet this is the going HKJC currently publishes (declared/preliminary), and HKJC may change it on race day.",
     "Penetrometer: not found on any HKJC racecard page fetched; set to null (not published at retrieval time).",
     "GoingStick/Clegg Hammer, irrigation/watering amount, and going-change info: not published on the HKJC racecard pages fetched; set to null.",
-    "Relative humidity is HKO's Hong Kong Observatory reading (2026-12-16T01:00:00+08:00); HKO publishes no Happy Valley-specific humidity.",
-    "rain_mm_last_1h = HKO hourlyRainfall AWS Happy Valley (RF027), obsTime 2026-12-16T01:30:00+08:00.",
+    "Relative humidity is HKO's Hong Kong Observatory reading (2026-12-16T07:00:00+08:00); HKO publishes no Happy Valley-specific humidity.",
+    "rain_mm_last_1h = HKO hourlyRainfall AWS Happy Valley (RF027), obsTime 2026-12-16T06:45:00+08:00.",
     "rain_mm_24h: HKO open data (rhrread/hourlyRainfall) publishes no past-24h rainfall total for this station; set to null.",
     "rain_risk_level=LOW, downgrade_risk_flag=false derived from: HKO PSR 'Low' for 2026-12-16, active warnings (0), forecast text, and last-hour rain 0.0 mm. Rule: HIGH if rainstorm/thunderstorm/TC warning or PSR>=Medium High; MODERATE if PSR Medium or showers/heavy rain wording or >=2 mm/h; LOW if PSR Low/Medium Low or rain-patch wording; else NONE. Flag true for MODERATE/HIGH.",
     "wind_kmh null: HKO publishes forecast wind as Beaufort force text, not numeric km/h; wind_dir is the HKO 9-day forecast wind text.",
