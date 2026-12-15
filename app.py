@@ -1714,6 +1714,28 @@ with tab1:
     def _cached_hko_weather(_venue_name: str):
         return fetch_live_track_weather(_venue_name)
 
+    @st.cache_data(ttl=300, show_spinner=False)
+    def _cached_weather_track_bot(_m_date: str, _venue_name: str):
+        try:
+            from bot_feeds_import import load_weather_track_feed
+            return load_weather_track_feed(_m_date, _venue_name)
+        except Exception:
+            return None
+
+    _wt_bot = None if is_results_mode else _cached_weather_track_bot(str(meeting.get('date') or ''), str(meeting.get('venue') or ''))
+    _cond_sub_parts = []
+    if _wt_bot:
+        if _wt_bot.get("penetrometer") is not None:
+            _cond_sub_parts.append(f"Pen: {_wt_bot['penetrometer']:.2f}")
+        _rr = str(_wt_bot.get("rain_risk_level") or "").upper()
+        if _wt_bot.get("downgrade_risk_flag"):
+            _cond_sub_parts.append(f"⚠️ Rain Risk: {_rr or 'MODERATE'}")
+        elif _rr:
+            _cond_sub_parts.append(f"Rain Risk: {_rr}")
+    if _cond_sub_parts:
+        _sub_c = "#fde047" if (_wt_bot and _wt_bot.get("downgrade_risk_flag")) else "#94a3b8"
+        cond_label = f"{cond_label}<br><span style='font-size:0.74rem; color:{_sub_c};'>{' · '.join(_cond_sub_parts)}</span>"
+
     if is_results_mode:
         weather_tile_cls = "border-accent-blue"
         weather_label_txt = "Weather"
@@ -1721,10 +1743,23 @@ with tab1:
         weather_tile_html = f'<div class="tech-panel {weather_tile_cls}"><div class="data-label" style="color:#38bdf8; font-weight:800;">{weather_label_txt}</div><div class="data-value" style="color:#ffffff; font-weight:800; font-size:0.96rem; line-height:1.25;">{weather_html}</div></div>'
     else:
         _wx = _cached_hko_weather(str(meeting.get('venue') or ''))
-        weather_tile_cls = "border-accent-gold" if _wx.get("is_wet_or_warn") else "border-accent-blue"
+        if (not _wx.get("ok")) and _wt_bot:
+            _t_str = f"{int(round(_wt_bot['temp_c']))}°C" if _wt_bot.get("temp_c") is not None else ""
+            _r_val = _wt_bot.get("rain_mm_last_1h")
+            _r_str = f"{_r_val:.1f}mm/h" if (_r_val is not None and _r_val > 0) else "Dry"
+            _h_str = f"{int(round(_wt_bot['humidity_pct']))}% RH" if _wt_bot.get("humidity_pct") is not None else ""
+            _wx = {
+                "ok": True,
+                "station": _wt_bot.get("station") or str(meeting.get("venue") or "Hong Kong"),
+                "headline": " · ".join(p for p in [f"🌤️ {_t_str}" if _t_str else "", _r_str] if p) or "Weather Bot Live",
+                "subline": " · ".join(p for p in [_h_str, f"Rain Risk: {_wt_bot.get('rain_risk_level', 'LOW')}", "Weather Bot"] if p),
+                "is_wet_or_warn": bool(_wt_bot.get("downgrade_risk_flag") or _wt_bot.get("active_warnings")),
+            }
+        _wx_warn_or_wet = bool(_wx.get("is_wet_or_warn") or (_wt_bot and _wt_bot.get("downgrade_risk_flag")))
+        weather_tile_cls = "border-accent-gold" if _wx_warn_or_wet else "border-accent-blue"
         _wx_station = _wx.get('station', 'Hong Kong')
         weather_label_txt = f"Track Weather ({_wx_station}) ↗"
-        _sub_col = "#fde047" if _wx.get("is_wet_or_warn") else "#94a3b8"
+        _sub_col = "#fde047" if _wx_warn_or_wet else "#94a3b8"
         weather_html = f"{_wx.get('headline')}<br><span style='font-size:0.74rem; color:{_sub_col};'>{_wx.get('subline')}</span>"
         _wx_query = "Happy+Valley+Hong+Kong+weather" if "happy valley" in _wx_station.lower() else "Sha+Tin+Hong+Kong+weather"
         _wx_url = f"https://www.google.com/search?q={_wx_query}"

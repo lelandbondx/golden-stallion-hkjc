@@ -624,6 +624,66 @@ class TestBotFeedsImport(unittest.TestCase):
         self.assertNotIn("early_pos", run)
         self.assertNotIn("ground_saved_score", run)
 
+    def test_23_load_weather_track_feed_validates_checksum_and_fields(self):
+        """Weather & Track Bot feed validates SHA-256 checksums, parses penetrometer/rain risk, and fails safe on mismatch."""
+        payload = {
+            "schema_version": "1.0",
+            "bot": "weather_track",
+            "meeting_date": "2026-12-16",
+            "venue": "HV",
+            "venue_name": "Happy Valley",
+            "retrieved_at_hkt": "2026-12-16T07:00:00+08:00",
+            "hkjc_track": {
+                "course": "C",
+                "official_going_turf": "GOOD",
+                "penetrometer": 2.74,
+            },
+            "hko_weather": {
+                "station": "Happy Valley",
+                "temp_c": 21.0,
+                "humidity_pct": 76.0,
+                "rain_mm_last_1h": 0.0,
+                "rain_risk_level": "LOW",
+                "downgrade_risk_flag": False,
+                "active_warnings": [],
+            },
+        }
+        import hashlib
+        raw_meeting = json.dumps(payload).encode("utf-8")
+        good_sha = hashlib.sha256(raw_meeting).hexdigest()
+        manifest = {
+            "schema_version": "1.0",
+            "feed": "weather_track",
+            "status": "ok",
+            "sha256": {"2026-12-16_HV.json": good_sha},
+        }
+        raw_manifest = json.dumps(manifest).encode("utf-8")
+
+        def _ok_transport(folder: str, relpath: str) -> bytes:
+            if folder == "weather_track" and relpath == "manifest.json":
+                return raw_manifest
+            if folder == "weather_track" and relpath == "2026-12-16_HV.json":
+                return raw_meeting
+            raise FileNotFoundError(relpath)
+
+        res = bfi.load_weather_track_feed("2026-12-16", "Happy Valley", cache_dir=self.cache_dir, transport=_ok_transport)
+        self.assertIsNotNone(res)
+        self.assertTrue(res["ok"])
+        self.assertEqual(res["course"], "C")
+        self.assertEqual(res["official_going_turf"], "GOOD")
+        self.assertAlmostEqual(res["penetrometer"], 2.74, places=2)
+        self.assertEqual(res["rain_risk_level"], "LOW")
+        self.assertFalse(res["downgrade_risk_flag"])
+
+        # Corrupted checksum must fail safe and return None (with fresh cache dir)
+        bad_manifest = json.dumps({**manifest, "sha256": {"2026-12-16_HV.json": "0" * 64}}).encode("utf-8")
+        def _bad_transport(folder: str, relpath: str) -> bytes:
+            return bad_manifest if relpath == "manifest.json" else raw_meeting
+
+        with tempfile.TemporaryDirectory() as empty_cache:
+            res_bad = bfi.load_weather_track_feed("2026-12-16", "HV", cache_dir=empty_cache, transport=_bad_transport)
+            self.assertIsNone(res_bad)
+
 
 if __name__ == "__main__":
     unittest.main()

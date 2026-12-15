@@ -1868,3 +1868,101 @@ def load_steward_prerace_health_risks(
         if info["name"]:
             flagged[info["name"]] = info
     return flagged
+
+
+def load_weather_track_feed(
+    meeting_date: Optional[str],
+    venue: Optional[str],
+    cache_dir: Optional[str] = None,
+    transport: Optional[Callable[[str, str], bytes]] = None,
+    timeout_s: float = 4.0,
+) -> Optional[dict[str, Any]]:
+    """
+    Read-only, SHA-256 checksum-validated loader for `data/weather_track/` on `trial-data`.
+    Returns normalized HKJC track (going, course, penetrometer) + HKO weather (temp, humidity,
+    last-1h rain, rain_risk_level, downgrade_risk_flag, active_warnings) telemetry, or None if unavailable.
+    Never mutates model formulas, rankings, or stakes.
+    """
+    if not meeting_date:
+        return None
+    iso_date = normalize_date(meeting_date)
+    if not iso_date:
+        return None
+    v_str = str(venue or "").upper()
+    v_code = "HV" if ("VALLEY" in v_str or v_str == "HV") else "ST"
+    target_rel = f"{iso_date}_{v_code}.json"
+
+    cache_root = get_bot_feeds_cache_dir(cache_dir)
+    local_dir = os.path.join(cache_root, "weather_track")
+    local_target = os.path.join(local_dir, target_rel)
+    payload = None
+
+    # Reuse fresh local cache (< 10 min) when using live HTTP transport
+    if transport is None and os.path.exists(local_target):
+        try:
+            if (time.time() - os.path.getmtime(local_target)) < 600:
+                with open(local_target, "r", encoding="utf-8") as f:
+                    payload = json.load(f)
+        except Exception:
+            payload = None
+
+    if payload is None:
+        fetch_fn = transport or _default_http_transport(get_bot_feeds_ref(), timeout_s)
+        try:
+            man_bytes = fetch_fn("weather_track", "manifest.json")
+            manifest = json.loads(man_bytes.decode("utf-8"))
+            if not isinstance(manifest, dict) or manifest.get("status") != "ok":
+                return None
+            sha_map = manifest.get("sha256") or {}
+
+            chosen_rel = target_rel if target_rel in sha_map else "latest.json"
+            raw_bytes = fetch_fn("weather_track", chosen_rel)
+            if chosen_rel in sha_map:
+                _validate_checksum(chosen_rel, raw_bytes, sha_map)
+            parsed = json.loads(raw_bytes.decode("utf-8"))
+            if not isinstance(parsed, dict):
+                return None
+            # Verify date & venue match when loaded from latest.json
+            p_date = normalize_date(parsed.get("meeting_date"))
+            p_venue = normalize_venue(parsed.get("venue") or parsed.get("venue_name"))
+            if p_date != iso_date or p_venue != v_code:
+                return None
+            payload = parsed
+            try:
+                _atomic_write_bytes(local_target, raw_bytes)
+            except Exception:
+                pass
+        except Exception:
+            if os.path.exists(local_target):
+                try:
+                    with open(local_target, "r", encoding="utf-8") as f:
+                        payload = json.load(f)
+                except Exception:
+                    payload = None
+
+    if not isinstance(payload, dict):
+        return None
+
+    trk = payload.get("hkjc_track") or {}
+    wx = payload.get("hko_weather") or {}
+    return {
+        "ok": True,
+        "meeting_date": iso_date,
+        "venue": v_code,
+        "venue_name": payload.get("venue_name") or ("Happy Valley" if v_code == "HV" else "Sha Tin"),
+        "retrieved_at_hkt": payload.get("retrieved_at_hkt"),
+        "course": clean_val(trk.get("course")),
+        "official_going_turf": clean_val(trk.get("official_going_turf")),
+        "official_going_awt": clean_val(trk.get("official_going_awt")),
+        "penetrometer": parse_float(trk.get("penetrometer")),
+        "going_stick": parse_float(trk.get("going_stick")),
+        "going_changed_from": clean_val(trk.get("going_changed_from")),
+        "station": clean_val(wx.get("station")) or ("Happy Valley" if v_code == "HV" else "Sha Tin"),
+        "temp_c": parse_float(wx.get("temp_c")),
+        "humidity_pct": parse_float(wx.get("humidity_pct")),
+        "rain_mm_last_1h": parse_float(wx.get("rain_mm_last_1h")),
+        "rain_risk_level": (clean_val(wx.get("rain_risk_level")) or "NONE").upper(),
+        "downgrade_risk_flag": bool(wx.get("downgrade_risk_flag", False)),
+        "active_warnings": [str(w) for w in (wx.get("active_warnings") or []) if str(w).strip()],
+        "forecast_through_last_race": clean_val(wx.get("forecast_through_last_race")) or "",
+    }
