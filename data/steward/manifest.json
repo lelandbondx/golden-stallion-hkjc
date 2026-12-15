@@ -2,8 +2,8 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-15T20:53:10+08:00",
-  "run_time_utc": "2026-12-15T12:53:10+00:00",
+  "run_time_hkt": "2026-12-16T01:39:25+08:00",
+  "run_time_utc": "2026-12-15T17:39:25+00:00",
   "source_last_run": "2026-12-15T04:53:03-08:00",
   "row_counts": {
     "records.jsonl": 617,
@@ -24,7 +24,18 @@
     "meetings/ST-20261129.json": 1,
     "meetings/ST-20261206.json": 1,
     "meetings/ST-20261213-precheck.json": 1,
-    "meetings/ST-20261213.json": 1
+    "meetings/ST-20261213.json": 1,
+    "prerace/HV-20261202.json": 1,
+    "prerace/HV-20261202.csv": 126,
+    "prerace/ST-20261206.json": 1,
+    "prerace/ST-20261206.csv": 163,
+    "prerace/HV-20261209.json": 1,
+    "prerace/HV-20261209.csv": 123,
+    "prerace/ST-20261213.json": 1,
+    "prerace/ST-20261213.csv": 143,
+    "prerace/HV-20261216.json": 1,
+    "prerace/HV-20261216.csv": 126,
+    "prerace/README.md": 1
   },
   "meetings_covered": [
     {
@@ -966,9 +977,25 @@
     "meetings/ST-20261129.json": "b1632714c09e0e5a0611a052e6a4ef5e3e10bc22e463c9213f346755053118cc",
     "meetings/ST-20261206.json": "883c8b79c632b008c2678510fb84b0456f7ac361a0e855c081a7fb13f54db118",
     "meetings/ST-20261213-precheck.json": "94abbaef5ebae67224a819999b097cf06a28a1e32e7b01b5077ef9f0feb0f4d1",
-    "meetings/ST-20261213.json": "e03ff694ee20765bccf7edbfcaf3febf78c6fec46918e7bd98c907869c82e31d"
+    "meetings/ST-20261213.json": "e03ff694ee20765bccf7edbfcaf3febf78c6fec46918e7bd98c907869c82e31d",
+    "prerace/HV-20261202.json": "bc6ee6eaa2a5936d1efc073777293e77ad55013dbc9b9d950641643dfea7ef05",
+    "prerace/HV-20261202.csv": "f7b1691e5f0fcca678bac5ec5ab43992fcd22963795ca3b665d3ff60bac9a890",
+    "prerace/ST-20261206.json": "ece02636c5bc716b8e18fc4b0a44e48971d76cb54c1e51468ff2c58caf6c2fce",
+    "prerace/ST-20261206.csv": "ba63bdfaa7dc264e315972022c02913bcbae7958411767984a3cb574815bf198",
+    "prerace/HV-20261209.json": "7c1a73c62deef006fbb4f3103b84e24eb1f1ebb415f8742482980f034855710c",
+    "prerace/HV-20261209.csv": "2aaf5f404c878b936b4ff276df20024546eef51cd863684ab73f8534deb30ad1",
+    "prerace/ST-20261213.json": "25158abbd8b7b316286101ea2d7ac9cd953780751f52fb55eb27f49d0fb0ad93",
+    "prerace/ST-20261213.csv": "df86bf6f433f51a08d44ac1b274d1904bff58cc4d274b052bad122c803581333",
+    "prerace/HV-20261216.json": "5624e6086eaa68fc59bad04be316ecef5d7c90e73b96f46ffdab52072bfe866a",
+    "prerace/HV-20261216.csv": "b7c931cb5edb5fa499c6b642aa3b4c74f8054ea11f69fd048419a42989c321f2",
+    "prerace/README.md": "3b6595db130f0470e231681c7e7f06e1c217557fc455b796e7ba7458051b462c"
   },
   "repo": "lelandbondx/golden-stallion-hkjc",
   "branch": "trial-data",
-  "remote_folder": "data/steward"
+  "remote_folder": "data/steward",
+  "git": {
+    "branch": "trial-data",
+    "base_commit": "e1610b61",
+    "note": "manifest-only correction: prerace/ entries (HV-20261202, ST-20261206, HV-20261209, ST-20261213, HV-20261216, README.md) restored; race-morning sweep 2026-12-15 09:26-10:00 PT found no change to HV-20261216 runners, changes page or vet pages; data files unchanged"
+  }
 }
