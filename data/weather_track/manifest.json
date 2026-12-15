@@ -2,15 +2,15 @@
   "schema_version": "1.0",
   "feed": "weather_track",
   "status": "ok",
-  "run_time_hkt": "2026-12-16T01:52:34+08:00",
-  "run_time_utc": "2026-12-15T17:52:34Z",
+  "run_time_hkt": "2026-12-16T07:10:08+08:00",
+  "run_time_utc": "2026-12-15T23:10:08Z",
   "latest_meeting": "2026-12-16_HV",
   "row_counts": {
-    "history.csv": 1
+    "history.csv": 2
   },
   "sha256": {
-    "2026-12-16_HV.json": "e0c1e4fe5b007452e2497d56983c091afb14d66b44494a0cc56b7b5d88be48fd",
-    "history.csv": "3b75b19f381131bb3fbec2ec771b5f7ecc31551d29a2e7d026535faeaa7c0855",
-    "latest.json": "e0c1e4fe5b007452e2497d56983c091afb14d66b44494a0cc56b7b5d88be48fd"
+    "2026-12-16_HV.json": "24c385fcc5614b7af14c54ba9a181fc8feb2615d93386a11f10062a08d6429fb",
+    "history.csv": "b7c6923adab4851069be6fc28f29852d3cbb706d09c9cc0e0e2b68887ab9b3dc",
+    "latest.json": "24c385fcc5614b7af14c54ba9a181fc8feb2615d93386a11f10062a08d6429fb"
   }
 }
