@@ -29,3 +29,9 @@ From the 2026-12-06 ST build, `data/grok_bot/` is a one-to-one mirror of the can
 ## Mirror note 2026-12-06 (post-meeting)
 
 - `2026-12-06_ST` now mirrors grok_rising's post-meeting file (120 rows), replacing the pre-race version (145 rows), which stays in git history. Rows with empty `race_no` follow grok_rising's schema addendum 2026-12-07. No columns change.
+
+## Mirror note 2026-12-14
+
+- `2026-12-09_HV` now mirrors grok_rising's post-meeting file (116 rows), replacing the pre-race version (117 rows), which stays in git history. In it, the trip_excuse and trial rows for Turin Champions, Looking Bright and Danica's Choice are copied exactly as grok_rising has them (verified=true).
+- `2026-12-13_ST` added (113 rows, post-meeting) and `2026-12-16_HV` added (108 rows, pre-race), both copied unchanged from grok_rising.
+- `data/grok_bot/` is again a one-to-one mirror of every meeting in `data/grok_rising/` (869 rows over 11 meetings; 0 diffs on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). No columns change.
