@@ -3,12 +3,12 @@ name: Auto-Update Horse Database
 on:
   schedule:
     # Run four times daily (HKT = UTC+8):
-    # - 01:30 UTC (09:30 HKT) morning declaration & vet refresh
-    # - 04:00 UTC (12:00 HKT) midday vet/gear/trial freeze window
-    # - 07:00 UTC (15:00 HKT) afternoon pre-meeting update (before 16:30 HKT guard)
+    # - 01:30 UTC (09:30 HKT) morning declaration, vet, trial & live odds refresh
+    # - 03:40 UTC (11:40 HKT) final pre-lock refresh AFTER all 6 Grok bots (Trial 06:00, Weather 11:00, Steward 11:15, Rising 11:25, Bot 11:30) and BEFORE the 12:00 HKT race-day freeze guard
+    # - 07:00 UTC (15:00 HKT) non-race-day afternoon refresh (skipped on race days by 12:00-23:59 HKT guard)
     # - 10:00 UTC (18:00 HKT) overnight baseline on non-race days (skipped on race days by guard)
     - cron: '30 1 * * *'
-    - cron: '0 4 * * *'
+    - cron: '40 3 * * *'
     - cron: '0 7 * * *'
     - cron: '0 10 * * *'
   workflow_dispatch: # Allow manual trigger from GitHub UI
