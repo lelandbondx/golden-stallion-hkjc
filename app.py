@@ -126,6 +126,76 @@ def get_hero_banner_b64():
     return ""
 
 
+@st.cache_data
+def get_royal_bg_b64():
+    bg_filename = "silks_royal_bg.jpg"
+    candidates = [
+        bg_filename,
+        os.path.join(os.path.dirname(__file__), bg_filename),
+        os.path.join("data", bg_filename),
+    ]
+    for path in candidates:
+        if os.path.exists(path):
+            try:
+                with open(path, "rb") as f:
+                    return base64.b64encode(f.read()).decode("utf-8")
+            except Exception:
+                pass
+    return ""
+
+
+def _build_royal_silk_bg_css() -> str:
+    """Return shared CSS for Option G royal powder-blue, crimson, and gold silk background."""
+    bg_b64 = get_royal_bg_b64()
+    if bg_b64:
+        before_bg = (
+            "background-image: "
+            "linear-gradient(180deg, rgba(16, 26, 40, 0.22) 0%, rgba(16, 12, 22, 0.20) 52%, rgba(16, 4, 9, 0.28) 100%), "
+            f'url("data:image/jpeg;base64,{bg_b64}"); '
+            "background-size: cover; "
+            "background-position: center center; "
+            "background-repeat: no-repeat;"
+        )
+    else:
+        before_bg = "background: transparent;"
+
+    return (
+        "html, body, .stApp { "
+        "background: linear-gradient(180deg, #829ba9 0%, #8da1b0 25%, #92b0c0 50%, #797781 68%, #3f0e19 85%, #2e0a12 100%) !important; "
+        "background-color: #2e0a12 !important; "
+        "color: #ffffff !important; "
+        "} "
+        ".stApp::before { "
+        'content: ""; '
+        "position: fixed; "
+        "inset: 0; "
+        "z-index: 0; "
+        "pointer-events: none; "
+        f"{before_bg} "
+        "will-change: transform; "
+        "} "
+        "@media (min-width: 769px) { "
+        ".stApp::before { "
+        "width: min(100vw, 560px); "
+        "left: 50%; "
+        "right: auto; "
+        "transform: translateX(-50%); "
+        "-webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.85) 14%, #000 26%, #000 74%, rgba(0,0,0,0.85) 86%, transparent 100%); "
+        "mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.85) 14%, #000 26%, #000 74%, rgba(0,0,0,0.85) 86%, transparent 100%); "
+        "} "
+        "} "
+        "[data-testid=\"stAppViewContainer\"], "
+        "[data-testid=\"stAppViewContainer\"] > .main, "
+        "[data-testid=\"stHeader\"], "
+        ".block-container, "
+        "[data-testid=\"stMainBlockContainer\"] { "
+        "position: relative; "
+        "z-index: 1; "
+        "background: transparent !important; "
+        "}"
+    )
+
+
 # --- VIP PASSWORD GATE (Pure UI presentation layer; zero effect on AI predictions or health checks) ---
 def _enforce_vip_access_gate():
     if st.session_state.get("silks_vip_authenticated", False):
@@ -147,14 +217,12 @@ def _enforce_vip_access_gate():
         if _b64 else ""
     )
 
+    _royal_css = _build_royal_silk_bg_css()
     st.markdown(
         clean_html(f"""
         <style>
             @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;600;700&display=swap');
-            html, body, .stApp, [data-testid="stAppViewContainer"] {{
-                background: radial-gradient(circle at top center, #3b0714 0%, #140308 55%, #070204 100%) !important;
-                color: #f8fafc !important;
-            }}
+            {_royal_css}
             header[data-testid="stHeader"], #MainMenu, footer, [data-testid="stToolbar"] {{
                 display: none !important;
             }}
@@ -332,49 +400,49 @@ def render_hero_banner(overlay_data=None):
 # --- PAUSE SWITCH ---
 APP_PAUSED = False
 if APP_PAUSED:
-    st.markdown("""
+    st.markdown(f"""
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;500;600;700&display=swap');
-        .hero-chinese-subtitle {
+        .hero-chinese-subtitle {{
             font-family: 'Montserrat', 'Inter', sans-serif;
             font-size: 1.45rem;
             font-weight: 800;
-            color: #38bdf8 !important;
+            color: #fef08a !important;
             text-align: center;
             letter-spacing: 5px;
-            margin-top: 8px;
-            margin-bottom: 24px;
-            text-shadow: 0 2px 10px rgba(0,0,0,0.9), 0 0 15px rgba(56, 189, 248, 0.4);
-        }
-        .stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] { 
-            background: radial-gradient(circle at 50% 8%, #780d1a 0%, #520812 50%, #35040a 100%) !important;
-            background-color: #520812 !important;
-            color: #ffffff; 
-        }
-        [data-testid="stMain"] {
+            margin: 8px auto 24px auto;
+            padding: 6px 20px;
+            width: fit-content;
+            border-radius: 999px;
+            background: rgba(20, 5, 11, 0.72);
+            border: 1px solid rgba(250, 204, 21, 0.45);
+            text-shadow: 0 2px 10px rgba(0,0,0,0.9), 0 0 15px rgba(250, 204, 21, 0.25);
+        }}
+        {_build_royal_silk_bg_css()}
+        [data-testid="stMain"] {{
             display: flex !important;
             flex-direction: column !important;
             align-items: center !important;
             width: 100% !important;
-        }
-        .block-container, [data-testid="stMainBlockContainer"] {
+        }}
+        .block-container, [data-testid="stMainBlockContainer"] {{
             padding-top: 0.5rem !important;
             max-width: 1300px !important;
             width: 100% !important;
             margin: 0 auto !important;
-        }
-        .banner-outer-hero {
+        }}
+        .banner-outer-hero {{
             display: flex !important;
             justify-content: center !important;
             align-items: center !important;
             width: 100% !important;
             margin: 0 auto 8px auto !important;
             text-align: center !important;
-        }
-        .banner-hero-img {
+        }}
+        .banner-hero-img {{
             border-radius: 16px !important;
-            border: 2.5px solid #38bdf8 !important;
-            box-shadow: 0 14px 40px rgba(0, 0, 0, 0.65), 0 0 25px rgba(56, 189, 248, 0.35) !important;
+            border: 2.5px solid #facc15 !important;
+            box-shadow: 0 14px 40px rgba(0, 0, 0, 0.65), 0 0 25px rgba(165, 216, 255, 0.35) !important;
             width: 100% !important;
             max-width: 1200px !important;
             height: auto !important;
@@ -383,7 +451,7 @@ if APP_PAUSED:
             display: block !important;
             object-fit: cover !important;
             object-position: center 35% !important;
-        }
+        }}
     </style>
     """, unsafe_allow_html=True)
     render_hero_banner()
@@ -394,7 +462,7 @@ if APP_PAUSED:
 # Mobile-safe live odds refresh every 60 seconds (keeps session warm without choking mobile WebSockets)
 st_autorefresh(interval=60000, key="hkjc_live_refresh_pulse")
 
-# CSS Injection for Chinese-Friendly Ruby/Gold 3D UI
+# CSS Injection for Royal Powder Blue, Imperial Crimson & Gold Chinese Silk UI
 st.markdown("""
 <style>
     /* Suppress Streamlit's dimming/greying out during background refresh */
@@ -424,11 +492,43 @@ st.markdown("""
         color: #ffffff;
     }
     
-    /* Imperial Crimson Institutional Canvas */
-    .stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] { 
-        background: radial-gradient(circle at 50% 8%, #780d1a 0%, #520812 50%, #35040a 100%) !important;
-        background-color: #520812 !important;
-        color: #ffffff !important; 
+    /* Option G: Royal Powder-Blue, Crimson & Gold Chinese Silk Canvas */
+    __ROYAL_SILK_BG_CSS__
+
+    /* Ensure bare Streamlit controls/captions stay razor-sharp over powder-blue top silk */
+    [data-testid="stWidgetLabel"] p {
+        display: inline-block;
+        background: rgba(18, 5, 11, 0.72);
+        padding: 3px 10px;
+        border-radius: 7px;
+        border: 1px solid rgba(165, 216, 255, 0.35);
+        color: #e0f2fe !important;
+        font-weight: 800 !important;
+    }
+    div[data-baseweb="select"] > div {
+        background: rgba(20, 6, 12, 0.90) !important;
+        border: 1.5px solid rgba(250, 204, 21, 0.62) !important;
+        border-radius: 10px !important;
+        color: #ffffff !important;
+    }
+    [data-testid="stCaptionContainer"] p {
+        display: inline-block;
+        background: rgba(18, 5, 11, 0.72);
+        padding: 4px 10px;
+        border-radius: 8px;
+        border: 1px solid rgba(165, 216, 255, 0.25);
+        color: #e2e8f0 !important;
+    }
+    div.stButton > button {
+        background: linear-gradient(145deg, rgba(44, 8, 18, 0.94), rgba(14, 18, 30, 0.96)) !important;
+        border: 1.5px solid rgba(250, 204, 21, 0.72) !important;
+        color: #fef08a !important;
+        font-weight: 800 !important;
+        border-radius: 10px !important;
+    }
+    div.stButton > button:hover {
+        border-color: #a5d8ff !important;
+        box-shadow: 0 0 14px rgba(165, 216, 255, 0.35) !important;
     }
     
     /* Center the main container in the viewport */
@@ -1000,14 +1100,18 @@ st.markdown("""
     /* Chinese Subtitle under Banner */
     .hero-chinese-subtitle {
         font-family: 'Montserrat', 'Inter', sans-serif;
-        font-size: 1.45rem;
-        color: #38bdf8 !important;
+        font-size: 1.38rem;
+        color: #fef08a !important;
         text-align: center;
-        letter-spacing: 5px;
-        margin-top: 8px;
-        margin-bottom: 24px;
+        letter-spacing: 4.5px;
+        margin: 6px auto 20px auto;
+        padding: 6px 20px;
+        width: fit-content;
+        border-radius: 999px;
+        background: rgba(20, 5, 11, 0.72);
+        border: 1px solid rgba(250, 204, 21, 0.45);
         font-weight: 800;
-        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9), 0 0 15px rgba(56, 189, 248, 0.4);
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.92), 0 0 14px rgba(165, 216, 255, 0.25);
     }
     
     /* Responsive adjustments for mobile and tablets */
@@ -1119,7 +1223,15 @@ st.markdown("""
     }
     
     /* Elegant Tabs */
-    .stTabs [data-baseweb="tab-list"] { gap: 10px; border-bottom: 2px solid rgba(56, 189, 248, 0.3); }
+    .stTabs [data-baseweb="tab-list"] {
+        gap: 10px;
+        border-bottom: 2px solid rgba(250, 204, 21, 0.42);
+        background: rgba(18, 5, 11, 0.76);
+        backdrop-filter: blur(8px);
+        padding: 5px 12px;
+        border-radius: 12px;
+        border: 1px solid rgba(165, 216, 255, 0.35);
+    }
     .stTabs [data-baseweb="tab"] {
         font-family: 'Montserrat', sans-serif;
         font-weight: 800;
@@ -1128,9 +1240,9 @@ st.markdown("""
         color: #e2e8f0;
     }
     .stTabs [aria-selected="true"] { 
-        color: #38bdf8 !important; 
-        border-bottom-color: #38bdf8 !important; 
-        text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+        color: #fef08a !important; 
+        border-bottom-color: #facc15 !important; 
+        text-shadow: 0 0 10px rgba(250, 204, 21, 0.45);
     }
 
     /* Official HKJC Horse Profile Direct Links */
@@ -1221,7 +1333,7 @@ st.markdown("""
         margin-right: 3px;
     }
 </style>
-""", unsafe_allow_html=True)
+""".replace("__ROYAL_SILK_BG_CSS__", _build_royal_silk_bg_css()), unsafe_allow_html=True)
 
 # Top Banner Placeholder (populated with dynamic meeting & bot telemetry below)
 hero_banner_slot = st.empty()
