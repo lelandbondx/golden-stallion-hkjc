@@ -1966,3 +1966,59 @@ def load_weather_track_feed(
         "active_warnings": [str(w) for w in (wx.get("active_warnings") or []) if str(w).strip()],
         "forecast_through_last_race": clean_val(wx.get("forecast_through_last_race")) or "",
     }
+
+
+OFFICIAL_HKJC_GOINGS = frozenset(
+    {
+        "FIRM",
+        "GOOD TO FIRM",
+        "GOOD",
+        "GOOD TO YIELDING",
+        "YIELDING",
+        "YIELDING TO SOFT",
+        "SOFT",
+        "HEAVY",
+        "FAST",
+        "WET FAST",
+        "WET SLOW",
+        "SLOW",
+        "SEALED",
+        "NORMAL WATERING",
+    }
+)
+
+
+def resolve_official_race_going(
+    race: Optional[dict[str, Any]],
+    meeting: Optional[dict[str, Any]],
+    weather_track_feed: Optional[dict[str, Any]] = None,
+) -> str:
+    """
+    Resolve the authoritative official HKJC going string for a race.
+    Uses SHA-256-verified Weather & Track Bot official going when valid and matching
+    the race's surface (Turf vs AWT), falling back cleanly to scraped race/meeting going.
+    On dry days where both report GOOD, returns the exact same string (zero pick churn).
+    """
+    race_d = race if isinstance(race, dict) else {}
+    meeting_d = meeting if isinstance(meeting, dict) else {}
+    base_raw = race_d.get("going") or meeting_d.get("going") or "GOOD"
+    base_going = " ".join(str(base_raw).strip().upper().split()) or "GOOD"
+
+    if not (isinstance(weather_track_feed, dict) and weather_track_feed.get("ok")):
+        return base_going
+
+    track_str = str(race_d.get("track") or race_d.get("class_dist") or "").upper()
+    is_awt = ("ALL WEATHER" in track_str) or ("AWT" in track_str)
+    bot_raw = (
+        weather_track_feed.get("official_going_awt")
+        if is_awt
+        else weather_track_feed.get("official_going_turf")
+    )
+    if not bot_raw:
+        return base_going
+
+    bot_norm = " ".join(str(bot_raw).strip().upper().split())
+    if bot_norm in OFFICIAL_HKJC_GOINGS:
+        return bot_norm
+    return base_going
+

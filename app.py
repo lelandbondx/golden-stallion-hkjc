@@ -1702,14 +1702,6 @@ with tab1:
     first_post_time = races[0].get('time') if races and len(races) > 0 else None
     hkt_fp, est_fp, comb_fp = format_post_time_hkt_est(first_post_time)
 
-    going_display = meeting.get('going') or 'GOOD'
-    course_display = meeting.get('course') or ''
-    if course_display and course_display not in going_display:
-        cond_label = f"{going_display} ({course_display} Course)" if not any(w in course_display.upper() for w in ["COURSE", "TRACK", "AWT"]) else f"{going_display} ({course_display})"
-    else:
-        cond_label = going_display
-    post_label = f"{hkt_fp}<br><span style='font-size:0.80rem; color:#94a3b8;'>({est_fp})</span>" if hkt_fp != "TBD" else "TBD"
-
     @st.cache_data(ttl=300, show_spinner=False)
     def _cached_hko_weather(_venue_name: str):
         return fetch_live_track_weather(_venue_name)
@@ -1722,7 +1714,21 @@ with tab1:
         except Exception:
             return None
 
+    try:
+        from bot_feeds_import import resolve_official_race_going as _resolve_official_race_going
+    except Exception:
+        _resolve_official_race_going = lambda r, m, wt=None: str((r or {}).get("going") or (m or {}).get("going") or "GOOD").strip().upper() or "GOOD"
+
     _wt_bot = None if is_results_mode else _cached_weather_track_bot(str(meeting.get('date') or ''), str(meeting.get('venue') or ''))
+
+    going_display = _resolve_official_race_going(races[0] if races else None, meeting, _wt_bot) if not is_results_mode else (meeting.get('going') or 'GOOD')
+    course_display = meeting.get('course') or (_wt_bot.get('course') if _wt_bot else '') or ''
+    if course_display and course_display not in going_display:
+        cond_label = f"{going_display} ({course_display} Course)" if not any(w in course_display.upper() for w in ["COURSE", "TRACK", "AWT"]) else f"{going_display} ({course_display})"
+    else:
+        cond_label = going_display
+    post_label = f"{hkt_fp}<br><span style='font-size:0.80rem; color:#94a3b8;'>({est_fp})</span>" if hkt_fp != "TBD" else "TBD"
+
     _cond_sub_parts = []
     if _wt_bot:
         if _wt_bot.get("penetrometer") is not None:
@@ -1890,8 +1896,9 @@ with tab1:
         
         # Determine if we should defrost (recalculate) due to scratches or track change
         is_defrost = False
+        resolved_race_going = _resolve_official_race_going(race, meeting, _wt_bot) if not is_results_mode else str(race.get('going', meeting.get('going', 'GOOD'))).strip().upper()
         if frozen_runners is not None and not is_results_mode:
-            live_going = race.get('going', meeting.get('going', 'GOOD'))
+            live_going = resolved_race_going
             frozen_going = frozen_runners[0].get('current_going', 'GOOD') if len(frozen_runners) > 0 else 'GOOD'
             is_defrost = odds_tracker.should_defrost_predictions(frozen_runners, race.get('runners', []), frozen_going, live_going)
             
@@ -2105,7 +2112,7 @@ with tab1:
             elif "Class 5" in class_str: class_int = 5
             elif "Group" in class_str or "G" in class_str: class_int = 0
             
-            race_going = race.get('going', meeting.get('going', 'GOOD'))
+            race_going = resolved_race_going
             probs, df_runners = predict_probabilities(df_runners, venue=meeting.get('venue'), going=race_going, race_date=meeting.get('date'), race_class_int=class_int, track_type=race.get('track', 'TURF'))
         except Exception as e:
             print(f"Prediction Error for race {race.get('race_no')}: {e}")
@@ -2293,7 +2300,7 @@ with tab1:
         
         # Smart Wet Turf & Overseas Surface Adjustments
         race_track_type = str(race.get('track', 'TURF')).upper()
-        is_wet_turf = (str(race_going).upper() in ["YIELDING", "GOOD TO YIELDING", "SOFT", "HEAVY"]) and ("ALL WEATHER" not in race_track_type and "AWT" not in race_track_type)
+        is_wet_turf = (str(race_going).upper() in ["YIELDING", "GOOD TO YIELDING", "YIELDING TO SOFT", "SOFT", "HEAVY"]) and ("ALL WEATHER" not in race_track_type and "AWT" not in race_track_type)
         is_awt_race = ("ALL WEATHER" in race_track_type) or ("AWT" in race_track_type)
         
         on_speed_wet_boost = 0.0
@@ -3432,7 +3439,7 @@ with tab1:
             
             venue_str = meeting.get('venue', 'Sha Tin')
             race_track_type = str(race.get('track', 'TURF')).upper()
-            race_going_type = str(race.get('going', 'GOOD')).upper()
+            race_going_type = _resolve_official_race_going(race, meeting, _wt_bot) if not is_results_mode else str(race.get('going', 'GOOD')).upper()
             
             if "HAPPY VALLEY" in venue_str.upper():
                 target_venue = "Happy Valley Turf Track"

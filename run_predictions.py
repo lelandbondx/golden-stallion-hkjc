@@ -105,6 +105,24 @@ def run():
     except Exception as e:
         print("Warning in merge_bot_features:", e)
 
+    # Load Weather & Track Bot official going telemetry (SHA-256 checksum-validated)
+    weather_track_feed = None
+    try:
+        from bot_feeds_import import load_weather_track_feed, resolve_official_race_going
+        weather_track_feed = load_weather_track_feed(meeting.get("date"), meeting.get("venue"))
+        if weather_track_feed:
+            print(
+                f"[Weather & Track Bot] Turf={weather_track_feed.get('official_going_turf')} | "
+                f"AWT={weather_track_feed.get('official_going_awt')} | "
+                f"Course={weather_track_feed.get('course')} | "
+                f"Pen={weather_track_feed.get('penetrometer')} | "
+                f"RainRisk={weather_track_feed.get('rain_risk_level')} "
+                f"(Downgrade={weather_track_feed.get('downgrade_risk_flag')})"
+            )
+    except Exception as e:
+        print("Warning in load_weather_track_feed:", e)
+        resolve_official_race_going = lambda r, m, wt=None: str((r or {}).get("going") or (m or {}).get("going") or "GOOD").strip().upper() or "GOOD"
+
     # Load precomputed running styles, winning gears, comments, and sectional bursts
     running_styles = {}
     winning_gears = {}
@@ -166,8 +184,9 @@ def run():
         
         # Determine if we should defrost (recalculate) due to scratches or track change
         is_defrost = False
+        resolved_race_going = resolve_official_race_going(race, meeting, weather_track_feed)
         if frozen_runners is not None:
-            live_going = race.get('going', meeting.get('going', 'GOOD'))
+            live_going = resolved_race_going
             frozen_going = frozen_runners[0].get('current_going', 'GOOD') if len(frozen_runners) > 0 else 'GOOD'
             is_defrost = odds_tracker.should_defrost_predictions(frozen_runners, race.get('runners', []), frozen_going, live_going)
             
@@ -216,7 +235,7 @@ def run():
             g_median_rtg = int(round(float(local_rated.median()))) if len(local_rated) > 0 else 115
             df_runners.loc[is_overseas_group_raider & (rtg_num_pre.isna() | (rtg_num_pre <= 55)), 'rtg'] = g_median_rtg
 
-        race_going = race.get('going', meeting.get('going', 'GOOD'))
+        race_going = resolved_race_going
         probs, df_runners = predict_probabilities(df_runners, venue=meeting.get('venue'), going=race_going, race_date=meeting.get('date'), race_class_int=class_int, track_type=race.get('track', 'TURF'))
         
         if 'clean_name' not in df_runners.columns:
@@ -392,7 +411,7 @@ def run():
         
         # Smart Wet Turf & Overseas Surface Adjustments
         race_track_type = str(race.get('track', 'TURF')).upper()
-        is_wet_turf = (str(race_going).upper() in ["YIELDING", "GOOD TO YIELDING", "SOFT", "HEAVY"]) and ("ALL WEATHER" not in race_track_type and "AWT" not in race_track_type)
+        is_wet_turf = (str(race_going).upper() in ["YIELDING", "GOOD TO YIELDING", "YIELDING TO SOFT", "SOFT", "HEAVY"]) and ("ALL WEATHER" not in race_track_type and "AWT" not in race_track_type)
         is_awt_race = ("ALL WEATHER" in race_track_type) or ("AWT" in race_track_type)
         
         on_speed_wet_boost = 0.0

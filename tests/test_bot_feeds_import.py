@@ -684,6 +684,32 @@ class TestBotFeedsImport(unittest.TestCase):
             res_bad = bfi.load_weather_track_feed("2026-12-16", "HV", cache_dir=empty_cache, transport=_bad_transport)
             self.assertIsNone(res_bad)
 
+    def test_24_resolve_official_race_going_surface_and_whitelist(self):
+        meeting = {"date": "2026-12-16", "venue": "Sha Tin", "going": "GOOD"}
+        turf_race = {"race_no": 1, "track": "TURF", "going": "GOOD"}
+        awt_race = {"race_no": 2, "track": "ALL WEATHER TRACK", "going": "GOOD"}
+
+        wt_wet = {
+            "ok": True,
+            "official_going_turf": "Good to Yielding",
+            "official_going_awt": "Wet Slow",
+        }
+        self.assertEqual(bfi.resolve_official_race_going(turf_race, meeting, wt_wet), "GOOD TO YIELDING")
+        self.assertEqual(bfi.resolve_official_race_going(awt_race, meeting, wt_wet), "WET SLOW")
+
+        # AWT race must NOT inherit turf going when official_going_awt is null
+        wt_turf_only = {"ok": True, "official_going_turf": "YIELDING", "official_going_awt": None}
+        self.assertEqual(bfi.resolve_official_race_going(turf_race, meeting, wt_turf_only), "YIELDING")
+        self.assertEqual(bfi.resolve_official_race_going(awt_race, meeting, wt_turf_only), "GOOD")
+
+        # Unrecognized/corrupt going string must be rejected by whitelist
+        wt_junk = {"ok": True, "official_going_turf": "RAINY MAYBE??", "official_going_awt": "MUDDY"}
+        self.assertEqual(bfi.resolve_official_race_going(turf_race, meeting, wt_junk), "GOOD")
+        self.assertEqual(bfi.resolve_official_race_going(awt_race, meeting, wt_junk), "GOOD")
+
+        # Fallback cleanly when feed is None
+        self.assertEqual(bfi.resolve_official_race_going(turf_race, meeting, None), "GOOD")
+
 
 if __name__ == "__main__":
     unittest.main()
