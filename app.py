@@ -634,10 +634,10 @@ st.markdown("""
         color: #ffffff;
     }
     .outcome-no {
-        font-family: 'Montserrat', sans-serif;
-        font-size: 1.25rem;
-        font-weight: 900;
-        color: #fde047;
+        font-family: 'Montserrat', sans-serif !important;
+        font-size: 1.45rem !important;
+        font-weight: 900 !important;
+        color: #fde047 !important;
         font-variant-numeric: tabular-nums;
         letter-spacing: -0.2px;
     }
@@ -681,19 +681,19 @@ st.markdown("""
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
         flex-shrink: 0;
     }
-    .silk-pod-lg { width: 64px; height: 64px; padding: 6px; }
-    .silk-pod-md { width: 56px; height: 56px; padding: 5px; }
+    .silk-pod-lg { width: 70px; height: 70px; padding: 6px; }
+    .silk-pod-md { width: 62px; height: 62px; padding: 5px; }
     .silk-no-pill {
         position: absolute;
-        bottom: -8px;
-        right: -8px;
-        min-width: 34px;
-        height: 28px;
-        padding: 0 7px;
-        border-radius: 8px;
-        font-family: 'Montserrat', sans-serif;
-        font-size: 1.18rem;
-        font-weight: 900;
+        bottom: -9px;
+        right: -9px;
+        min-width: 40px;
+        height: 32px;
+        padding: 0 8px;
+        border-radius: 9px;
+        font-family: 'Montserrat', sans-serif !important;
+        font-size: 1.42rem !important;
+        font-weight: 900 !important;
         font-variant-numeric: tabular-nums;
         line-height: 1;
         display: flex;
@@ -702,51 +702,51 @@ st.markdown("""
         border: 2px solid #090d16;
         background: #38bdf8;
         color: #090d16 !important;
-        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.72);
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.78);
     }
     .silk-no-pill-lg {
-        min-width: 38px;
-        height: 32px;
-        padding: 0 8px;
-        font-size: 1.32rem;
+        min-width: 46px;
+        height: 36px;
+        padding: 0 9px;
+        font-size: 1.58rem !important;
     }
     .silk-no-pill-gold { background: #facc15; color: #090d16 !important; }
     .card-horse-no {
-        font-family: 'Montserrat', sans-serif;
-        font-size: 1.48rem;
-        font-weight: 900;
-        color: #fde047;
+        font-family: 'Montserrat', sans-serif !important;
+        font-size: 1.75rem !important;
+        font-weight: 900 !important;
+        color: #fde047 !important;
         font-variant-numeric: tabular-nums;
-        margin-right: 6px;
+        margin-right: 7px;
         letter-spacing: -0.3px;
-        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.72);
     }
     .card-horse-no-lg {
-        font-size: 1.65rem;
+        font-size: 1.98rem !important;
     }
     .exotic-no-chip {
         display: inline-flex;
         align-items: center;
-        gap: 6px;
-        padding: 6px 12px;
-        border-radius: 9px;
-        background: rgba(0, 0, 0, 0.6);
-        border: 1.5px solid rgba(56, 189, 248, 0.58);
-        font-family: 'Montserrat', sans-serif;
-        font-size: 1.36rem;
-        font-weight: 900;
+        gap: 7px;
+        padding: 7px 14px;
+        border-radius: 10px;
+        background: rgba(0, 0, 0, 0.62);
+        border: 1.5px solid rgba(56, 189, 248, 0.62);
+        font-family: 'Montserrat', sans-serif !important;
+        font-size: 1.58rem !important;
+        font-weight: 900 !important;
         font-variant-numeric: tabular-nums;
         line-height: 1.1;
-        color: #fef08a;
-        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.48);
+        color: #fde047 !important;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
     }
     .exotic-no-chip-anchor {
-        padding: 6px 13px;
-        border-radius: 9px;
-        background: linear-gradient(90deg, rgba(250, 204, 21, 0.30), rgba(245, 158, 11, 0.22));
+        padding: 7px 15px;
+        border-radius: 10px;
+        background: linear-gradient(90deg, rgba(250, 204, 21, 0.32), rgba(245, 158, 11, 0.24));
         border: 2px solid #facc15;
-        font-size: 1.44rem;
-        color: #fef08a;
+        font-size: 1.68rem !important;
+        color: #fef08a !important;
     }
 
     .conf-bar-track {
@@ -895,11 +895,13 @@ st.markdown("""
         .locks-shell {
             padding: 12px 12px;
         }
-        .card-horse-no { font-size: 1.52rem; }
-        .card-horse-no-lg { font-size: 1.72rem; }
-        .exotic-no-chip { font-size: 1.40rem; padding: 7px 13px; }
-        .exotic-no-chip-anchor { font-size: 1.48rem; padding: 7px 14px; }
-        .ticket-no { font-size: 1.36rem; }
+        .card-horse-no { font-size: 1.85rem !important; }
+        .card-horse-no-lg { font-size: 2.05rem !important; }
+        .silk-no-pill { font-size: 1.48rem !important; min-width: 42px; height: 34px; }
+        .silk-no-pill-lg { font-size: 1.64rem !important; min-width: 48px; height: 38px; }
+        .exotic-no-chip { font-size: 1.68rem !important; padding: 8px 14px; }
+        .exotic-no-chip-anchor { font-size: 1.78rem !important; padding: 8px 15px; }
+        .ticket-no { font-size: 1.62rem !important; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1191,31 +1193,32 @@ st.markdown("""
         background: rgba(56, 189, 248, 0.16);
         border: 1.5px solid rgba(56, 189, 248, 0.55);
         color: #ffffff !important;
-        padding: 5px 12px;
-        border-radius: 8px;
-        font-size: 1.04rem;
+        padding: 6px 13px;
+        border-radius: 9px;
+        font-size: 1.08rem;
         font-weight: 800;
         display: inline-flex;
         flex-wrap: wrap;
         align-items: center;
-        gap: 6px;
+        gap: 7px;
         margin: 3px 0;
     }
     .ticket-no {
-        font-family: 'Montserrat', sans-serif;
-        font-size: 1.34rem;
-        font-weight: 900;
-        color: #fde047;
+        font-family: 'Montserrat', sans-serif !important;
+        font-size: 1.52rem !important;
+        font-weight: 900 !important;
+        color: #fde047 !important;
         font-variant-numeric: tabular-nums;
         letter-spacing: -0.2px;
+        line-height: 1.1;
     }
     .horse-link-no {
-        font-family: 'Montserrat', sans-serif;
-        font-size: 1.24em;
-        font-weight: 900;
-        color: #fde047;
+        font-family: 'Montserrat', sans-serif !important;
+        font-size: 1.32em !important;
+        font-weight: 900 !important;
+        color: #fde047 !important;
         font-variant-numeric: tabular-nums;
-        margin-right: 2px;
+        margin-right: 3px;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -2978,7 +2981,7 @@ with tab1:
             _lno = safe_int(_lr.get("no"), 0)
             _lsilk = get_silks_url(_lr)
             _lsilk_img = (
-                f'<img src="{_lsilk}" alt="#{_lno} silks" loading="lazy" decoding="async" style="width:40px; height:40px; object-fit:contain;" onerror="this.style.display=\'none\';" />'
+                f'<img src="{_lsilk}" alt="#{_lno} silks" loading="lazy" decoding="async" style="width:46px; height:46px; object-fit:contain;" onerror="this.style.display=\'none\';" />'
                 if _lsilk else ""
             )
             _lpod_cls = "silk-pod silk-pod-lg" if _lk_idx == 1 else "silk-pod silk-pod-md"
@@ -3054,13 +3057,13 @@ with tab1:
                 _anc_pill = (
                     '<span class="exotic-no-chip exotic-no-chip-anchor">'
                     + '<span style="font-size:0.72rem; letter-spacing:0.4px; color:#fef08a;">1ST</span>'
-                    + get_silks_img_html(_anc, size=24)
+                    + get_silks_img_html(_anc, size=26)
                     + f'#{safe_int(_anc.get("no"), 0)}</span>'
                 )
-                _arrow_pill = '<span style="display:inline-flex; align-items:center; font-size:0.92rem; font-weight:900; color:#facc15; padding:0 3px;">➔ 2ND:</span>'
+                _arrow_pill = '<span style="display:inline-flex; align-items:center; font-size:0.98rem; font-weight:900; color:#facc15; padding:0 3px;">➔ 2ND:</span>'
                 _part_pills = "".join(
-                    '<span class="exotic-no-chip" style="color:#e0f2fe;">'
-                    + get_silks_img_html(_pr, size=24)
+                    '<span class="exotic-no-chip" style="color:#fde047 !important;">'
+                    + get_silks_img_html(_pr, size=26)
                     + f'#{safe_int(_pr.get("no"), 0)}</span>'
                     for _pr in (_ex.get("partner_runners") or [])
                 )
@@ -3068,7 +3071,7 @@ with tab1:
             else:
                 _ex_silks = "".join(
                     '<span class="exotic-no-chip">'
-                    + get_silks_img_html(_br, size=24)
+                    + get_silks_img_html(_br, size=26)
                     + f'#{safe_int(_br.get("no"), 0)}</span>'
                     for _br in (_ex.get("box_runners") or [])
                 )
@@ -3738,8 +3741,8 @@ with tab1:
                 if r_cand is None:
                     return ""
                 n = r_cand.get('no', '')
-                silk = get_silks_img_html(r_cand, size=22)
-                return f'<span style="display:inline-flex; align-items:center; gap:3px;">{silk}<span class="ticket-no">#{n}</span></span>'
+                silk = get_silks_img_html(r_cand, size=26)
+                return f'<span style="display:inline-flex; align-items:center; gap:4px;">{silk}<span class="ticket-no">#{n}</span></span>'
 
             def _ticket_no_pill(n_val):
                 m = df_runners[df_runners['no'] == n_val]
@@ -3895,7 +3898,7 @@ with tab1:
                 title_size = "1.22rem" if rank_num <= 2 else "1.06rem"
                 p_silk_url = get_silks_url(pick_row)
                 pod_cls = "silk-pod silk-pod-lg" if rank_num <= 2 else "silk-pod silk-pod-md"
-                img_px = 46 if rank_num <= 2 else 38
+                img_px = 50 if rank_num <= 2 else 42
                 pill_cls = (
                     ("silk-no-pill silk-no-pill-lg silk-no-pill-gold" if _use_shimmer else "silk-no-pill silk-no-pill-lg")
                     if rank_num <= 2 else
