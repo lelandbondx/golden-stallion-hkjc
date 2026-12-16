@@ -1053,9 +1053,56 @@ def _extract_replay_features(prior_rows: list[dict[str, str]]) -> dict[str, Any]
     return out
 
 
+def _is_point_in_time_grok_row(row: dict[str, str], target_date: str) -> bool:
+    """
+    Point-in-time gate for `grok_rising` rows relative to `target_date` (YYYY-MM-DD):
+      - Strictly prior meetings (`meeting_date < target_date`) are always allowed.
+      - Future meetings (`meeting_date > target_date`) are always rejected.
+      - Same-day pre-race card files (`meeting_date == target_date`, e.g. 11:25 HKT pre-race sync)
+        are allowed ONLY when they cite exclusively pre-race/prior evidence (never same-day
+        RaceReportFull, DisplaySectionalTime, LocalResults, or same-day Replay files) and were
+        retrieved prior to race post hours (< 16:30 HKT on `target_date`).
+    """
+    m_dt = normalize_date(row.get("meeting_date"))
+    if not m_dt or not target_date or m_dt > target_date:
+        return False
+    if m_dt < target_date:
+        return True
+
+    parts = target_date.split("-")
+    if len(parts) == 3:
+        yyyy, mm, dd = parts
+        post_race_markers = (
+            f"racereportfull.aspx?racedate={yyyy}/{mm}/{dd}",
+            f"racereportfull.aspx?racedate={dd}/{mm}/{yyyy}",
+            f"displaysectionaltime.aspx?racedate={dd}/{mm}/{yyyy}",
+            f"displaysectionaltime.aspx?racedate={yyyy}/{mm}/{dd}",
+            f"localresults?racedate={yyyy}/{mm}/{dd}",
+            f"data/replay/{target_date}",
+        )
+        src_blob = f"{row.get('source_url') or ''} {row.get('source_ref') or ''}".lower()
+        if any(tok in src_blob for tok in post_race_markers):
+            return False
+
+    ret_hkt = str(row.get("retrieved_at_hkt") or "").strip()
+    if len(ret_hkt) >= 10 and ret_hkt[:10] > target_date:
+        return False
+    if len(ret_hkt) >= 16 and ret_hkt[:10] == target_date and ret_hkt[11:16] >= "16:30":
+        return False
+    return True
+
+
 def _extract_ev_flags(prior_rows: list[dict[str, str]]) -> list[dict[str, Any]]:
+    if not prior_rows:
+        return []
+    latest_dt = max((normalize_date(r.get("meeting_date")) or "" for r in prior_rows), default="")
+    selected = (
+        [r for r in prior_rows if (normalize_date(r.get("meeting_date")) or "") == latest_dt]
+        if latest_dt
+        else prior_rows
+    )
     flags = []
-    for r in prior_rows:
+    for r in selected:
         item = {}
         _set_if_present(item, "flag_type", (clean_val(r.get("flag_type")) or "").lower() or None)
         _set_if_present(item, "direction", (clean_val(r.get("direction")) or "").lower() or None)
@@ -1361,7 +1408,7 @@ def load_bot_feeds(
     grok_crosscheck = _crosscheck_grok_feeds(gr_parsed.get("rows") or [], gb_parsed.get("rows") or [])
     gr_prior_rows = [
         r for r in (gr_parsed.get("rows") or [])
-        if (normalize_date(r.get("meeting_date")) or "9999-99-99") < norm_date
+        if _is_point_in_time_grok_row(r, norm_date)
     ]
     gr_by_code, gr_by_name = _build_indexes(gr_prior_rows)
 

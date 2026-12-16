@@ -710,6 +710,51 @@ class TestBotFeedsImport(unittest.TestCase):
         # Fallback cleanly when feed is None
         self.assertEqual(bfi.resolve_official_race_going(turf_race, meeting, None), "GOOD")
 
+    def test_25_grok_rising_prerace_card_accepted_and_postrace_same_day_blocked(self):
+        # Pre-race card row for 2026-12-16 citing prior stewards/trials (11:25 HKT sync) -> accepted
+        prerace_row = {
+            "meeting_date": "2026-12-16",
+            "horse_name": "ON THE LASH",
+            "horse_code": "J182",
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "clearance_required": "false",
+            "verified": "true",
+            "source_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/12/02&Racecourse=HV",
+            "source_ref": "https://racing.hkjc.com/en-us/local/information/racecard?RaceDate=2026/12/16&Racecourse=HV&RaceNo=1",
+            "retrieved_at_hkt": "2026-12-16T11:25:10+08:00",
+        }
+        self.assertTrue(bfi._is_point_in_time_grok_row(prerace_row, "2026-12-16"))
+
+        # Post-race audit row for 2026-12-16 citing same-day RaceReportFull or post-16:30 HKT -> blocked on 2026-12-16
+        postrace_row = {
+            **prerace_row,
+            "source_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/12/16&Racecourse=HV",
+            "retrieved_at_hkt": "2026-12-17T01:45:00+08:00",
+        }
+        self.assertFalse(bfi._is_point_in_time_grok_row(postrace_row, "2026-12-16"))
+        # Allowed for future meetings (> 2026-12-16)
+        self.assertTrue(bfi._is_point_in_time_grok_row(postrace_row, "2026-12-20"))
+
+        # Latest meeting flags supersede older stale flags for the same runner
+        older_row = {
+            **prerace_row,
+            "meeting_date": "2026-11-11",
+            "flag_type": "medical",
+            "direction": "caution",
+        }
+        newer_row = {
+            **prerace_row,
+            "meeting_date": "2026-12-16",
+            "flag_type": "trial",
+            "direction": "neutral",
+        }
+        ev_flags = bfi._extract_ev_flags([older_row, newer_row])
+        self.assertEqual(len(ev_flags), 1)
+        self.assertEqual(ev_flags[0]["meeting_date"], "2026-12-16")
+        self.assertEqual(ev_flags[0]["flag_type"], "trial")
+
 
 if __name__ == "__main__":
     unittest.main()
