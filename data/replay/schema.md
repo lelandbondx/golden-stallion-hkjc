@@ -222,3 +222,14 @@ Appended 2026-12-15 (HKT) ahead of the Happy Valley meeting of 16 Dec 2026. No c
 
 - **11 rows added** for horses on the 16 Dec HV card (9 declared runners and 2 standby starters, CURLING SWEET and POET'S REIGN) whose latest run had no row: 2026-11-08 ST BRIGHT INHERITANCE, MY WYNDFALL; 2026-11-11 HV SILVER BLAZE; 2026-11-14 ST FAST SPEED, JUMBO BLESSING; 2026-11-18 HV SPICY SPANGLE, TURF QUEST, COMIC, POET'S REIGN, MASTER RESOLUTE; 2026-11-22 ST CURLING SWEET. They use the same method as the 2026-12-06 and 2026-12-09 audits, with `[2026-12-16 audit: ...]` in `note`. No replay video was re-watched in this run. `source` includes `replay` only where an existing meeting-level replay review mentions the horse.
 - **Satisfied clearance.** `clearance_required` is blank when HKJC has officially recorded that the requirement was met. The official requirement text stays in `stewards_excuse`, and the evidence is recorded in `verification` and `note`. The first case is 2026-11-14 ST R3 SPEEDY TRIDENT (barrier trial required). It is recorded as "Passed" in the HKJC Barrier Trial Results for 23/11/2026, Conghua Turf 1200m, Batch 9.
+
+
+## 2026-12-16 HV post-meeting rows
+
+Appended 2026-12-17 (HKT) after the Happy Valley meeting of 16 Dec 2026. No columns changed (schema_version 2).
+
+- **108 rows added** for 2026-12-16 HV (9 races, indices 277-285; 12 starters per race, no withdrawals), from the official HKJC results, the complete stewards' report (R1-R9, General, Summary), DisplaySectionalTime sectionals and the replay review of each race's official replay-full file. `all_trip_notes.csv` 1274 -> 1382 rows.
+- Flags use only canonical tokens and come only from each horse's own official stewards entry; `strong_closer` follows the 2026-12-06 sectional rule. Replay descriptions are replay interpretation, checked against official running positions; 41 replay claims that conflicted with official data were dropped or corrected and are listed in the meeting limitations.
+- Blood in the trachea (endoscopic finding: R5 UNSTOPPAPLE, R6 FORTUNE STAR, R9 LIGHTNESS OF MUSIC) is kept distinct from bleeding from both nostrils (bleeders: R9 PEGAS, RED SEA). `clearance_required` holds the verbatim official requirement.
+- R5 GIANT LEAP and POSITIVE SMILE dead-heated for 3rd (`finish` = `3 DH`).
+- The 9 Dec 2026 HV R6 adjourned inquiry (CLOUD NINE / HAPPY BRETHREN) was resolved in this meeting's stewards' General item 1; the resolution is recorded in the 2026-12-16 HV limitations. The 2026-12-09 HV rows were not changed.
