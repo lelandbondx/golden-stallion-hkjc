@@ -1,0 +1,165 @@
+{
+ "meeting_id": "HV-20261216",
+ "meeting_date": "2026-12-16",
+ "venue": "HV",
+ "description": "Happy Valley night, Turf C Course, 9 races (277-285), going GOOD all races, penetrometer 2.71 (08:00) / 2.71 (17:40), meeting start 18:40 HKT, R9 advertised 22:50 HKT. Official results for all 9 races and the full stewards' report (R1-R9, General, Summary) published. Reviewed at the 17/12/2026 01:30 HKT run (~01:55-02:20 HKT), well over 2h after the last race.",
+ "status": "FLAGGED",
+ "reviewed_at": "2026-12-16T10:10:54-08:00",
+ "records_count": 25,
+ "records_count_note": "25 meeting-related rows appended: 6 flags + 6 requirements (HV 16/12), 1 suspension, 7 integrity (incl. J Moreira ST 13/12 whip offence published in this report), 1 CLOUD NINE inquiry outcome (HV-20261209), 2 follow-up flags (WINNING MONEY, EMBLAZON; ST-20261122). Separately 112 vet-history rows for HV 16/12 runners and 2 clearances (E HO HO, TRIPLE FORTUNE) were appended.",
+ "horses_with_records": 19,
+ "summary": {
+  "bleeding": [
+   "PEGAS (L075) (R9, 9th): bled from both nostrils (nostril bleeding; Summary 'Bleeders'): barrier trial + official vet exam",
+   "RED SEA (L195) (R9, 12th): bled from both nostrils (nostril bleeding; Summary 'Bleeders'): barrier trial + official vet exam",
+   "UNSTOPPAPLE (L205) (R5, 9th): substantial blood in trachea (tracheal, endoscopy at trainer's request): official vet exam",
+   "FORTUNE STAR (K003) (R6, 6th): substantial blood in trachea (tracheal, endoscopy): official vet exam",
+   "LIGHTNESS OF MUSIC (K436) (R9, 6th): substantial blood in trachea (tracheal, endoscopy at trainer's request): official vet exam"
+  ],
+  "irregular_heart": [],
+  "lameness": [],
+  "injury": [],
+  "heat_stress": [],
+  "disappointing_unacceptable_performance": [
+   "MAJESTIC DELIGHT (K189) (R2, 12th): performance considered disappointing; post-race vet inspection no significant findings: barrier trial + official vet exam"
+  ],
+  "barrier_manners": [],
+  "stalls_test_requirements": [],
+  "compulsory_retirement": [],
+  "vet_scratchings": [],
+  "failed_vet_exams": [],
+  "non_material_vet_notes": [
+   "Post-race veterinary inspection 'did not show any significant findings' reported for POLAR PATCH, ON THE LASH, SPLENDID FORCE, KASA PAPA (R1); MAJESTIC DELIGHT, ICONICAL (R2); HAPPY SPECIAL (R3); GLORIOUS DYNASTY, KINGLY DEMEANOR, BLAZING METEOR, MASTER TRILLION (R4); CAPTAINS' PRIDE, BETTER AND BETTER (R5); STORMI, WELL ENOUGH, STURDY RUBY (R6); PERFECT ONE, FAITHFUL WARRIOR, GOOD LUCK HAPPY (R7); NORTHERN PRIDE, HIGHLAND RAHY, YOUNG ACHIEVER (R8); CASA OF HONOR (R9)."
+  ],
+  "riding_integrity": {
+   "suspensions": [
+    "Apprentice H Y Yuen (FALCON HUNTER R3, careless riding Rule 100(1) near 600m): one Hong Kong raceday, Wednesday 6 January 2027 (Happy Valley)"
+   ],
+   "fines": [
+    "J Moreira (WINNING WING, ST 13/12 R4) $5,000, whip on 2 consecutive strides near 250m (General)"
+   ],
+   "severe_reprimand": [],
+   "reprimand": [
+    "M F Poon (BLAZING METEOR R4, careless riding near 1600m)",
+    "D B McMonagle (BETTER AND BETTER R5, shifting in near 600m)",
+    "J Moreira (WINNING WING, ST 13/12 R4) whip forward of the saddle in a forehand manner near 200m (General)"
+   ],
+   "warnings": [
+    "Apprentice H Y Yuen (ON THE LASH R1) re riding in early stages; riding referred to riding skills panel Rule 12(47) for remedial training",
+    "K Teetan (YOUNG FIGHTER R1) re riding in middle stages",
+    "A Atzeni (POLAR PATCH R1) shifting in approaching 1900m",
+    "E C W Wong (JUMBO BLESSING R9) shifting in near 150m",
+    "L Hewitson (HAPPY BRETHREN, HV 09/12 R6 adjourned inquiry) shifting in leaving 900m"
+   ],
+   "inquiries": [
+    "HV 09/12 R6 adjourned inquiry (CLOUD NINE / HAPPY BRETHREN): outcome published in this report General item 1; L Hewitson advised to exercise more care (warning). No disqualification or amended placing. RESOLVED.",
+    "No protest, no disqualification, no amended placings reported for 16/12. R5 GIANT LEAP and POSITIVE SMILE dead-heated for 3rd."
+   ],
+   "other": [
+    "Going GOOD all races; track rolled after Race 4",
+    "General item 2 (ST 22/11): WINNING MONEY - further assessment of heart condition did not reveal any significant findings; EMBLAZON - additional diagnostic assessments did not reveal any significant findings. Neither stated as cleared; both kept open.",
+    "Racing Laboratory tests of 28 horses (6.12.26) proved negative",
+    "Changes page: only weight changes (R3 No.12 NEXT FORTUNE 120 lbs; R8 No.9 HUNTER CHAMPION 114 lbs); no scratchings or standby promotions"
+   ]
+  }
+ },
+ "winners": {
+  "1": "PERFECT PAIRING",
+  "2": "CLASSIC TRIPLE",
+  "3": "GROUPER",
+  "4": "SUGAR GOODSON",
+  "5": "GOLDEN CHAMP",
+  "6": "FAST SPEED",
+  "7": "TIN FOOK",
+  "8": "CORLEONE",
+  "9": "JUMBO BLESSING"
+ },
+ "finish_positions_check": "Finishing positions taken from the official results Pla. column (localresults R1-R9); stewards' report Pla. column matches for all 108 runners; Replay Bot trip_notes finish matches for all 108 rows.",
+ "open_items": [
+  {
+   "horse_id": "HK_2024_K189",
+   "horse_name": "MAJESTIC DELIGHT",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-16"
+  },
+  {
+   "horse_id": "HK_2025_L205",
+   "horse_name": "UNSTOPPAPLE",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-16"
+  },
+  {
+   "horse_id": "HK_2024_K003",
+   "horse_name": "FORTUNE STAR",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-16"
+  },
+  {
+   "horse_id": "HK_2024_K436",
+   "horse_name": "LIGHTNESS OF MUSIC",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-16"
+  },
+  {
+   "horse_id": "HK_2025_L075",
+   "horse_name": "PEGAS",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-16"
+  },
+  {
+   "horse_id": "HK_2025_L195",
+   "horse_name": "RED SEA",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-16"
+  }
+ ],
+ "sources_checked": [
+  "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?Date=20261216 (full report, R1-R9 + General + Summary)",
+  "https://racing.hkjc.com/en-us/local/information/localresults?racedate=2026/12/16&Racecourse=HV&RaceNo=1..9",
+  "https://racing.hkjc.com/en-us/local/information/veterinaryrecord?racedate=2026/12/16&Racecourse=HV&RaceNo=1..9 (pre-race history of runners only; no 16/12/2026 post-race entries)",
+  "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=... (188 pages: 108 runners + 79 open/pending horses + HAPPY BRETHREN; all HTTP 200)",
+  "https://racing.hkjc.com/en-us/local/information/overecord (Veterinary Records of Declared Starters 16/12/2026; pre-race entries only)",
+  "https://racing.hkjc.com/en-us/local/information/changes?racedate=2026/12/16",
+  "https://racing.hkjc.com/en-us/local/information/btresult (latest 15/12/2026; 16/12 and 17/12 'No information')",
+  "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=12",
+  "https://racing.hkjc.com/en-us/local/information/entries (20/12/2026 Sha Tin)",
+  "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=1..2 ('No information')",
+  "Replay Bot /workspace/replays/2026-12-16 (trip_notes.csv, limitations.json, official_stewards_general.json; read only)"
+ ],
+ "source_gaps": [
+  "HKJC per-horse vet pages and per-race vet pages show no 16/12/2026 entries yet for the six newly flagged horses: all new findings rest on the stewards' report; Passed On dates unknown.",
+  "Per-horse vet pages: MAJESTIC DELIGHT, FORTUNE STAR and PEGAS return 'No information' (no vet table).",
+  "ST 20/12/2026 racecard 'No information' (not published): mandatory open-item recheck and declared-runner cross-match for ST 20/12 not done."
+ ],
+ "replay_bot_coverage": "Replay Bot /workspace/replays/2026-12-16/trip_notes.csv: 108 rows (all starters), written 16/12 ~09:51 PT (17/12 ~01:51 HKT). Finish positions match official Pla. for all 108. Medical: vet_blocked on MAJESTIC DELIGHT, UNSTOPPAPLE, FORTUNE STAR, LIGHTNESS OF MUSIC, PEGAS, RED SEA with official wording and correct nostril vs tracheal distinction and requirements. Suspension of Apprentice H Y Yuen (6 Jan 2027), reprimands, warnings, and the CLOUD NINE adjourned-inquiry outcome are recorded in its notes/limitations. Nothing material missed or wrong.",
+ "replay_bot_agent_id": "dd4ab063-c9a5-4d02-b1f8-1c38a0de8980",
+ "next_meeting": {
+  "id": "ST-20261220",
+  "date": "2026-12-20",
+  "venue": "ST",
+  "session": "day",
+  "verified": true,
+  "card_published": false,
+  "following_fixtures": [
+   "HV-20261223 (night)",
+   "ST-20261226 (day)",
+   "HV-20261229 (night)"
+  ]
+ },
+ "notes": "FLAGGED: 6 new open requirement horses, 1 suspension. Findings from the stewards' report only; vet pages not yet updated with 16/12 entries. Not an all-clear."
+}
