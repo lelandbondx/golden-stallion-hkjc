@@ -4,8 +4,8 @@
   "meeting_date": "2026-12-16",
   "venue": "HV",
   "venue_name": "Happy Valley",
-  "retrieved_at_hkt": "2026-12-16T11:10:44+08:00",
-  "retrieved_at_utc": "2026-12-16T03:10:44Z",
+  "retrieved_at_hkt": "2026-12-16T17:23:57+08:00",
+  "retrieved_at_utc": "2026-12-16T09:23:57Z",
   "hkjc_track": {
     "surface": "TURF",
     "course": "C",
@@ -30,16 +30,16 @@
   },
   "hko_weather": {
     "station": "Happy Valley",
-    "temp_c": 21.0,
+    "temp_c": 22.0,
     "humidity_pct": 71.0,
     "rain_mm_last_1h": 0.0,
     "rain_mm_24h": null,
-    "wind_dir": "East to northeast force 4 to 5. North force 4 later.",
+    "wind_dir": null,
     "wind_kmh": null,
     "active_warnings": [],
     "rain_risk_level": "LOW",
     "downgrade_risk_flag": false,
-    "forecast_through_last_race": "HKO local forecast (2026-12-16T10:45:00+08:00): Mainly cloudy with one or two rain patches. Becoming cool later. Temperature will fall to a minimum of about 17 degrees at night in the urban areas, and a few degrees lower in the New Territories. Moderate to fresh east to northeasterly winds. Becoming moderate northerlies later. 9-day forecast for 2026-12-16: Mainly cloudy with one or two rain patches. Cool at night. Wind: East to northeast force 4 to 5. North force 4 later. Probability of Significant Rain (PSR): Low. Active warnings: none."
+    "forecast_through_last_race": "HKO local forecast (2026-12-16T16:45:00+08:00): Mainly cloudy with one or two rain patches. Becoming cool gradually overnight. The minimum temperature tomorrow morning will be about 17 degrees in the urban areas, and a few degrees lower in the New Territories. The maximum temperature will be around 20 degrees during the day. Moderate to fresh north to northeasterly winds, occasionally strong offshore and on high ground tomorrow. HKO 9-day forecast: 2026-12-16 is no longer listed (forecast starts 2026-12-17), so no PSR is published for today. Active warnings: none."
   },
   "sources": [
     "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/16&Racecourse=HV&RaceNo=1",
@@ -56,17 +56,21 @@
     "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?lang=en&dataType=flw",
     "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?lang=en&dataType=fnd",
     "https://data.weather.gov.hk/weatherAPI/opendata/hourlyRainfall.php?lang=en",
-    "https://racing.hkjc.com/en-us/local/info/windtracker"
+    "https://racing.hkjc.com/en-us/local/info/windtracker",
+    "https://info.cld.hkjc.com/graphql/base/ (HKJC public GraphQL, query wt_WeatherMeeting)"
   ],
   "notes": [
     "Going/course are taken from the HKJC racecard race headers; if the meeting has not been raced yet this is the going HKJC currently publishes (declared/preliminary), and HKJC may change it on race day.",
+    "T-90 check before Race 1 (18:40 HKT). Going since morning: 11:00 HKT run recorded official turf going GOOD; racecard and HKJC Weather and Track Condition meeting data now show GOOD for all 9 races. going_changed_from is null (no change).",
     "Penetrometer: 2.71, reading as of 2026-12-16T08:00:00+08:00, from HKJC Weather and Track Condition meeting data (https://racing.hkjc.com/en-us/local/info/windtracker, HKJC public GraphQL commonMeetings.penetrometerReadings).",
-    "GoingStick: not published by HKJC. Clegg Hammer: HKJC Weather and Track Condition lists no hammer readings for this meeting; set to null. Irrigation/watering amount and going-change info: not published on the HKJC pages fetched; set to null (all 9 races show GOOD).",
-    "Relative humidity is HKO's Hong Kong Observatory reading (2026-12-16T11:00:00+08:00); HKO publishes no Happy Valley-specific humidity.",
-    "rain_mm_last_1h = HKO hourlyRainfall AWS Happy Valley (RF027), obsTime 2026-12-16T10:45:00+08:00.",
+    "GoingStick: not published by HKJC. Clegg Hammer: HKJC Weather and Track Condition lists no hammer readings for this meeting; set to null. Irrigation/watering amount and rail moves: not published on the HKJC pages fetched; set to null.",
+    "Relative humidity is HKO's Hong Kong Observatory reading (2026-12-16T17:00:00+08:00); HKO publishes no Happy Valley-specific humidity.",
+    "rain_mm_last_1h = HKO hourlyRainfall AWS Happy Valley (RF027), obsTime 2026-12-16T17:00:00+08:00.",
     "rain_mm_24h: HKO open data (rhrread/hourlyRainfall) publishes no past-24h rainfall total for this station; set to null.",
-    "rain_risk_level=LOW, downgrade_risk_flag=false derived from: HKO PSR 'Low' for 2026-12-16, active warnings (0), forecast text, and last-hour rain 0.0 mm. Rule: HIGH if rainstorm/thunderstorm/TC warning or PSR>=Medium High; MODERATE if PSR Medium or showers/heavy rain wording or >=2 mm/h; LOW if PSR Low/Medium Low or rain-patch wording; else NONE. Flag true for MODERATE/HIGH.",
-    "wind_kmh null: HKO publishes forecast wind as Beaufort force text, not numeric km/h; wind_dir is the HKO 9-day forecast wind text.",
-    "Last race on HKJC racecard: race 9 at 22:50 HKT."
+    "rain_risk_level=LOW, downgrade_risk_flag=false derived from: HKO PSR not published for 2026-12-16 (the 9-day forecast issued 2026-12-16T16:30:00+08:00 starts on 2026-12-17), active warnings (0), forecast text, and last-hour rain 0.0 mm. Rule: HIGH if rainstorm/thunderstorm/TC warning or PSR>=Medium High; MODERATE if PSR Medium or showers/heavy rain wording or >=2 mm/h; LOW if PSR Low/Medium Low or rain-patch wording; else NONE. Flag true for MODERATE/HIGH.",
+    "wind_kmh null: HKO publishes forecast wind as Beaufort force text, not numeric km/h; wind_dir null because the HKO 9-day forecast no longer lists 2026-12-16. Wind in the HKO local forecast (tonight and tomorrow): Moderate to fresh north to northeasterly winds, occasionally strong offshore and on high ground tomorrow.",
+    "Last race on HKJC racecard: race 9 at 22:50 HKT.",
+    "HKO rhrread district rainfall, Wan Chai (Happy Valley's district): max 0 mm for 2026-12-16T15:45:00+08:00 to 2026-12-16T16:45:00+08:00.",
+    "T-90 late-rain check: no HKO rainstorm, thunderstorm or tropical cyclone warning in force (warnsum empty); HKO local forecast for tonight mentions one or two rain patches only; last-hour rainfall 0.0 mm."
   ]
 }
