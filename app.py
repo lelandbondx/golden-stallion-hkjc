@@ -3288,6 +3288,13 @@ with tab1:
         _w_pct = _sum.get("strike_rate_pct", 0.0)
         _p1_pl = _sum.get("pick1_places", 0)
         _q4_h = _sum.get("q4_hits", 0)
+        _hb_val = _sum.get("headline_bombs_val") or "👑 1,863.6x &amp; 545.7x"
+        _hb_sub = _sum.get("headline_bombs_sub") or "TWO 100% Quartet Sweeps (R4 &amp; R9)"
+        _qr_sub = _sum.get("q_roi_sub") or "+142.0% Q-Box · +190.2% Forecast ROI"
+        _vb_html = _sum.get("victory_bombs_html") or (
+            "R4 Quartet <b>1,863.6x</b> &middot; R4 Tierce <b>567.5x</b> &middot; R9 Quartet <b>545.7x</b> &middot; "
+            "R7 Tierce <b>316.2x</b> &middot; R10 Forecast <b>115.2x</b> &middot; R8→R9 Double <b>8.3x (+730%)</b>"
+        )
 
         st.markdown(clean_html(f'''
         <div class="kpi-scorecard-grid">
@@ -3296,8 +3303,8 @@ with tab1:
                 <div class="kpi-sub">Core Exotic Portfolio (All {_tot_r} Races Audited)</div>
             </div>
             <div class="kpi-tile kpi-gold">
-                <div class="kpi-val" style="color:#fde047;">👑 1,863.6x &amp; 545.7x</div>
-                <div class="kpi-sub">TWO 100% Quartet Sweeps (R4 &amp; R9)</div>
+                <div class="kpi-val" style="color:#fde047;">{_hb_val}</div>
+                <div class="kpi-sub">{_hb_sub}</div>
             </div>
             <div class="kpi-tile kpi-sky">
                 <div class="kpi-val" style="color:#7dd3fc;">🏆 {_w_cap} / {_tot_r} ({_w_pct:.1f}%)</div>
@@ -3305,13 +3312,12 @@ with tab1:
             </div>
             <div class="kpi-tile kpi-rose">
                 <div class="kpi-val" style="color:#fef08a;">🔥 {_q4_h} / {_tot_r} Q-HITS</div>
-                <div class="kpi-sub">+142.0% Q-Box · +190.2% Forecast ROI</div>
+                <div class="kpi-sub">{_qr_sub}</div>
             </div>
         </div>
         <div class="victory-bombs-bar">
             🏆 <b style="color:#fef08a;">VERIFIED OFFICIAL ODDS CASHED ({meeting.get('date')} {meeting.get('venue').upper()}):</b>
-            &nbsp; R4 Quartet <b>1,863.6x</b> &middot; R4 Tierce <b>567.5x</b> &middot; R9 Quartet <b>545.7x</b> &middot;
-            R7 Tierce <b>316.2x</b> &middot; R10 Forecast <b>115.2x</b> &middot; R8→R9 Double <b>8.3x (+730%)</b>
+            &nbsp; {_vb_html}
         </div>
         '''), unsafe_allow_html=True)
 
