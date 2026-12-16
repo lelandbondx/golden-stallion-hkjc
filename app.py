@@ -748,7 +748,7 @@ st.markdown("""
     }
     .outcome-no {
         font-family: 'Montserrat', sans-serif !important;
-        font-size: 1.45rem !important;
+        font-size: 1.22rem !important;
         font-weight: 900 !important;
         color: #fde047 !important;
         font-variant-numeric: tabular-nums;
@@ -796,46 +796,18 @@ st.markdown("""
     }
     .silk-pod-lg { width: 70px; height: 70px; padding: 6px; }
     .silk-pod-md { width: 62px; height: 62px; padding: 5px; }
-    .silk-no-pill {
-        position: absolute;
-        bottom: -9px;
-        right: -9px;
-        min-width: 40px;
-        height: 32px;
-        padding: 0 8px;
-        border-radius: 9px;
-        font-family: 'Montserrat', sans-serif !important;
-        font-size: 1.42rem !important;
-        font-weight: 900 !important;
-        font-variant-numeric: tabular-nums;
-        line-height: 1;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        border: 2px solid #090d16;
-        background: #38bdf8;
-        color: #090d16 !important;
-        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.78);
-    }
-    .silk-no-pill-lg {
-        min-width: 46px;
-        height: 36px;
-        padding: 0 9px;
-        font-size: 1.58rem !important;
-    }
-    .silk-no-pill-gold { background: #facc15; color: #090d16 !important; }
     .card-horse-no {
         font-family: 'Montserrat', sans-serif !important;
-        font-size: 1.75rem !important;
+        font-size: 1.38rem !important;
         font-weight: 900 !important;
         color: #fde047 !important;
         font-variant-numeric: tabular-nums;
-        margin-right: 7px;
+        margin-right: 6px;
         letter-spacing: -0.3px;
         text-shadow: 0 2px 8px rgba(0, 0, 0, 0.72);
     }
     .card-horse-no-lg {
-        font-size: 1.98rem !important;
+        font-size: 1.56rem !important;
     }
     .exotic-no-chip {
         display: inline-flex;
@@ -1008,10 +980,8 @@ st.markdown("""
         .locks-shell {
             padding: 12px 12px;
         }
-        .card-horse-no { font-size: 1.85rem !important; }
-        .card-horse-no-lg { font-size: 2.05rem !important; }
-        .silk-no-pill { font-size: 1.48rem !important; min-width: 42px; height: 34px; }
-        .silk-no-pill-lg { font-size: 1.64rem !important; min-width: 48px; height: 38px; }
+        .card-horse-no { font-size: 1.44rem !important; }
+        .card-horse-no-lg { font-size: 1.62rem !important; }
         .exotic-no-chip { font-size: 1.68rem !important; padding: 8px 14px; }
         .exotic-no-chip-anchor { font-size: 1.78rem !important; padding: 8px 15px; }
         .ticket-no { font-size: 1.62rem !important; }
@@ -1339,7 +1309,7 @@ st.markdown("""
     }
     .horse-link-no {
         font-family: 'Montserrat', sans-serif !important;
-        font-size: 1.32em !important;
+        font-size: 1.18em !important;
         font-weight: 900 !important;
         color: #fde047 !important;
         font-variant-numeric: tabular-nums;
@@ -3152,8 +3122,7 @@ with tab1:
                 if _lsilk else ""
             )
             _lpod_cls = "silk-pod silk-pod-lg" if _lk_idx == 1 else "silk-pod silk-pod-md"
-            _lpill_cls = "silk-no-pill silk-no-pill-lg silk-no-pill-gold" if _lk_idx == 1 else "silk-no-pill"
-            _lpod = f'<div class="{_lpod_cls}">{_lsilk_img}<span class="{_lpill_cls}">#{_lno}</span></div>'
+            _lpod = f'<div class="{_lpod_cls}">{_lsilk_img}</div>' if _lsilk_img else ""
             _hkt_t, _, _ = format_post_time_hkt_est(_lk.get("time"))
             _race_tag = f"R{_lk.get('race_no')}" + (f" · {_hkt_t}" if _hkt_t != "TBD" else "")
             _lconf = min(100, max(10, safe_int(_lk.get("confidence"), 75)))
@@ -4066,18 +4035,13 @@ with tab1:
                 p_silk_url = get_silks_url(pick_row)
                 pod_cls = "silk-pod silk-pod-lg" if rank_num <= 2 else "silk-pod silk-pod-md"
                 img_px = 50 if rank_num <= 2 else 42
-                pill_cls = (
-                    ("silk-no-pill silk-no-pill-lg silk-no-pill-gold" if _use_shimmer else "silk-no-pill silk-no-pill-lg")
-                    if rank_num <= 2 else
-                    ("silk-no-pill silk-no-pill-gold" if _use_shimmer else "silk-no-pill")
-                )
                 card_no_cls = "card-horse-no card-horse-no-lg" if rank_num <= 2 else "card-horse-no"
                 silk_img = (
                     f'<img src="{p_silk_url}" alt="#{p_no_int} silks" loading="lazy" decoding="async" '
                     f'style="width:{img_px}px; height:{img_px}px; object-fit:contain;" onerror="this.style.display=\'none\';" />'
                     if p_silk_url else ""
                 )
-                silk_pod_html = f'<div class="{pod_cls}">{silk_img}<span class="{pill_cls}">#{p_no_int}</span></div>'
+                silk_pod_html = f'<div class="{pod_cls}">{silk_img}</div>' if silk_img else ""
 
                 result_badge = ""
                 if _act_info is not None:
