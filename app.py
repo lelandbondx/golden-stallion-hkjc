@@ -344,7 +344,7 @@ def render_hero_banner_html(overlay_data=None):
     venue_line = ov.get("venue_line") or "SILKS.AI VIP TERMINAL · HKJC INTELLIGENCE"
     status_pill = ov.get("status_pill") or "AI MATRIX READY"
     status_tone = ov.get("status_tone") or "live"
-    bot_pill = ov.get("bot_pill") or "5 AI BOTS ACTIVE"
+    bot_pill = ov.get("bot_pill") or "6 AI BOTS ACTIVE"
 
     if status_tone == "results":
         tone_cls = "banner-status-results"
@@ -1925,16 +1925,30 @@ with tab1:
             _folders_ui = bot_report.get("folders", {})
             _tb_ui = _folders_ui.get("trial_bot", {})
             _tb_pct = round(float(_tb_ui.get("coverage_ratio", 0.0)) * 100.0, 1)
-            _times_ui = " | ".join(
-                f"{fn}: {str(_folders_ui.get(fn, {}).get('manifest_run_time') or 'n/a')[:16]} ({_folders_ui.get(fn, {}).get('matched_total', 0)})"
-                for fn in ("trial_bot", "steward", "replay", "grok_rising")
+            _gate_val = str(bot_report.get("gate_status", "unknown")).upper()
+            _gate_col = "#6ee7b7" if _gate_val == "OK" else "#fde047"
+            _gb_diffs = (_folders_ui.get("grok_bot_crosscheck") or {}).get("diff_count", 0)
+            _wt_tag = (
+                f"weather_track: {_wt_bot.get('official_going_turf') or 'OK'}"
+                + (f" ({_wt_bot.get('course')})" if _wt_bot.get("course") else "")
+                if _wt_bot else "weather_track: standby"
             )
-            st.caption(
-                f"🤖 Bot Feeds: `{_ui_bot_mode}` | Gate: `{bot_report.get('gate_status', 'unknown')}` "
-                f"({_tb_ui.get('matched_total', 0)}/{bot_report.get('declared_runners', 0)} = {_tb_pct}%) | {_times_ui}"
+            _bot_parts = [
+                f"{fn}: {_folders_ui.get(fn, {}).get('matched_total', 0)}"
+                for fn in ("trial_bot", "replay", "steward", "grok_rising")
+            ] + [f"grok_bot: {_gb_diffs} diffs", _wt_tag]
+            st.markdown(
+                clean_html(
+                    f'<div style="background:rgba(16,5,11,0.78); border:1px solid rgba(165,216,255,0.32); border-radius:10px; padding:6px 12px; margin:4px 0 10px 0; font-size:0.78rem; color:#e2e8f0; line-height:1.45;">'
+                    f'🤖 <b style="color:#7dd3fc;">6 AI Bots:</b> <b style="color:#6ee7b7;">{str(_ui_bot_mode).upper()}</b> &middot; '
+                    f'<b style="color:#7dd3fc;">Gate:</b> <b style="color:{_gate_col};">{_gate_val}</b> '
+                    f'({_tb_ui.get("matched_total", 0)}/{bot_report.get("declared_runners", 0)} = {_tb_pct}%) &nbsp;|&nbsp; '
+                    f'<span style="color:#cbd5e1;">{" &middot; ".join(_bot_parts)}</span></div>'
+                ),
+                unsafe_allow_html=True,
             )
         else:
-            st.caption(f"🤖 Bot Feeds: `{_ui_bot_mode}`")
+            st.caption(f"🤖 6 AI Bots: {str(_ui_bot_mode).upper()}")
     except Exception:
         pass
 

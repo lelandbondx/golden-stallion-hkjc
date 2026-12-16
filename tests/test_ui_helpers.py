@@ -392,6 +392,31 @@ class TestUiDisplayHelpers(unittest.TestCase):
         self.assertFalse(res_none["is_live"])
         self.assertEqual(res_none["url"], "https://www.youtube.com/@WHR-HK/videos")
 
+    def test_win_locks_require_separation_gap_over_co_favorite_dead_heats(self):
+        def mk_r(rno, p1_odds, p1_gs, p2_gs):
+            return {
+                "race_no": rno,
+                "class_dist": "Class 3 - 1650m",
+                "time": f"2026-12-16T20:{10+rno}:00+08:00",
+                "processed_runners": [
+                    {"no": 1, "name": f"LOCK_{rno}", "card_rank": 1, "gs_score": p1_gs, "win_odds": p1_odds, "confidence": 85, "has_health_risk": False, "win_stake_active": 1},
+                    {"no": 2, "name": f"DANGER_{rno}", "card_rank": 2, "gs_score": p2_gs, "win_odds": 6.5, "confidence": 80, "has_health_risk": False},
+                ],
+            }
+
+        # R8 has only +0.4 GS gap (co-favorite race better suited for Quinella), while R3 (+4.7), R6 (+4.0), R7 (+2.2) have clear solo separation
+        races = [
+            mk_r(3, 2.7, 24.2, 19.5),
+            mk_r(6, 4.2, 17.7, 13.7),
+            mk_r(7, 5.5, 17.0, 14.8),
+            mk_r(8, 5.0, 18.7, 18.3),  # +0.4 GS gap -> must NOT displace R7 (+2.2 GS gap) as a solo Tier A Win Lock
+        ]
+        res = udh.select_upcoming_best_bets(races, max_picks=3, min_picks=2)
+        self.assertEqual([p["race_no"] for p in res["picks"]], [3, 6, 7])
+        for p in res["picks"]:
+            self.assertIn("GS Gap", p["reason"])
+            self.assertNotIn(f"GS {p['gs_score']:.1f}", p["reason"])
+
 
 if __name__ == "__main__":
     unittest.main()

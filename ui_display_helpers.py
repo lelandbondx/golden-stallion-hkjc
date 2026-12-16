@@ -395,11 +395,11 @@ def build_banner_overlay_data(
         if declared > 0 and matched > 0:
             bot_pill = f"AI BOTS SYNCED · {matched}/{declared} ✓"
         elif gate == "ok":
-            bot_pill = "5 AI BOTS SYNCED ✓"
+            bot_pill = "6 AI BOTS SYNCED ✓"
         else:
             bot_pill = "AI TELEMETRY ACTIVE"
     elif is_results_mode:
-        bot_pill = "5 AI BOTS ARCHIVED ✓"
+        bot_pill = "6 AI BOTS ARCHIVED ✓"
     else:
         bot_pill = "AI MATRIX ACTIVE"
 
@@ -643,7 +643,7 @@ def select_upcoming_best_bets(
             # Syndicate conviction score: prioritize GS strength + separation gap + active win price (<=6.0)
             score = gs * 1.4 + gap * 1.5 + max(0.0, 7.0 - min(odds, 7.0)) * 1.2 - (4.0 if is_c5 else 0.0)
             if (not vet_risk) and (not odds_missing):
-                if (not is_c5) and odds <= 6.0 and gs >= 15.0:
+                if (not is_c5) and odds <= 6.0 and gs >= 15.0 and gap >= 1.5:
                     tier_a.append((score, race, p1, gap, odds, gs, conf, win_active, is_c5))
                 elif odds <= 6.0 and gs >= 13.0:
                     tier_b.append((score, race, p1, gap, odds, gs, conf, win_active, is_c5))
@@ -688,10 +688,8 @@ def select_upcoming_best_bets(
             tags.append("🟢 WIN + PLACE LOCK")
         else:
             tags.append("🎯 HIGH-CONVICTION ANCHOR")
-        if gap >= 1.5:
+        if gap >= 0.1:
             tags.append(f"+{gap:.1f} GS Gap")
-        else:
-            tags.append(f"GS {gs:.1f}")
         tags.append("Vet Clear")
 
         out_picks.append(
