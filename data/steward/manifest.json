@@ -1,985 +1,990 @@
 {
-  "schema_version": "1",
-  "feed": "steward_medical_integrity",
-  "status": "ok",
-  "run_time_hkt": "2026-12-16T11:42:12+08:00",
-  "run_time_utc": "2026-12-16T03:42:12+00:00",
-  "source_last_run": "2026-12-15T19:41:11-08:00",
-  "row_counts": {
-    "records.jsonl": 620,
-    "records.csv": 620,
-    "horses_latest.json": 269,
-    "schema.md": 1,
-    "meetings/HV-20261104.json": 1,
-    "meetings/HV-20261111.json": 1,
-    "meetings/HV-20261118.json": 1,
-    "meetings/HV-20261125.json": 1,
-    "meetings/HV-20261202.json": 1,
-    "meetings/HV-20261209.json": 1,
-    "meetings/HV-20261216-precheck.json": 1,
-    "meetings/ST-20261108.json": 1,
-    "meetings/ST-20261114-precheck.json": 1,
-    "meetings/ST-20261114.json": 1,
-    "meetings/ST-20261122.json": 1,
-    "meetings/ST-20261129.json": 1,
-    "meetings/ST-20261206.json": 1,
-    "meetings/ST-20261213-precheck.json": 1,
-    "meetings/ST-20261213.json": 1,
-    "prerace/HV-20261202.json": 1,
-    "prerace/HV-20261202.csv": 126,
-    "prerace/ST-20261206.json": 1,
-    "prerace/ST-20261206.csv": 163,
-    "prerace/HV-20261209.json": 1,
-    "prerace/HV-20261209.csv": 123,
-    "prerace/ST-20261213.json": 1,
-    "prerace/ST-20261213.csv": 143,
-    "prerace/HV-20261216.json": 1,
-    "prerace/HV-20261216.csv": 126,
-    "prerace/README.md": 1
+ "schema_version": "1",
+ "feed": "steward_medical_integrity",
+ "status": "ok",
+ "run_time_hkt": "2026-12-16T21:09:10+08:00",
+ "run_time_utc": "2026-12-16T13:09:10+00:00",
+ "source_last_run": "2026-12-16T05:08:26-08:00",
+ "row_counts": {
+  "records.jsonl": 621,
+  "records.csv": 621,
+  "horses_latest.json": 269,
+  "schema.md": 1,
+  "meetings/HV-20261104.json": 1,
+  "meetings/HV-20261111.json": 1,
+  "meetings/HV-20261118.json": 1,
+  "meetings/HV-20261125.json": 1,
+  "meetings/HV-20261202.json": 1,
+  "meetings/HV-20261209.json": 1,
+  "meetings/HV-20261216-precheck.json": 1,
+  "meetings/ST-20261108.json": 1,
+  "meetings/ST-20261114-precheck.json": 1,
+  "meetings/ST-20261114.json": 1,
+  "meetings/ST-20261122.json": 1,
+  "meetings/ST-20261129.json": 1,
+  "meetings/ST-20261206.json": 1,
+  "meetings/ST-20261213-precheck.json": 1,
+  "meetings/ST-20261213.json": 1,
+  "prerace/HV-20261202.json": 1,
+  "prerace/HV-20261202.csv": 126,
+  "prerace/ST-20261206.json": 1,
+  "prerace/ST-20261206.csv": 163,
+  "prerace/HV-20261209.json": 1,
+  "prerace/HV-20261209.csv": 123,
+  "prerace/ST-20261213.json": 1,
+  "prerace/ST-20261213.csv": 143,
+  "prerace/HV-20261216.json": 1,
+  "prerace/HV-20261216.csv": 126,
+  "prerace/README.md": 1
+ },
+ "meetings_covered": [
+  {
+   "meeting_id": "HV-20261104",
+   "records_in_jsonl": 34,
+   "has_meeting_file": true
   },
-  "meetings_covered": [
-    {
-      "meeting_id": "HV-20261104",
-      "records_in_jsonl": 34,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "HV-20261111",
-      "records_in_jsonl": 18,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "HV-20261118",
-      "records_in_jsonl": 14,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "HV-20261125",
-      "records_in_jsonl": 24,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "HV-20261202",
-      "records_in_jsonl": 21,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "HV-20261209",
-      "records_in_jsonl": 33,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "HV-20261216",
-      "records_in_jsonl": 0,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "ST-20261108",
-      "records_in_jsonl": 25,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "ST-20261114",
-      "records_in_jsonl": 35,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "ST-20261122",
-      "records_in_jsonl": 48,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "ST-20261129",
-      "records_in_jsonl": 46,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "ST-20261206",
-      "records_in_jsonl": 30,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "ST-20261213",
-      "records_in_jsonl": 44,
-      "has_meeting_file": true
-    },
-    {
-      "meeting_id": "ST-20261028",
-      "records_in_jsonl": 1,
-      "has_meeting_file": false
-    },
-    {
-      "meeting_id": null,
-      "records_in_jsonl": 247,
-      "has_meeting_file": false,
-      "note": "history-only vet records not tied to a reviewed meeting"
-    }
-  ],
-  "reviewed_meeting_ids": [
-    "HV-20261104",
-    "ST-20261108",
-    "HV-20261111",
-    "ST-20261114",
-    "HV-20261118",
-    "ST-20261122",
-    "HV-20261125",
-    "ST-20261129",
-    "HV-20261202",
-    "ST-20261206",
-    "HV-20261209",
-    "ST-20261213"
-  ],
-  "meeting_status": {
-    "HV-20261104": "FLAGGED",
-    "ST-20261108": "FLAGGED",
-    "HV-20261111": "FLAGGED",
-    "ST-20261114": "FLAGGED",
-    "HV-20261118": "FLAGGED",
-    "ST-20261122": "FLAGGED",
-    "HV-20261125": "FLAGGED",
-    "ST-20261129": "FLAGGED",
-    "HV-20261202": "FLAGGED",
-    "ST-20261206": "FLAGGED",
-    "HV-20261209": "FLAGGED",
-    "ST-20261213": "FLAGGED"
+  {
+   "meeting_id": "HV-20261111",
+   "records_in_jsonl": 18,
+   "has_meeting_file": true
   },
-  "completeness": {
-    "records_jsonl_csv_match": true,
-    "records_validated": true,
-    "horses_snapshot_count": 269,
-    "meeting_files": 15,
-    "reviewed_meetings_in_state": 12,
-    "open_items": 74,
-    "records_without_meeting": 247,
-    "meeting_ids_in_records_missing_file": [
-      "ST-20261028"
-    ]
+  {
+   "meeting_id": "HV-20261118",
+   "records_in_jsonl": 14,
+   "has_meeting_file": true
   },
-  "pending_gaps": {
-    "source_gaps_by_meeting": [
-      {
-        "meeting_id": "HV-20261104",
-        "source_gaps": [
-          "Per-race vet records and late-change/scratching pages for this past meeting are not archived on HKJC (veterinaryrecord/overecord pages show only the upcoming Sha Tin 2026-11-14 card); stewards' report summary used for withdrawals.",
-          "Separate results pages were not fetched; placings taken from the stewards' report and cross-checked against Replay Bot finishes (11/08, 11/11).",
-          "HKJC horse vet pages show no table for: MONTA FRUTTA, TELECOM POWER, HYMNBOOK, CALL ME MAGNIFIQUE, TURF PHOENIX, CELESTIAL STRIDER, SYNERGY IN ACTION, so Passed On status is unconfirmed (treated as open).",
-          "Barrier-trial results checked only for trial days 2026-11-05, 06, 10, 12 (dates listed by HKJC); only Quick Contribution (2026-11-10, Passed) matched a flagged horse. No 2026-11-09/11 trial pages exist in the HKJC date list."
-        ]
-      },
-      {
-        "meeting_id": "HV-20261111",
-        "source_gaps": [
-          "Per-race vet records and late-change/scratching pages for this past meeting are not archived on HKJC (veterinaryrecord/overecord pages show only the upcoming Sha Tin 2026-11-14 card); stewards' report summary used for withdrawals.",
-          "Separate results pages were not fetched; placings taken from the stewards' report and cross-checked against Replay Bot finishes (11/08, 11/11).",
-          "HKJC horse vet pages show no table for: MONTA FRUTTA, TELECOM POWER, HYMNBOOK, CALL ME MAGNIFIQUE, TURF PHOENIX, CELESTIAL STRIDER, SYNERGY IN ACTION, so Passed On status is unconfirmed (treated as open).",
-          "Barrier-trial results checked only for trial days 2026-11-05, 06, 10, 12 (dates listed by HKJC); only Quick Contribution (2026-11-10, Passed) matched a flagged horse. No 2026-11-09/11 trial pages exist in the HKJC date list."
-        ]
-      },
-      {
-        "meeting_id": "HV-20261118",
-        "source_gaps": [
-          "HKJC horse vet pages show no 18/11/2026 (or 17/11/2026) entry yet for SUPER HONG KONG, LUNAR DASH, MORGAN SUCCESS, PRESTIGE WIN, AMAZING KID as at retrieval; stewards' report is the only source for these findings; treated as pending.",
-          "Per-race vet records pages (R1-R9) show pre-race history of the runners only, no post-race entries.",
-          "HKJC published no official finish clock time; R9 official result published and advertised 22:50 HKT (09:50 ET), more than 2h before this review.",
-          "Next meeting (ST 2026-11-22) race card not yet published ('No information'): no declared-runner or standby cross-match, and open items from earlier meetings not re-checked this run (per routine, only when card is published).",
-          "P N Wong deferred suspension 22/11-25/11 appears on the official reminder; originating stewards' report not found in 11/11, 11/14 or 11/18 reports; not written as a record."
-        ]
-      },
-      {
-        "meeting_id": "HV-20261125",
-        "source_gaps": [
-          "Stewards report is labelled interim; summary section used.",
-          "HKJC horse vet pages show no 25/11/2026 entries for any of the 7 newly flagged horses at retrieval (stewards report only source); SUNDAY'S SERENADE has no 24/11 vet entry either.",
-          "No official finish clock time used; R9 result published.",
-          "Per-race veterinaryrecord page not parsed beyond horse pages.",
-          "Z Purton suspensions not yet on meeting reminder page at retrieval.",
-          "Meeting reminder lists C L Chau 16/12-20/12 resuming 21/12 (not in state before; origin not identified; not written as a record)."
-        ]
-      },
-      {
-        "meeting_id": "HV-20261202",
-        "source_gaps": [
-          "Stewards report is labelled interim; re-check for the final version (possible changes to suspensions/inquiries).",
-          "HKJC horse vet pages not yet updated for 02/12 for JOY STAR, SMILING ONE, LUCKY CANDY, MISTER DAPPER, MR INVINCIBLE, FALLON (stewards report only source).",
-          "Awesome Fluke (J050) stalls test 16/11/2026: result still unpublished.",
-          "No barrier trial since 01/12/2026 on BTResult page (02/12: No information); no open-item horse in the 01/12 trials.",
-          "ST 06/12 racecard not published (RaceCard page returns No information): declared-runner cross-match pending.",
-          "7 open-item horses redirect on the HKJC vet page (no vet table): MONTA FRUTTA, TELECOM POWER, TURF PHOENIX, CIRCUIT CENTURY, CIRCUIT DUFFY, SO MY FOLKS, TURBO JEFFERIES (plus others with no table: see horses_latest)."
-        ]
-      },
-      {
-        "meeting_id": "HV-20261209",
-        "source_gaps": [
-          "Per-race veterinary record pages and the Veterinary Records Database do not yet list the 09/12/2026 post-race stewards' veterinary findings. The stewards' report is the source for those findings.",
-          "43 of 111 per-horse veterinary pages returned HTTP 200 but had no veterinary table, including TURIN CHAMPIONS (No information). Not an all-clear for those horses.",
-          "Barrier-trial results newest date remains 08/12/2026. No 09/12/2026 barrier trial published.",
-          "Next meeting Sunday 13 Dec 2026 Sha Tin day race card: No information. Declared-runner pre-meeting cross-match not possible yet."
-        ]
-      },
-      {
-        "meeting_id": "ST-20261108",
-        "source_gaps": [
-          "Per-race vet records and late-change/scratching pages for this past meeting are not archived on HKJC (veterinaryrecord/overecord pages show only the upcoming Sha Tin 2026-11-14 card); stewards' report summary used for withdrawals.",
-          "Separate results pages were not fetched; placings taken from the stewards' report and cross-checked against Replay Bot finishes (11/08, 11/11).",
-          "HKJC horse vet pages show no table for: MONTA FRUTTA, TELECOM POWER, HYMNBOOK, CALL ME MAGNIFIQUE, TURF PHOENIX, CELESTIAL STRIDER, SYNERGY IN ACTION, so Passed On status is unconfirmed (treated as open).",
-          "Barrier-trial results checked only for trial days 2026-11-05, 06, 10, 12 (dates listed by HKJC); only Quick Contribution (2026-11-10, Passed) matched a flagged horse. No 2026-11-09/11 trial pages exist in the HKJC date list."
-        ]
-      },
-      {
-        "meeting_id": "ST-20261114",
-        "source_gaps": [
-          "HKJC horse vet pages still not updated for 14 Nov withdrawals/finding (HAPPY ACTION, VIEW OF COSMOS, LUCKY WITH YOU, ON THE WAY) as at 2026-11-14T20:06:00-05:00 recheck: no 14/11/2026 or 13/11/2026 entry visible on ovehorse pages; still pending.",
-          "Per-race vet records page covers upcoming card only; stewards' report summary used for withdrawals.",
-          "Next meeting race card not yet published (No information), so no declared-runner cross-match possible."
-        ]
-      },
-      {
-        "meeting_id": "ST-20261122",
-        "source_gaps": [
-          "Stewards report footer says interim, to be finalised after meeting; summary section used.",
-          "HKJC horse vet pages show no 22/11 entries yet for new horses (stewards report only source).",
-          "No official finish clock time published; R11 scheduled 18:25 HKT, review at 20:50 HKT.",
-          "Fixture page text does not show venue; 25/11 HV from stewards notices of 25 Nov HV suspensions.",
-          "Five previously reviewed horses (Lucky Blessing, Unstoppaple, Friends of Shajing, Speedy Patch, On The Way) were wrongly listed in this meeting's open_items as 'further assessment' on 22 Nov; they had no new 22 Nov finding. The first four already have Passed Dates; On The Way's 14 Nov epiglottic entrapment remains a pending vet-page gap, not an official requirement. Removed from open_items on 22 Nov review correction."
-        ]
-      },
-      {
-        "meeting_id": "ST-20261129",
-        "source_gaps": [
-          "Stewards report is labelled interim; summary section used. Re-check for the final version (possible suspensions/inquiries).",
-          "HKJC horse vet pages show no 29/11 (or 26-28/11 withdrawal) entries yet for the 15 newly flagged horses (stewards report only source).",
-          "Awesome Fluke (J050) stalls test 16/11/2026: result still unpublished.",
-          "No barrier trial since 27/11/2026 on btresult page; no open-item horse in the 27/11 trial results.",
-          "HV 02/12 racecard not declared yet (racecard page returns No information), so no runner cross-match possible.",
-          "7 open-item horses (MONTA FRUTTA, TELECOM POWER, TURF PHOENIX, CIRCUIT CENTURY, CIRCUIT DUFFY, SO MY FOLKS, TURBO JEFFERIES) redirect on the vet page (retired/sold, no vet table); statuses left as recorded."
-        ]
-      },
-      {
-        "meeting_id": "ST-20261206",
-        "source_gaps": [
-          "HKJC horse vet pages had no 06/12/2026 entries yet for the 7 newly flagged horses (stewards report only source).",
-          "Replay Bot: no trip notes / transcript for 2026-12-06 exist on the box (/workspace/replays has only up to 2026-12-02): cross-check NOT possible.",
-          "HV 09/12 racecard returns \"No information\" (not declared): declared-runner cross-match PENDING.",
-          "No barrier trial since 04/12/2026 on btresult page; no open-item horse in new trial results.",
-          "Awesome Fluke (J050) stalls test 16/11/2026 result still unpublished.",
-          "Stewards report not labelled interim, but HKJC may amend; summary section used."
-        ]
-      },
-      {
-        "meeting_id": "ST-20261213",
-        "source_gaps": [
-          "HKJC per-horse vet pages, per-race vet pages and overecord had NO 13/12/2026 rows for any runner at review time: every new finding rests on the stewards' report only; Passed On dates unknown for all.",
-          "16/12 Happy Valley racecard (declared runners) not published ('No information'): cross-match done against entries page (171 horse ids) only, not declarations.",
-          "Awesome Fluke (J050) stalls test 16/11: result still unpublished.",
-          "Barrier trial page newest 10/12/2026: no trial result for any open-item horse since last check.",
-          "HV 09/12 R6 adjourned inquiry (CLOUD NINE): no outcome published."
-        ]
-      }
-    ],
-    "last_open_item_recheck": {
-      "at": "2026-12-15T19:41:11-08:00",
-      "horses_rechecked": 77,
-      "result": "16/12/2026 ~11:36-11:41 HKT pre-race check. Re-read ovehorse for 77 open-item horses (plus 126 card horses). New since 15/12 recheck: ANOTHER WORLD K005 06/12/2026 entry Passed 15/12/2026 (cleared); HARVEST MOON L419 22/11/2026 entry Passed 15/12/2026 (cleared); SHANGHAI WARRIOR L434 new 15/12/2026 'Failed vet exam: Substantial blood on scope after gallop.' Passed '-' (still open)."
-    },
-    "next_meeting": {
-      "id": "HV-20261216",
-      "date": "2026-12-16",
-      "venue": "HV",
-      "session": "night",
-      "verified": true,
-      "verified_at": "2026-12-15T04:53:03-08:00",
-      "card_published": true,
-      "source": "HKJC fixture calendar 12/2026: 16 Dec HV night.gif turf.gif; entries page heading Race Meeting 16/12/2026 Happy Valley Turf C Course (9 races, 171 horse ids). Racecard https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/16&Racecourse=HV&RaceNo=1 returned No information at 2026-12-13T04:50:23-08:00. | Racecard races 1-9 fetched 2026-12-14T09:44:29-08:00: 108 declared runners (12/race) + 18 standby (2/race); all 126 horses have HKJC ids.",
-      "declared_cross_match": "CHECKED 2026-12-14T09:44:29-08:00: 108 declared + 18 standby cross-matched against ledger and official ovehorse pages (126/126 read). No declared/standby horse has an open/pending requirement.",
-      "card_published_at": "2026-12-14T09:44:29-08:00",
-      "racecard_checked_at": "2026-12-15T04:53:03-08:00",
-      "note": "Re-verified 15/12/2026: HKJC fixture calendar shows 16 Dec Happy Valley night turf; entries page 16/12/2026 Happy Valley Turf C Course (9 races); racecards R1-9 re-read, 14 horse ids per race (12 declared + 2 standby), identical to 14/12 (126 ids, no additions/removals); changes page for 16/12 shows no changes (all races '--')."
-    },
-    "upcoming_known": [
-      "Awesome Fluke (J050) stalls test ST 16/11/2026: result not published on any page checked (gap)",
-      "Suspended per stewards: C L Chau 16/12-20/12 (resumes 21/12), 23/12-29/12 (resumes 30/12); Z Purton 16/12 (1 day) and 23/12-26/12 (resumes 27/12); A Badel 16/12-21/12 (resumes 21/12); A Atzeni 23/12 (1 day, Happy Valley); K C Leung 20/12-23/12 (resumes 24/12; 2 racedays, new ST 13/12 R4); H Doyle 01/01/2027-06/01/2027 (resumes 07/01/2027); P N Wong 01/01/2027-10/01/2027 (resumes 11/01/2027)",
-      "HV 09/12 R6 adjourned inquiry (CLOUD NINE / HAPPY BRETHREN): no outcome in 13/12 report"
-    ],
-    "publication_retries": {
-      "HV-20261209_vet_pages": "Per-horse vet pages and the Veterinary Records Database as at Friday, 11 December 2026 now include the HV 09/12/2026 findings (and 07/12 and 08/12 withdrawals) with Passed Date '-'. Per-race veterinary pages for 09/12/2026 HV RaceNo 1-9 still say No information. Findings were already in the ledger from the stewards' report; no new Passed On on those 09/12 rows.",
-      "push_trial_data": 2,
-      "ST-20261213_vet_pages": "As at 2026-12-14 ~15:20 PT the per-horse vet pages show the ST 13/12/2026 findings (Passed Date \"-\") for the open-item horses rechecked; already in ledger from the stewards report.",
-      "HV-20261216_card": "Racecard races 1-9 published and read 2026-12-14 (first attempts on R6/R8 returned 403, succeeded on retry)."
-    },
-    "notes": [
-      "Missing or blank sources are pending, not an all-clear.",
-      "History-only vet-page rows have empty meeting_date/venue/race_no."
-    ]
+  {
+   "meeting_id": "HV-20261125",
+   "records_in_jsonl": 24,
+   "has_meeting_file": true
   },
-  "open_items": [
-    {
-      "horse_id": "HK_2022_H455",
-      "horse_name": "MONTA FRUTTA",
-      "remaining": [
-        "compulsory retirement"
-      ],
-      "since": "2026-11-04"
-    },
-    {
-      "horse_id": "HK_2023_J332",
-      "horse_name": "TELECOM POWER",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-04"
-    },
-    {
-      "horse_id": "HK_2025_L193",
-      "horse_name": "ALL OUT FOR SIX",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-04"
-    },
-    {
-      "horse_id": "HK_2023_J294",
-      "horse_name": "TURF PHOENIX",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-08"
-    },
-    {
-      "horse_id": "HK_2025_L305",
-      "horse_name": "KANSAS",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-08"
-    },
-    {
-      "horse_id": "HK_2024_K238",
-      "horse_name": "PERFECTDAY",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-08"
-    },
-    {
-      "horse_id": "HK_2024_K032",
-      "horse_name": "SKY JEWELLERY",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-08"
-    },
-    {
-      "horse_id": "HK_2024_K308",
-      "horse_name": "CIRCUIT CENTURY",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-11"
-    },
-    {
-      "horse_id": "HK_2023_J050",
-      "horse_name": "AWESOME FLUKE",
-      "remaining": [
-        "stalls test"
-      ],
-      "since": "2026-11-11"
-    },
-    {
-      "horse_id": "HK_2025_L028",
-      "horse_name": "HELENE SUPAFEELING",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-05"
-    },
-    {
-      "horse_id": "HK_2024_K334",
-      "horse_name": "LUNAR DASH",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-18"
-    },
-    {
-      "horse_id": "HK_2023_J501",
-      "horse_name": "CIRCUIT DUFFY",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-14"
-    },
-    {
-      "horse_id": "HK_2024_K399",
-      "horse_name": "HAPPY ACTION",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-13"
-    },
-    {
-      "horse_id": "HK_2023_J224",
-      "horse_name": "GOOD GOOD",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-14"
-    },
-    {
-      "horse_id": "HK_2019_D241",
-      "horse_name": "SUPER HONG KONG",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-18"
-    },
-    {
-      "horse_id": "HK_2024_K203",
-      "horse_name": "MORGAN SUCCESS",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-18"
-    },
-    {
-      "horse_id": "HK_2025_L328",
-      "horse_name": "TURBO JEFFERIES",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2024_K456",
-      "horse_name": "SO MY FOLKS",
-      "remaining": [
-        "compulsory retirement"
-      ],
-      "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2025_L533",
-      "horse_name": "S AND S GLORY",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-20",
-      "note": "Vet record update since morning 9 Dec: Left fore radial bone injury added to 20/11/2026 entry. Passed Date '-'. Still open."
-    },
-    {
-      "horse_id": "HK_2023_J116",
-      "horse_name": "WINNING MONEY",
-      "remaining": [
-        "further assessment of heart condition"
-      ],
-      "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2025_L434",
-      "horse_name": "SHANGHAI WARRIOR",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2025_L347",
-      "horse_name": "MIGHTY PROFIT",
-      "remaining": [
-        "barrier practice",
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2024_K180",
-      "horse_name": "SUPER STRONG KID",
-      "remaining": [
-        "barrier trial (around a bend, 2 consecutive)",
-        "official vet exam"
-      ],
-      "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2025_L409",
-      "horse_name": "GREAT LEGEND",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2024_K122",
-      "horse_name": "EMBLAZON",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2025_L074",
-      "horse_name": "STARRY SHOW",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-25"
-    },
-    {
-      "horse_id": "HK_2024_K517",
-      "horse_name": "ORIGIN OF FORM",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-25"
-    },
-    {
-      "horse_id": "HK_2025_L221",
-      "horse_name": "QUANTUM CLOUD",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-25"
-    },
-    {
-      "horse_id": "HK_2023_J231",
-      "horse_name": "SUNDAY'S SERENADE",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-24"
-    },
-    {
-      "horse_id": "HK_2024_K252",
-      "horse_name": "ENTHRALLED",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-25"
-    },
-    {
-      "horse_id": "HK_2024_K397",
-      "horse_name": "KING OF SELECTION",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-25"
-    },
-    {
-      "horse_id": "HK_2024_K480",
-      "horse_name": "ALABAMA SONG",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-29",
-      "note": "Horse page header now (Retired); removed from full vet database. No Passed On. Not a clearance. Still open."
-    },
-    {
-      "horse_id": "HK_2025_L119",
-      "horse_name": "E HO HO",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-29"
-    },
-    {
-      "horse_id": "HK_2025_L280",
-      "horse_name": "COPARTNER A I",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-29"
-    },
-    {
-      "horse_id": "HK_2025_L169",
-      "horse_name": "GIANT SPIRIT",
-      "remaining": [
-        "stalls test"
-      ],
-      "since": "2026-11-29"
-    },
-    {
-      "horse_id": "HK_2025_L529",
-      "horse_name": "HAPPY YOUMZAIN",
-      "remaining": [
-        "stalls test"
-      ],
-      "since": "2026-11-29"
-    },
-    {
-      "horse_id": "HK_2024_K061",
-      "horse_name": "SIX PACK",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-29"
-    },
-    {
-      "horse_id": "HK_2025_L230",
-      "horse_name": "BABY SAKURA",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-29"
-    },
-    {
-      "horse_id": "HK_2025_L004",
-      "horse_name": "SMART GOLF",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-11-29"
-    },
-    {
-      "horse_id": "HK_2023_J157",
-      "horse_name": "BLAZING WIND",
-      "remaining": [
-        "compulsory retirement"
-      ],
-      "since": "2026-11-29"
-    },
-    {
-      "horse_id": "HK_2023_J427",
-      "horse_name": "HAPPY SHOOTER",
-      "remaining": [
-        "compulsory retirement"
-      ],
-      "since": "2026-11-29"
-    },
-    {
-      "horse_id": "HK_2026_M072",
-      "horse_name": "GOLD LIGHTAN",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-26"
-    },
-    {
-      "horse_id": "HK_2025_L302",
-      "horse_name": "TRIPLE FORTUNE",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-28"
-    },
-    {
-      "horse_id": "HK_2026_M068",
-      "horse_name": "YEE CHEONG BRIGHT",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-26"
-    },
-    {
-      "horse_id": "HK_2025_L235",
-      "horse_name": "JOY STAR",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-02"
-    },
-    {
-      "horse_id": "HK_2024_K336",
-      "horse_name": "SMILING ONE",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-02"
-    },
-    {
-      "horse_id": "HK_2025_L041",
-      "horse_name": "LUCKY CANDY",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-02"
-    },
-    {
-      "horse_id": "HK_2022_H376",
-      "horse_name": "MISTER DAPPER",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-02"
-    },
-    {
-      "horse_id": "HK_2022_H219",
-      "horse_name": "FALLON",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-02"
-    },
-    {
-      "horse_id": "HK_2024_K306",
-      "horse_name": "SUPER SICARIO",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-06"
-    },
-    {
-      "horse_id": "HK_2026_M055",
-      "horse_name": "BEAUTY OF POWER",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-06"
-    },
-    {
-      "horse_id": "HK_2025_L277",
-      "horse_name": "INVICTUS",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-06"
-    },
-    {
-      "horse_id": "HK_2024_K473",
-      "horse_name": "PRAY FOR JUSTICE",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-06"
-    },
-    {
-      "horse_id": "HK_2025_L510",
-      "horse_name": "COSMO DRAGON",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-06"
-    },
-    {
-      "horse_id": "HK_2023_J532",
-      "horse_name": "MACANESE MASTER",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-06"
-    },
-    {
-      "horse_id": "HK_2024_K354",
-      "horse_name": "FOREVER FANCY",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-09"
-    },
-    {
-      "horse_id": "HK_2022_H197",
-      "horse_name": "TACTICAL COMMAND",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-09"
-    },
-    {
-      "horse_id": "HK_2023_J176",
-      "horse_name": "YEE CHEONG RAIDER",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-08"
-    },
-    {
-      "horse_id": "HK_2024_K096",
-      "horse_name": "BUCEPHALAS",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-09"
-    },
-    {
-      "horse_id": "HK_2023_J222",
-      "horse_name": "ENJOY GOLF",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-09"
-    },
-    {
-      "horse_id": "HK_2025_L313",
-      "horse_name": "WATCH LEGEND",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-07"
-    },
-    {
-      "horse_id": "HK_2024_K266",
-      "horse_name": "MASTER CHAMPION",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-09"
-    },
-    {
-      "horse_id": "HK_2024_K398",
-      "horse_name": "AUDACIOUS PURSUIT",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-09"
-    },
-    {
-      "horse_id": "HK_2025_L024",
-      "horse_name": "TURIN CHAMPIONS",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-09"
-    },
-    {
-      "horse_id": "HK_2026_M010",
-      "horse_name": "FAST TOP SEARCH",
-      "remaining": [
-        "barrier trial"
-      ],
-      "since": "2026-12-13"
-    },
-    {
-      "horse_id": "HK_2023_J391",
-      "horse_name": "KA YING ATTACK",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-13"
-    },
-    {
-      "horse_id": "HK_2025_L491",
-      "horse_name": "VICTORY MOMENTUM",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-13"
-    },
-    {
-      "horse_id": "HK_2025_L447",
-      "horse_name": "LITTLE GUT",
-      "remaining": [
-        "barrier trial"
-      ],
-      "since": "2026-12-13"
-    },
-    {
-      "horse_id": "HK_2025_L344",
-      "horse_name": "CAVAMAZING",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-13"
-    },
-    {
-      "horse_id": "HK_2023_J075",
-      "horse_name": "KA YING GENERATION",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-13"
-    },
-    {
-      "horse_id": "HK_2025_L040",
-      "horse_name": "SUPERB SPIRIT",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-13"
-    },
-    {
-      "horse_id": "HK_2025_L536",
-      "horse_name": "PACKING SMART",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-13"
-    },
-    {
-      "horse_id": "HK_2023_J256",
-      "horse_name": "MY WISH",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-13"
-    },
-    {
-      "horse_id": "HK_2025_L118",
-      "horse_name": "LET'S HAVE FUN",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-13"
-    }
-  ],
-  "sha256": {
-    "records.jsonl": "51daa07122cf0f528e34ef11711a04ac262bfd7ed6f099a07dc822185c8f9caf",
-    "records.csv": "14fb092ca4b0798f93c6a6c6cc8d987e8932757332cf09d607e09ca6d1188272",
-    "horses_latest.json": "5bc3e88f0ce3a2a2e9b9c7a9b51067d0618d2f411650f3e653a2050399ae1650",
-    "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
-    "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
-    "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
-    "meetings/HV-20261118.json": "6354e1141518f1dffb5da316d26cff9cb8a6830380dd792108418fbd7734db50",
-    "meetings/HV-20261125.json": "8765efe9b11aa00c9f0ad6184f5f89ccc191cc0e9e53cb2379cfb562785ef85c",
-    "meetings/HV-20261202.json": "70134fb1f6723600998f2be8f946e6b84282c8b6a5bab8615aa952f89c2fc1e3",
-    "meetings/HV-20261209.json": "6723168b682de97b4ae8fe93a9e9fafc60fcf69f34a8cba271412d5023da5680",
-    "meetings/HV-20261216-precheck.json": "5f0790bf4de4a79f5f6a10383de0d8323e7f90ffa4218591d1e73cbc09883482",
-    "meetings/ST-20261108.json": "b722dfa48633d18beec7474af859a7e30792ce493588fe9404a1b87e5c634886",
-    "meetings/ST-20261114-precheck.json": "bcafee74a8242a858ba50f0cfdca4c75e08f6dfd9f463962072d89810d18b006",
-    "meetings/ST-20261114.json": "03e8e097d89e42742754e36416b8ddcb2cb75c20c362ffd470bff535723b221b",
-    "meetings/ST-20261122.json": "83210239f34da834efad84c2c68bf0ce9ae1814d0ec6133b1ef29bbfd6e5bf23",
-    "meetings/ST-20261129.json": "b1632714c09e0e5a0611a052e6a4ef5e3e10bc22e463c9213f346755053118cc",
-    "meetings/ST-20261206.json": "883c8b79c632b008c2678510fb84b0456f7ac361a0e855c081a7fb13f54db118",
-    "meetings/ST-20261213-precheck.json": "94abbaef5ebae67224a819999b097cf06a28a1e32e7b01b5077ef9f0feb0f4d1",
-    "meetings/ST-20261213.json": "e03ff694ee20765bccf7edbfcaf3febf78c6fec46918e7bd98c907869c82e31d",
-    "prerace/HV-20261202.json": "bc6ee6eaa2a5936d1efc073777293e77ad55013dbc9b9d950641643dfea7ef05",
-    "prerace/HV-20261202.csv": "f7b1691e5f0fcca678bac5ec5ab43992fcd22963795ca3b665d3ff60bac9a890",
-    "prerace/ST-20261206.json": "ece02636c5bc716b8e18fc4b0a44e48971d76cb54c1e51468ff2c58caf6c2fce",
-    "prerace/ST-20261206.csv": "ba63bdfaa7dc264e315972022c02913bcbae7958411767984a3cb574815bf198",
-    "prerace/HV-20261209.json": "7c1a73c62deef006fbb4f3103b84e24eb1f1ebb415f8742482980f034855710c",
-    "prerace/HV-20261209.csv": "2aaf5f404c878b936b4ff276df20024546eef51cd863684ab73f8534deb30ad1",
-    "prerace/ST-20261213.json": "25158abbd8b7b316286101ea2d7ac9cd953780751f52fb55eb27f49d0fb0ad93",
-    "prerace/ST-20261213.csv": "df86bf6f433f51a08d44ac1b274d1904bff58cc4d274b052bad122c803581333",
-    "prerace/HV-20261216.json": "5624e6086eaa68fc59bad04be316ecef5d7c90e73b96f46ffdab52072bfe866a",
-    "prerace/HV-20261216.csv": "b7c931cb5edb5fa499c6b642aa3b4c74f8054ea11f69fd048419a42989c321f2",
-    "prerace/README.md": "3b6595db130f0470e231681c7e7f06e1c217557fc455b796e7ba7458051b462c"
+  {
+   "meeting_id": "HV-20261202",
+   "records_in_jsonl": 21,
+   "has_meeting_file": true
   },
-  "repo": "lelandbondx/golden-stallion-hkjc",
-  "branch": "trial-data",
-  "remote_folder": "data/steward",
-  "git": {
-    "branch": "trial-data",
-    "base_commit": "0e1fc331",
-    "note": "HV 2026-12-16 11:15 HKT pre-race check: ledger updated (ANOTHER WORLD K005 and HARVEST MOON L419 vet-record Passed 15/12/2026 -> cleared; SHANGHAI WARRIOR L434 new 15/12/2026 failed vet exam, still open); prerace/HV-20261216 unchanged (no scratchings, promotions, jockey/gear changes; Changes page R1-R9 '--'); all prerace/ entries kept"
+  {
+   "meeting_id": "HV-20261209",
+   "records_in_jsonl": 33,
+   "has_meeting_file": true
+  },
+  {
+   "meeting_id": "HV-20261216",
+   "records_in_jsonl": 0,
+   "has_meeting_file": true
+  },
+  {
+   "meeting_id": "ST-20261108",
+   "records_in_jsonl": 25,
+   "has_meeting_file": true
+  },
+  {
+   "meeting_id": "ST-20261114",
+   "records_in_jsonl": 35,
+   "has_meeting_file": true
+  },
+  {
+   "meeting_id": "ST-20261122",
+   "records_in_jsonl": 49,
+   "has_meeting_file": true
+  },
+  {
+   "meeting_id": "ST-20261129",
+   "records_in_jsonl": 46,
+   "has_meeting_file": true
+  },
+  {
+   "meeting_id": "ST-20261206",
+   "records_in_jsonl": 30,
+   "has_meeting_file": true
+  },
+  {
+   "meeting_id": "ST-20261213",
+   "records_in_jsonl": 44,
+   "has_meeting_file": true
+  },
+  {
+   "meeting_id": "ST-20261028",
+   "records_in_jsonl": 1,
+   "has_meeting_file": false
+  },
+  {
+   "meeting_id": null,
+   "records_in_jsonl": 247,
+   "has_meeting_file": false,
+   "note": "history-only vet records not tied to a reviewed meeting"
   }
+ ],
+ "reviewed_meeting_ids": [
+  "HV-20261104",
+  "ST-20261108",
+  "HV-20261111",
+  "ST-20261114",
+  "HV-20261118",
+  "ST-20261122",
+  "HV-20261125",
+  "ST-20261129",
+  "HV-20261202",
+  "ST-20261206",
+  "HV-20261209",
+  "ST-20261213"
+ ],
+ "meeting_status": {
+  "HV-20261104": "FLAGGED",
+  "ST-20261108": "FLAGGED",
+  "HV-20261111": "FLAGGED",
+  "ST-20261114": "FLAGGED",
+  "HV-20261118": "FLAGGED",
+  "ST-20261122": "FLAGGED",
+  "HV-20261125": "FLAGGED",
+  "ST-20261129": "FLAGGED",
+  "HV-20261202": "FLAGGED",
+  "ST-20261206": "FLAGGED",
+  "HV-20261209": "FLAGGED",
+  "ST-20261213": "FLAGGED"
+ },
+ "completeness": {
+  "records_jsonl_csv_match": true,
+  "records_validated": true,
+  "horses_snapshot_count": 269,
+  "meeting_files": 15,
+  "reviewed_meetings_in_state": 12,
+  "open_items": 74,
+  "records_without_meeting": 247,
+  "meeting_ids_in_records_missing_file": [
+   "ST-20261028"
+  ]
+ },
+ "pending_gaps": {
+  "source_gaps_by_meeting": [
+   {
+    "meeting_id": "HV-20261104",
+    "source_gaps": [
+     "Per-race vet records and late-change/scratching pages for this past meeting are not archived on HKJC (veterinaryrecord/overecord pages show only the upcoming Sha Tin 2026-11-14 card); stewards' report summary used for withdrawals.",
+     "Separate results pages were not fetched; placings taken from the stewards' report and cross-checked against Replay Bot finishes (11/08, 11/11).",
+     "HKJC horse vet pages show no table for: MONTA FRUTTA, TELECOM POWER, HYMNBOOK, CALL ME MAGNIFIQUE, TURF PHOENIX, CELESTIAL STRIDER, SYNERGY IN ACTION, so Passed On status is unconfirmed (treated as open).",
+     "Barrier-trial results checked only for trial days 2026-11-05, 06, 10, 12 (dates listed by HKJC); only Quick Contribution (2026-11-10, Passed) matched a flagged horse. No 2026-11-09/11 trial pages exist in the HKJC date list."
+    ]
+   },
+   {
+    "meeting_id": "HV-20261111",
+    "source_gaps": [
+     "Per-race vet records and late-change/scratching pages for this past meeting are not archived on HKJC (veterinaryrecord/overecord pages show only the upcoming Sha Tin 2026-11-14 card); stewards' report summary used for withdrawals.",
+     "Separate results pages were not fetched; placings taken from the stewards' report and cross-checked against Replay Bot finishes (11/08, 11/11).",
+     "HKJC horse vet pages show no table for: MONTA FRUTTA, TELECOM POWER, HYMNBOOK, CALL ME MAGNIFIQUE, TURF PHOENIX, CELESTIAL STRIDER, SYNERGY IN ACTION, so Passed On status is unconfirmed (treated as open).",
+     "Barrier-trial results checked only for trial days 2026-11-05, 06, 10, 12 (dates listed by HKJC); only Quick Contribution (2026-11-10, Passed) matched a flagged horse. No 2026-11-09/11 trial pages exist in the HKJC date list."
+    ]
+   },
+   {
+    "meeting_id": "HV-20261118",
+    "source_gaps": [
+     "HKJC horse vet pages show no 18/11/2026 (or 17/11/2026) entry yet for SUPER HONG KONG, LUNAR DASH, MORGAN SUCCESS, PRESTIGE WIN, AMAZING KID as at retrieval; stewards' report is the only source for these findings; treated as pending.",
+     "Per-race vet records pages (R1-R9) show pre-race history of the runners only, no post-race entries.",
+     "HKJC published no official finish clock time; R9 official result published and advertised 22:50 HKT (09:50 ET), more than 2h before this review.",
+     "Next meeting (ST 2026-11-22) race card not yet published ('No information'): no declared-runner or standby cross-match, and open items from earlier meetings not re-checked this run (per routine, only when card is published).",
+     "P N Wong deferred suspension 22/11-25/11 appears on the official reminder; originating stewards' report not found in 11/11, 11/14 or 11/18 reports; not written as a record."
+    ]
+   },
+   {
+    "meeting_id": "HV-20261125",
+    "source_gaps": [
+     "Stewards report is labelled interim; summary section used.",
+     "HKJC horse vet pages show no 25/11/2026 entries for any of the 7 newly flagged horses at retrieval (stewards report only source); SUNDAY'S SERENADE has no 24/11 vet entry either.",
+     "No official finish clock time used; R9 result published.",
+     "Per-race veterinaryrecord page not parsed beyond horse pages.",
+     "Z Purton suspensions not yet on meeting reminder page at retrieval.",
+     "Meeting reminder lists C L Chau 16/12-20/12 resuming 21/12 (not in state before; origin not identified; not written as a record)."
+    ]
+   },
+   {
+    "meeting_id": "HV-20261202",
+    "source_gaps": [
+     "Stewards report is labelled interim; re-check for the final version (possible changes to suspensions/inquiries).",
+     "HKJC horse vet pages not yet updated for 02/12 for JOY STAR, SMILING ONE, LUCKY CANDY, MISTER DAPPER, MR INVINCIBLE, FALLON (stewards report only source).",
+     "Awesome Fluke (J050) stalls test 16/11/2026: result still unpublished.",
+     "No barrier trial since 01/12/2026 on BTResult page (02/12: No information); no open-item horse in the 01/12 trials.",
+     "ST 06/12 racecard not published (RaceCard page returns No information): declared-runner cross-match pending.",
+     "7 open-item horses redirect on the HKJC vet page (no vet table): MONTA FRUTTA, TELECOM POWER, TURF PHOENIX, CIRCUIT CENTURY, CIRCUIT DUFFY, SO MY FOLKS, TURBO JEFFERIES (plus others with no table: see horses_latest)."
+    ]
+   },
+   {
+    "meeting_id": "HV-20261209",
+    "source_gaps": [
+     "Per-race veterinary record pages and the Veterinary Records Database do not yet list the 09/12/2026 post-race stewards' veterinary findings. The stewards' report is the source for those findings.",
+     "43 of 111 per-horse veterinary pages returned HTTP 200 but had no veterinary table, including TURIN CHAMPIONS (No information). Not an all-clear for those horses.",
+     "Barrier-trial results newest date remains 08/12/2026. No 09/12/2026 barrier trial published.",
+     "Next meeting Sunday 13 Dec 2026 Sha Tin day race card: No information. Declared-runner pre-meeting cross-match not possible yet."
+    ]
+   },
+   {
+    "meeting_id": "ST-20261108",
+    "source_gaps": [
+     "Per-race vet records and late-change/scratching pages for this past meeting are not archived on HKJC (veterinaryrecord/overecord pages show only the upcoming Sha Tin 2026-11-14 card); stewards' report summary used for withdrawals.",
+     "Separate results pages were not fetched; placings taken from the stewards' report and cross-checked against Replay Bot finishes (11/08, 11/11).",
+     "HKJC horse vet pages show no table for: MONTA FRUTTA, TELECOM POWER, HYMNBOOK, CALL ME MAGNIFIQUE, TURF PHOENIX, CELESTIAL STRIDER, SYNERGY IN ACTION, so Passed On status is unconfirmed (treated as open).",
+     "Barrier-trial results checked only for trial days 2026-11-05, 06, 10, 12 (dates listed by HKJC); only Quick Contribution (2026-11-10, Passed) matched a flagged horse. No 2026-11-09/11 trial pages exist in the HKJC date list."
+    ]
+   },
+   {
+    "meeting_id": "ST-20261114",
+    "source_gaps": [
+     "HKJC horse vet pages still not updated for 14 Nov withdrawals/finding (HAPPY ACTION, VIEW OF COSMOS, LUCKY WITH YOU, ON THE WAY) as at 2026-11-14T20:06:00-05:00 recheck: no 14/11/2026 or 13/11/2026 entry visible on ovehorse pages; still pending.",
+     "Per-race vet records page covers upcoming card only; stewards' report summary used for withdrawals.",
+     "Next meeting race card not yet published (No information), so no declared-runner cross-match possible."
+    ]
+   },
+   {
+    "meeting_id": "ST-20261122",
+    "source_gaps": [
+     "Stewards report footer says interim, to be finalised after meeting; summary section used.",
+     "HKJC horse vet pages show no 22/11 entries yet for new horses (stewards report only source).",
+     "No official finish clock time published; R11 scheduled 18:25 HKT, review at 20:50 HKT.",
+     "Fixture page text does not show venue; 25/11 HV from stewards notices of 25 Nov HV suspensions.",
+     "Five previously reviewed horses (Lucky Blessing, Unstoppaple, Friends of Shajing, Speedy Patch, On The Way) were wrongly listed in this meeting's open_items as 'further assessment' on 22 Nov; they had no new 22 Nov finding. The first four already have Passed Dates; On The Way's 14 Nov epiglottic entrapment remains a pending vet-page gap, not an official requirement. Removed from open_items on 22 Nov review correction."
+    ]
+   },
+   {
+    "meeting_id": "ST-20261129",
+    "source_gaps": [
+     "Stewards report is labelled interim; summary section used. Re-check for the final version (possible suspensions/inquiries).",
+     "HKJC horse vet pages show no 29/11 (or 26-28/11 withdrawal) entries yet for the 15 newly flagged horses (stewards report only source).",
+     "Awesome Fluke (J050) stalls test 16/11/2026: result still unpublished.",
+     "No barrier trial since 27/11/2026 on btresult page; no open-item horse in the 27/11 trial results.",
+     "HV 02/12 racecard not declared yet (racecard page returns No information), so no runner cross-match possible.",
+     "7 open-item horses (MONTA FRUTTA, TELECOM POWER, TURF PHOENIX, CIRCUIT CENTURY, CIRCUIT DUFFY, SO MY FOLKS, TURBO JEFFERIES) redirect on the vet page (retired/sold, no vet table); statuses left as recorded."
+    ]
+   },
+   {
+    "meeting_id": "ST-20261206",
+    "source_gaps": [
+     "HKJC horse vet pages had no 06/12/2026 entries yet for the 7 newly flagged horses (stewards report only source).",
+     "Replay Bot: no trip notes / transcript for 2026-12-06 exist on the box (/workspace/replays has only up to 2026-12-02): cross-check NOT possible.",
+     "HV 09/12 racecard returns \"No information\" (not declared): declared-runner cross-match PENDING.",
+     "No barrier trial since 04/12/2026 on btresult page; no open-item horse in new trial results.",
+     "Awesome Fluke (J050) stalls test 16/11/2026 result still unpublished.",
+     "Stewards report not labelled interim, but HKJC may amend; summary section used."
+    ]
+   },
+   {
+    "meeting_id": "ST-20261213",
+    "source_gaps": [
+     "HKJC per-horse vet pages, per-race vet pages and overecord had NO 13/12/2026 rows for any runner at review time: every new finding rests on the stewards' report only; Passed On dates unknown for all.",
+     "16/12 Happy Valley racecard (declared runners) not published ('No information'): cross-match done against entries page (171 horse ids) only, not declarations.",
+     "Awesome Fluke (J050) stalls test 16/11: result still unpublished.",
+     "Barrier trial page newest 10/12/2026: no trial result for any open-item horse since last check.",
+     "HV 09/12 R6 adjourned inquiry (CLOUD NINE): no outcome published."
+    ]
+   }
+  ],
+  "last_open_item_recheck": {
+   "at": "2026-12-16T05:08:26-08:00",
+   "horses_rechecked": 79,
+   "result": "16/12/2026 ~21:01-21:07 HKT (20:30 HKT run). Re-read ovehorse for all 79 open horses (74 active_requirement + 5 pending); all HTTP 200. 57 showed a vet table, identical to the 16/12 ~11:36 HKT baseline (15/12 baseline for the pending horses): no new Passed On dates and no new vet entries. 17 redirect to the horse form page marked (Retired), as before (not treated as clear). 5 return 'No information' (LITTLE GUT L447, HAPPY YOUMZAIN L529, TRUE LOVE M911, MAP OF STARS M913, MINNIE HAUK M918), unchanged, left open (gap). Barrier trials: latest published 15/12/2026 (14/12 and 16/12 'No information'). EMBLAZON K122 passed Batch 1 on 15/12/2026 -> requirement_met appended (barrier-trial part only; vet exam still open). GIANT SPIRIT L169 still Withdrawn/Failed in Batch 10 on 15/12 (already recorded). No stalls-test result published for AWESOME FLUKE J050, GIANT SPIRIT L169 or HAPPY YOUMZAIN L529 (gap)."
+  },
+  "next_meeting": {
+   "id": "HV-20261216",
+   "date": "2026-12-16",
+   "venue": "HV",
+   "session": "night",
+   "verified": true,
+   "verified_at": "2026-12-16T05:08:26-08:00",
+   "source": "HKJC fixture calendar 12/2026 (fetched 16/12 04:58 PT / 20:58 HKT): 16 Dec HV night turf. Meeting in progress at run time: results published for R1-R5 only; R6-R9 no results; RaceReportFull date=20261216 'No information'. Not reviewed.",
+   "card_published": true,
+   "declared_cross_match": "RECHECKED 16/12 ~20:59 HKT: racecards R1-9 = 108 declared + 18 standby, identical ids to 15/12 (no additions/removals). Changes page for 16/12/2026: only Race 3 Horse 12 NEXT FORTUNE will carry 120 lbs (16/12 19:19), a weight change; no scratchings or standby promotions. No declared/standby horse is active_requirement or pending in the ledger.",
+   "following_fixture": {
+    "id": "ST-20261220",
+    "date": "2026-12-20",
+    "venue": "ST",
+    "session": "day",
+    "verified": true,
+    "source": "Fixture calendar 12/2026: 20 Dec ST day mixed. Entries page heading 'Race Meeting: 20/12/2026 Sha Tin - MIXED - Turf C+3 Course / AWT' (221 horse ids). Racecard ST 20/12/2026 R1 'No information' (not published); no declared runners recorded."
+   }
+  },
+  "upcoming_known": [
+   "Awesome Fluke (J050) stalls test ST 16/11/2026: result not published on any page checked (gap)",
+   "Suspended per stewards: C L Chau 16/12-20/12 (resumes 21/12), 23/12-29/12 (resumes 30/12); Z Purton 16/12 (1 day) and 23/12-26/12 (resumes 27/12); A Badel 16/12-21/12 (resumes 21/12); A Atzeni 23/12 (1 day, Happy Valley); K C Leung 20/12-23/12 (resumes 24/12; 2 racedays, new ST 13/12 R4); H Doyle 01/01/2027-06/01/2027 (resumes 07/01/2027); P N Wong 01/01/2027-10/01/2027 (resumes 11/01/2027)",
+   "HV 09/12 R6 adjourned inquiry (CLOUD NINE / HAPPY BRETHREN): no outcome in 13/12 report"
+  ],
+  "publication_retries": {
+   "HV-20261209_vet_pages": "Per-horse vet pages and the Veterinary Records Database as at Friday, 11 December 2026 now include the HV 09/12/2026 findings (and 07/12 and 08/12 withdrawals) with Passed Date '-'. Per-race veterinary pages for 09/12/2026 HV RaceNo 1-9 still say No information. Findings were already in the ledger from the stewards' report; no new Passed On on those 09/12 rows.",
+   "push_trial_data": 2,
+   "ST-20261213_vet_pages": "As at 2026-12-14 ~15:20 PT the per-horse vet pages show the ST 13/12/2026 findings (Passed Date \"-\") for the open-item horses rechecked; already in ledger from the stewards report.",
+   "HV-20261216_card": "Racecard races 1-9 published and read 2026-12-14 (first attempts on R6/R8 returned 403, succeeded on retry).",
+   "HV-20261216_stewards_report": "RaceReportFull date=20261216 returned 'No information' at 16/12/2026 ~20:59 HKT; meeting in progress, review due after completion (>=2h after last race)."
+  },
+  "notes": [
+   "Missing or blank sources are pending, not an all-clear.",
+   "History-only vet-page rows have empty meeting_date/venue/race_no."
+  ]
+ },
+ "open_items": [
+  {
+   "horse_id": "HK_2022_H455",
+   "horse_name": "MONTA FRUTTA",
+   "remaining": [
+    "compulsory retirement"
+   ],
+   "since": "2026-11-04"
+  },
+  {
+   "horse_id": "HK_2023_J332",
+   "horse_name": "TELECOM POWER",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-04"
+  },
+  {
+   "horse_id": "HK_2025_L193",
+   "horse_name": "ALL OUT FOR SIX",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-04"
+  },
+  {
+   "horse_id": "HK_2023_J294",
+   "horse_name": "TURF PHOENIX",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-08"
+  },
+  {
+   "horse_id": "HK_2025_L305",
+   "horse_name": "KANSAS",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-08"
+  },
+  {
+   "horse_id": "HK_2024_K238",
+   "horse_name": "PERFECTDAY",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-08"
+  },
+  {
+   "horse_id": "HK_2024_K032",
+   "horse_name": "SKY JEWELLERY",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-08"
+  },
+  {
+   "horse_id": "HK_2024_K308",
+   "horse_name": "CIRCUIT CENTURY",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-11"
+  },
+  {
+   "horse_id": "HK_2023_J050",
+   "horse_name": "AWESOME FLUKE",
+   "remaining": [
+    "stalls test"
+   ],
+   "since": "2026-11-11"
+  },
+  {
+   "horse_id": "HK_2025_L028",
+   "horse_name": "HELENE SUPAFEELING",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-05"
+  },
+  {
+   "horse_id": "HK_2024_K334",
+   "horse_name": "LUNAR DASH",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-18"
+  },
+  {
+   "horse_id": "HK_2023_J501",
+   "horse_name": "CIRCUIT DUFFY",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-14"
+  },
+  {
+   "horse_id": "HK_2024_K399",
+   "horse_name": "HAPPY ACTION",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-13"
+  },
+  {
+   "horse_id": "HK_2023_J224",
+   "horse_name": "GOOD GOOD",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-14"
+  },
+  {
+   "horse_id": "HK_2019_D241",
+   "horse_name": "SUPER HONG KONG",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-18"
+  },
+  {
+   "horse_id": "HK_2024_K203",
+   "horse_name": "MORGAN SUCCESS",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-18"
+  },
+  {
+   "horse_id": "HK_2025_L328",
+   "horse_name": "TURBO JEFFERIES",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2024_K456",
+   "horse_name": "SO MY FOLKS",
+   "remaining": [
+    "compulsory retirement"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L533",
+   "horse_name": "S AND S GLORY",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-20",
+   "note": "Vet record update since morning 9 Dec: Left fore radial bone injury added to 20/11/2026 entry. Passed Date '-'. Still open."
+  },
+  {
+   "horse_id": "HK_2023_J116",
+   "horse_name": "WINNING MONEY",
+   "remaining": [
+    "further assessment of heart condition"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L434",
+   "horse_name": "SHANGHAI WARRIOR",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L347",
+   "horse_name": "MIGHTY PROFIT",
+   "remaining": [
+    "barrier practice",
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2024_K180",
+   "horse_name": "SUPER STRONG KID",
+   "remaining": [
+    "barrier trial (around a bend, 2 consecutive)",
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L409",
+   "horse_name": "GREAT LEGEND",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2024_K122",
+   "horse_name": "EMBLAZON",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-22"
+  },
+  {
+   "horse_id": "HK_2025_L074",
+   "horse_name": "STARRY SHOW",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-25"
+  },
+  {
+   "horse_id": "HK_2024_K517",
+   "horse_name": "ORIGIN OF FORM",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-25"
+  },
+  {
+   "horse_id": "HK_2025_L221",
+   "horse_name": "QUANTUM CLOUD",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-25"
+  },
+  {
+   "horse_id": "HK_2023_J231",
+   "horse_name": "SUNDAY'S SERENADE",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-24"
+  },
+  {
+   "horse_id": "HK_2024_K252",
+   "horse_name": "ENTHRALLED",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-25"
+  },
+  {
+   "horse_id": "HK_2024_K397",
+   "horse_name": "KING OF SELECTION",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-25"
+  },
+  {
+   "horse_id": "HK_2024_K480",
+   "horse_name": "ALABAMA SONG",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-29",
+   "note": "Horse page header now (Retired); removed from full vet database. No Passed On. Not a clearance. Still open."
+  },
+  {
+   "horse_id": "HK_2025_L119",
+   "horse_name": "E HO HO",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2025_L280",
+   "horse_name": "COPARTNER A I",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2025_L169",
+   "horse_name": "GIANT SPIRIT",
+   "remaining": [
+    "stalls test"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2025_L529",
+   "horse_name": "HAPPY YOUMZAIN",
+   "remaining": [
+    "stalls test"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2024_K061",
+   "horse_name": "SIX PACK",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2025_L230",
+   "horse_name": "BABY SAKURA",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2025_L004",
+   "horse_name": "SMART GOLF",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2023_J157",
+   "horse_name": "BLAZING WIND",
+   "remaining": [
+    "compulsory retirement"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2023_J427",
+   "horse_name": "HAPPY SHOOTER",
+   "remaining": [
+    "compulsory retirement"
+   ],
+   "since": "2026-11-29"
+  },
+  {
+   "horse_id": "HK_2026_M072",
+   "horse_name": "GOLD LIGHTAN",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-26"
+  },
+  {
+   "horse_id": "HK_2025_L302",
+   "horse_name": "TRIPLE FORTUNE",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-28"
+  },
+  {
+   "horse_id": "HK_2026_M068",
+   "horse_name": "YEE CHEONG BRIGHT",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-11-26"
+  },
+  {
+   "horse_id": "HK_2025_L235",
+   "horse_name": "JOY STAR",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-02"
+  },
+  {
+   "horse_id": "HK_2024_K336",
+   "horse_name": "SMILING ONE",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-02"
+  },
+  {
+   "horse_id": "HK_2025_L041",
+   "horse_name": "LUCKY CANDY",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-02"
+  },
+  {
+   "horse_id": "HK_2022_H376",
+   "horse_name": "MISTER DAPPER",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-02"
+  },
+  {
+   "horse_id": "HK_2022_H219",
+   "horse_name": "FALLON",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-02"
+  },
+  {
+   "horse_id": "HK_2024_K306",
+   "horse_name": "SUPER SICARIO",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  },
+  {
+   "horse_id": "HK_2026_M055",
+   "horse_name": "BEAUTY OF POWER",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  },
+  {
+   "horse_id": "HK_2025_L277",
+   "horse_name": "INVICTUS",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  },
+  {
+   "horse_id": "HK_2024_K473",
+   "horse_name": "PRAY FOR JUSTICE",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  },
+  {
+   "horse_id": "HK_2025_L510",
+   "horse_name": "COSMO DRAGON",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  },
+  {
+   "horse_id": "HK_2023_J532",
+   "horse_name": "MACANESE MASTER",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-06"
+  },
+  {
+   "horse_id": "HK_2024_K354",
+   "horse_name": "FOREVER FANCY",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-09"
+  },
+  {
+   "horse_id": "HK_2022_H197",
+   "horse_name": "TACTICAL COMMAND",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-09"
+  },
+  {
+   "horse_id": "HK_2023_J176",
+   "horse_name": "YEE CHEONG RAIDER",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-08"
+  },
+  {
+   "horse_id": "HK_2024_K096",
+   "horse_name": "BUCEPHALAS",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-09"
+  },
+  {
+   "horse_id": "HK_2023_J222",
+   "horse_name": "ENJOY GOLF",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-09"
+  },
+  {
+   "horse_id": "HK_2025_L313",
+   "horse_name": "WATCH LEGEND",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-07"
+  },
+  {
+   "horse_id": "HK_2024_K266",
+   "horse_name": "MASTER CHAMPION",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-09"
+  },
+  {
+   "horse_id": "HK_2024_K398",
+   "horse_name": "AUDACIOUS PURSUIT",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-09"
+  },
+  {
+   "horse_id": "HK_2025_L024",
+   "horse_name": "TURIN CHAMPIONS",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-09"
+  },
+  {
+   "horse_id": "HK_2026_M010",
+   "horse_name": "FAST TOP SEARCH",
+   "remaining": [
+    "barrier trial"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2023_J391",
+   "horse_name": "KA YING ATTACK",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2025_L491",
+   "horse_name": "VICTORY MOMENTUM",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2025_L447",
+   "horse_name": "LITTLE GUT",
+   "remaining": [
+    "barrier trial"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2025_L344",
+   "horse_name": "CAVAMAZING",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2023_J075",
+   "horse_name": "KA YING GENERATION",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2025_L040",
+   "horse_name": "SUPERB SPIRIT",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2025_L536",
+   "horse_name": "PACKING SMART",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2023_J256",
+   "horse_name": "MY WISH",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2025_L118",
+   "horse_name": "LET'S HAVE FUN",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-13"
+  }
+ ],
+ "sha256": {
+  "records.jsonl": "245a6948c662dbd0d485fd887169f38f30d9e88e32cb96baba790750c9e039d5",
+  "records.csv": "db3039ad8161af6d60e70d95bb8b9f569fd7a93827ddfa50bed8be34983f1f2a",
+  "horses_latest.json": "8e86d199d50cf09f03b9a5fc9ed3c9c28f2419d9ffd75e8be64435f67dc01a0c",
+  "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
+  "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
+  "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
+  "meetings/HV-20261118.json": "6354e1141518f1dffb5da316d26cff9cb8a6830380dd792108418fbd7734db50",
+  "meetings/HV-20261125.json": "8765efe9b11aa00c9f0ad6184f5f89ccc191cc0e9e53cb2379cfb562785ef85c",
+  "meetings/HV-20261202.json": "70134fb1f6723600998f2be8f946e6b84282c8b6a5bab8615aa952f89c2fc1e3",
+  "meetings/HV-20261209.json": "6723168b682de97b4ae8fe93a9e9fafc60fcf69f34a8cba271412d5023da5680",
+  "meetings/HV-20261216-precheck.json": "5f0790bf4de4a79f5f6a10383de0d8323e7f90ffa4218591d1e73cbc09883482",
+  "meetings/ST-20261108.json": "b722dfa48633d18beec7474af859a7e30792ce493588fe9404a1b87e5c634886",
+  "meetings/ST-20261114-precheck.json": "bcafee74a8242a858ba50f0cfdca4c75e08f6dfd9f463962072d89810d18b006",
+  "meetings/ST-20261114.json": "03e8e097d89e42742754e36416b8ddcb2cb75c20c362ffd470bff535723b221b",
+  "meetings/ST-20261122.json": "83210239f34da834efad84c2c68bf0ce9ae1814d0ec6133b1ef29bbfd6e5bf23",
+  "meetings/ST-20261129.json": "b1632714c09e0e5a0611a052e6a4ef5e3e10bc22e463c9213f346755053118cc",
+  "meetings/ST-20261206.json": "883c8b79c632b008c2678510fb84b0456f7ac361a0e855c081a7fb13f54db118",
+  "meetings/ST-20261213-precheck.json": "94abbaef5ebae67224a819999b097cf06a28a1e32e7b01b5077ef9f0feb0f4d1",
+  "meetings/ST-20261213.json": "e03ff694ee20765bccf7edbfcaf3febf78c6fec46918e7bd98c907869c82e31d",
+  "prerace/HV-20261202.json": "bc6ee6eaa2a5936d1efc073777293e77ad55013dbc9b9d950641643dfea7ef05",
+  "prerace/HV-20261202.csv": "f7b1691e5f0fcca678bac5ec5ab43992fcd22963795ca3b665d3ff60bac9a890",
+  "prerace/ST-20261206.json": "ece02636c5bc716b8e18fc4b0a44e48971d76cb54c1e51468ff2c58caf6c2fce",
+  "prerace/ST-20261206.csv": "ba63bdfaa7dc264e315972022c02913bcbae7958411767984a3cb574815bf198",
+  "prerace/HV-20261209.json": "7c1a73c62deef006fbb4f3103b84e24eb1f1ebb415f8742482980f034855710c",
+  "prerace/HV-20261209.csv": "2aaf5f404c878b936b4ff276df20024546eef51cd863684ab73f8534deb30ad1",
+  "prerace/ST-20261213.json": "25158abbd8b7b316286101ea2d7ac9cd953780751f52fb55eb27f49d0fb0ad93",
+  "prerace/ST-20261213.csv": "df86bf6f433f51a08d44ac1b274d1904bff58cc4d274b052bad122c803581333",
+  "prerace/HV-20261216.json": "5624e6086eaa68fc59bad04be316ecef5d7c90e73b96f46ffdab52072bfe866a",
+  "prerace/HV-20261216.csv": "b7c931cb5edb5fa499c6b642aa3b4c74f8054ea11f69fd048419a42989c321f2",
+  "prerace/README.md": "3b6595db130f0470e231681c7e7f06e1c217557fc455b796e7ba7458051b462c"
+ },
+ "repo": "lelandbondx/golden-stallion-hkjc",
+ "branch": "trial-data",
+ "remote_folder": "data/steward",
+ "git": {
+  "branch": "trial-data",
+  "base_commit": "62bd55d4",
+  "note": "steward 2026-12-16 20:30 HKT open-item recheck: EMBLAZON K122 barrier trial 15/12/2026 Passed -> requirement_met (official vet exam still open); last_checked refreshed on 79 open horses; HV-20261216 in progress, not reviewed; prerace/ entries kept"
+ }
 }
