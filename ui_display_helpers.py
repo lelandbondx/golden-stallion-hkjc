@@ -1214,6 +1214,8 @@ def parse_hko_track_weather(payload: dict | None, venue: str | None) -> dict:
         emoji, cond = "⛈️", "Heavy Rain"
     elif rain_mm > 0.0 and cond in ("Sunny", "Fine Night", "Cloudy", "Overcast", "Mainly Fine", "Live"):
         emoji, cond = "🌧️", "Rain"
+    elif rain_mm <= 0.0 and any(w in cond.lower() for w in ("rain", "shower", "drizzle")):
+        emoji, cond = "☁️", "Cloudy"
 
     # 5. Severe warnings (Rainstorm / Thunderstorm / Typhoon)
     warnings_raw = payload.get("warningMessage") or []

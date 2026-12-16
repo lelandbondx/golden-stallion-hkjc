@@ -3168,9 +3168,9 @@ with tab1:
                     </div>
                 </div>
                 <div>
-                    <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.76rem; font-weight:800; color:#7dd3fc; margin-top:4px;">
+                    <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; font-size:0.76rem; font-weight:800; color:#7dd3fc; margin-top:4px;">
                         <span>{_lk.get('reason')}</span>
-                        <span style="color:#fde047;">GS {_lgs} · {_lconf}%</span>
+                        <span style="color:#fde047; white-space:nowrap;">GS {_lgs} &middot; {_lconf}%</span>
                     </div>
                     <div class="conf-bar-track"><div class="{_bar_cls}" style="width:{_lconf}%;"></div></div>
                 </div>
@@ -3344,7 +3344,23 @@ with tab1:
                 </div>
                 '''), unsafe_allow_html=True)
             with col_bb2:
-                top_gs_pick = global_best_bets_sorted_by_gs[0] if global_best_bets_sorted_by_gs else None
+                _ev_key = (top_pick_today.get('race_no'), top_pick_today.get('no'))
+                top_gs_pick = None
+                if _top_locks:
+                    for _cand_lk in _top_locks:
+                        _lr_c = _cand_lk.get("runner") or {}
+                        if (_cand_lk.get("race_no"), _lr_c.get("no")) != _ev_key:
+                            top_gs_pick = {**_lr_c, "race_no": _cand_lk.get("race_no")}
+                            break
+                if top_gs_pick is None and global_best_bets_sorted_by_gs:
+                    _non_dup = [
+                        g for g in global_best_bets_sorted_by_gs
+                        if (g.get('race_no'), g.get('no')) != _ev_key and "class 5" not in str(g.get('class_dist', '')).lower()
+                    ] or [
+                        g for g in global_best_bets_sorted_by_gs
+                        if (g.get('race_no'), g.get('no')) != _ev_key
+                    ]
+                    top_gs_pick = _non_dup[0] if _non_dup else global_best_bets_sorted_by_gs[0]
                 if top_gs_pick:
                     st.markdown(clean_html(f'''
                     <div class="tech-panel pick-card-1" style="background: linear-gradient(145deg, rgba(42, 6, 13, 0.96), rgba(24, 3, 7, 0.98)); min-height: 160px; {check_highlight(top_gs_pick, search_term)}">
