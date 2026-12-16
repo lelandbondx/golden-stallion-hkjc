@@ -104,3 +104,13 @@ Conventions used in `2026-12-16_HV` (pre-race file). They follow the 2026-12-09 
 - **Medical rows** are written for every declared runner the Steward Bot pre-race audit marks `recommended_has_health_risk=true` (`priority=high`, `direction=caution`). A runner on an outside list but not flagged by the audit gets no `medical` row; where such a runner has an upgrade row, `evidence` quotes the official vet entries.
 - `clearance_required=false` on a `medical` row when the official record shows Passed dates or states no requirement (EVERSTAR: roarer 20/05/2026, no Passed Date, ledger `no_requirement`).
 - No `regulatory` rows in this file: no declared runner had an open requirement.
+
+## Addendum 2026-12-16, post-meeting (append-only; no earlier text changed)
+
+`2026-12-16_HV.csv/.json/.md` now hold the **post-meeting** flags for Happy Valley 16 Dec 2026. The pre-race version (108 rows) is superseded and stays in git history at trial-data `b5ab94b` (manifest `057c652`), for the reason given in the 2026-12-07 addendum. The post-meeting rows follow the 2026-12-07 and 2026-12-13 post-meeting conventions (the top-4 rule in the pre-race addendum above applies to pre-race files only). Additions:
+
+- `trip_excuse` rows whose only "trouble" is the ride itself (pace pressure or tactics criticised by the stewards, no interference), or trouble the horse caused itself, stay `priority=normal`; the reason is written in `source_ref` as `priority_basis=`. Positioning from a wide barrier alone gets no row.
+- Runners that carried a pre-race `medical` caution row and had no new official finding get a post-meeting `medical` row with `direction=neutral`, `priority=normal`, `clearance_required=false`, recording the outcome.
+- General items in the stewards' report about earlier meetings (concluded inquiries, further veterinary assessments, whip offences) get rows with empty `race_no`.
+- When Replay Bot trip notes for the meeting are not yet published, rows use the official stewards' report, results and sectionals only, and `source_ref` says so.
+- No columns, allowed values or file names change.
