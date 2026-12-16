@@ -235,7 +235,8 @@ def resolve_default_meeting_index(
         is_closed = str(m.get("status", "UPCOMING")).upper() == "CLOSED"
 
         if is_arch:
-            archived_indices.append((m_date, idx))
+            if m_date <= today_hkt:
+                archived_indices.append((m_date, idx))
             if m_date != today_hkt:
                 continue
 
