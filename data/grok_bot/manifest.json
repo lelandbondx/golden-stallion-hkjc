@@ -1,6 +1,6 @@
 {
  "bot": "grok_bot",
- "built_at": "2026-12-14T23:37:56.599524-08:00",
+ "built_at": "2026-12-16T11:24:18.064241-08:00",
  "schema_version": "1",
  "meetings": [
   {
@@ -126,17 +126,17 @@
   {
    "meeting_date": "2026-12-16",
    "venue": "HV",
-   "generated_at": "2026-12-14T23:31:32-08:00",
-   "records": 108,
+   "generated_at": "2026-12-16T10:03:39-08:00",
+   "records": 113,
    "files": [
     "2026-12-16_HV.json",
     "2026-12-16_HV.md"
    ],
-   "records_missing_keys": 0,
+   "records_missing_keys": 9,
    "records_missing_horse_code": 0
   }
  ],
- "total_rows": 869,
+ "total_rows": 874,
  "files": [
   "2026-11-11_HV.json",
   "2026-11-11_HV.md",
@@ -163,5 +163,5 @@
   "all_ev_records.csv",
   "schema.md"
  ],
- "notes": "Blank race_no is by design for non-race records: 1 in 2026-11-11 HV, 6 in 2026-12-02 HV, 21 in 2026-12-06 ST, 42 in 2026-12-09 HV and 6 in 2026-12-13 ST (evidence outside the meeting's races, per grok_rising schema addendum 2026-12-07). 2026-12-06 ST is grok_rising's post-meeting flags (120 records). 2026-12-09 HV is grok_rising's post-meeting file (116 records, replacing the 117-record pre-race file). 2026-12-13 ST (113 records, post-meeting) and 2026-12-16 HV (108 records, pre-race) added in this run. All 11 meetings mirror data/grok_rising one-to-one at trial-data 057c652 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). CSV booleans are lowercase true/false."
+ "notes": "Blank race_no is by design for non-race records: 1 in 2026-11-11 HV, 6 in 2026-12-02 HV, 21 in 2026-12-06 ST, 42 in 2026-12-09 HV, 6 in 2026-12-13 ST, 9 in 2026-12-16 HV (evidence outside the meeting's races, per grok_rising schema addendum 2026-12-07). 2026-12-06 ST is grok_rising's post-meeting flags (120 records). 2026-12-09 HV is grok_rising's post-meeting file (116 records, replacing the 117-record pre-race file). 2026-12-13 ST is grok_rising's post-meeting file (113 records). 2026-12-16 HV is grok_rising's post-meeting file (113 records, replacing the 108-record pre-race file). All 11 meetings mirror data/grok_rising one-to-one at trial-data cd54309 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). CSV booleans are lowercase true/false."
 }
