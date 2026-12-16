@@ -2,13 +2,13 @@
  "schema_version": "1",
  "feed": "steward_medical_integrity",
  "status": "ok",
- "run_time_hkt": "2026-12-16T21:09:10+08:00",
- "run_time_utc": "2026-12-16T13:09:10+00:00",
- "source_last_run": "2026-12-16T05:08:26-08:00",
+ "run_time_hkt": "2026-12-17T02:12:28+08:00",
+ "run_time_utc": "2026-12-16T18:12:28+00:00",
+ "source_last_run": "2026-12-16T10:11:17-08:00",
  "row_counts": {
-  "records.jsonl": 621,
-  "records.csv": 621,
-  "horses_latest.json": 269,
+  "records.jsonl": 758,
+  "records.csv": 758,
+  "horses_latest.json": 324,
   "schema.md": 1,
   "meetings/HV-20261104.json": 1,
   "meetings/HV-20261111.json": 1,
@@ -35,7 +35,8 @@
   "prerace/ST-20261213.csv": 143,
   "prerace/HV-20261216.json": 1,
   "prerace/HV-20261216.csv": 126,
-  "prerace/README.md": 1
+  "prerace/README.md": 1,
+  "meetings/HV-20261216.json": 1
  },
  "meetings_covered": [
   {
@@ -65,12 +66,12 @@
   },
   {
    "meeting_id": "HV-20261209",
-   "records_in_jsonl": 33,
+   "records_in_jsonl": 34,
    "has_meeting_file": true
   },
   {
    "meeting_id": "HV-20261216",
-   "records_in_jsonl": 0,
+   "records_in_jsonl": 20,
    "has_meeting_file": true
   },
   {
@@ -85,12 +86,12 @@
   },
   {
    "meeting_id": "ST-20261122",
-   "records_in_jsonl": 49,
+   "records_in_jsonl": 51,
    "has_meeting_file": true
   },
   {
    "meeting_id": "ST-20261129",
-   "records_in_jsonl": 46,
+   "records_in_jsonl": 48,
    "has_meeting_file": true
   },
   {
@@ -110,7 +111,7 @@
   },
   {
    "meeting_id": null,
-   "records_in_jsonl": 247,
+   "records_in_jsonl": 359,
    "has_meeting_file": false,
    "note": "history-only vet records not tied to a reviewed meeting"
   }
@@ -127,7 +128,8 @@
   "HV-20261202",
   "ST-20261206",
   "HV-20261209",
-  "ST-20261213"
+  "ST-20261213",
+  "HV-20261216"
  ],
  "meeting_status": {
   "HV-20261104": "FLAGGED",
@@ -141,16 +143,17 @@
   "HV-20261202": "FLAGGED",
   "ST-20261206": "FLAGGED",
   "HV-20261209": "FLAGGED",
-  "ST-20261213": "FLAGGED"
+  "ST-20261213": "FLAGGED",
+  "HV-20261216": "FLAGGED"
  },
  "completeness": {
   "records_jsonl_csv_match": true,
   "records_validated": true,
-  "horses_snapshot_count": 269,
-  "meeting_files": 15,
-  "reviewed_meetings_in_state": 12,
-  "open_items": 74,
-  "records_without_meeting": 247,
+  "horses_snapshot_count": 324,
+  "meeting_files": 16,
+  "reviewed_meetings_in_state": 13,
+  "open_items": 78,
+  "records_without_meeting": 359,
   "meeting_ids_in_records_missing_file": [
    "ST-20261028"
   ]
@@ -217,6 +220,14 @@
     ]
    },
    {
+    "meeting_id": "HV-20261216",
+    "source_gaps": [
+     "HKJC per-horse vet pages and per-race vet pages show no 16/12/2026 entries yet for the six newly flagged horses: all new findings rest on the stewards' report; Passed On dates unknown.",
+     "Per-horse vet pages: MAJESTIC DELIGHT, FORTUNE STAR and PEGAS return 'No information' (no vet table).",
+     "ST 20/12/2026 racecard 'No information' (not published): mandatory open-item recheck and declared-runner cross-match for ST 20/12 not done."
+    ]
+   },
+   {
     "meeting_id": "ST-20261108",
     "source_gaps": [
      "Per-race vet records and late-change/scratching pages for this past meeting are not archived on HKJC (veterinaryrecord/overecord pages show only the upcoming Sha Tin 2026-11-14 card); stewards' report summary used for withdrawals.",
@@ -277,40 +288,59 @@
    }
   ],
   "last_open_item_recheck": {
-   "at": "2026-12-16T05:08:26-08:00",
+   "at": "2026-12-16T10:11:17-08:00",
+   "mandatory": false,
    "horses_rechecked": 79,
-   "result": "16/12/2026 ~21:01-21:07 HKT (20:30 HKT run). Re-read ovehorse for all 79 open horses (74 active_requirement + 5 pending); all HTTP 200. 57 showed a vet table, identical to the 16/12 ~11:36 HKT baseline (15/12 baseline for the pending horses): no new Passed On dates and no new vet entries. 17 redirect to the horse form page marked (Retired), as before (not treated as clear). 5 return 'No information' (LITTLE GUT L447, HAPPY YOUMZAIN L529, TRUE LOVE M911, MAP OF STARS M913, MINNIE HAUK M918), unchanged, left open (gap). Barrier trials: latest published 15/12/2026 (14/12 and 16/12 'No information'). EMBLAZON K122 passed Batch 1 on 15/12/2026 -> requirement_met appended (barrier-trial part only; vet exam still open). GIANT SPIRIT L169 still Withdrawn/Failed in Batch 10 on 15/12 (already recorded). No stalls-test result published for AWESOME FLUKE J050, GIANT SPIRIT L169 or HAPPY YOUMZAIN L529 (gap)."
+   "result": "17/12/2026 01:30 HKT run: ST 20/12 racecard not published, so the mandatory full open-item recheck (barrier-trial/stalls-test sweep) was not required. Per-horse vet pages of all 79 open/pending horses (74 active + 5 pending at start) were read anyway with the task-1 vet reads (all HTTP 200). New Passed Date 16/12/2026 on E HO HO (L119) and TRIPLE FORTUNE (L302) -> clearances. No other changes vs 16/12 20:30 HKT baseline. Barrier trials: latest published 15/12/2026 (16/12, 17/12 'No information'). last_checked updated on all fetched horses in the snapshot."
   },
   "next_meeting": {
-   "id": "HV-20261216",
-   "date": "2026-12-16",
-   "venue": "HV",
-   "session": "night",
+   "id": "ST-20261220",
+   "date": "2026-12-20",
+   "venue": "ST",
+   "session": "day",
    "verified": true,
-   "verified_at": "2026-12-16T05:08:26-08:00",
-   "source": "HKJC fixture calendar 12/2026 (fetched 16/12 04:58 PT / 20:58 HKT): 16 Dec HV night turf. Meeting in progress at run time: results published for R1-R5 only; R6-R9 no results; RaceReportFull date=20261216 'No information'. Not reviewed.",
-   "card_published": true,
-   "declared_cross_match": "RECHECKED 16/12 ~20:59 HKT: racecards R1-9 = 108 declared + 18 standby, identical ids to 15/12 (no additions/removals). Changes page for 16/12/2026: only Race 3 Horse 12 NEXT FORTUNE will carry 120 lbs (16/12 19:19), a weight change; no scratchings or standby promotions. No declared/standby horse is active_requirement or pending in the ledger.",
-   "following_fixture": {
-    "id": "ST-20261220",
-    "date": "2026-12-20",
-    "venue": "ST",
-    "session": "day",
-    "verified": true,
-    "source": "Fixture calendar 12/2026: 20 Dec ST day mixed. Entries page heading 'Race Meeting: 20/12/2026 Sha Tin - MIXED - Turf C+3 Course / AWT' (221 horse ids). Racecard ST 20/12/2026 R1 'No information' (not published); no declared runners recorded."
-   }
+   "verified_at": "2026-12-16T10:11:17-08:00",
+   "source": "HKJC fixture calendar 12/2026 (fetched 17/12 ~01:57 HKT): 20 Dec ST day mixed; entries page heading 'Race Meeting: 20/12/2026 Sha Tin - MIXED - Turf C+3 Course / AWT'. Racecard ST 20/12 R1-R2 'No information' (not published).",
+   "card_published": false,
+   "declared_cross_match": "Not possible: ST 20/12 racecard/declared runners not published.",
+   "following_fixtures": [
+    {
+     "id": "HV-20261223",
+     "date": "2026-12-23",
+     "venue": "HV",
+     "session": "night",
+     "source": "fixture calendar 12/2026"
+    },
+    {
+     "id": "ST-20261226",
+     "date": "2026-12-26",
+     "venue": "ST",
+     "session": "day",
+     "source": "fixture calendar 12/2026"
+    },
+    {
+     "id": "HV-20261229",
+     "date": "2026-12-29",
+     "venue": "HV",
+     "session": "night",
+     "source": "fixture calendar 12/2026"
+    }
+   ]
   },
   "upcoming_known": [
    "Awesome Fluke (J050) stalls test ST 16/11/2026: result not published on any page checked (gap)",
    "Suspended per stewards: C L Chau 16/12-20/12 (resumes 21/12), 23/12-29/12 (resumes 30/12); Z Purton 16/12 (1 day) and 23/12-26/12 (resumes 27/12); A Badel 16/12-21/12 (resumes 21/12); A Atzeni 23/12 (1 day, Happy Valley); K C Leung 20/12-23/12 (resumes 24/12; 2 racedays, new ST 13/12 R4); H Doyle 01/01/2027-06/01/2027 (resumes 07/01/2027); P N Wong 01/01/2027-10/01/2027 (resumes 11/01/2027)",
-   "HV 09/12 R6 adjourned inquiry (CLOUD NINE / HAPPY BRETHREN): no outcome in 13/12 report"
+   "HV 09/12 R6 adjourned inquiry (CLOUD NINE / HAPPY BRETHREN): RESOLVED in HV 16/12 stewards' report General item 1 (L Hewitson advised to exercise more care; warning)",
+   "Suspension new: Apprentice H Y Yuen one HK raceday Wed 6 Jan 2027 (HV), HV 16/12 R3"
   ],
   "publication_retries": {
    "HV-20261209_vet_pages": "Per-horse vet pages and the Veterinary Records Database as at Friday, 11 December 2026 now include the HV 09/12/2026 findings (and 07/12 and 08/12 withdrawals) with Passed Date '-'. Per-race veterinary pages for 09/12/2026 HV RaceNo 1-9 still say No information. Findings were already in the ledger from the stewards' report; no new Passed On on those 09/12 rows.",
    "push_trial_data": 2,
    "ST-20261213_vet_pages": "As at 2026-12-14 ~15:20 PT the per-horse vet pages show the ST 13/12/2026 findings (Passed Date \"-\") for the open-item horses rechecked; already in ledger from the stewards report.",
    "HV-20261216_card": "Racecard races 1-9 published and read 2026-12-14 (first attempts on R6/R8 returned 403, succeeded on retry).",
-   "HV-20261216_stewards_report": "RaceReportFull date=20261216 returned 'No information' at 16/12/2026 ~20:59 HKT; meeting in progress, review due after completion (>=2h after last race)."
+   "HV-20261216_stewards_report": "Published and read at 17/12/2026 ~01:55 HKT (RaceReportFull Date=20261216, full report with General and Summary). HV-20261216 reviewed.",
+   "HV-20261216_vet_pages": "At 17/12/2026 ~01:55-02:08 HKT per-horse and per-race vet pages show no 16/12/2026 entries for the six newly flagged horses; retry on later runs.",
+   "ST-20261220_card": "Racecard ST 20/12/2026 R1-R2 'No information' at 17/12/2026 ~01:57 HKT; changes page says available shortly after release of the Race Card."
   },
   "notes": [
    "Missing or blank sources are pending, not an all-clear.",
@@ -486,7 +516,8 @@
    "remaining": [
     "further assessment of heart condition"
    ],
-   "since": "2026-11-22"
+   "since": "2026-11-22",
+   "note": "HV 16/12 stewards' report General: 'A further assessment of the heart condition did not reveal any significant findings.' Not stated as cleared; vet page has no 22/11 entry/Passed Date. Kept open."
   },
   {
    "horse_id": "HK_2025_L434",
@@ -529,7 +560,8 @@
    "remaining": [
     "official vet exam"
    ],
-   "since": "2026-11-22"
+   "since": "2026-11-22",
+   "note": "HV 16/12 stewards' report General: 'Additional diagnostic assessments performed on the horse did not reveal any significant findings.' Vet page 22/11/2026 entry still Passed Date '-'. Kept open."
   },
   {
    "horse_id": "HK_2025_L074",
@@ -591,14 +623,6 @@
    ],
    "since": "2026-11-29",
    "note": "Horse page header now (Retired); removed from full vet database. No Passed On. Not a clearance. Still open."
-  },
-  {
-   "horse_id": "HK_2025_L119",
-   "horse_name": "E HO HO",
-   "remaining": [
-    "official vet exam"
-   ],
-   "since": "2026-11-29"
   },
   {
    "horse_id": "HK_2025_L280",
@@ -673,14 +697,6 @@
     "official vet exam"
    ],
    "since": "2026-11-26"
-  },
-  {
-   "horse_id": "HK_2025_L302",
-   "horse_name": "TRIPLE FORTUNE",
-   "remaining": [
-    "official vet exam"
-   ],
-   "since": "2026-11-28"
   },
   {
    "horse_id": "HK_2026_M068",
@@ -945,12 +961,63 @@
     "official vet exam"
    ],
    "since": "2026-12-13"
+  },
+  {
+   "horse_id": "HK_2024_K189",
+   "horse_name": "MAJESTIC DELIGHT",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-16"
+  },
+  {
+   "horse_id": "HK_2025_L205",
+   "horse_name": "UNSTOPPAPLE",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-16"
+  },
+  {
+   "horse_id": "HK_2024_K003",
+   "horse_name": "FORTUNE STAR",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-16"
+  },
+  {
+   "horse_id": "HK_2024_K436",
+   "horse_name": "LIGHTNESS OF MUSIC",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-16"
+  },
+  {
+   "horse_id": "HK_2025_L075",
+   "horse_name": "PEGAS",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-16"
+  },
+  {
+   "horse_id": "HK_2025_L195",
+   "horse_name": "RED SEA",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-16"
   }
  ],
  "sha256": {
-  "records.jsonl": "245a6948c662dbd0d485fd887169f38f30d9e88e32cb96baba790750c9e039d5",
-  "records.csv": "db3039ad8161af6d60e70d95bb8b9f569fd7a93827ddfa50bed8be34983f1f2a",
-  "horses_latest.json": "8e86d199d50cf09f03b9a5fc9ed3c9c28f2419d9ffd75e8be64435f67dc01a0c",
+  "records.jsonl": "26a04b72a2de1470ce0b5dd63d450906582ab820ee68c41527568ef31e04b1b0",
+  "records.csv": "0d47372db9d7bece6014f23767dc0790d80ea3383a96264101647cad6e375ccb",
+  "horses_latest.json": "db1002d9d151479fe1e13f43444d5fe0f54ee03eb0d3ef32662b6b78dbc961e7",
   "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
   "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
   "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
@@ -977,14 +1044,15 @@
   "prerace/ST-20261213.csv": "df86bf6f433f51a08d44ac1b274d1904bff58cc4d274b052bad122c803581333",
   "prerace/HV-20261216.json": "5624e6086eaa68fc59bad04be316ecef5d7c90e73b96f46ffdab52072bfe866a",
   "prerace/HV-20261216.csv": "b7c931cb5edb5fa499c6b642aa3b4c74f8054ea11f69fd048419a42989c321f2",
-  "prerace/README.md": "3b6595db130f0470e231681c7e7f06e1c217557fc455b796e7ba7458051b462c"
+  "prerace/README.md": "3b6595db130f0470e231681c7e7f06e1c217557fc455b796e7ba7458051b462c",
+  "meetings/HV-20261216.json": "bacab21c966aebb6898ce5dd768b3c53a9d5544edd90dad8da7d87c1f6f8f2ac"
  },
  "repo": "lelandbondx/golden-stallion-hkjc",
  "branch": "trial-data",
  "remote_folder": "data/steward",
  "git": {
   "branch": "trial-data",
-  "base_commit": "62bd55d4",
-  "note": "steward 2026-12-16 20:30 HKT open-item recheck: EMBLAZON K122 barrier trial 15/12/2026 Passed -> requirement_met (official vet exam still open); last_checked refreshed on 79 open horses; HV-20261216 in progress, not reviewed; prerace/ entries kept"
+  "base_commit": "a1533df3",
+  "note": "steward 2026-12-17 01:30 HKT run: HV-20261216 post-meeting review (FLAGGED; 6 new requirement horses, 1 suspension, CLOUD NINE adjourned inquiry resolved); clearances E HO HO, TRIPLE FORTUNE; 112 vet-history rows; prerace/ entries kept"
  }
 }
