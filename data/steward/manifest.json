@@ -2,12 +2,12 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-17T21:10:33+08:00",
-  "run_time_utc": "2026-12-17T13:10:33+00:00",
-  "source_last_run": "2026-12-17T05:10:16-08:00",
+  "run_time_hkt": "2026-12-18T02:10:16+08:00",
+  "run_time_utc": "2026-12-17T18:10:16+00:00",
+  "source_last_run": "2026-12-17T10:09:30-08:00",
   "row_counts": {
-    "records.jsonl": 760,
-    "records.csv": 760,
+    "records.jsonl": 763,
+    "records.csv": 763,
     "horses_latest.json": 324,
     "schema.md": 1,
     "meetings/HV-20261104.json": 1,
@@ -56,7 +56,7 @@
     },
     {
       "meeting_id": "HV-20261125",
-      "records_in_jsonl": 25,
+      "records_in_jsonl": 26,
       "has_meeting_file": true
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "meeting_id": "ST-20261129",
-      "records_in_jsonl": 49,
+      "records_in_jsonl": 51,
       "has_meeting_file": true
     },
     {
@@ -152,7 +152,7 @@
     "horses_snapshot_count": 324,
     "meeting_files": 16,
     "reviewed_meetings_in_state": 13,
-    "open_items": 78,
+    "open_items": 75,
     "records_without_meeting": 359,
     "meeting_ids_in_records_missing_file": [
       "ST-20261028"
@@ -288,10 +288,10 @@
       }
     ],
     "last_open_item_recheck": {
-      "at": "2026-12-17T05:10:16-08:00",
+      "at": "2026-12-17T10:09:30-08:00",
       "mandatory": true,
       "horses_rechecked": 82,
-      "result": "17/12/2026 20:30 HKT run: ST 20/12 racecard published, so the mandatory full open-item recheck was done. Per-horse vet pages (ovehorse) of all 82 open/pending horses (78 active_requirement + 4 pending) read, all HTTP 200: 57 vet tables identical to the 17/12 ~01:58-02:07 HKT baseline, 17 redirect to horse form pages marked (Retired), 8 return 'No information' (MAJESTIC DELIGHT K189, FORTUNE STAR K003, PEGAS L075, LITTLE GUT L447, HAPPY YOUMZAIN L529, TRUE LOVE M911, MAP OF STARS M913, MINNIE HAUK M918). No new Passed On dates; no clearances. New barrier trials 17/12/2026 (latest published): BABY SAKURA (L230) Batch 1 and SUNDAY'S SERENADE (J231) Batch 2 both Result Passed -> requirement_met (barrier-trial part); official vet exam remains open for both. Stalls-test results for AWESOME FLUKE J050, GIANT SPIRIT L169, HAPPY YOUMZAIN L529 not published (gap). last_checked updated on all 82 open horses (and 21 other snapshot horses fetched)."
+      "result": "18/12/2026 01:30 HKT run: ST 20/12 racecard published, so the open-item recheck was done. Per-horse vet pages (ovehorse) of all 82 open/pending horses read, all HTTP 200. 3 clearances (Passed On 17/12/2026): COPARTNER A I L280, BABY SAKURA L230, SUNDAY'S SERENADE J231. HV 16/12 entries now on the vet pages of the six HV 16/12 flagged horses, Passed Date '-'. MAJESTIC DELIGHT, FORTUNE STAR, PEGAS pages now show vet tables (were 'No information'). 17 retired pages unchanged; 5 'No information' (LITTLE GUT L447, HAPPY YOUMZAIN L529, TRUE LOVE M911, MAP OF STARS M913, MINNIE HAUK M918). Barrier trials: latest still 17/12/2026 (18/12 'No information'); already recorded. Stalls tests J050/L169/L529: no result published (gap). last_checked updated on all open horses."
     },
     "next_meeting": {
       "id": "ST-20261220",
@@ -299,10 +299,10 @@
       "venue": "ST",
       "session": "day",
       "verified": true,
-      "verified_at": "2026-12-17T05:10:16-08:00",
-      "source": "HKJC fixture calendar 12/2026 (fetched 17/12 ~20:49 HKT): 20 Dec ST day mixed; racecards R1-R11 headed 'Sunday, December 20, 2026, Sha Tin' (R1 12:30); overecord 'Veterinary Records of Declared Starters on Sunday, December 20, 2026'; changes page '20 Dec - Sha Tin'. Entries page now shows next entries 'Race Meeting: 23/12/2026 Happy Valley'.",
+      "verified_at": "2026-12-17T10:09:30-08:00",
+      "source": "HKJC fixture calendar 12/2026 (fetched 18/12 ~01:53 HKT): 16 Dec HV night, then 20 Dec ST day; latest official results page 16/12/2026 Happy Valley. Racecards R1-R11 headed 'Sunday, December 20, 2026, Sha Tin' (R1 12:30, R11 17:50); overecord 'Veterinary Records of Declared Starters on Sunday, December 20, 2026'; entries page next entries 'Race Meeting: 23/12/2026 Happy Valley'.",
       "card_published": true,
-      "declared_cross_match": "170 horse ids (148 declared + 22 standby) matched by horse_id/brand code against horses_latest.json: 0 active_requirement, 0 pending. 21 declared/standby horses are in the ledger, all cleared or no_requirement. No declared or standby horse has an open official requirement.",
+      "declared_cross_match": "170 horse ids (148 declared + 22 standby) on ST 20/12 racecards R1-R11 (horse ids unchanged vs 17/12 20:30 HKT; card R4 differs only in markup) matched by horse_id against horses_latest.json: 0 active_requirement, 0 pending. 21 declared/standby horses are in the ledger, all cleared or no_requirement. No declared or standby horse has an open official requirement. Changes page 20/12/2026: R1-R11 '--' (no changes).",
       "following_fixtures": [
         {
           "id": "HV-20261223",
@@ -339,7 +339,7 @@
       "ST-20261213_vet_pages": "As at 2026-12-14 ~15:20 PT the per-horse vet pages show the ST 13/12/2026 findings (Passed Date \"-\") for the open-item horses rechecked; already in ledger from the stewards report.",
       "HV-20261216_card": "Racecard races 1-9 published and read 2026-12-14 (first attempts on R6/R8 returned 403, succeeded on retry).",
       "HV-20261216_stewards_report": "Published and read at 17/12/2026 ~01:55 HKT. Re-read 17/12/2026 ~20:51 HKT: revised text (trip-comment additions/typo fixes only: ON THE LASH, SPEEDY TRIDENT, GOOD POWER, KYRUS TREASURE, BLAZING METEOR, GOLDEN CHAMP, LUCKY TWIN STARS, PRIVATE WEALTH, RAGGA BOMB); no medical/integrity content changed.",
-      "HV-20261216_vet_pages": "At 17/12/2026 ~20:50-21:08 HKT: HV 16/12 per-race veterinary pages R1-R9 now return 'No information.' (they showed pre-race runner history at 17/12 ~01:55 HKT). Per-horse vet pages of the six HV 16/12 flagged horses (and all other open horses) still show no 16/12/2026 entries. Gap; retry later.",
+      "HV-20261216_vet_pages": "At 18/12/2026 ~01:56-02:00 HKT: HV 16/12 findings now appear on the per-horse vet pages of all six HV 16/12 flagged horses, Passed Date '-': UNSTOPPAPLE L205 16/12 'Substantial blood in trachea noted on post-race scoping.', MAJESTIC DELIGHT K189 16/12 'Disappointing performance and rider concerned horse's action during racing.', RED SEA L195 16/12 'Bled from both nostrils after racing.', LIGHTNESS OF MUSIC K436 16/12 'Substantial blood in trachea noted on post-race scoping.', FORTUNE STAR K003 16/12 'Substantial blood in trachea noted on post-race scoping.', PEGAS L075 16/12 'Bled from both nostrils after racing.'. Findings already in ledger from the stewards' report; all six remain open. HV 16/12 per-race veterinary pages R1-R9 still 'No information.'.",
       "ST-20261220_card": "PUBLISHED: ST 20/12/2026 racecards R1-R11 with declared runners read 17/12/2026 ~20:50 HKT (148 declared + 22 standby = 170 horse ids). Changes page lists R1-R11 with '--' (no changes)."
     },
     "notes": [
@@ -591,15 +591,6 @@
       "since": "2026-11-25"
     },
     {
-      "horse_id": "HK_2023_J231",
-      "horse_name": "SUNDAY'S SERENADE",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-24",
-      "note": "Barrier trial 17/12/2026 Result Passed (recorded as requirement_met at 17/12 20:30 HKT recheck); official vet exam still open (vet page Passed Date '-')."
-    },
-    {
       "horse_id": "HK_2024_K252",
       "horse_name": "ENTHRALLED",
       "remaining": [
@@ -625,14 +616,6 @@
       "note": "Horse page header now (Retired); removed from full vet database. No Passed On. Not a clearance. Still open."
     },
     {
-      "horse_id": "HK_2025_L280",
-      "horse_name": "COPARTNER A I",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-29"
-    },
-    {
       "horse_id": "HK_2025_L169",
       "horse_name": "GIANT SPIRIT",
       "remaining": [
@@ -655,15 +638,6 @@
         "official vet exam"
       ],
       "since": "2026-11-29"
-    },
-    {
-      "horse_id": "HK_2025_L230",
-      "horse_name": "BABY SAKURA",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-29",
-      "note": "Barrier trial 17/12/2026 Result Passed (recorded as requirement_met at 17/12 20:30 HKT recheck); official vet exam still open (vet page Passed Date '-')."
     },
     {
       "horse_id": "HK_2025_L004",
@@ -1015,9 +989,9 @@
     }
   ],
   "sha256": {
-    "records.jsonl": "d820f1ebffe8f15f9828d04b385ce7a7dc19f6220e53b200a977688add98aaf0",
-    "records.csv": "cd20b6299ec6b2c85822f1c0c3f49b74fa91cfaad41509e4ef7fbfb3679a41a5",
-    "horses_latest.json": "14efeb2555e3caddcd7f30d85219dbee9408c47fb8a2672b918b1b2c92f29783",
+    "records.jsonl": "4862bcdec8f967c52e0180ccf172b2a9ee1ecc76a365a31e43e708143fa88689",
+    "records.csv": "6f515dfcab89dd09e36cde777e9162bcf53d3a3db519d81f50417ae733dab8b0",
+    "horses_latest.json": "a772480576264beee506af2a1899ae81445f278db5e2cdba6f15a8cbd70003eb",
     "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
     "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
     "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
@@ -1052,7 +1026,7 @@
   "remote_folder": "data/steward",
   "git": {
     "branch": "trial-data",
-    "base_commit": "c4bcdb60",
-    "note": "steward 2026-12-17 20:30 HKT run: mandatory open-item recheck; no new meeting; ST-20261220 racecard published, no declared/standby horse with open requirement; requirement_met (barrier trial 17/12 Passed) BABY SAKURA L230, SUNDAY'S SERENADE J231; records 758 -> 760; prerace/ entries kept"
+    "base_commit": "74b7467b",
+    "note": "steward 2026-12-18 01:30 HKT run: open-item recheck (ST-20261220 racecard published); no new meeting; clearances Passed On 17/12/2026: COPARTNER A I L280, BABY SAKURA L230, SUNDAY'S SERENADE J231; records 760 -> 763; no declared/standby horse with open requirement; prerace/ entries kept"
   }
 }
