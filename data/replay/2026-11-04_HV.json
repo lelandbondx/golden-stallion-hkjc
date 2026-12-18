@@ -1,0 +1,111 @@
+{
+ "schema_version": 2,
+ "meeting": {
+  "date": "2026-11-04",
+  "venue": "HV",
+  "venue_name": "Happy Valley",
+  "generated_at": "2026-12-18T11:41:12+08:00",
+  "source_fetched_at": null,
+  "source_fetched_at_by_race": {},
+  "course": [
+   "Turf A"
+  ],
+  "going": [
+   "GOOD"
+  ],
+  "races_reviewed": [
+   5,
+   6
+  ],
+  "limitations": [
+   "2026-11-04_HV is a targeted pre-race backfill covering only the 2 runners declared for Sunday 2026-12-20 Sha Tin whose latest start was at 2026-11-04 HV: R5 CORNERSTONE (K519) and R6 SIGHT GENIUS (L490).",
+   "HKJC RaceReportFull.aspx?RaceDate=2026/11/04&Racecourse=HV fell back to 16/12/2026 at retrieval time; official Race Incident Report text for R5 and R6 was extracted verbatim from HKJC LocalResults.aspx for 2026/11/04 HV.",
+   "Official replay-full mp4 files exist on the HKJC CDN (HTTP 200) for R5 and R6 but were not individually watched in this pre-race backfill."
+  ],
+  "sources": {
+   "results": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/04&Racecourse=HV",
+   "stewards": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/04&Racecourse=HV",
+   "sectionals": "https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=04/11/2026&RaceNo=N",
+   "replays": "https://streaminghkjc-a.akamaihd.net/hdflash/replay-full/2026/20261104/NN/eng/replay-full_20261104_NN_eng_2500kbps.mp4",
+   "legacy_trip_notes": "/workspace/replays/2026-11-04/trip_notes.csv"
+  }
+ },
+ "rows": [
+  {
+   "schema_version": 2,
+   "date": "2026-11-04",
+   "venue": "HV",
+   "race": 5,
+   "race_index": 162,
+   "class": "Class 4",
+   "distance_m": 1200,
+   "course": "Turf A",
+   "going": "GOOD",
+   "horse": "CORNERSTONE",
+   "horse_code": "K519",
+   "draw": 6,
+   "jockey": "R Kingscote",
+   "finish": "11",
+   "win_odds": 60.0,
+   "flags": [
+    "crowded"
+   ],
+   "traffic": true,
+   "wide_no_cover": false,
+   "slow_away": false,
+   "stewards_excuse": "Jumped only fairly. Near the 400 Metres was eased when racing tight to the inside of PACKING SMART.",
+   "sampled": false,
+   "pace_role": "midfield",
+   "pace_note": "official running positions 7 7 11",
+   "vet_finding": null,
+   "clearance_required": null,
+   "horse_last_400m_sec": 24.15,
+   "race_last_400m_sec": 24.24,
+   "note": "60: barrier 6, official 7-7-11, 11th beaten 3-1/2 lengths. Stewards (LocalResults Incident Report): jumped only fairly; near the 400m was eased when racing tight to the inside of PACKING SMART (official, own entry). Official replay-full file exists but was not individually watched in this run. Last 400m 24.15, 8th-fastest of 12 finishers, vs race 24.24 (official sectional). [2026-12-20 pre-race audit: targeted 2026-11-04 HV backfill from official LocalResults, Incident Report and sectionals]",
+   "source": "stewards",
+   "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/04&Racecourse=HV&RaceNo=5",
+   "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/04&Racecourse=HV",
+   "replay_url": null,
+   "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=04/11/2026&RaceNo=5 (raw/sectional_2026-11-04_HV_R05.html); race_last_400m_sec taken from DisplaySectionalTime header (results sectionals unavailable)",
+   "generated_at": "2026-12-18T11:41:12+08:00"
+  },
+  {
+   "schema_version": 2,
+   "date": "2026-11-04",
+   "venue": "HV",
+   "race": 6,
+   "race_index": 163,
+   "class": "Class 4",
+   "distance_m": 1200,
+   "course": "Turf A",
+   "going": "GOOD",
+   "horse": "SIGHT GENIUS",
+   "horse_code": "L490",
+   "draw": 2,
+   "jockey": "M F Poon",
+   "finish": "11",
+   "win_odds": 45.0,
+   "flags": [
+    "slow_away"
+   ],
+   "traffic": false,
+   "wide_no_cover": false,
+   "slow_away": true,
+   "stewards_excuse": "Slow to begin. M F Poon reported that near the 400 Metres his mount shifted in towards the running rail and became unbalanced.",
+   "sampled": false,
+   "pace_role": "midfield",
+   "pace_note": "official running positions 8 7 11",
+   "vet_finding": null,
+   "clearance_required": null,
+   "horse_last_400m_sec": 24.88,
+   "race_last_400m_sec": 23.57,
+   "note": "45: barrier 2, official 8-7-11, 11th beaten 12-1/4 lengths. Stewards (LocalResults Incident Report): slow to begin; M F Poon reported that near the 400m his mount shifted in towards the running rail and became unbalanced (official, own entry). Official replay-full file exists but was not individually watched in this run. Last 400m 24.88, 11th-fastest of 12 finishers, vs race 23.57 (official sectional). [2026-12-20 pre-race audit: targeted 2026-11-04 HV backfill from official LocalResults, Incident Report and sectionals]",
+   "source": "stewards",
+   "results_url": "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/11/04&Racecourse=HV&RaceNo=6",
+   "stewards_url": "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?RaceDate=2026/11/04&Racecourse=HV",
+   "replay_url": null,
+   "verification": "horse_last_400m_sec from https://racing.hkjc.com/racing/information/English/Racing/DisplaySectionalTime.aspx?RaceDate=04/11/2026&RaceNo=6 (raw/sectional_2026-11-04_HV_R06.html); race_last_400m_sec taken from DisplaySectionalTime header (results sectionals unavailable)",
+   "generated_at": "2026-12-18T11:41:12+08:00"
+  }
+ ]
+}
