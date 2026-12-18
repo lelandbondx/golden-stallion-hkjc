@@ -1,11 +1,11 @@
 {
-  "overall_status": "fail",
-  "updated_at": "2026-12-17T16:28:12Z",
+  "overall_status": "ok",
+  "updated_at": "2026-12-18T04:11:46Z",
   "components": {
     "scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T16:27:47Z",
-      "last_success_at": "2026-12-17T16:27:47Z",
+      "last_attempt_at": "2026-12-18T04:11:18Z",
+      "last_success_at": "2026-12-18T04:11:18Z",
       "metrics": {
         "source": "live_html_racecard",
         "feed_status": "ok",
@@ -27,8 +27,8 @@
     },
     "run_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T16:28:12Z",
-      "last_success_at": "2026-12-17T16:28:12Z",
+      "last_attempt_at": "2026-12-18T04:11:46Z",
+      "last_success_at": "2026-12-18T04:11:46Z",
       "metrics": {
         "meeting_date": "2026-12-20",
         "venue": "Sha Tin",
@@ -176,8 +176,8 @@
     },
     "frozen_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-17T16:28:12Z",
-      "last_success_at": "2026-12-17T16:28:12Z",
+      "last_attempt_at": "2026-12-18T04:11:46Z",
+      "last_success_at": "2026-12-18T04:11:46Z",
       "metrics": {
         "file": "frozen_predictions_20261220.json",
         "races_cached": 11
@@ -196,17 +196,17 @@
       "error": null
     },
     "bot_feed_coverage": {
-      "status": "fail",
-      "last_attempt_at": "2026-12-17T16:28:09Z",
-      "last_success_at": "2026-12-16T01:15:08Z",
+      "status": "ok",
+      "last_attempt_at": "2026-12-18T04:11:43Z",
+      "last_success_at": "2026-12-18T04:11:43Z",
       "metrics": {
         "meeting_date": "2026-12-20",
         "venue": "ST",
-        "matched": 0,
+        "matched": 148,
         "declared": 148,
-        "coverage_ratio": 0.0
+        "coverage_ratio": 1.0
       },
-      "error": "No trial_bot rows for target meeting 2026-12-20 ST"
+      "error": null
     }
   },
   "feed_status": "ok"
