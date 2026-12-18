@@ -2,12 +2,12 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-18T21:19:11+08:00",
-  "run_time_utc": "2026-12-18T13:19:11+00:00",
-  "source_last_run": "2026-12-18T05:18:07-08:00",
+  "run_time_hkt": "2026-12-19T02:09:49+08:00",
+  "run_time_utc": "2026-12-18T18:09:49+00:00",
+  "source_last_run": "2026-12-18T10:08:48-08:00",
   "row_counts": {
-    "records.jsonl": 769,
-    "records.csv": 769,
+    "records.jsonl": 771,
+    "records.csv": 771,
     "horses_latest.json": 325,
     "schema.md": 1,
     "meetings/HV-20261104.json": 1,
@@ -154,7 +154,7 @@
     "horses_snapshot_count": 325,
     "meeting_files": 16,
     "reviewed_meetings_in_state": 13,
-    "open_items": 77,
+    "open_items": 75,
     "records_without_meeting": 359,
     "meeting_ids_in_records_missing_file": [
       "ST-20261028"
@@ -290,10 +290,11 @@
       }
     ],
     "last_open_item_recheck": {
-      "at": "2026-12-18T05:18:07-08:00",
-      "mandatory": true,
-      "horses_rechecked": 79,
-      "result": "18/12/2026 20:30 HKT run: per-horse vet pages of all 79 open/pending horses re-read (HTTP 200). No new Passed On dates; no clearances. Barrier trials 18/12/2026: SKY JEWELLERY K032 and SMART GOLF L004 Passed -> requirement_met (official vet exam still open for both). HV 16/12 stewards' report revised with '<17/12/2026 Additional Veterinary Reports>': new flags SOLAR RIVER J308 (lame right front, morning after) and ARMOR GOLDEN EAGLE K566 (left front tendon injury, day after), both must pass official vet exam. Stalls tests J050/L169/L529: no result published (gap). HV 16/12 per-race vet pages R1-R9 still 'No information' (gap). last_checked updated on all open horses."
+      "at": "2026-12-18T10:08:48-08:00",
+      "mandatory": false,
+      "reason": "ST 20/12 racecard published",
+      "horses_rechecked": 81,
+      "result": "19/12/2026 01:30 HKT run: per-horse vet pages of all 81 open/pending horses re-read (HTTP 200). CLEARED: SKY JEWELLERY K032 (vet Passed Date 18/12/2026 on both open rows; barrier trial passed 18/12) and SMART GOLF L004 (vet Passed Date 18/12/2026; barrier trial passed 18/12). No other changes. SOLAR RIVER J308 and ARMOR GOLDEN EAGLE K566 vet pages: 17/12/2026 entries, Passed Date '-'. Stalls tests J050/L169/L529: no result published (gap). HV 16/12 per-race vet pages R1-R9 still 'No information' (gap). 19/12 barrier trials 'No information'. last_checked updated on all open horses."
     },
     "next_meeting": {
       "id": "ST-20261220",
@@ -301,10 +302,10 @@
       "venue": "ST",
       "session": "day",
       "verified": true,
-      "verified_at": "2026-12-18T05:18:07-08:00",
-      "source": "Re-verified 18/12/2026 ~20:55-21:13 HKT: ST 20/12/2026 racecards R1-R11 (Sha Tin, Sunday 20 Dec 2026), entries page, fixture calendar 12/2026; latest official results 16/12/2026 Happy Valley. Changes page 18/12 17:13 HKT: R10 LUCKY WITH YOU (E356) scratched, standby VICTOR THE WINNER (G404) promoted.",
+      "verified_at": "2026-12-18T10:08:48-08:00",
+      "source": "Re-verified 19/12/2026 ~01:54-02:10 HKT: ST 20/12/2026 racecards R1-R11 (headings 'Sunday, December 20, 2026, Sha Tin'), entries page (jackpot note for 20 December Sunday Meeting at Sha Tin), fixture calendar 12/2026 (20 Dec Sunday ST day; 17-19 Dec no meetings); latest official results 16/12/2026 Happy Valley. Changes page unchanged: R10 LUCKY WITH YOU (E356) scratched, standby VICTOR THE WINNER (G404) promoted (18/12 17:13 HKT).",
       "card_published": true,
-      "declared_cross_match": "18/12/2026 20:30 HKT run: 169 horse ids (148 declared + 21 standby, after LUCKY WITH YOU scratched / VICTOR THE WINNER promoted) on ST 20/12 racecards matched by horse_id against horses_latest.json: 20 in ledger, all cleared or no_requirement; 0 active_requirement, 0 pending. Neither new flag (SOLAR RIVER, ARMOR GOLDEN EAGLE) nor SKY JEWELLERY / SMART GOLF is declared or standby. overecord declared-starters list no longer shows LUCKY WITH YOU; listed entries have Passed On or N/A.",
+      "declared_cross_match": "19/12/2026 01:30 HKT run: 169 horse ids (148 declared + 21 standby) on ST 20/12 racecards, unchanged vs 18/12 20:30 HKT; matched by horse_id against horses_latest.json: 20 in ledger, all cleared or no_requirement; 0 active_requirement, 0 pending. SKY JEWELLERY / SMART GOLF (newly cleared) and SOLAR RIVER / ARMOR GOLDEN EAGLE not declared or standby. overecord declared-starters list: all listed entries have Passed On or N/A.",
       "following_fixtures": [
         {
           "id": "HV-20261223",
@@ -341,7 +342,7 @@
       "ST-20261213_vet_pages": "As at 2026-12-14 ~15:20 PT the per-horse vet pages show the ST 13/12/2026 findings (Passed Date \"-\") for the open-item horses rechecked; already in ledger from the stewards report.",
       "HV-20261216_card": "Racecard races 1-9 published and read 2026-12-14 (first attempts on R6/R8 returned 403, succeeded on retry).",
       "HV-20261216_stewards_report": "Published and read at 17/12/2026 ~01:55 HKT. Re-read 17/12/2026 ~20:51 HKT: revised text (trip-comment additions/typo fixes only: ON THE LASH, SPEEDY TRIDENT, GOOD POWER, KYRUS TREASURE, BLAZING METEOR, GOLDEN CHAMP, LUCKY TWIN STARS, PRIVATE WEALTH, RAGGA BOMB); no medical/integrity content changed. Re-read 18/12/2026 ~20:56 and ~21:14 HKT: revised with '<17/12/2026 Additional Veterinary Reports>' entries for SOLAR RIVER (R2) and ARMOR GOLDEN EAGLE (R8); both added to ledger.",
-      "HV-20261216_vet_pages": "At 18/12/2026 ~01:56-02:00 HKT: HV 16/12 findings now appear on the per-horse vet pages of all six HV 16/12 flagged horses, Passed Date '-': UNSTOPPAPLE L205 16/12 'Substantial blood in trachea noted on post-race scoping.', MAJESTIC DELIGHT K189 16/12 'Disappointing performance and rider concerned horse's action during racing.', RED SEA L195 16/12 'Bled from both nostrils after racing.', LIGHTNESS OF MUSIC K436 16/12 'Substantial blood in trachea noted on post-race scoping.', FORTUNE STAR K003 16/12 'Substantial blood in trachea noted on post-race scoping.', PEGAS L075 16/12 'Bled from both nostrils after racing.'. Findings already in ledger from the stewards' report; all six remain open. HV 16/12 per-race veterinary pages R1-R9 still 'No information.'. 18/12/2026 20:30 HKT run: per-race veterinary pages R1-R9 still 'No information.' (gap).",
+      "HV-20261216_vet_pages": "At 18/12/2026 ~01:56-02:00 HKT: HV 16/12 findings now appear on the per-horse vet pages of all six HV 16/12 flagged horses, Passed Date '-': UNSTOPPAPLE L205 16/12 'Substantial blood in trachea noted on post-race scoping.', MAJESTIC DELIGHT K189 16/12 'Disappointing performance and rider concerned horse's action during racing.', RED SEA L195 16/12 'Bled from both nostrils after racing.', LIGHTNESS OF MUSIC K436 16/12 'Substantial blood in trachea noted on post-race scoping.', FORTUNE STAR K003 16/12 'Substantial blood in trachea noted on post-race scoping.', PEGAS L075 16/12 'Bled from both nostrils after racing.'. Findings already in ledger from the stewards' report; all six remain open. HV 16/12 per-race veterinary pages R1-R9 still 'No information.'. 18/12/2026 20:30 HKT run: per-race veterinary pages R1-R9 still 'No information.' (gap). 19/12/2026 01:30 HKT run: per-race veterinary pages R1-R9 still 'No information.' (gap, already reported).",
       "ST-20261220_card": "PUBLISHED: ST 20/12/2026 racecards R1-R11 with declared runners read 17/12/2026 ~20:50 HKT (148 declared + 22 standby = 170 horse ids). Changes page lists R1-R11 with '--' (no changes)."
     },
     "notes": [
@@ -400,15 +401,6 @@
         "official vet exam"
       ],
       "since": "2026-11-08"
-    },
-    {
-      "horse_id": "HK_2024_K032",
-      "horse_name": "SKY JEWELLERY",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-08",
-      "note": "Barrier trial Passed 18/12/2026 (Conghua, Batch 6); requirement_met recorded 18/12 20:30 HKT run. Vet page Passed Date '-'; official vet exam remains open."
     },
     {
       "horse_id": "HK_2024_K308",
@@ -640,15 +632,6 @@
         "official vet exam"
       ],
       "since": "2026-11-29"
-    },
-    {
-      "horse_id": "HK_2025_L004",
-      "horse_name": "SMART GOLF",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-29",
-      "note": "Barrier trial Passed 18/12/2026 (Conghua, Batch 6); requirement_met recorded 18/12 20:30 HKT run. Vet page Passed Date '-'; official vet exam remains open."
     },
     {
       "horse_id": "HK_2023_J157",
@@ -1009,9 +992,9 @@
     }
   ],
   "sha256": {
-    "records.jsonl": "c97d008ea1628057da6b95f6247bf46643f5cba5b9f6d938b7493a76eafb0085",
-    "records.csv": "4d39c7ac9c58106ae9e2fbab8a424b617c1cc4cddf849e6bd0dab38596ff9844",
-    "horses_latest.json": "0e19b6a5f5132e609d61802ce99513c71cfb0fa160a54f6553c5ae46cbc55078",
+    "records.jsonl": "eb4adc51a63c65358ec65962a85bb0e72e1c174be2805d0b6f44c9a5e3103a91",
+    "records.csv": "59263a0cf1dbeafc7aacd15588e0e665aaafa3515eb02f455c5a8a70be2f8055",
+    "horses_latest.json": "6ccdd77325cfaf80fc84ba13181003dcd0e1bd35b8605c6f19af731c3459786c",
     "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
     "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
     "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
@@ -1048,7 +1031,7 @@
   "remote_folder": "data/steward",
   "git": {
     "branch": "trial-data",
-    "base_commit": "501937bb",
-    "note": "steward 18/12/2026 20:30 HKT recheck: records.jsonl 763->769 (SOLAR RIVER J308 and ARMOR GOLDEN EAGLE K566 new official-vet-exam requirements from HV 16/12 additional vet reports; SKY JEWELLERY K032 and SMART GOLF L004 barrier trial passed 18/12, requirement_met); horses_latest.json, records.csv, meetings/HV-20261216.json refreshed; manifest built from previous remote manifest, all 13 prerace/ entries preserved"
+    "base_commit": "628ea4b3",
+    "note": "steward 19/12/2026 01:30 HKT recheck: records.jsonl 769->771 (SKY JEWELLERY K032 and SMART GOLF L004 cleared, official vet Passed Date 18/12/2026); horses_latest.json and records.csv refreshed; manifest built from previous remote manifest a8ac7a72, all 13 prerace/ entries preserved"
   }
 }
