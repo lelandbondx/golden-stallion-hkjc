@@ -2,9 +2,9 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-18T02:10:16+08:00",
-  "run_time_utc": "2026-12-17T18:10:16+00:00",
-  "source_last_run": "2026-12-17T10:09:30-08:00",
+  "run_time_hkt": "2026-12-18T11:43:52+08:00",
+  "run_time_utc": "2026-12-18T03:43:52+00:00",
+  "source_last_run": "2026-12-17T19:42:47-08:00",
   "row_counts": {
     "records.jsonl": 763,
     "records.csv": 763,
@@ -36,7 +36,9 @@
     "prerace/HV-20261216.json": 1,
     "prerace/HV-20261216.csv": 126,
     "prerace/README.md": 1,
-    "meetings/HV-20261216.json": 1
+    "meetings/HV-20261216.json": 1,
+    "prerace/ST-20261220.json": 1,
+    "prerace/ST-20261220.csv": 170
   },
   "meetings_covered": [
     {
@@ -989,9 +991,9 @@
     }
   ],
   "sha256": {
-    "records.jsonl": "4862bcdec8f967c52e0180ccf172b2a9ee1ecc76a365a31e43e708143fa88689",
-    "records.csv": "6f515dfcab89dd09e36cde777e9162bcf53d3a3db519d81f50417ae733dab8b0",
-    "horses_latest.json": "a772480576264beee506af2a1899ae81445f278db5e2cdba6f15a8cbd70003eb",
+    "records.jsonl": "1e42103428c25e5d46acd04e28b131e5b6c5f94f40652d04d09d102faae6c33e",
+    "records.csv": "20fcc2ebc1881bb8411473ffcebc929b3b10ee5db575d6a7167b12bfa7c3a3e8",
+    "horses_latest.json": "48f21ae8867f78271ef4a22874371b120b5a9fd5b32616a6c179bcb94bbe33aa",
     "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
     "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
     "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
@@ -1018,15 +1020,17 @@
     "prerace/ST-20261213.csv": "df86bf6f433f51a08d44ac1b274d1904bff58cc4d274b052bad122c803581333",
     "prerace/HV-20261216.json": "5624e6086eaa68fc59bad04be316ecef5d7c90e73b96f46ffdab52072bfe866a",
     "prerace/HV-20261216.csv": "b7c931cb5edb5fa499c6b642aa3b4c74f8054ea11f69fd048419a42989c321f2",
-    "prerace/README.md": "3b6595db130f0470e231681c7e7f06e1c217557fc455b796e7ba7458051b462c",
-    "meetings/HV-20261216.json": "bacab21c966aebb6898ce5dd768b3c53a9d5544edd90dad8da7d87c1f6f8f2ac"
+    "prerace/README.md": "70a8652e50e84fb94ffd231f2cfbc305eede34c30e7f778afb208cbf63a7818d",
+    "meetings/HV-20261216.json": "bacab21c966aebb6898ce5dd768b3c53a9d5544edd90dad8da7d87c1f6f8f2ac",
+    "prerace/ST-20261220.json": "324df6df8cd45ff12f92c92f7f7bf251c5e52791bf5ece8ffecaa140ca0eab03",
+    "prerace/ST-20261220.csv": "4c03af5b2def3b7d798371dd1b1a117ee8519cda7348ca8fdcadc46d3889a723"
   },
   "repo": "lelandbondx/golden-stallion-hkjc",
   "branch": "trial-data",
   "remote_folder": "data/steward",
   "git": {
     "branch": "trial-data",
-    "base_commit": "74b7467b",
-    "note": "steward 2026-12-18 01:30 HKT run: open-item recheck (ST-20261220 racecard published); no new meeting; clearances Passed On 17/12/2026: COPARTNER A I L280, BABY SAKURA L230, SUNDAY'S SERENADE J231; records 760 -> 763; no declared/standby horse with open requirement; prerace/ entries kept"
+    "base_commit": "37951bc7",
+    "note": "steward 2026-12-18 HKT pre-race audit ST-20261220: reconciled 6 superseded active_requirement rows (H392 2026-12-14, L060 x2 2026-11-26, L563 x2 2026-12-10, E356 2026-12-03); added prerace/ST-20261220.json/.csv (170 runners: 148 declared + 22 standby, 5 recommended_has_health_risk=true, 0 active_requirement, 95 pending no_information); all prior prerace/ entries preserved"
   }
 }
