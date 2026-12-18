@@ -1,11 +1,11 @@
 {
   "overall_status": "ok",
-  "updated_at": "2026-12-18T13:37:07Z",
+  "updated_at": "2026-12-18T13:41:52Z",
   "components": {
     "scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:07:51Z",
-      "last_success_at": "2026-12-18T10:07:51Z",
+      "last_attempt_at": "2026-12-18T13:41:38Z",
+      "last_success_at": "2026-12-18T13:41:38Z",
       "metrics": {
         "source": "live_html_racecard",
         "feed_status": "ok",
@@ -17,8 +17,8 @@
     },
     "incident_memory": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:07:45Z",
-      "last_success_at": "2026-12-18T10:07:45Z",
+      "last_attempt_at": "2026-12-18T13:41:31Z",
+      "last_success_at": "2026-12-18T13:41:31Z",
       "metrics": {
         "horses": 2690,
         "flagged_horses": 1386
@@ -27,8 +27,8 @@
     },
     "run_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:08:05Z",
-      "last_success_at": "2026-12-18T10:08:05Z",
+      "last_attempt_at": "2026-12-18T13:41:52Z",
+      "last_success_at": "2026-12-18T13:41:52Z",
       "metrics": {
         "meeting_date": "2026-12-20",
         "venue": "Sha Tin",
@@ -38,8 +38,8 @@
     },
     "incident_engine": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:07:45Z",
-      "last_success_at": "2026-12-18T10:07:45Z",
+      "last_attempt_at": "2026-12-18T13:41:31Z",
+      "last_success_at": "2026-12-18T13:41:31Z",
       "metrics": {
         "ingested_incidents": 1863,
         "flagged_horses": 1386
@@ -48,8 +48,8 @@
     },
     "barrier_trials_scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:04:15Z",
-      "last_success_at": "2026-12-18T10:04:15Z",
+      "last_attempt_at": "2026-12-18T13:37:37Z",
+      "last_success_at": "2026-12-18T13:37:37Z",
       "metrics": {
         "meeting_date": "2026/12/20",
         "venue": "ST",
@@ -62,8 +62,8 @@
     },
     "trial_features": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:04:15Z",
-      "last_success_at": "2026-12-18T10:04:15Z",
+      "last_attempt_at": "2026-12-18T13:37:37Z",
+      "last_success_at": "2026-12-18T13:37:37Z",
       "metrics": {
         "total_horses": 442,
         "updated_horses": 442,
@@ -73,8 +73,8 @@
     },
     "veterinary_records": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T13:37:07Z",
-      "last_success_at": "2026-12-18T13:37:07Z",
+      "last_attempt_at": "2026-12-18T13:38:48Z",
+      "last_success_at": "2026-12-18T13:38:48Z",
       "metrics": {
         "status": "ok",
         "horses_scraped": 997,
@@ -85,15 +85,15 @@
         "overecord_disagreements_count": 0,
         "overecord_disagreements": [],
         "latest_stats_rows_updated": 979,
-        "last_successful_commit_at": "2026-12-18T13:37:07Z",
+        "last_successful_commit_at": "2026-12-18T13:38:48Z",
         "source_url": "https://racing.hkjc.com/en-us/local/information/ovehorse"
       },
       "error": null
     },
     "horse_profiles_and_vet": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:05:20Z",
-      "last_success_at": "2026-12-18T10:05:20Z",
+      "last_attempt_at": "2026-12-18T13:38:48Z",
+      "last_success_at": "2026-12-18T13:38:48Z",
       "metrics": {
         "total_profiles": 1152,
         "updated_this_run": 148,
@@ -105,20 +105,20 @@
     },
     "trackwork_telemetry": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:07:43Z",
-      "last_success_at": "2026-12-18T10:07:43Z",
+      "last_attempt_at": "2026-12-18T13:41:29Z",
+      "last_success_at": "2026-12-18T13:41:29Z",
       "metrics": {
         "horses_harvested": 200,
-        "horses_with_30d_gallops": 199,
+        "horses_with_30d_gallops": 198,
         "horses_in_conghua": 0,
-        "horses_with_body_weight": 186
+        "horses_with_body_weight": 185
       },
       "error": null
     },
     "precomputed_features": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:07:44Z",
-      "last_success_at": "2026-12-18T10:07:44Z",
+      "last_attempt_at": "2026-12-18T13:41:30Z",
+      "last_success_at": "2026-12-18T13:41:30Z",
       "metrics": {
         "winning_gears_horses": 1140,
         "running_styles_horses": 2888,
@@ -129,8 +129,8 @@
     },
     "telemetry_master_sync": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:07:45Z",
-      "last_success_at": "2026-12-18T10:07:45Z",
+      "last_attempt_at": "2026-12-18T13:41:31Z",
+      "last_success_at": "2026-12-18T13:41:31Z",
       "metrics": {
         "target_meeting": "2026-12-20",
         "venue": "ST",
@@ -142,8 +142,8 @@
     },
     "baseline_odds": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:07:51Z",
-      "last_success_at": "2026-12-18T10:07:51Z",
+      "last_attempt_at": "2026-12-18T13:41:38Z",
+      "last_success_at": "2026-12-18T13:41:38Z",
       "metrics": {
         "meeting_date": "2026-12-20",
         "venue": "Sha Tin",
@@ -176,8 +176,8 @@
     },
     "frozen_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:08:05Z",
-      "last_success_at": "2026-12-18T10:08:05Z",
+      "last_attempt_at": "2026-12-18T13:41:52Z",
+      "last_success_at": "2026-12-18T13:41:52Z",
       "metrics": {
         "file": "frozen_predictions_20261220.json",
         "races_cached": 11
@@ -186,10 +186,10 @@
     },
     "model_training": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:07:54Z",
-      "last_success_at": "2026-12-18T10:07:54Z",
+      "last_attempt_at": "2026-12-18T13:41:41Z",
+      "last_success_at": "2026-12-18T13:41:41Z",
       "metrics": {
-        "trained_at": "2026-12-18T10:07:52Z",
+        "trained_at": "2026-12-18T13:41:39Z",
         "feature_list_hash": "ff60299a1e20fd8e",
         "train_rows": 93659
       },
@@ -197,8 +197,8 @@
     },
     "bot_feed_coverage": {
       "status": "ok",
-      "last_attempt_at": "2026-12-18T10:08:02Z",
-      "last_success_at": "2026-12-18T10:08:02Z",
+      "last_attempt_at": "2026-12-18T13:41:49Z",
+      "last_success_at": "2026-12-18T13:41:49Z",
       "metrics": {
         "meeting_date": "2026-12-20",
         "venue": "ST",
