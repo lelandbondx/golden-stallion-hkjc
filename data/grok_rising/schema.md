@@ -114,3 +114,15 @@ Conventions used in `2026-12-16_HV` (pre-race file). They follow the 2026-12-09 
 - General items in the stewards' report about earlier meetings (concluded inquiries, further veterinary assessments, whip offences) get rows with empty `race_no`.
 - When Replay Bot trip notes for the meeting are not yet published, rows use the official stewards' report, results and sectionals only, and `source_ref` says so.
 - No columns, allowed values or file names change.
+
+## Addendum 2026-12-20, pre-race (append-only; no earlier text changed)
+
+Conventions used in `2026-12-20_ST` (pre-race file for Sha Tin Sun 20 Dec 2026, built on declaration day). They follow the 2026-12-16 pre-race addendum except for the points below. No columns, allowed values or file names change.
+
+- **Declared field.** Only declared runners get rows (148 declared; no scratchings and no promoted standbys on the HKJC Changes page at build time). The 22 standbys are listed in the `.md` only.
+- **trip_excuse** rows use the runner's most recent qualifying excuse in `data/replay/all_trip_notes.csv` (`traffic`, `wide_no_cover`, `blocked`, `checked`, `hampered`), including the Replay Bot Nov 4-22 backfill. A row is withheld when the horse has a later official start in the ledger meetings, or when Steward Bot marks it `recommended_has_health_risk=true` or it has an active requirement. `priority=high` for a top-4 finish, official margin 1.5 lengths or less, or top-3 last 400m in that run. `verified=false` for replay-only excuses. Win odds are not written in `evidence`.
+- **trial** rows: `upgrade_candidate` only when the latest declared trial is 30 days old or less, is a fast outlier and/or against quality opposition, and has no poor-finish, stale or slow flag; `priority=high` only when both fast outlier and quality opposition are set. Favourable trials older than 30 days with no unfavourable flag get no row.
+- **medical** rows (`caution`, `priority=high`) are written for every declared runner Steward Bot marks `recommended_has_health_risk=true` in `data/steward/prerace/ST-20261220.json`, and no upgrade rows are written for those runners. Runners with vet entries that Steward Bot does not flag get no `medical` row.
+- **gear** rows (`neutral`, `priority=normal`, `verified=true`) use the declared gear from `data/trial_bot/meeting_2026-12-20_ST.csv` (HKJC racecard), for first-time (`1`) or removed (`-`) items only, as in the 2026-12-13 addendum.
+- No `regulatory` rows: no declared runner had an open requirement.
+- Declared runners with no qualifying flag get no row; the `.md` lists them.
