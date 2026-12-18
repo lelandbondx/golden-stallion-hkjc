@@ -591,7 +591,10 @@ def select_results_best_bets(races: list[dict], results_archive: dict, max_picks
 
 
 def select_upcoming_best_bets(
-    races: list[dict], max_picks: int = 3, min_picks: int = 2
+    races: list[dict],
+    max_picks: int = 3,
+    min_picks: int = 2,
+    steward_risks: Optional[dict] = None,
 ) -> dict:
     """
     Read-only institutional Best 2-to-3 Win Locks selector for upcoming cards:
@@ -635,7 +638,17 @@ def select_upcoming_best_bets(
     for race, p1, gap, odds, odds_missing in parsed:
         gs = _sfloat(p1.get("gs_score"), 0.0)
         conf = int(round(_sfloat(p1.get("confidence"), 50.0)))
-        vet_risk = bool(p1.get("has_health_risk", False))
+        _p1_code = str(p1.get("code") or p1.get("horse_code") or "").strip().upper()
+        _p1_name = str(p1.get("name") or p1.get("clean_name") or "").strip().upper()
+        _is_steward_rec = bool(
+            steward_risks
+            and ((_p1_code and _p1_code in steward_risks) or (_p1_name and _p1_name in steward_risks))
+        )
+        vet_risk = (
+            bool(p1.get("has_health_risk", False))
+            or bool(p1.get("steward_vet_recurrence", False))
+            or _is_steward_rec
+        )
         win_active = bool(int(_sfloat(p1.get("win_stake_active"), 0)))
         class_dist = str(race.get("class_dist") or "")
         is_c5 = "class 5" in class_dist.lower()

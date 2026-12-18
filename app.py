@@ -3115,7 +3115,9 @@ with tab1:
         _locks_title = f"👑 NIGHT'S TOP {_lk_n} WIN LOCKS — OFFICIAL CASHED WINNERS ({meeting.get('date')} {str(meeting.get('venue', '')).upper()})"
         _locks_sub = f'<span style="background:rgba(16,185,129,0.26); color:#6ee7b7; border:1px solid #34d399; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">🏆 {_lk_n} / {_lk_n} WON OUTRIGHT ✓</span>'
     else:
-        _up_locks_res = select_upcoming_best_bets(races, max_picks=3, min_picks=2)
+        _up_locks_res = select_upcoming_best_bets(
+            races, max_picks=3, min_picks=2, steward_risks=steward_prerace_risks
+        )
         _top_locks = _up_locks_res.get("picks") or []
         _is_pm = bool(_up_locks_res.get("is_premarket"))
         _cnt = len(_top_locks)
@@ -3876,10 +3878,10 @@ with tab1:
             fifth = p5_match.iloc[0] if not p5_match.empty else (df_sorted_gs.iloc[4] if len(df_sorted_gs) > 4 else df_sorted_gs.iloc[-1])
             
             # Official betting ticket badges for clients at the window (Pick 1 <= 6.0 ONLY; no Pick 2 shift)
-            p1_is_win_active = safe_int(best.get('win_stake_active'), 0) == 1
             _p1_code_u = str(best.get('code') or '').strip().upper()
             _p1_name_u = str(best.get('name') or '').strip().upper()
             _p1_vet_rec = steward_prerace_risks.get(_p1_code_u) or steward_prerace_risks.get(_p1_name_u)
+            p1_is_win_active = (safe_int(best.get('win_stake_active'), 0) == 1) and (not bool(_p1_vet_rec))
             _p1_ev_mult = safe_num(best.get('model_prob'), 0.0) * safe_num(best.get('win_odds'), 0.0)
 
             if p1_is_win_active:

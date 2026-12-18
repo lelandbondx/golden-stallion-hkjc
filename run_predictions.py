@@ -107,8 +107,13 @@ def run():
 
     # Load Weather & Track Bot official going telemetry (SHA-256 checksum-validated)
     weather_track_feed = None
+    steward_prerace_risks = {}
     try:
-        from bot_feeds_import import load_weather_track_feed, resolve_official_race_going
+        from bot_feeds_import import (
+            load_weather_track_feed,
+            resolve_official_race_going,
+            load_steward_prerace_health_risks,
+        )
         weather_track_feed = load_weather_track_feed(meeting.get("date"), meeting.get("venue"))
         if weather_track_feed:
             print(
@@ -119,6 +124,11 @@ def run():
                 f"RainRisk={weather_track_feed.get('rain_risk_level')} "
                 f"(Downgrade={weather_track_feed.get('downgrade_risk_flag')})"
             )
+        steward_prerace_risks = load_steward_prerace_health_risks(
+            meeting.get("date"), meeting.get("venue")
+        ) or {}
+        if steward_prerace_risks:
+            print(f"[Steward Bot] Loaded pre-race vet-risk recurrence guard ({len(steward_prerace_risks) // 2 or len(steward_prerace_risks)} flagged runners; Win-Lock/stake guard only)")
     except Exception as e:
         print("Warning in load_weather_track_feed:", e)
         resolve_official_race_going = lambda r, m, wt=None: str((r or {}).get("going") or (m or {}).get("going") or "GOOD").strip().upper() or "GOOD"
@@ -909,6 +919,24 @@ def run():
         p1_first_pos = float(pd.to_numeric(p1.get('avg_first_pos', 6.0), errors='coerce'))
         p1_odds_missing = bool(p1.get('odds_missing', False))
         p1_has_health_risk = bool(p1.get('has_health_risk', False))
+        # Tag Steward pre-race recurrence flags (NEVER alters gs_score, gs_rank, or Top-5 exotics;
+        # only blocks solo Win-Stake / VIP Win Lock exposure on repeat bleeders or uncleared cardiac/airway risks)
+        df_runners['steward_vet_recurrence'] = df_runners.apply(
+            lambda r: bool(
+                steward_prerace_risks
+                and (
+                    str(r.get('code') or '').strip().upper() in steward_prerace_risks
+                    or str(r.get('name') or '').strip().upper() in steward_prerace_risks
+                )
+            ),
+            axis=1,
+        )
+        _p1_code_sr = str(p1.get('code') or '').strip().upper()
+        _p1_name_sr = str(p1.get('name') or '').strip().upper()
+        p1_steward_vet_rec = bool(
+            steward_prerace_risks
+            and (_p1_code_sr in steward_prerace_risks or _p1_name_sr in steward_prerace_risks)
+        )
         p1_live = (not p1_odds_missing) and (not race_odds_incomplete) and (p1_odds > 0) and (p1_odds < 20.0)
         p1_is_cd_dom = (
             (float(pd.to_numeric(p1.get('HV_win_rate', 0), errors='coerce') or 0) >= 0.20)
@@ -917,7 +945,7 @@ def run():
             and (float(pd.to_numeric(p1.get('best_last_sec', 99.0), errors='coerce') or 99.0) < 22.5)
             and bool(p1.get('had_excuse', False))
         )
-        p1_passes_val = p1_live and (p1_odds <= 6.0) and (not p1_has_health_risk)
+        p1_passes_val = p1_live and (p1_odds <= 6.0) and (not p1_has_health_risk) and (not p1_steward_vet_rec)
         
         # Check sprint wide+heavy split rule:
         is_sprint = (distance <= 1200)

@@ -417,6 +417,39 @@ class TestUiDisplayHelpers(unittest.TestCase):
             self.assertIn("GS Gap", p["reason"])
             self.assertNotIn(f"GS {p['gs_score']:.1f}", p["reason"])
 
+    def test_steward_recurrence_blocked_from_vip_win_locks(self):
+        """Steward-flagged repeat bleeders / cardiac risks stay in Top 5 exotics but never take VIP solo Win Locks."""
+        races = [
+            {
+                "race_no": 5,
+                "class_dist": "Class 4 - 1200m",
+                "runners": [
+                    {"no": 3, "name": "UNSTOPPAPLE", "code": "L205", "gs_score": 21.0, "card_rank": 1, "win_odds": 3.5, "confidence": 85, "has_health_risk": False, "win_stake_active": 0},
+                    {"no": 2, "name": "GOLDEN CHAMP", "code": "K100", "gs_score": 16.0, "card_rank": 2, "win_odds": 6.1, "confidence": 76, "has_health_risk": False, "win_stake_active": 0},
+                ],
+            },
+            {
+                "race_no": 3,
+                "class_dist": "Class 4 - 1000m",
+                "runners": [
+                    {"no": 2, "name": "SUPER BOOM", "code": "M005", "gs_score": 19.7, "card_rank": 1, "win_odds": 2.8, "confidence": 85, "has_health_risk": False, "win_stake_active": 1},
+                    {"no": 4, "name": "FLOWING RICHES", "code": "K293", "gs_score": 11.8, "card_rank": 2, "win_odds": 6.5, "confidence": 68, "has_health_risk": False, "win_stake_active": 0},
+                ],
+            },
+            {
+                "race_no": 9,
+                "class_dist": "Class 3 - 1400m",
+                "runners": [
+                    {"no": 2, "name": "YOUNG ARCHER", "code": "L478", "gs_score": 17.8, "card_rank": 1, "win_odds": 3.6, "confidence": 85, "has_health_risk": False, "win_stake_active": 1},
+                    {"no": 1, "name": "RIDING TOGETHER", "code": "K081", "gs_score": 16.0, "card_rank": 2, "win_odds": 5.0, "confidence": 79, "has_health_risk": False, "win_stake_active": 0},
+                ],
+            },
+        ]
+        steward_risks = {"L205": {"horse_code": "L205", "name": "UNSTOPPAPLE", "recurrence_reason": "2 tracheal bleeds in 60d"}}
+        res = udh.select_upcoming_best_bets(races, max_picks=3, min_picks=2, steward_risks=steward_risks)
+        self.assertEqual([p["race_no"] for p in res["picks"]], [3, 9])
+        self.assertNotIn("UNSTOPPAPLE", [p.get("horse_name") or (p.get("runner") or {}).get("name") for p in res["picks"]])
+
 
 if __name__ == "__main__":
     unittest.main()
