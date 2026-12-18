@@ -19986,11 +19986,20 @@
         "final_section_time": 22.8,
         "final_section_rank": 4,
         "field_size": 12,
-        "incident_flags": [],
+        "incident_flags": [
+          {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "No report. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 06 (LBW 2) | RunPos: 4 5 6 17/12/2026: Lame right front leg on",
+            "vet_blocked": true,
+            "is_victim": false
+          }
+        ],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": true,
-        "steward_comment": "No report. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 06 (LBW 2) | RunPos: 4 5 6 09/10/2025: Left hind splint bone injury. (Passed: 24/02/2026)"
+        "steward_comment": "No report. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 06 (LBW 2) | RunPos: 4 5 6 17/12/2026: Lame right front leg on the day after racing. (Passed: -)"
       },
       {
         "race_date": "2026-11-04",
@@ -20099,11 +20108,20 @@
         "final_section_time": 22.8,
         "final_section_rank": 4,
         "field_size": 12,
-        "incident_flags": [],
+        "incident_flags": [
+          {
+            "flag": "vet_or_merit",
+            "severity": 2,
+            "marker": "mid",
+            "snippet": "No report. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 06 (LBW 2) | RunPos: 4 5 6 17/12/2026: Lame right front leg on",
+            "vet_blocked": true,
+            "is_victim": false
+          }
+        ],
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": true,
-        "steward_comment": "No report. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 06 (LBW 2) | RunPos: 4 5 6 09/10/2025: Left hind splint bone injury. (Passed: 24/02/2026)"
+        "steward_comment": "No report. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 06 (LBW 2) | RunPos: 4 5 6 17/12/2026: Lame right front leg on the day after racing. (Passed: -)"
       },
       {
         "race_date": "2026-11-04",
@@ -29633,7 +29651,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "A Atzeni stated that the only explanation he could offer for the disappointing performance was that the horse may be better suited by making its run to the outside of other horses.  A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.  Before being allowed to race again, FORTUNE STAR will be subjected to an official veterinary examination.  Sent for sampling post-race. Last Run (16/12/26 HV / Turf / \"C\" 1650m): Fin 06 (LBW 4-1/4) | RunPos: 8 8 8 6 No HKJC veterinary records"
+        "steward_comment": "A Atzeni stated that the only explanation he could offer for the disappointing performance was that the horse may be better suited by making its run to the outside of other horses.  A veterinary inspection immediately following the race which included an endoscopic examination showed a substantial amount of blood in the horse’s trachea.  Before being allowed to race again, FORTUNE STAR will be subjected to an official veterinary examination.  Sent for sampling post-race. Last Run (16/12/26 HV / Turf / \"C\" 1650m): Fin 06 (LBW 4-1/4) | RunPos: 8 8 8 6 16/12/2026: Substantial blood in trachea noted on post-race scoping. (Passed: -)"
       }
     ],
     "trial_note": null
@@ -39566,7 +39584,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "A Atzeni stated that his mount failed to travel at any stage of the event and did not respond to his riding in the early part of the Home Straight.  He added when he was concerned there was something amiss with MAJESTIC DELIGHT he did not ride the horse out over the final 200 Metres.  Trainer D Eustace stated that he was pleased with the horse leading into the race but could offer no explanation for its performance.  A veterinary inspection immediately following the race did not show any significant findings.  The performance of MAJESTIC DELIGHT was considered disappointing.  Before being allowed to race again, MAJESTIC DELIGHT will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 12 (LBW 17-3/4) | RunPos: 12 12 12 No HKJC veterinary records"
+        "steward_comment": "A Atzeni stated that his mount failed to travel at any stage of the event and did not respond to his riding in the early part of the Home Straight.  He added when he was concerned there was something amiss with MAJESTIC DELIGHT he did not ride the horse out over the final 200 Metres.  Trainer D Eustace stated that he was pleased with the horse leading into the race but could offer no explanation for its performance.  A veterinary inspection immediately following the race did not show any significant findings.  The performance of MAJESTIC DELIGHT was considered disappointing.  Before being allowed to race again, MAJESTIC DELIGHT will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 12 (LBW 17-3/4) | RunPos: 12 12 12 16/12/2026: Disappointing performance and rider concerned horse's action during racing. (Passed: -)"
       },
       {
         "race_date": "2026-11-11",
@@ -39645,7 +39663,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "A Atzeni stated that his mount failed to travel at any stage of the event and did not respond to his riding in the early part of the Home Straight.  He added when he was concerned there was something amiss with MAJESTIC DELIGHT he did not ride the horse out over the final 200 Metres.  Trainer D Eustace stated that he was pleased with the horse leading into the race but could offer no explanation for its performance.  A veterinary inspection immediately following the race did not show any significant findings.  The performance of MAJESTIC DELIGHT was considered disappointing.  Before being allowed to race again, MAJESTIC DELIGHT will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 12 (LBW 17-3/4) | RunPos: 12 12 12 No HKJC veterinary records"
+        "steward_comment": "A Atzeni stated that his mount failed to travel at any stage of the event and did not respond to his riding in the early part of the Home Straight.  He added when he was concerned there was something amiss with MAJESTIC DELIGHT he did not ride the horse out over the final 200 Metres.  Trainer D Eustace stated that he was pleased with the horse leading into the race but could offer no explanation for its performance.  A veterinary inspection immediately following the race did not show any significant findings.  The performance of MAJESTIC DELIGHT was considered disappointing.  Before being allowed to race again, MAJESTIC DELIGHT will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 12 (LBW 17-3/4) | RunPos: 12 12 12 16/12/2026: Disappointing performance and rider concerned horse's action during racing. (Passed: -)"
       },
       {
         "race_date": "2026-11-11",
@@ -55088,7 +55106,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": true,
-        "steward_comment": "After the race an endoscopic examination was conducted on LIGHTNESS OF MUSIC at the request of Trainer C S Shum.  The Veterinary Surgeon said this examination showed a substantial amount of blood in the horse’s trachea.  Before being allowed to race again, LIGHTNESS OF MUSIC will be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 06 (LBW 2-1/2) | RunPos: 3 4 6 06/09/2026: Substantial blood in trachea noted on post-race scoping. (Passed: 30/09/2026)"
+        "steward_comment": "After the race an endoscopic examination was conducted on LIGHTNESS OF MUSIC at the request of Trainer C S Shum.  The Veterinary Surgeon said this examination showed a substantial amount of blood in the horse’s trachea.  Before being allowed to race again, LIGHTNESS OF MUSIC will be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 06 (LBW 2-1/2) | RunPos: 3 4 6 16/12/2026: Substantial blood in trachea noted on post-race scoping. (Passed: -)"
       },
       {
         "race_date": "2026-10-25",
@@ -68545,7 +68563,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "A veterinary inspection immediately following the race found that horse to have bled from both nostrils.  Before being allowed to race again, PEGAS will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 09 (LBW 5-3/4) | RunPos: 9 8 9 No HKJC veterinary records"
+        "steward_comment": "A veterinary inspection immediately following the race found that horse to have bled from both nostrils.  Before being allowed to race again, PEGAS will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 09 (LBW 5-3/4) | RunPos: 9 8 9 16/12/2026: Bled from both nostrils after racing. (Passed: -)"
       },
       {
         "race_date": "2026-11-08",
@@ -68618,7 +68636,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "A veterinary inspection immediately following the race found that horse to have bled from both nostrils.  Before being allowed to race again, PEGAS will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 09 (LBW 5-3/4) | RunPos: 9 8 9 No HKJC veterinary records"
+        "steward_comment": "A veterinary inspection immediately following the race found that horse to have bled from both nostrils.  Before being allowed to race again, PEGAS will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 09 (LBW 5-3/4) | RunPos: 9 8 9 16/12/2026: Bled from both nostrils after racing. (Passed: -)"
       },
       {
         "race_date": "2026-11-08",
@@ -77547,7 +77565,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Prior to the running of the event Trainer J Richards advised that the instructions were to go forward as RED SEA had performed below expectation when ridden in a conservative manner at its last start.  Shifted out near the 400 Metres and was bumped.  Raced wide and without cover for the majority of the event.  Noted to have bled from both nostrils after the race.  Before being allowed to race again, RED SEA will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 12 (LBW 11-1/2) | RunPos: 4 5 12 24/07/2026: Throat surgery to correct an airway abnormality (hobday). (Passed: 08/09/2026)"
+        "steward_comment": "Prior to the running of the event Trainer J Richards advised that the instructions were to go forward as RED SEA had performed below expectation when ridden in a conservative manner at its last start.  Shifted out near the 400 Metres and was bumped.  Raced wide and without cover for the majority of the event.  Noted to have bled from both nostrils after the race.  Before being allowed to race again, RED SEA will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 12 (LBW 11-1/2) | RunPos: 4 5 12 16/12/2026: Bled from both nostrils after racing. (Passed: -)"
       }
     ],
     "trial_note": {
@@ -77634,7 +77652,7 @@
         "ground_saved_score": 0.5,
         "interference_severity": 0,
         "gate_speed_proven": false,
-        "steward_comment": "Prior to the running of the event Trainer J Richards advised that the instructions were to go forward as RED SEA had performed below expectation when ridden in a conservative manner at its last start.  Shifted out near the 400 Metres and was bumped.  Raced wide and without cover for the majority of the event.  Noted to have bled from both nostrils after the race.  Before being allowed to race again, RED SEA will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 12 (LBW 11-1/2) | RunPos: 4 5 12 24/07/2026: Throat surgery to correct an airway abnormality (hobday). (Passed: 08/09/2026)"
+        "steward_comment": "Prior to the running of the event Trainer J Richards advised that the instructions were to go forward as RED SEA had performed below expectation when ridden in a conservative manner at its last start.  Shifted out near the 400 Metres and was bumped.  Raced wide and without cover for the majority of the event.  Noted to have bled from both nostrils after the race.  Before being allowed to race again, RED SEA will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination. Last Run (16/12/26 HV / Turf / \"C\" 1000m): Fin 12 (LBW 11-1/2) | RunPos: 4 5 12 16/12/2026: Bled from both nostrils after racing. (Passed: -)"
       }
     ],
     "trial_note": {
