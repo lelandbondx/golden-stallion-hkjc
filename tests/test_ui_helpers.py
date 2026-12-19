@@ -323,10 +323,11 @@ class TestUiDisplayHelpers(unittest.TestCase):
         self.assertTrue(udh.should_use_crown_shimmer(1, is_results_mode=True, actual_pla=1))
 
     def test_vip_password_gate_helpers(self):
-        self.assertEqual(udh.DEFAULT_VIP_ACCESS_PASSWORD, "POWDERBLUE")
-        self.assertTrue(udh.verify_vip_password("POWDERBLUE"))
-        self.assertTrue(udh.verify_vip_password("powderblue"))
-        self.assertTrue(udh.verify_vip_password("  PowderBlue  "))
+        self.assertEqual(udh.DEFAULT_VIP_ACCESS_PASSWORD, "BABYBLUE")
+        self.assertTrue(udh.verify_vip_password("BABYBLUE"))
+        self.assertTrue(udh.verify_vip_password("babyblue"))
+        self.assertTrue(udh.verify_vip_password("  BabyBlue  "))
+        self.assertFalse(udh.verify_vip_password("POWDERBLUE"))
         self.assertFalse(udh.verify_vip_password("SILKYSMOOTH"))
         self.assertFalse(udh.verify_vip_password("WRONGPASS"))
         self.assertFalse(udh.verify_vip_password(""))
@@ -334,7 +335,7 @@ class TestUiDisplayHelpers(unittest.TestCase):
 
         tok = udh.compute_vip_session_token()
         self.assertEqual(len(tok), 20)
-        self.assertNotIn("POWDER", tok.upper())
+        self.assertNotIn("BABY", tok.upper())
         self.assertTrue(udh.verify_vip_session_token(tok))
         self.assertTrue(udh.verify_vip_session_token([tok]))
         self.assertFalse(udh.verify_vip_session_token("00000000000000000000"))
