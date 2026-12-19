@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T13:41:43Z",
+  "updated_at_utc": "2026-12-19T06:47:14Z",
   "target_meeting": "2026-12-20 Sha Tin",
   "first_filtered_meeting": "2026-11-14 Sha Tin",
   "standing_bots": {
@@ -7,8 +7,8 @@
       "duty": "Daily 06:00 HKT (speed_diff, quality opposition, poor-finish flag - recent trials only)",
       "file_used": "engineered_trial_features.json",
       "file_path": "/home/runner/work/golden-stallion-hkjc/golden-stallion-hkjc/data/engineered_trial_features.json",
-      "timestamp_hkt": "2026-12-18 21:37:37 HKT",
-      "timestamp_utc": "2026-12-18T13:37:37Z",
+      "timestamp_hkt": "2026-12-19 14:43:18 HKT",
+      "timestamp_utc": "2026-12-19T06:43:18Z",
       "fields_read": [
         "best_trial_speed_diff",
         "best_trial_pos_ratio",
@@ -25,8 +25,8 @@
       "duty": "2h post-meeting (documented excuses: traffic/wide/checked/blocked + 400m sectional rank)",
       "file_used": "grok_trip_notes_resolved.json",
       "file_path": "/home/runner/work/golden-stallion-hkjc/golden-stallion-hkjc/data/grok_trip_notes_resolved.json",
-      "timestamp_hkt": "2026-12-18 21:34:17 HKT",
-      "timestamp_utc": "2026-12-18T13:34:17Z",
+      "timestamp_hkt": "2026-12-19 14:40:11 HKT",
+      "timestamp_utc": "2026-12-19T06:40:11Z",
       "fields_read": [
         "date",
         "excuses",
@@ -42,8 +42,8 @@
       "duty": "2h post-meeting (official vet clearance or active requirement flag)",
       "file_used": "vet_records.json",
       "file_path": "/home/runner/work/golden-stallion-hkjc/golden-stallion-hkjc/data/vet_records.json",
-      "timestamp_hkt": "2026-12-18 21:38:47 HKT",
-      "timestamp_utc": "2026-12-18T13:38:47Z",
+      "timestamp_hkt": "2026-12-19 14:44:20 HKT",
+      "timestamp_utc": "2026-12-19T06:44:20Z",
       "fields_read": [
         "horse_code",
         "status",
