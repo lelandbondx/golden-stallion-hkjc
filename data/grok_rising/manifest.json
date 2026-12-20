@@ -1,1069 +1,1071 @@
 {
- "schema_version": "1.0",
- "producer": "grok_rising",
- "status": "ok",
- "branch": "trial-data",
- "run_time_hkt": "2026-12-18T11:56:08+08:00",
- "run_time_utc": "2026-12-18T03:56:08+00:00",
- "manifest_written_at_hkt": "2026-12-18T11:58:35+08:00",
- "manifest_written_at_utc": "2026-12-18T03:58:35+00:00",
- "data_commits": [
-  "b5ab94bb3285386e01303260140b6af42eaf42fa",
-  "2dcd5deedf535a89dd89c89c4ea8df104a88f96e",
-  "00cc0fd5c8bef829fd3aa3bf788fc2736e2a2ca8",
-  "49773f977431bfe165eb625eb78b8b94d62ad9f5"
- ],
- "meetings": [
-  {
-   "meeting_date": "2026-11-11",
-   "venue": "HV",
-   "rows": 37,
-   "source_record_count": 37,
-   "flag_type_counts": {
-    "medical": 5,
-    "regulatory": 2,
-    "gear": 1,
-    "trip_excuse": 28,
-    "trial": 1
-   },
-   "direction_counts": {
-    "caution": 12,
-    "neutral": 6,
-    "upgrade_candidate": 19
-   },
-   "priority_counts": {
-    "high": 8,
-    "normal": 29
-   },
-   "clearance_required_true": 5,
-   "verified_true": 32,
-   "verified_false": 5
+  "schema_version": "1.0",
+  "producer": "grok_rising",
+  "status": "ok",
+  "branch": "trial-data",
+  "run_time_hkt": "2026-12-20T11:29:51+08:00",
+  "run_time_utc": "2026-12-20T03:29:51+00:00",
+  "manifest_written_at_hkt": "2026-12-20T11:31:40+08:00",
+  "manifest_written_at_utc": "2026-12-20T03:31:40+00:00",
+  "data_commits": [
+    "b5ab94bb3285386e01303260140b6af42eaf42fa",
+    "2dcd5deedf535a89dd89c89c4ea8df104a88f96e",
+    "00cc0fd5c8bef829fd3aa3bf788fc2736e2a2ca8",
+    "49773f977431bfe165eb625eb78b8b94d62ad9f5",
+    "a9c4d944a5dc945943fc480c1719c5085cc41db9"
+  ],
+  "meetings": [
+    {
+      "meeting_date": "2026-11-11",
+      "venue": "HV",
+      "rows": 37,
+      "source_record_count": 37,
+      "flag_type_counts": {
+        "medical": 5,
+        "regulatory": 2,
+        "gear": 1,
+        "trip_excuse": 28,
+        "trial": 1
+      },
+      "direction_counts": {
+        "caution": 12,
+        "neutral": 6,
+        "upgrade_candidate": 19
+      },
+      "priority_counts": {
+        "high": 8,
+        "normal": 29
+      },
+      "clearance_required_true": 5,
+      "verified_true": 32,
+      "verified_false": 5
+    },
+    {
+      "meeting_date": "2026-11-14",
+      "venue": "ST",
+      "rows": 55,
+      "source_record_count": 55,
+      "flag_type_counts": {
+        "medical": 9,
+        "regulatory": 6,
+        "gear": 2,
+        "trip_excuse": 38
+      },
+      "direction_counts": {
+        "caution": 20,
+        "neutral": 13,
+        "upgrade_candidate": 22
+      },
+      "priority_counts": {
+        "high": 19,
+        "normal": 36
+      },
+      "clearance_required_true": 12,
+      "verified_true": 52,
+      "verified_false": 3
+    },
+    {
+      "meeting_date": "2026-11-18",
+      "venue": "HV",
+      "rows": 49,
+      "source_record_count": 49,
+      "flag_type_counts": {
+        "medical": 6,
+        "regulatory": 3,
+        "gear": 1,
+        "trip_excuse": 39
+      },
+      "direction_counts": {
+        "caution": 13,
+        "neutral": 11,
+        "upgrade_candidate": 25
+      },
+      "priority_counts": {
+        "high": 8,
+        "normal": 41
+      },
+      "clearance_required_true": 4,
+      "verified_true": 43,
+      "verified_false": 6
+    },
+    {
+      "meeting_date": "2026-11-22",
+      "venue": "ST",
+      "rows": 71,
+      "source_record_count": 71,
+      "flag_type_counts": {
+        "medical": 19,
+        "regulatory": 4,
+        "gear": 5,
+        "trip_excuse": 43
+      },
+      "direction_counts": {
+        "caution": 23,
+        "neutral": 21,
+        "upgrade_candidate": 27
+      },
+      "priority_counts": {
+        "high": 22,
+        "normal": 49
+      },
+      "clearance_required_true": 16,
+      "verified_true": 63,
+      "verified_false": 8
+    },
+    {
+      "meeting_date": "2026-11-25",
+      "venue": "HV",
+      "rows": 58,
+      "source_record_count": 58,
+      "flag_type_counts": {
+        "trip_excuse": 40,
+        "regulatory": 8,
+        "medical": 9,
+        "gear": 1
+      },
+      "direction_counts": {
+        "caution": 17,
+        "neutral": 13,
+        "upgrade_candidate": 28
+      },
+      "priority_counts": {
+        "high": 12,
+        "normal": 46
+      },
+      "clearance_required_true": 7,
+      "verified_true": 53,
+      "verified_false": 5
+    },
+    {
+      "meeting_date": "2026-11-29",
+      "venue": "ST",
+      "rows": 72,
+      "source_record_count": 72,
+      "flag_type_counts": {
+        "regulatory": 11,
+        "trip_excuse": 42,
+        "gear": 5,
+        "medical": 14
+      },
+      "direction_counts": {
+        "caution": 20,
+        "neutral": 23,
+        "upgrade_candidate": 29
+      },
+      "priority_counts": {
+        "high": 20,
+        "normal": 52
+      },
+      "clearance_required_true": 15,
+      "verified_true": 69,
+      "verified_false": 3
+    },
+    {
+      "meeting_date": "2026-12-02",
+      "venue": "HV",
+      "rows": 70,
+      "source_record_count": 70,
+      "flag_type_counts": {
+        "trip_excuse": 44,
+        "medical": 10,
+        "gear": 6,
+        "regulatory": 8,
+        "trial": 2
+      },
+      "direction_counts": {
+        "caution": 13,
+        "neutral": 26,
+        "upgrade_candidate": 31
+      },
+      "priority_counts": {
+        "high": 15,
+        "normal": 55
+      },
+      "clearance_required_true": 6,
+      "verified_true": 70,
+      "verified_false": 0
+    },
+    {
+      "meeting_date": "2026-12-06",
+      "venue": "ST",
+      "rows": 120,
+      "source_record_count": 120,
+      "flag_type_counts": {
+        "trip_excuse": 75,
+        "regulatory": 10,
+        "medical": 11,
+        "gear": 6,
+        "trial": 18
+      },
+      "direction_counts": {
+        "caution": 17,
+        "neutral": 45,
+        "upgrade_candidate": 58
+      },
+      "priority_counts": {
+        "high": 18,
+        "normal": 102
+      },
+      "clearance_required_true": 9,
+      "verified_true": 115,
+      "verified_false": 5
+    },
+    {
+      "meeting_date": "2026-12-09",
+      "venue": "HV",
+      "rows": 116,
+      "source_record_count": 116,
+      "flag_type_counts": {
+        "trip_excuse": 35,
+        "medical": 13,
+        "gear": 13,
+        "regulatory": 14,
+        "trial": 41
+      },
+      "direction_counts": {
+        "caution": 17,
+        "neutral": 72,
+        "upgrade_candidate": 27
+      },
+      "priority_counts": {
+        "high": 23,
+        "normal": 93
+      },
+      "clearance_required_true": 10,
+      "verified_true": 116,
+      "verified_false": 0
+    },
+    {
+      "meeting_date": "2026-12-13",
+      "venue": "ST",
+      "rows": 113,
+      "source_record_count": 113,
+      "flag_type_counts": {
+        "trip_excuse": 49,
+        "medical": 18,
+        "regulatory": 15,
+        "gear": 28,
+        "trial": 3
+      },
+      "direction_counts": {
+        "caution": 20,
+        "neutral": 52,
+        "upgrade_candidate": 41
+      },
+      "priority_counts": {
+        "high": 24,
+        "normal": 89
+      },
+      "clearance_required_true": 10,
+      "verified_true": 113,
+      "verified_false": 0
+    },
+    {
+      "meeting_date": "2026-12-16",
+      "venue": "HV",
+      "rows": 113,
+      "source_record_count": 113,
+      "flag_type_counts": {
+        "trip_excuse": 71,
+        "medical": 12,
+        "regulatory": 10,
+        "gear": 16,
+        "trial": 4
+      },
+      "direction_counts": {
+        "caution": 12,
+        "neutral": 52,
+        "upgrade_candidate": 49
+      },
+      "priority_counts": {
+        "high": 18,
+        "normal": 95
+      },
+      "clearance_required_true": 6,
+      "verified_true": 113,
+      "verified_false": 0
+    },
+    {
+      "meeting_date": "2026-12-20",
+      "venue": "ST",
+      "rows": 162,
+      "source_record_count": 162,
+      "flag_type_counts": {
+        "trip_excuse": 50,
+        "gear": 31,
+        "trial": 76,
+        "medical": 5
+      },
+      "direction_counts": {
+        "caution": 58,
+        "neutral": 43,
+        "upgrade_candidate": 61
+      },
+      "priority_counts": {
+        "high": 30,
+        "normal": 132
+      },
+      "clearance_required_true": 0,
+      "verified_true": 161,
+      "verified_false": 1
+    }
+  ],
+  "row_counts": {
+    "2026-11-11_HV.csv": 37,
+    "2026-11-11_HV.json": 37,
+    "2026-11-14_ST.csv": 55,
+    "2026-11-14_ST.json": 55,
+    "2026-11-18_HV.csv": 49,
+    "2026-11-18_HV.json": 49,
+    "2026-11-22_ST.csv": 71,
+    "2026-11-22_ST.json": 71,
+    "2026-11-25_HV.csv": 58,
+    "2026-11-25_HV.json": 58,
+    "2026-11-29_ST.csv": 72,
+    "2026-11-29_ST.json": 72,
+    "2026-12-02_HV.csv": 70,
+    "2026-12-02_HV.json": 70,
+    "2026-12-06_ST.csv": 120,
+    "2026-12-06_ST.json": 120,
+    "2026-12-09_HV.csv": 116,
+    "2026-12-09_HV.json": 116,
+    "2026-12-13_ST.csv": 113,
+    "2026-12-13_ST.json": 113,
+    "2026-12-16_HV.csv": 113,
+    "2026-12-16_HV.json": 113,
+    "2026-12-20_ST.csv": 162,
+    "2026-12-20_ST.json": 162
   },
-  {
-   "meeting_date": "2026-11-14",
-   "venue": "ST",
-   "rows": 55,
-   "source_record_count": 55,
-   "flag_type_counts": {
-    "medical": 9,
-    "regulatory": 6,
-    "gear": 2,
-    "trip_excuse": 38
-   },
-   "direction_counts": {
-    "caution": 20,
-    "neutral": 13,
-    "upgrade_candidate": 22
-   },
-   "priority_counts": {
-    "high": 19,
-    "normal": 36
-   },
-   "clearance_required_true": 12,
-   "verified_true": 52,
-   "verified_false": 3
+  "completeness": {
+    "2026-11-11_HV": {
+      "rows": 37,
+      "rows_with_horse_code": 37,
+      "rows_with_race_no": 36,
+      "rows_with_source_url": 7,
+      "missing_horse_code": [],
+      "missing_race_no": [
+        {
+          "horse_name": "QUICK CONTRIBUTION",
+          "horse_code": "K112",
+          "flag_type": "trial"
+        }
+      ],
+      "row_count_matches_source": true
+    },
+    "2026-11-14_ST": {
+      "rows": 55,
+      "rows_with_horse_code": 55,
+      "rows_with_race_no": 55,
+      "rows_with_source_url": 52,
+      "missing_horse_code": [],
+      "missing_race_no": [],
+      "row_count_matches_source": true
+    },
+    "2026-11-18_HV": {
+      "rows": 49,
+      "rows_with_horse_code": 49,
+      "rows_with_race_no": 49,
+      "rows_with_source_url": 43,
+      "missing_horse_code": [],
+      "missing_race_no": [],
+      "row_count_matches_source": true
+    },
+    "2026-11-22_ST": {
+      "rows": 71,
+      "rows_with_horse_code": 71,
+      "rows_with_race_no": 71,
+      "rows_with_source_url": 63,
+      "missing_horse_code": [],
+      "missing_race_no": [],
+      "row_count_matches_source": true
+    },
+    "2026-11-25_HV": {
+      "rows": 58,
+      "rows_with_horse_code": 58,
+      "rows_with_race_no": 58,
+      "rows_with_source_url": 58,
+      "missing_horse_code": [],
+      "missing_race_no": [],
+      "row_count_matches_source": true
+    },
+    "2026-11-29_ST": {
+      "rows": 72,
+      "rows_with_horse_code": 72,
+      "rows_with_race_no": 72,
+      "rows_with_source_url": 72,
+      "missing_horse_code": [],
+      "missing_race_no": [],
+      "row_count_matches_source": true
+    },
+    "2026-12-02_HV": {
+      "rows": 70,
+      "rows_with_horse_code": 70,
+      "rows_with_race_no": 64,
+      "rows_with_source_url": 70,
+      "missing_horse_code": [],
+      "missing_race_no": [
+        {
+          "horse_name": "DARYL FLASH",
+          "horse_code": "L168",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "ELITE GOLF",
+          "horse_code": "L023",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "WOLF COMING",
+          "horse_code": "K353",
+          "flag_type": "medical"
+        },
+        {
+          "horse_name": "POWER OF VITAM",
+          "horse_code": "L171",
+          "flag_type": "medical"
+        },
+        {
+          "horse_name": "CREATIVITY STAR",
+          "horse_code": "M199",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "DR ACT NOW",
+          "horse_code": "M014",
+          "flag_type": "trial"
+        }
+      ],
+      "row_count_matches_source": true
+    },
+    "2026-12-06_ST": {
+      "rows": 120,
+      "rows_with_horse_code": 120,
+      "rows_with_race_no": 99,
+      "rows_with_source_url": 120,
+      "missing_horse_code": [],
+      "missing_race_no": [
+        {
+          "horse_name": "IRON SECURITY",
+          "horse_code": "L174",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "PERFECT TRIUMPH",
+          "horse_code": "L275",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "AWESOME FLUKE",
+          "horse_code": "J050",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "SUPER STRONG KID",
+          "horse_code": "K180",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "MASTER CHAMPION",
+          "horse_code": "K266",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "KA YING GENERATION",
+          "horse_code": "J075",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "BURMA STAR",
+          "horse_code": "M135",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "SHAMZ",
+          "horse_code": "L097",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "OUTGATE",
+          "horse_code": "H113",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "HE WAS ME",
+          "horse_code": "J535",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "AMAZING BROTHERS",
+          "horse_code": "L578",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "GIMME FIVE",
+          "horse_code": "J099",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "KINGDOM",
+          "horse_code": "L366",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "KINGSFIELD",
+          "horse_code": "M123",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "LUCRATIVE EIGHT",
+          "horse_code": "K542",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "LE ZONDA",
+          "horse_code": "L110",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "CALL ME SPARKLE",
+          "horse_code": "K571",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "LOVELY MILES",
+          "horse_code": "L165",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "SYNERGY IN ACTION",
+          "horse_code": "L330",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "RED BRICK WARRIOR",
+          "horse_code": "K580",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "ROAD TO GLORY",
+          "horse_code": "L415",
+          "flag_type": "trial"
+        }
+      ],
+      "row_count_matches_source": true
+    },
+    "2026-12-09_HV": {
+      "rows": 116,
+      "rows_with_horse_code": 116,
+      "rows_with_race_no": 74,
+      "rows_with_source_url": 116,
+      "missing_horse_code": [],
+      "missing_race_no": [
+        {
+          "horse_name": "HIGH PRAISE",
+          "horse_code": "L316",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "ACE TYCOON",
+          "horse_code": "M104",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "AEROINVINCIBLE",
+          "horse_code": "J180",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "AESTHETIC AURA",
+          "horse_code": "M064",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "AMAZING BROTHERS",
+          "horse_code": "L578",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "AURORA PATCH",
+          "horse_code": "K097",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "BLAZING STAR",
+          "horse_code": "L405",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "BREAK HEAVEN",
+          "horse_code": "L342",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "BURMA STAR",
+          "horse_code": "M135",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "CALL ME MAGNIFIQUE",
+          "horse_code": "L339",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "CALL ME SPARKLE",
+          "horse_code": "K571",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "ENTHUSIUM",
+          "horse_code": "L107",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "FAITHFUL WARRIOR",
+          "horse_code": "L360",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "GALLANT DREAM",
+          "horse_code": "L494",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "GREEN SUMMIT",
+          "horse_code": "L250",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "HEALTH TURBO",
+          "horse_code": "L555",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "HELIOS EXPRESS",
+          "horse_code": "H302",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "HOT DELIGHT",
+          "horse_code": "K583",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "JOYFUL JOY",
+          "horse_code": "L322",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "KA YING GENERATION",
+          "horse_code": "J075",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "KA YING LIGHTNING",
+          "horse_code": "L137",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "LIFELINE EXPRESS",
+          "horse_code": "H439",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "LITTLE PARADISE",
+          "horse_code": "K246",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "LUCKY GIBS",
+          "horse_code": "L157",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "MY DAY MY SAY",
+          "horse_code": "L556",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "NOT USUAL DOUBLE",
+          "horse_code": "L464",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "POCKETING",
+          "horse_code": "L396",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "PRESTIGE COME",
+          "horse_code": "L261",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "RAGING BLIZZARD",
+          "horse_code": "H368",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "REFUSETOBEENGLISH",
+          "horse_code": "K362",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "ROMANTIC GLADIATOR",
+          "horse_code": "L240",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "ROMANTIC THOR",
+          "horse_code": "K012",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "RUN RUN SUNRISE",
+          "horse_code": "K552",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "SHAMUS STORM",
+          "horse_code": "K031",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "SOLID STATE",
+          "horse_code": "L411",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "STORM RIDER",
+          "horse_code": "J027",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "THAT'S GOLD",
+          "horse_code": "L493",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "THE RED HARE",
+          "horse_code": "K312",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "TITAN PEGASUS",
+          "horse_code": "L213",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "TOMODACHI KOKOROE",
+          "horse_code": "H303",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "WARRIORS DREAM",
+          "horse_code": "K255",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "WILLIE OPPA",
+          "horse_code": "L471",
+          "flag_type": "trial"
+        }
+      ],
+      "row_count_matches_source": true
+    },
+    "2026-12-13_ST": {
+      "rows": 113,
+      "rows_with_horse_code": 113,
+      "rows_with_race_no": 107,
+      "rows_with_source_url": 113,
+      "missing_horse_code": [],
+      "missing_race_no": [
+        {
+          "horse_name": "A AMERIC TE SPECSO",
+          "horse_code": "H037",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "CLOUD NINE",
+          "horse_code": "L050",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "DARYL FLASH",
+          "horse_code": "L168",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "AMAZING AWARD",
+          "horse_code": "J236",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "EVERSTAR",
+          "horse_code": "K264",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "LUCKY TOGETHER",
+          "horse_code": "L079",
+          "flag_type": "trial"
+        }
+      ],
+      "row_count_matches_source": true
+    },
+    "2026-12-16_HV": {
+      "rows": 113,
+      "rows_with_horse_code": 113,
+      "rows_with_race_no": 104,
+      "rows_with_source_url": 113,
+      "missing_horse_code": [],
+      "missing_race_no": [
+        {
+          "horse_name": "EMBLAZON",
+          "horse_code": "K122",
+          "flag_type": "medical"
+        },
+        {
+          "horse_name": "WINNING MONEY",
+          "horse_code": "J116",
+          "flag_type": "medical"
+        },
+        {
+          "horse_name": "CLOUD NINE",
+          "horse_code": "L050",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "HAPPY BRETHREN",
+          "horse_code": "L049",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "WINNING WING",
+          "horse_code": "K129",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "ACE EAGLE",
+          "horse_code": "L341",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "DAZZLING BLUE",
+          "horse_code": "M122",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "FLOWING",
+          "horse_code": "K556",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "TREASURE PATCH",
+          "horse_code": "L496",
+          "flag_type": "trial"
+        }
+      ],
+      "row_count_matches_source": true
+    },
+    "2026-12-20_ST": {
+      "rows": 162,
+      "rows_with_horse_code": 162,
+      "rows_with_race_no": 162,
+      "rows_with_source_url": 162,
+      "missing_horse_code": [],
+      "missing_race_no": [],
+      "row_count_matches_source": true
+    }
   },
-  {
-   "meeting_date": "2026-11-18",
-   "venue": "HV",
-   "rows": 49,
-   "source_record_count": 49,
-   "flag_type_counts": {
-    "medical": 6,
-    "regulatory": 3,
-    "gear": 1,
-    "trip_excuse": 39
-   },
-   "direction_counts": {
-    "caution": 13,
-    "neutral": 11,
-    "upgrade_candidate": 25
-   },
-   "priority_counts": {
-    "high": 8,
-    "normal": 41
-   },
-   "clearance_required_true": 4,
-   "verified_true": 43,
-   "verified_false": 6
+  "validation": {
+    "checks_failed": [],
+    "csv_json_counts_match": true,
+    "md_exact_copies": true,
+    "no_probability_ranking_or_stake_fields": true
   },
-  {
-   "meeting_date": "2026-11-22",
-   "venue": "ST",
-   "rows": 71,
-   "source_record_count": 71,
-   "flag_type_counts": {
-    "medical": 19,
-    "regulatory": 4,
-    "gear": 5,
-    "trip_excuse": 43
-   },
-   "direction_counts": {
-    "caution": 23,
-    "neutral": 21,
-    "upgrade_candidate": 27
-   },
-   "priority_counts": {
-    "high": 22,
-    "normal": 49
-   },
-   "clearance_required_true": 16,
-   "verified_true": 63,
-   "verified_false": 8
+  "source_paths": {
+    "2026-11-11_HV": {
+      "json": "/workspace/silks_ev_summaries/2026-11-11_HV.json",
+      "md": "/workspace/silks_ev_summaries/2026-11-11_HV.md",
+      "source_record_count": 37
+    },
+    "2026-11-14_ST": {
+      "json": "/workspace/silks_ev_summaries/2026-11-14_ST.json",
+      "md": "/workspace/silks_ev_summaries/2026-11-14_ST.md",
+      "source_record_count": 55
+    },
+    "2026-11-18_HV": {
+      "json": "/workspace/silks_ev_summaries/2026-11-18_HV.json",
+      "md": "/workspace/silks_ev_summaries/2026-11-18_HV.md",
+      "source_record_count": 49
+    },
+    "2026-11-22_ST": {
+      "json": "/workspace/silks_ev_summaries/2026-11-22_ST.json",
+      "md": "/workspace/silks_ev_summaries/2026-11-22_ST.md",
+      "source_record_count": 71
+    },
+    "2026-11-25_HV": {
+      "json": "/workspace/silks_ev_summaries/2026-11-25_HV.json",
+      "md": "/workspace/silks_ev_summaries/2026-11-25_HV.md",
+      "source_record_count": 58
+    },
+    "2026-11-29_ST": {
+      "json": "/workspace/silks_ev_summaries/2026-11-29_ST.json",
+      "md": "/workspace/silks_ev_summaries/2026-11-29_ST.md",
+      "source_record_count": 72
+    },
+    "2026-12-02_HV": {
+      "json": "/workspace/silks_ev_summaries/2026-12-02_HV.json",
+      "md": "/workspace/silks_ev_summaries/2026-12-02_HV.md",
+      "source_record_count": 70
+    },
+    "2026-12-06_ST": {
+      "json": "/workspace/silks_ev_summaries/2026-12-06_ST.json",
+      "md": "/workspace/silks_ev_summaries/2026-12-06_ST.md",
+      "source_record_count": 120
+    },
+    "2026-12-09_HV": {
+      "json": "/workspace/silks_ev_summaries/2026-12-09_HV.json",
+      "md": "/workspace/silks_ev_summaries/2026-12-09_HV.md",
+      "source_record_count": 116
+    },
+    "2026-12-13_ST": {
+      "json": "/workspace/silks_ev_summaries/2026-12-13_ST.json",
+      "md": "/workspace/silks_ev_summaries/2026-12-13_ST.md",
+      "source_record_count": 113
+    },
+    "2026-12-16_HV": {
+      "json": "/workspace/silks_ev_summaries/2026-12-16_HV.json",
+      "md": "/workspace/silks_ev_summaries/2026-12-16_HV.md",
+      "source_record_count": 113
+    },
+    "2026-12-20_ST": {
+      "json": "/workspace/silks_ev_summaries/2026-12-20_ST.json",
+      "md": "/workspace/silks_ev_summaries/2026-12-20_ST.md",
+      "source_record_count": 162
+    }
   },
-  {
-   "meeting_date": "2026-11-25",
-   "venue": "HV",
-   "rows": 58,
-   "source_record_count": 58,
-   "flag_type_counts": {
-    "trip_excuse": 40,
-    "regulatory": 8,
-    "medical": 9,
-    "gear": 1
-   },
-   "direction_counts": {
-    "caution": 17,
-    "neutral": 13,
-    "upgrade_candidate": 28
-   },
-   "priority_counts": {
-    "high": 12,
-    "normal": 46
-   },
-   "clearance_required_true": 7,
-   "verified_true": 53,
-   "verified_false": 5
+  "files": [
+    "data/grok_rising/2026-11-11_HV.csv",
+    "data/grok_rising/2026-11-11_HV.json",
+    "data/grok_rising/2026-11-11_HV.md",
+    "data/grok_rising/2026-11-14_ST.csv",
+    "data/grok_rising/2026-11-14_ST.json",
+    "data/grok_rising/2026-11-14_ST.md",
+    "data/grok_rising/2026-11-18_HV.csv",
+    "data/grok_rising/2026-11-18_HV.json",
+    "data/grok_rising/2026-11-18_HV.md",
+    "data/grok_rising/2026-11-22_ST.csv",
+    "data/grok_rising/2026-11-22_ST.json",
+    "data/grok_rising/2026-11-22_ST.md",
+    "data/grok_rising/2026-11-25_HV.csv",
+    "data/grok_rising/2026-11-25_HV.json",
+    "data/grok_rising/2026-11-25_HV.md",
+    "data/grok_rising/2026-11-29_ST.csv",
+    "data/grok_rising/2026-11-29_ST.json",
+    "data/grok_rising/2026-11-29_ST.md",
+    "data/grok_rising/2026-12-02_HV.csv",
+    "data/grok_rising/2026-12-02_HV.json",
+    "data/grok_rising/2026-12-02_HV.md",
+    "data/grok_rising/2026-12-06_ST.csv",
+    "data/grok_rising/2026-12-06_ST.json",
+    "data/grok_rising/2026-12-06_ST.md",
+    "data/grok_rising/2026-12-09_HV.csv",
+    "data/grok_rising/2026-12-09_HV.json",
+    "data/grok_rising/2026-12-09_HV.md",
+    "data/grok_rising/2026-12-13_ST.csv",
+    "data/grok_rising/2026-12-13_ST.json",
+    "data/grok_rising/2026-12-13_ST.md",
+    "data/grok_rising/2026-12-16_HV.csv",
+    "data/grok_rising/2026-12-16_HV.json",
+    "data/grok_rising/2026-12-16_HV.md",
+    "data/grok_rising/2026-12-20_ST.csv",
+    "data/grok_rising/2026-12-20_ST.json",
+    "data/grok_rising/2026-12-20_ST.md",
+    "data/grok_rising/schema.md"
+  ],
+  "sha256": {
+    "2026-11-11_HV.csv": "c433fbb37a2e0395ec28712968dbd28533026e32f857f3c3aaeca92ed0074e6b",
+    "2026-11-11_HV.json": "3e9e7e000af8e71edc62ea8957cdc887d27f1db955601848dcdca9a8b40f4e02",
+    "2026-11-11_HV.md": "603bb7a8f5c5a4e35ddf514910524654fe7fd3e7b01bdab14c017b0bcbe86de7",
+    "2026-11-14_ST.csv": "6a7d5d7b01dbb76ef393a2e405c90537f6b4f0936fd8c3fcf466f35a19d610a7",
+    "2026-11-14_ST.json": "8b6f045d871c23a65c6b2aecd7973a9d97db0ea1a84141f52701d471665aad7a",
+    "2026-11-14_ST.md": "692aa5ec0cad0958348d1bb7a643fa22796d2386278a0b25d37ac016242038c4",
+    "2026-11-18_HV.csv": "d4d8353a5b1be41865834c2a5543c74890dfcf5a9821f0eebd99362d6b29f318",
+    "2026-11-18_HV.json": "8ffc55651703b152669f86b5cdeb58720237798e785f804733d01c3fd71334f4",
+    "2026-11-18_HV.md": "31a74ee0db1fd3fcc683684a49799687e0ec9864fea085864a3181a9044a68b5",
+    "2026-11-22_ST.csv": "ee46e1ea10576ea15e5f6968cb5bbf6661417ec8a56dc2a2a512cd7f45cf4db7",
+    "2026-11-22_ST.json": "300abb65fa344c0bcbc9bac17e08cd407524dd03793c79d774ed479666974239",
+    "2026-11-22_ST.md": "af8fac80b465bd1b33888fb29d6526e18a7a53a2dcb1018b85f304744f58862d",
+    "2026-11-25_HV.csv": "74726e7d59c54df57c1cdec90a6c9d0472a20e81a24cbcff49add02d725d7eb9",
+    "2026-11-25_HV.json": "cdbfb3c88cbb7ae90af4d1539498ec13be27ac057329d5bbb465fcbaa571301c",
+    "2026-11-25_HV.md": "05f88887a2c2ac995881a2c709c4a0de741bbd981e2c713c1c1c758503855931",
+    "2026-11-29_ST.csv": "fcb1d8ceae55186822c4beead33cd96c34625dba60a967063484c65aa50057d8",
+    "2026-11-29_ST.json": "f5a20359d6c193f36d1ea1c1e0befcbc0186c978e30d3b8e3a0c39f519d938ce",
+    "2026-11-29_ST.md": "b4c20e2b5e83d14f13e6358db34ad4a1a579755309e0d5bfaa44680ed81f2146",
+    "2026-12-02_HV.csv": "c6786f6f45e32f383201c0f6cbe25091a53ca1ba87b37e5ad855fe11f72e4019",
+    "2026-12-02_HV.json": "e6e5c07c3b1c66b737f9b00e365a81051b2bd85635831a75b7b9290696f7998d",
+    "2026-12-02_HV.md": "f85ffe817e47b1287cd758275d810caf12fb7fef7ab190cbc04760da24efea7b",
+    "2026-12-06_ST.csv": "ac0e0b31f79178188d9a83ece53532f98a3c97245a48685318342704f138b740",
+    "2026-12-06_ST.json": "44d42f481e8bc82e4058f9fbfb53d12f93709c925f0cdc61d507b692e4eb5828",
+    "2026-12-06_ST.md": "6707ec0d9c6680a264e3e988880353be3b55d8d3d4c76a4e53c00f307e2185ac",
+    "2026-12-09_HV.csv": "1d41f0cfca26ce4f2cf0ae56f62c86b26727b7ce72bded6579b39ea9b29c34b5",
+    "2026-12-09_HV.json": "e88009be3af806a54feff1cbbc6c9f8a8cd2a18888db71a8d2a063a4477e74fb",
+    "2026-12-09_HV.md": "6d51c768f7ee0ad1faf96d55a01c5e8494ec35fefed99ad8201539b8e9d872e6",
+    "2026-12-13_ST.csv": "6be7b5ed37754b3031e870143edce977e779dc4d8ca4d4b9fd93753d871046dd",
+    "2026-12-13_ST.json": "a2442896acb7ef363c27a4d728cf877ebaa89f58d728464ee61593d42735baf0",
+    "2026-12-13_ST.md": "e2e04dffea805cf2d9bd1f6fe47c43a1302fa79f36077d0acfef1e15a459e190",
+    "2026-12-16_HV.csv": "6b85ac18252f16d7c6bbfbc8ddd266150548595639781596dfb89485d1835b39",
+    "2026-12-16_HV.json": "b0488edac0c0c65d856fa97b7a7ba5f3dfc1c018d62d85a886a0a36125b0989f",
+    "2026-12-16_HV.md": "ef87a5ff7600b19a1ea6e3de8d6bf2c753ce054c65a6a68860d2f50ee939ccdc",
+    "2026-12-20_ST.csv": "2c4b1100d909328235a3a6324832d0cbdc06a8244f2363e20557c38548d76a69",
+    "2026-12-20_ST.json": "0de07605ef7ce46b6f78ebfa685b493398208f097471c3470911ad067f0590a7",
+    "2026-12-20_ST.md": "39eb1844a34c1d53e61c6e21cc6ffaf96b6cb9fb86b10a4331210d24900ea1f0",
+    "schema.md": "4263d98f097248271d8ce8903cea290a7912af0639c8efe504112266476f6146"
   },
-  {
-   "meeting_date": "2026-11-29",
-   "venue": "ST",
-   "rows": 72,
-   "source_record_count": 72,
-   "flag_type_counts": {
-    "regulatory": 11,
-    "trip_excuse": 42,
-    "gear": 5,
-    "medical": 14
-   },
-   "direction_counts": {
-    "caution": 20,
-    "neutral": 23,
-    "upgrade_candidate": 29
-   },
-   "priority_counts": {
-    "high": 20,
-    "normal": 52
-   },
-   "clearance_required_true": 15,
-   "verified_true": 69,
-   "verified_false": 3
+  "size_bytes": {
+    "2026-11-11_HV.csv": 11928,
+    "2026-11-11_HV.json": 25863,
+    "2026-11-11_HV.md": 6058,
+    "2026-11-14_ST.csv": 27295,
+    "2026-11-14_ST.json": 48064,
+    "2026-11-14_ST.md": 7871,
+    "2026-11-18_HV.csv": 26180,
+    "2026-11-18_HV.json": 44662,
+    "2026-11-18_HV.md": 7439,
+    "2026-11-22_ST.csv": 39020,
+    "2026-11-22_ST.json": 65900,
+    "2026-11-22_ST.md": 12823,
+    "2026-11-25_HV.csv": 44251,
+    "2026-11-25_HV.json": 66149,
+    "2026-11-25_HV.md": 14736,
+    "2026-11-29_ST.csv": 57870,
+    "2026-11-29_ST.json": 85082,
+    "2026-11-29_ST.md": 19405,
+    "2026-12-02_HV.csv": 59582,
+    "2026-12-02_HV.json": 86054,
+    "2026-12-02_HV.md": 22391,
+    "2026-12-06_ST.csv": 109730,
+    "2026-12-06_ST.json": 155220,
+    "2026-12-06_ST.md": 21303,
+    "2026-12-09_HV.csv": 126106,
+    "2026-12-09_HV.json": 170053,
+    "2026-12-09_HV.md": 27187,
+    "2026-12-13_ST.csv": 127253,
+    "2026-12-13_ST.json": 170046,
+    "2026-12-13_ST.md": 21503,
+    "2026-12-16_HV.csv": 152712,
+    "2026-12-16_HV.json": 195369,
+    "2026-12-16_HV.md": 19735,
+    "2026-12-20_ST.csv": 157666,
+    "2026-12-20_ST.json": 218847,
+    "2026-12-20_ST.md": 25993,
+    "schema.md": 15219
   },
-  {
-   "meeting_date": "2026-12-02",
-   "venue": "HV",
-   "rows": 70,
-   "source_record_count": 70,
-   "flag_type_counts": {
-    "trip_excuse": 44,
-    "medical": 10,
-    "gear": 6,
-    "regulatory": 8,
-    "trial": 2
-   },
-   "direction_counts": {
-    "caution": 13,
-    "neutral": 26,
-    "upgrade_candidate": 31
-   },
-   "priority_counts": {
-    "high": 15,
-    "normal": 55
-   },
-   "clearance_required_true": 6,
-   "verified_true": 70,
-   "verified_false": 0
-  },
-  {
-   "meeting_date": "2026-12-06",
-   "venue": "ST",
-   "rows": 120,
-   "source_record_count": 120,
-   "flag_type_counts": {
-    "trip_excuse": 75,
-    "regulatory": 10,
-    "medical": 11,
-    "gear": 6,
-    "trial": 18
-   },
-   "direction_counts": {
-    "caution": 17,
-    "neutral": 45,
-    "upgrade_candidate": 58
-   },
-   "priority_counts": {
-    "high": 18,
-    "normal": 102
-   },
-   "clearance_required_true": 9,
-   "verified_true": 115,
-   "verified_false": 5
-  },
-  {
-   "meeting_date": "2026-12-09",
-   "venue": "HV",
-   "rows": 116,
-   "source_record_count": 116,
-   "flag_type_counts": {
-    "trip_excuse": 35,
-    "medical": 13,
-    "gear": 13,
-    "regulatory": 14,
-    "trial": 41
-   },
-   "direction_counts": {
-    "caution": 17,
-    "neutral": 72,
-    "upgrade_candidate": 27
-   },
-   "priority_counts": {
-    "high": 23,
-    "normal": 93
-   },
-   "clearance_required_true": 10,
-   "verified_true": 116,
-   "verified_false": 0
-  },
-  {
-   "meeting_date": "2026-12-13",
-   "venue": "ST",
-   "rows": 113,
-   "source_record_count": 113,
-   "flag_type_counts": {
-    "trip_excuse": 49,
-    "medical": 18,
-    "regulatory": 15,
-    "gear": 28,
-    "trial": 3
-   },
-   "direction_counts": {
-    "caution": 20,
-    "neutral": 52,
-    "upgrade_candidate": 41
-   },
-   "priority_counts": {
-    "high": 24,
-    "normal": 89
-   },
-   "clearance_required_true": 10,
-   "verified_true": 113,
-   "verified_false": 0
-  },
-  {
-   "meeting_date": "2026-12-16",
-   "venue": "HV",
-   "rows": 113,
-   "source_record_count": 113,
-   "flag_type_counts": {
-    "trip_excuse": 71,
-    "medical": 12,
-    "regulatory": 10,
-    "gear": 16,
-    "trial": 4
-   },
-   "direction_counts": {
-    "caution": 12,
-    "neutral": 52,
-    "upgrade_candidate": 49
-   },
-   "priority_counts": {
-    "high": 18,
-    "normal": 95
-   },
-   "clearance_required_true": 6,
-   "verified_true": 113,
-   "verified_false": 0
-  },
-  {
-   "meeting_date": "2026-12-20",
-   "venue": "ST",
-   "rows": 161,
-   "source_record_count": 161,
-   "flag_type_counts": {
-    "trip_excuse": 50,
-    "gear": 31,
-    "trial": 75,
-    "medical": 5
-   },
-   "direction_counts": {
-    "caution": 58,
-    "neutral": 43,
-    "upgrade_candidate": 60
-   },
-   "priority_counts": {
-    "high": 29,
-    "normal": 132
-   },
-   "clearance_required_true": 0,
-   "verified_true": 160,
-   "verified_false": 1
+  "superseded": {
+    "2026-12-06_ST": "pre-race flags (145 rows) committed at af482cc (manifest ac09dae) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-06_ST_prerace.*",
+    "2026-12-09_HV": "pre-race flags (117 rows) committed at de71db6 (manifest 4723c6a) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-09_HV_prerace.*",
+    "2026-12-16_HV": "pre-race flags (108 rows) committed at b5ab94b (manifest 057c652) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-16_HV_prerace.*",
+    "2026-12-20_ST": "declaration-day pre-race flags (161 rows) committed at 49773f9 (manifest 8b30b24) replaced in place by the race-morning rebuild (162 rows) at a9c4d94"
   }
- ],
- "row_counts": {
-  "2026-11-11_HV.csv": 37,
-  "2026-11-11_HV.json": 37,
-  "2026-11-14_ST.csv": 55,
-  "2026-11-14_ST.json": 55,
-  "2026-11-18_HV.csv": 49,
-  "2026-11-18_HV.json": 49,
-  "2026-11-22_ST.csv": 71,
-  "2026-11-22_ST.json": 71,
-  "2026-11-25_HV.csv": 58,
-  "2026-11-25_HV.json": 58,
-  "2026-11-29_ST.csv": 72,
-  "2026-11-29_ST.json": 72,
-  "2026-12-02_HV.csv": 70,
-  "2026-12-02_HV.json": 70,
-  "2026-12-06_ST.csv": 120,
-  "2026-12-06_ST.json": 120,
-  "2026-12-09_HV.csv": 116,
-  "2026-12-09_HV.json": 116,
-  "2026-12-13_ST.csv": 113,
-  "2026-12-13_ST.json": 113,
-  "2026-12-16_HV.csv": 113,
-  "2026-12-16_HV.json": 113,
-  "2026-12-20_ST.csv": 161,
-  "2026-12-20_ST.json": 161
- },
- "completeness": {
-  "2026-11-11_HV": {
-   "rows": 37,
-   "rows_with_horse_code": 37,
-   "rows_with_race_no": 36,
-   "rows_with_source_url": 7,
-   "missing_horse_code": [],
-   "missing_race_no": [
-    {
-     "horse_name": "QUICK CONTRIBUTION",
-     "horse_code": "K112",
-     "flag_type": "trial"
-    }
-   ],
-   "row_count_matches_source": true
-  },
-  "2026-11-14_ST": {
-   "rows": 55,
-   "rows_with_horse_code": 55,
-   "rows_with_race_no": 55,
-   "rows_with_source_url": 52,
-   "missing_horse_code": [],
-   "missing_race_no": [],
-   "row_count_matches_source": true
-  },
-  "2026-11-18_HV": {
-   "rows": 49,
-   "rows_with_horse_code": 49,
-   "rows_with_race_no": 49,
-   "rows_with_source_url": 43,
-   "missing_horse_code": [],
-   "missing_race_no": [],
-   "row_count_matches_source": true
-  },
-  "2026-11-22_ST": {
-   "rows": 71,
-   "rows_with_horse_code": 71,
-   "rows_with_race_no": 71,
-   "rows_with_source_url": 63,
-   "missing_horse_code": [],
-   "missing_race_no": [],
-   "row_count_matches_source": true
-  },
-  "2026-11-25_HV": {
-   "rows": 58,
-   "rows_with_horse_code": 58,
-   "rows_with_race_no": 58,
-   "rows_with_source_url": 58,
-   "missing_horse_code": [],
-   "missing_race_no": [],
-   "row_count_matches_source": true
-  },
-  "2026-11-29_ST": {
-   "rows": 72,
-   "rows_with_horse_code": 72,
-   "rows_with_race_no": 72,
-   "rows_with_source_url": 72,
-   "missing_horse_code": [],
-   "missing_race_no": [],
-   "row_count_matches_source": true
-  },
-  "2026-12-02_HV": {
-   "rows": 70,
-   "rows_with_horse_code": 70,
-   "rows_with_race_no": 64,
-   "rows_with_source_url": 70,
-   "missing_horse_code": [],
-   "missing_race_no": [
-    {
-     "horse_name": "DARYL FLASH",
-     "horse_code": "L168",
-     "flag_type": "regulatory"
-    },
-    {
-     "horse_name": "ELITE GOLF",
-     "horse_code": "L023",
-     "flag_type": "regulatory"
-    },
-    {
-     "horse_name": "WOLF COMING",
-     "horse_code": "K353",
-     "flag_type": "medical"
-    },
-    {
-     "horse_name": "POWER OF VITAM",
-     "horse_code": "L171",
-     "flag_type": "medical"
-    },
-    {
-     "horse_name": "CREATIVITY STAR",
-     "horse_code": "M199",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "DR ACT NOW",
-     "horse_code": "M014",
-     "flag_type": "trial"
-    }
-   ],
-   "row_count_matches_source": true
-  },
-  "2026-12-06_ST": {
-   "rows": 120,
-   "rows_with_horse_code": 120,
-   "rows_with_race_no": 99,
-   "rows_with_source_url": 120,
-   "missing_horse_code": [],
-   "missing_race_no": [
-    {
-     "horse_name": "IRON SECURITY",
-     "horse_code": "L174",
-     "flag_type": "regulatory"
-    },
-    {
-     "horse_name": "PERFECT TRIUMPH",
-     "horse_code": "L275",
-     "flag_type": "regulatory"
-    },
-    {
-     "horse_name": "AWESOME FLUKE",
-     "horse_code": "J050",
-     "flag_type": "regulatory"
-    },
-    {
-     "horse_name": "SUPER STRONG KID",
-     "horse_code": "K180",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "MASTER CHAMPION",
-     "horse_code": "K266",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "KA YING GENERATION",
-     "horse_code": "J075",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "BURMA STAR",
-     "horse_code": "M135",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "SHAMZ",
-     "horse_code": "L097",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "OUTGATE",
-     "horse_code": "H113",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "HE WAS ME",
-     "horse_code": "J535",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "AMAZING BROTHERS",
-     "horse_code": "L578",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "GIMME FIVE",
-     "horse_code": "J099",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "KINGDOM",
-     "horse_code": "L366",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "KINGSFIELD",
-     "horse_code": "M123",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "LUCRATIVE EIGHT",
-     "horse_code": "K542",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "LE ZONDA",
-     "horse_code": "L110",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "CALL ME SPARKLE",
-     "horse_code": "K571",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "LOVELY MILES",
-     "horse_code": "L165",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "SYNERGY IN ACTION",
-     "horse_code": "L330",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "RED BRICK WARRIOR",
-     "horse_code": "K580",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "ROAD TO GLORY",
-     "horse_code": "L415",
-     "flag_type": "trial"
-    }
-   ],
-   "row_count_matches_source": true
-  },
-  "2026-12-09_HV": {
-   "rows": 116,
-   "rows_with_horse_code": 116,
-   "rows_with_race_no": 74,
-   "rows_with_source_url": 116,
-   "missing_horse_code": [],
-   "missing_race_no": [
-    {
-     "horse_name": "HIGH PRAISE",
-     "horse_code": "L316",
-     "flag_type": "regulatory"
-    },
-    {
-     "horse_name": "ACE TYCOON",
-     "horse_code": "M104",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "AEROINVINCIBLE",
-     "horse_code": "J180",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "AESTHETIC AURA",
-     "horse_code": "M064",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "AMAZING BROTHERS",
-     "horse_code": "L578",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "AURORA PATCH",
-     "horse_code": "K097",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "BLAZING STAR",
-     "horse_code": "L405",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "BREAK HEAVEN",
-     "horse_code": "L342",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "BURMA STAR",
-     "horse_code": "M135",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "CALL ME MAGNIFIQUE",
-     "horse_code": "L339",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "CALL ME SPARKLE",
-     "horse_code": "K571",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "ENTHUSIUM",
-     "horse_code": "L107",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "FAITHFUL WARRIOR",
-     "horse_code": "L360",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "GALLANT DREAM",
-     "horse_code": "L494",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "GREEN SUMMIT",
-     "horse_code": "L250",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "HEALTH TURBO",
-     "horse_code": "L555",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "HELIOS EXPRESS",
-     "horse_code": "H302",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "HOT DELIGHT",
-     "horse_code": "K583",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "JOYFUL JOY",
-     "horse_code": "L322",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "KA YING GENERATION",
-     "horse_code": "J075",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "KA YING LIGHTNING",
-     "horse_code": "L137",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "LIFELINE EXPRESS",
-     "horse_code": "H439",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "LITTLE PARADISE",
-     "horse_code": "K246",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "LUCKY GIBS",
-     "horse_code": "L157",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "MY DAY MY SAY",
-     "horse_code": "L556",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "NOT USUAL DOUBLE",
-     "horse_code": "L464",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "POCKETING",
-     "horse_code": "L396",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "PRESTIGE COME",
-     "horse_code": "L261",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "RAGING BLIZZARD",
-     "horse_code": "H368",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "REFUSETOBEENGLISH",
-     "horse_code": "K362",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "ROMANTIC GLADIATOR",
-     "horse_code": "L240",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "ROMANTIC THOR",
-     "horse_code": "K012",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "RUN RUN SUNRISE",
-     "horse_code": "K552",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "SHAMUS STORM",
-     "horse_code": "K031",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "SOLID STATE",
-     "horse_code": "L411",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "STORM RIDER",
-     "horse_code": "J027",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "THAT'S GOLD",
-     "horse_code": "L493",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "THE RED HARE",
-     "horse_code": "K312",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "TITAN PEGASUS",
-     "horse_code": "L213",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "TOMODACHI KOKOROE",
-     "horse_code": "H303",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "WARRIORS DREAM",
-     "horse_code": "K255",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "WILLIE OPPA",
-     "horse_code": "L471",
-     "flag_type": "trial"
-    }
-   ],
-   "row_count_matches_source": true
-  },
-  "2026-12-13_ST": {
-   "rows": 113,
-   "rows_with_horse_code": 113,
-   "rows_with_race_no": 107,
-   "rows_with_source_url": 113,
-   "missing_horse_code": [],
-   "missing_race_no": [
-    {
-     "horse_name": "A AMERIC TE SPECSO",
-     "horse_code": "H037",
-     "flag_type": "regulatory"
-    },
-    {
-     "horse_name": "CLOUD NINE",
-     "horse_code": "L050",
-     "flag_type": "regulatory"
-    },
-    {
-     "horse_name": "DARYL FLASH",
-     "horse_code": "L168",
-     "flag_type": "regulatory"
-    },
-    {
-     "horse_name": "AMAZING AWARD",
-     "horse_code": "J236",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "EVERSTAR",
-     "horse_code": "K264",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "LUCKY TOGETHER",
-     "horse_code": "L079",
-     "flag_type": "trial"
-    }
-   ],
-   "row_count_matches_source": true
-  },
-  "2026-12-16_HV": {
-   "rows": 113,
-   "rows_with_horse_code": 113,
-   "rows_with_race_no": 104,
-   "rows_with_source_url": 113,
-   "missing_horse_code": [],
-   "missing_race_no": [
-    {
-     "horse_name": "EMBLAZON",
-     "horse_code": "K122",
-     "flag_type": "medical"
-    },
-    {
-     "horse_name": "WINNING MONEY",
-     "horse_code": "J116",
-     "flag_type": "medical"
-    },
-    {
-     "horse_name": "CLOUD NINE",
-     "horse_code": "L050",
-     "flag_type": "regulatory"
-    },
-    {
-     "horse_name": "HAPPY BRETHREN",
-     "horse_code": "L049",
-     "flag_type": "regulatory"
-    },
-    {
-     "horse_name": "WINNING WING",
-     "horse_code": "K129",
-     "flag_type": "regulatory"
-    },
-    {
-     "horse_name": "ACE EAGLE",
-     "horse_code": "L341",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "DAZZLING BLUE",
-     "horse_code": "M122",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "FLOWING",
-     "horse_code": "K556",
-     "flag_type": "trial"
-    },
-    {
-     "horse_name": "TREASURE PATCH",
-     "horse_code": "L496",
-     "flag_type": "trial"
-    }
-   ],
-   "row_count_matches_source": true
-  },
-  "2026-12-20_ST": {
-   "rows": 161,
-   "rows_with_horse_code": 161,
-   "rows_with_race_no": 161,
-   "rows_with_source_url": 161,
-   "missing_horse_code": [],
-   "missing_race_no": [],
-   "row_count_matches_source": true
-  }
- },
- "validation": {
-  "checks_failed": [],
-  "csv_json_counts_match": true,
-  "md_exact_copies": true,
-  "no_probability_ranking_or_stake_fields": true
- },
- "source_paths": {
-  "2026-11-11_HV": {
-   "json": "/workspace/silks_ev_summaries/2026-11-11_HV.json",
-   "md": "/workspace/silks_ev_summaries/2026-11-11_HV.md",
-   "source_record_count": 37
-  },
-  "2026-11-14_ST": {
-   "json": "/workspace/silks_ev_summaries/2026-11-14_ST.json",
-   "md": "/workspace/silks_ev_summaries/2026-11-14_ST.md",
-   "source_record_count": 55
-  },
-  "2026-11-18_HV": {
-   "json": "/workspace/silks_ev_summaries/2026-11-18_HV.json",
-   "md": "/workspace/silks_ev_summaries/2026-11-18_HV.md",
-   "source_record_count": 49
-  },
-  "2026-11-22_ST": {
-   "json": "/workspace/silks_ev_summaries/2026-11-22_ST.json",
-   "md": "/workspace/silks_ev_summaries/2026-11-22_ST.md",
-   "source_record_count": 71
-  },
-  "2026-11-25_HV": {
-   "json": "/workspace/silks_ev_summaries/2026-11-25_HV.json",
-   "md": "/workspace/silks_ev_summaries/2026-11-25_HV.md",
-   "source_record_count": 58
-  },
-  "2026-11-29_ST": {
-   "json": "/workspace/silks_ev_summaries/2026-11-29_ST.json",
-   "md": "/workspace/silks_ev_summaries/2026-11-29_ST.md",
-   "source_record_count": 72
-  },
-  "2026-12-02_HV": {
-   "json": "/workspace/silks_ev_summaries/2026-12-02_HV.json",
-   "md": "/workspace/silks_ev_summaries/2026-12-02_HV.md",
-   "source_record_count": 70
-  },
-  "2026-12-06_ST": {
-   "json": "/workspace/silks_ev_summaries/2026-12-06_ST.json",
-   "md": "/workspace/silks_ev_summaries/2026-12-06_ST.md",
-   "source_record_count": 120
-  },
-  "2026-12-09_HV": {
-   "json": "/workspace/silks_ev_summaries/2026-12-09_HV.json",
-   "md": "/workspace/silks_ev_summaries/2026-12-09_HV.md",
-   "source_record_count": 116
-  },
-  "2026-12-13_ST": {
-   "json": "/workspace/silks_ev_summaries/2026-12-13_ST.json",
-   "md": "/workspace/silks_ev_summaries/2026-12-13_ST.md",
-   "source_record_count": 113
-  },
-  "2026-12-16_HV": {
-   "json": "/workspace/silks_ev_summaries/2026-12-16_HV.json",
-   "md": "/workspace/silks_ev_summaries/2026-12-16_HV.md",
-   "source_record_count": 113
-  },
-  "2026-12-20_ST": {
-   "json": "/workspace/silks_ev_summaries/2026-12-20_ST.json",
-   "md": "/workspace/silks_ev_summaries/2026-12-20_ST.md",
-   "source_record_count": 161
-  }
- },
- "files": [
-  "data/grok_rising/2026-11-11_HV.csv",
-  "data/grok_rising/2026-11-11_HV.json",
-  "data/grok_rising/2026-11-11_HV.md",
-  "data/grok_rising/2026-11-14_ST.csv",
-  "data/grok_rising/2026-11-14_ST.json",
-  "data/grok_rising/2026-11-14_ST.md",
-  "data/grok_rising/2026-11-18_HV.csv",
-  "data/grok_rising/2026-11-18_HV.json",
-  "data/grok_rising/2026-11-18_HV.md",
-  "data/grok_rising/2026-11-22_ST.csv",
-  "data/grok_rising/2026-11-22_ST.json",
-  "data/grok_rising/2026-11-22_ST.md",
-  "data/grok_rising/2026-11-25_HV.csv",
-  "data/grok_rising/2026-11-25_HV.json",
-  "data/grok_rising/2026-11-25_HV.md",
-  "data/grok_rising/2026-11-29_ST.csv",
-  "data/grok_rising/2026-11-29_ST.json",
-  "data/grok_rising/2026-11-29_ST.md",
-  "data/grok_rising/2026-12-02_HV.csv",
-  "data/grok_rising/2026-12-02_HV.json",
-  "data/grok_rising/2026-12-02_HV.md",
-  "data/grok_rising/2026-12-06_ST.csv",
-  "data/grok_rising/2026-12-06_ST.json",
-  "data/grok_rising/2026-12-06_ST.md",
-  "data/grok_rising/2026-12-09_HV.csv",
-  "data/grok_rising/2026-12-09_HV.json",
-  "data/grok_rising/2026-12-09_HV.md",
-  "data/grok_rising/2026-12-13_ST.csv",
-  "data/grok_rising/2026-12-13_ST.json",
-  "data/grok_rising/2026-12-13_ST.md",
-  "data/grok_rising/2026-12-16_HV.csv",
-  "data/grok_rising/2026-12-16_HV.json",
-  "data/grok_rising/2026-12-16_HV.md",
-  "data/grok_rising/2026-12-20_ST.csv",
-  "data/grok_rising/2026-12-20_ST.json",
-  "data/grok_rising/2026-12-20_ST.md",
-  "data/grok_rising/schema.md"
- ],
- "sha256": {
-  "2026-11-11_HV.csv": "c433fbb37a2e0395ec28712968dbd28533026e32f857f3c3aaeca92ed0074e6b",
-  "2026-11-11_HV.json": "3e9e7e000af8e71edc62ea8957cdc887d27f1db955601848dcdca9a8b40f4e02",
-  "2026-11-11_HV.md": "603bb7a8f5c5a4e35ddf514910524654fe7fd3e7b01bdab14c017b0bcbe86de7",
-  "2026-11-14_ST.csv": "6a7d5d7b01dbb76ef393a2e405c90537f6b4f0936fd8c3fcf466f35a19d610a7",
-  "2026-11-14_ST.json": "8b6f045d871c23a65c6b2aecd7973a9d97db0ea1a84141f52701d471665aad7a",
-  "2026-11-14_ST.md": "692aa5ec0cad0958348d1bb7a643fa22796d2386278a0b25d37ac016242038c4",
-  "2026-11-18_HV.csv": "d4d8353a5b1be41865834c2a5543c74890dfcf5a9821f0eebd99362d6b29f318",
-  "2026-11-18_HV.json": "8ffc55651703b152669f86b5cdeb58720237798e785f804733d01c3fd71334f4",
-  "2026-11-18_HV.md": "31a74ee0db1fd3fcc683684a49799687e0ec9864fea085864a3181a9044a68b5",
-  "2026-11-22_ST.csv": "ee46e1ea10576ea15e5f6968cb5bbf6661417ec8a56dc2a2a512cd7f45cf4db7",
-  "2026-11-22_ST.json": "300abb65fa344c0bcbc9bac17e08cd407524dd03793c79d774ed479666974239",
-  "2026-11-22_ST.md": "af8fac80b465bd1b33888fb29d6526e18a7a53a2dcb1018b85f304744f58862d",
-  "2026-11-25_HV.csv": "74726e7d59c54df57c1cdec90a6c9d0472a20e81a24cbcff49add02d725d7eb9",
-  "2026-11-25_HV.json": "cdbfb3c88cbb7ae90af4d1539498ec13be27ac057329d5bbb465fcbaa571301c",
-  "2026-11-25_HV.md": "05f88887a2c2ac995881a2c709c4a0de741bbd981e2c713c1c1c758503855931",
-  "2026-11-29_ST.csv": "fcb1d8ceae55186822c4beead33cd96c34625dba60a967063484c65aa50057d8",
-  "2026-11-29_ST.json": "f5a20359d6c193f36d1ea1c1e0befcbc0186c978e30d3b8e3a0c39f519d938ce",
-  "2026-11-29_ST.md": "b4c20e2b5e83d14f13e6358db34ad4a1a579755309e0d5bfaa44680ed81f2146",
-  "2026-12-02_HV.csv": "c6786f6f45e32f383201c0f6cbe25091a53ca1ba87b37e5ad855fe11f72e4019",
-  "2026-12-02_HV.json": "e6e5c07c3b1c66b737f9b00e365a81051b2bd85635831a75b7b9290696f7998d",
-  "2026-12-02_HV.md": "f85ffe817e47b1287cd758275d810caf12fb7fef7ab190cbc04760da24efea7b",
-  "2026-12-06_ST.csv": "ac0e0b31f79178188d9a83ece53532f98a3c97245a48685318342704f138b740",
-  "2026-12-06_ST.json": "44d42f481e8bc82e4058f9fbfb53d12f93709c925f0cdc61d507b692e4eb5828",
-  "2026-12-06_ST.md": "6707ec0d9c6680a264e3e988880353be3b55d8d3d4c76a4e53c00f307e2185ac",
-  "2026-12-09_HV.csv": "1d41f0cfca26ce4f2cf0ae56f62c86b26727b7ce72bded6579b39ea9b29c34b5",
-  "2026-12-09_HV.json": "e88009be3af806a54feff1cbbc6c9f8a8cd2a18888db71a8d2a063a4477e74fb",
-  "2026-12-09_HV.md": "6d51c768f7ee0ad1faf96d55a01c5e8494ec35fefed99ad8201539b8e9d872e6",
-  "2026-12-13_ST.csv": "6be7b5ed37754b3031e870143edce977e779dc4d8ca4d4b9fd93753d871046dd",
-  "2026-12-13_ST.json": "a2442896acb7ef363c27a4d728cf877ebaa89f58d728464ee61593d42735baf0",
-  "2026-12-13_ST.md": "e2e04dffea805cf2d9bd1f6fe47c43a1302fa79f36077d0acfef1e15a459e190",
-  "2026-12-16_HV.csv": "6b85ac18252f16d7c6bbfbc8ddd266150548595639781596dfb89485d1835b39",
-  "2026-12-16_HV.json": "b0488edac0c0c65d856fa97b7a7ba5f3dfc1c018d62d85a886a0a36125b0989f",
-  "2026-12-16_HV.md": "ef87a5ff7600b19a1ea6e3de8d6bf2c753ce054c65a6a68860d2f50ee939ccdc",
-  "2026-12-20_ST.csv": "1d511a0c5d7f5584ed7297956e938213d580aee760574f45f9ef2858d53a8776",
-  "2026-12-20_ST.json": "4820c39f25b3f6d6876fa0a7b9687ea6628d74a1d28fde7fe7964b1bd9b47d77",
-  "2026-12-20_ST.md": "a55e43aeb0bbf63ef8b12be00842a6461000cb8ef23dc53b5332b63fc9bfa3f5",
-  "schema.md": "6c89feb3699070f4e4266b374f7e4da3cd4ed3ff4296edd6fd8af37f5ac09f2e"
- },
- "size_bytes": {
-  "2026-11-11_HV.csv": 11928,
-  "2026-11-11_HV.json": 25863,
-  "2026-11-11_HV.md": 6058,
-  "2026-11-14_ST.csv": 27295,
-  "2026-11-14_ST.json": 48064,
-  "2026-11-14_ST.md": 7871,
-  "2026-11-18_HV.csv": 26180,
-  "2026-11-18_HV.json": 44662,
-  "2026-11-18_HV.md": 7439,
-  "2026-11-22_ST.csv": 39020,
-  "2026-11-22_ST.json": 65900,
-  "2026-11-22_ST.md": 12823,
-  "2026-11-25_HV.csv": 44251,
-  "2026-11-25_HV.json": 66149,
-  "2026-11-25_HV.md": 14736,
-  "2026-11-29_ST.csv": 57870,
-  "2026-11-29_ST.json": 85082,
-  "2026-11-29_ST.md": 19405,
-  "2026-12-02_HV.csv": 59582,
-  "2026-12-02_HV.json": 86054,
-  "2026-12-02_HV.md": 22391,
-  "2026-12-06_ST.csv": 109730,
-  "2026-12-06_ST.json": 155220,
-  "2026-12-06_ST.md": 21303,
-  "2026-12-09_HV.csv": 126106,
-  "2026-12-09_HV.json": 170053,
-  "2026-12-09_HV.md": 27187,
-  "2026-12-13_ST.csv": 127253,
-  "2026-12-13_ST.json": 170046,
-  "2026-12-13_ST.md": 21503,
-  "2026-12-16_HV.csv": 152712,
-  "2026-12-16_HV.json": 195369,
-  "2026-12-16_HV.md": 19735,
-  "2026-12-20_ST.csv": 156161,
-  "2026-12-20_ST.json": 216964,
-  "2026-12-20_ST.md": 23752,
-  "schema.md": 14357
- },
- "superseded": {
-  "2026-12-06_ST": "pre-race flags (145 rows) committed at af482cc (manifest ac09dae) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-06_ST_prerace.*",
-  "2026-12-09_HV": "pre-race flags (117 rows) committed at de71db6 (manifest 4723c6a) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-09_HV_prerace.*",
-  "2026-12-16_HV": "pre-race flags (108 rows) committed at b5ab94b (manifest 057c652) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-16_HV_prerace.*"
- }
 }
