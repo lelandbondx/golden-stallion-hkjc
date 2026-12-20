@@ -126,3 +126,11 @@ Conventions used in `2026-12-20_ST` (pre-race file for Sha Tin Sun 20 Dec 2026, 
 - **gear** rows (`neutral`, `priority=normal`, `verified=true`) use the declared gear from `data/trial_bot/meeting_2026-12-20_ST.csv` (HKJC racecard), for first-time (`1`) or removed (`-`) items only, as in the 2026-12-13 addendum.
 - No `regulatory` rows: no declared runner had an open requirement.
 - Declared runners with no qualifying flag get no row; the `.md` lists them.
+
+## Addendum 2026-12-20, race morning (append-only; no earlier text changed)
+
+`2026-12-20_ST` was rebuilt on race morning (Sun 20 Dec 2026) and replaces the declaration-day pre-race file in place. No columns, allowed values or file names change.
+
+- **Declared field.** The HKJC Changes page records R10 LUCKY WITH YOU scratched (18/12 17:13) and standby VICTOR THE WINNER promoted. Rows are for the 148 runners declared on the live HKJC racecard, including that promoted standby. The scratched horse gets no row.
+- Flag rules are unchanged from the 2026-12-20 pre-race addendum. Trial rows use Trial Bot run `2026-12-19_0606HKT_ST_20261220`.
+- Steward Bot `prerace/ST-20261220.json` is present from declaration day and was not updated by a race-morning Steward push before this rebuild. Medical rows still follow `recommended_has_health_risk=true` in that file.
