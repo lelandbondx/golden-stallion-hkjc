@@ -50,3 +50,8 @@ From the 2026-12-06 ST build, `data/grok_bot/` is a one-to-one mirror of the can
 
 - `2026-12-20_ST` now mirrors grok_rising's race-morning rebuild (162 rows), replacing the declaration-day pre-race version (161 rows), which stays in git history. The per-meeting `.md` is copied unchanged; the `.json` keeps this folder's layout, with `source` copied from grok_rising `source_ref` and every value otherwise unchanged.
 - `data/grok_bot/` is again a one-to-one mirror of every meeting in `data/grok_rising/` (1036 rows over 12 meetings; 0 diffs on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). No columns change.
+
+## Mirror note 2026-12-20 (post-meeting)
+
+- `2026-12-20_ST` now mirrors grok_rising's post-meeting file (159 rows), replacing the race-morning version (162 rows), which stays in git history. The per-meeting `.md` is copied unchanged; the `.json` keeps this folder's layout, with `source` copied from grok_rising `source_ref` and every value otherwise unchanged.
+- `data/grok_bot/` is again a one-to-one mirror of every meeting in `data/grok_rising/` (1033 rows over 12 meetings; 0 diffs on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). No columns change.
