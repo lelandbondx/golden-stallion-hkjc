@@ -2,9 +2,9 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-19T02:09:49+08:00",
-  "run_time_utc": "2026-12-18T18:09:49+00:00",
-  "source_last_run": "2026-12-18T10:08:48-08:00",
+  "run_time_hkt": "2026-12-20T11:32:55+08:00",
+  "run_time_utc": "2026-12-20T03:32:55+00:00",
+  "source_last_run": "2026-12-19T19:32:55-08:00",
   "row_counts": {
     "records.jsonl": 771,
     "records.csv": 771,
@@ -38,7 +38,7 @@
     "prerace/README.md": 1,
     "meetings/HV-20261216.json": 1,
     "prerace/ST-20261220.json": 1,
-    "prerace/ST-20261220.csv": 170
+    "prerace/ST-20261220.csv": 169
   },
   "meetings_covered": [
     {
@@ -1021,17 +1021,17 @@
     "prerace/ST-20261213.csv": "df86bf6f433f51a08d44ac1b274d1904bff58cc4d274b052bad122c803581333",
     "prerace/HV-20261216.json": "5624e6086eaa68fc59bad04be316ecef5d7c90e73b96f46ffdab52072bfe866a",
     "prerace/HV-20261216.csv": "b7c931cb5edb5fa499c6b642aa3b4c74f8054ea11f69fd048419a42989c321f2",
-    "prerace/README.md": "70a8652e50e84fb94ffd231f2cfbc305eede34c30e7f778afb208cbf63a7818d",
+    "prerace/README.md": "51517e3291fd1f6a84884451119519eb566e9ff1e9953645fa08de8506c73630",
     "meetings/HV-20261216.json": "a26280b25ba96fb3237e76cfc6a8588cb17c4e4b8bf4e89d1b8b7757d36d184d",
-    "prerace/ST-20261220.json": "324df6df8cd45ff12f92c92f7f7bf251c5e52791bf5ece8ffecaa140ca0eab03",
-    "prerace/ST-20261220.csv": "4c03af5b2def3b7d798371dd1b1a117ee8519cda7348ca8fdcadc46d3889a723"
+    "prerace/ST-20261220.json": "303c644462102467765426cd9ce4c7e963aff709525d743ff872a88a30a0902c",
+    "prerace/ST-20261220.csv": "435150dc07c6152d19e0445b382a1d90dd5966aff9308b09f3d6b25c991fe2d3"
   },
   "repo": "lelandbondx/golden-stallion-hkjc",
   "branch": "trial-data",
   "remote_folder": "data/steward",
   "git": {
     "branch": "trial-data",
-    "base_commit": "628ea4b3",
-    "note": "steward 19/12/2026 01:30 HKT recheck: records.jsonl 769->771 (SKY JEWELLERY K032 and SMART GOLF L004 cleared, official vet Passed Date 18/12/2026); horses_latest.json and records.csv refreshed; manifest built from previous remote manifest a8ac7a72, all 13 prerace/ entries preserved"
+    "base_commit": "6b550dc2",
+    "note": "steward 20/12/2026 11:15 HKT pre-race check: ST-20261220 prerace updated for R10 scratching of LUCKY WITH YOU (E356) and promotion of standby VICTOR THE WINNER (G404); ledger records unchanged; all prerace/ entries preserved"
   }
 }
