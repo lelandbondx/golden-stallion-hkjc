@@ -3,32 +3,32 @@
   "schema_version": "1",
   "feed": "steward_prerace_vet_audit",
   "advisory": true,
-  "generated_at": "2026-12-17T19:42:47-08:00",
-  "generated_at_utc": "2026-12-18T03:42:47+00:00",
-  "generated_at_hkt": "2026-12-18T11:42:47+08:00",
+  "generated_at": "2026-12-19T19:32:16-08:00",
+  "generated_at_utc": "2026-12-20T03:32:16+00:00",
+  "generated_at_hkt": "2026-12-20T11:32:16+08:00",
   "meeting": {
    "id": "ST-20261220",
    "date": "2026-12-20",
    "venue": "ST",
    "races": 11,
    "runners": 148,
-   "standbys": 22,
+   "standbys": 21,
    "first_post_hkt": "2026-12-20T12:30:00+08:00",
    "first_post_pt": "2026-12-19T20:30:00-08:00",
    "course": "Turf \"C+3\""
   },
   "source": {
-   "racecard": "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=1..11 (HTTP 200, fetched 2026-12-17 ~19:35 PT)",
-   "vet": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=<horse_id> (170 card horses fetched 2026-12-17 ~19:36 PT, all HTTP 200; 95 show \"No information is found.\")",
-   "overecord": "https://racing.hkjc.com/en-us/local/information/overecord (HTTP 200)",
-   "veterinaryrecord_per_race": "https://racing.hkjc.com/en-us/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=1..11 (HTTP 200)",
-   "changes": "https://racing.hkjc.com/en-us/local/information/changes (HTTP 200; 20/12/2026 Sha Tin, Races 1-11 all \"--\")",
-   "barrier_trials": "btresult 15/12/2026 (FLOWING K556 Batch 7: Required to pass stall test — NOT on ST 20/12 card; DAZZLING BLUE only card horse), 17/12/2026 (no card hits), 18/12/2026 (no info)",
+   "racecard": "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=1..11 (HTTP 200, fetched 2026-12-20 11:21 HKT)",
+   "vet": "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=<horse_id> (170 declaration-card horses fetched 2026-12-20 11:23-11:30 HKT, all HTTP 200)",
+   "overecord": "https://racing.hkjc.com/en-us/local/information/overecord (HTTP 200, fetched 2026-12-20 11:21 HKT; Veterinary Records of Declared Starters, Sunday 20 Dec 2026)",
+   "veterinaryrecord_per_race": "https://racing.hkjc.com/en-us/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=1..11 (HTTP 200, fetched 2026-12-20 11:21-11:22 HKT)",
+   "changes": "https://racing.hkjc.com/en-us/local/information/changes?racedate=2026/12/20 (HTTP 200, fetched 2026-12-20 11:20 HKT; 20/12/2026 Sha Tin: R10 Horse 1 LUCKY WITH YOU Scratched. Standby starter VICTOR THE WINNER Promoted. (18/12 17:13); Horse 1 VICTOR THE WINNER will be ridden by P N Wong. (18/12 17:13); Horse 1 VICTOR THE WINNER will carry 134 lbs. (18/12 17:15). Races 1-9 and 11 \"--\")",
+   "barrier_trials": "btresult last 7 days fetched 2026-12-20 11:22 HKT: 13/12, 14/12, 16/12, 19/12, 20/12 No information; 15/12/2026 DAZZLING BLUE (M122) only card horse; 17/12/2026 no card hits; 18/12/2026 latest, no card hits",
    "ledger": "trial-data data/steward (reconciled 2026-12-18 HKT; 763 records; 6 superseded active_requirement rows on ST-20261220 runners updated to cleared)",
    "silks_compared": "main data/frozen_predictions_20261220.json (read-only, HTTP 200, 148 runners matched)"
   },
   "window": "365 days before race day 2026-12-20 (entry date >= 2025-12-20)",
-  "note": "Sha Tin Sun day meeting, 11 races, Turf \"C+3\" Course. 170 unique brand codes: 148 declared + 22 standbys (2 per race). Missing HKJC vet pages are pending, not clear.",
+  "note": "Sha Tin Sun day meeting, 11 races, Turf \"C+3\" Course. Race-morning check 20/12/2026 11:21 HKT: 169 card horses (148 declared + 21 standbys). R10 LUCKY WITH YOU (E356) scratched 18/12 17:13 HKT; standby VICTOR THE WINNER (G404) promoted to R10 #1. Missing HKJC vet pages are pending, not clear.",
   "risk_rules": [
    ">=2 trachea/nostril bleeds in 365d",
    "any bleed within 90d",
@@ -37,10 +37,112 @@
    "uncleared (no Passed Date / N/A) material entry within 730d (excludes castration, mucus, 8yo check, unraced)"
   ],
   "race_morning_check": {
-   "withdrawn": [],
-   "promoted": [],
-   "changes_page_text": "20/12/2026 Sha Tin: Race 1 -- ... Race 11 -- (no scratchings, jockey or late gear changes posted at fetch, 2026-12-17 ~19:35 PT)",
-   "jockey_changes": [],
+   "withdrawn": [
+    {
+     "race": 10,
+     "no": 1,
+     "name": "LUCKY WITH YOU",
+     "horse_code": "E356",
+     "horse_id": "HK_2020_E356",
+     "changes_page_text": "Race 10: Horse 1, LUCKY WITH YOU Scratched. Standby starter VICTOR THE WINNER Promoted. (18/12 17:13); Horse 1 VICTOR THE WINNER will be ridden by P N Wong. (18/12 17:13); Horse 1 VICTOR THE WINNER will carry 134 lbs. (18/12 17:15)",
+     "reason": "Not stated on the HKJC Changes page (says only \"Scratched\").",
+     "posted": "18/12/2026 17:13 HKT",
+     "official_vet_page_state": "vet_table",
+     "official_entries": [
+      {
+       "date": "23/10/2021",
+       "date_iso": "2021-10-23",
+       "details": "Lame right hind.",
+       "passed": "08/11/2021",
+       "passed_iso": "2021-11-08"
+      },
+      {
+       "date": "08/01/2023",
+       "date_iso": "2023-01-08",
+       "details": "Substantial blood in trachea noted on post-race scoping.",
+       "passed": "27/01/2023",
+       "passed_iso": "2023-01-27"
+      },
+      {
+       "date": "12/04/2023",
+       "date_iso": "2023-04-12",
+       "details": "Lame left front and hind legs after racing.",
+       "passed": "12/05/2023",
+       "passed_iso": "2023-05-12"
+      },
+      {
+       "date": "11/08/2025",
+       "date_iso": "2025-08-11",
+       "details": "Eight years of age or above at season end.",
+       "passed": "19/08/2025",
+       "passed_iso": "2025-08-19"
+      },
+      {
+       "date": "14/02/2026",
+       "date_iso": "2026-02-14",
+       "details": "Heart irregularity noted after racing.",
+       "passed": "26/03/2026",
+       "passed_iso": "2026-03-26"
+      },
+      {
+       "date": "11/08/2026",
+       "date_iso": "2026-08-11",
+       "details": "Eight years of age or above at season end.",
+       "passed": "21/08/2026",
+       "passed_iso": "2026-08-21"
+      },
+      {
+       "date": "14/11/2026",
+       "date_iso": "2026-11-14",
+       "details": "On arrival at the start was examined and found to be lame in its left front leg. Withdrawn from racing.",
+       "passed": "03/12/2026",
+       "passed_iso": "2026-12-03"
+      }
+     ],
+     "recommended_has_health_risk": false,
+     "active_requirement": false,
+     "ledger_status": "cleared"
+    }
+   ],
+   "promoted": [
+    {
+     "race": 10,
+     "no": 1,
+     "name": "VICTOR THE WINNER",
+     "horse_code": "G404",
+     "horse_id": "HK_2021_G404",
+     "from": "standby 1",
+     "to": "declared R10 #1",
+     "jockey": "P N Wong",
+     "weight_lbs": 134,
+     "posted": "18/12/2026 17:13 HKT",
+     "official_vet_page_state": "vet_table",
+     "official_entries": [
+      {
+       "date": "11/08/2026",
+       "date_iso": "2026-08-11",
+       "details": "Eight years of age or above at season end.",
+       "passed": "24/08/2026",
+       "passed_iso": "2026-08-24"
+      }
+     ],
+     "recommended_has_health_risk": false,
+     "active_requirement": false
+    }
+   ],
+   "changes_page_text": "20/12/2026 Sha Tin: Races 1-9 --; Race 10: Horse 1, LUCKY WITH YOU Scratched. Standby starter VICTOR THE WINNER Promoted. (18/12 17:13) Horse 1 VICTOR THE WINNER will be ridden by P N Wong. (18/12 17:13) Horse 1 VICTOR THE WINNER will carry 134 lbs. (18/12 17:15); Race 11 --. Fetched 2026-12-20 11:20 HKT. No later changes posted.",
+   "jockey_changes": [
+    {
+     "race": 10,
+     "no": 1,
+     "name": "VICTOR THE WINNER",
+     "horse_code": "G404",
+     "horse_id": "HK_2021_G404",
+     "new_jockey": "P N Wong",
+     "note": "Posted with the standby promotion. Declaration card listed VICTOR THE WINNER as standby, with no jockey. Scratched LUCKY WITH YOU (E356) was listed with L Ferraris on the declaration racecard.",
+     "posted": "18/12/2026 17:13 HKT"
+    }
+   ],
    "jockey_suspensions_covering_20261220": [
     {
      "jockey": "K C Leung",
@@ -571,16 +673,32 @@
    },
    "standby_stall_test_check": "FLOWING (K556) required to pass stall test in 15/12/2026 Batch 7 (Sha Tin Turf 1600m) — NOT on ST 20/12/2026 card (neither declared nor standby; R3 #4 is FLOWING RICHES K293).",
    "sources_pending": [
-    "95 of 170 card horses: HKJC vet page shows \"No information is found.\" - pending, not clear",
-    "MASTER OF ALL (H177, epiglottic entrapment 15/03/2025), VIVA CHALEUR (G368, epiglottic entrapment 19/11/2025), KINDHEARTED (M137, pre-import irregular heart rhythm 29/11/2025), KING OF FIGHTERS (K174, roarer 20/10/2025): no Passed Date shown - pending, not clear",
-    "Race-day scratchings, standby promotions and pre-race vet checks not yet posted (declaration-day build)"
+    "95 of 169 card horses: HKJC vet page shows \"No information is found.\" - pending, not clear",
+    "MASTER OF ALL (H177, epiglottic entrapment 15/03/2025), VIVA CHALEUR (G368, epiglottic entrapment 19/11/2025), KINDHEARTED (M137, pre-import irregular heart rhythm 29/11/2025), KING OF FIGHTERS (K174, roarer 20/10/2025): no Passed Date shown - pending, not clear"
    ],
-   "ledger_update": "Reconciled 6 superseded active_requirement rows in records.jsonl/records.csv (H392 AMAZING DUCK 950a5c9c -> cleared 2026-12-14; L060 VIEW OF COSMOS 39efa0f9 & 6874a24e -> cleared 2026-11-26; L563 FIRE DRAGON 672c6821 & cdd30ada -> cleared 2026-12-10; E356 LUCKY WITH YOU f91f4a52 -> cleared 2026-12-03). 0 active_requirement rows remain for ST-20261220 runners."
+   "ledger_update": "No ledger change this race-morning check: per-horse vet pages for all 170 declaration-card horses, including scratched LUCKY WITH YOU (E356), match the stored official entries. No new official vet entry or Passed Date.",
+   "changes_page_updated": true,
+   "gear_changes_since_declaration": [],
+   "new_official_vet_entries_since_declaration": [],
+   "new_vet_findings_or_clearances": [],
+   "barrier_trials_card_horses": {
+    "2026-12-13": "No information",
+    "2026-12-14": "No information",
+    "2026-12-15": [
+     "DAZZLING BLUE (M122) standby R5 #2: 8-1/2L, no Passed/Failed result shown"
+    ],
+    "2026-12-16": "No information",
+    "2026-12-17": "no card horses",
+    "2026-12-18": "no card horses (latest btresult)",
+    "2026-12-19": "No information",
+    "2026-12-20": "No information"
+   },
+   "checked_at_hkt": "2026-12-20T11:32:16+08:00"
   },
   "counts": {
-   "rows": 170,
+   "rows": 169,
    "declared": 148,
-   "standbys": 22,
+   "standbys": 21,
    "visiting_hkir": 0,
    "official_vet_page_no_information": 95,
    "no_information_local": 95,
@@ -588,7 +706,7 @@
    "recommended_has_health_risk": 5,
    "active_requirement": 0,
    "ledger_pending": 0,
-   "withdrawn_not_in_rows": 0
+   "withdrawn_not_in_rows": 1
   }
  },
  "horses": [
@@ -6693,92 +6811,50 @@
    ]
   },
   {
-   "horse_code": "E356",
-   "horse_id": "HK_2020_E356",
-   "name": "LUCKY WITH YOU",
+   "horse_code": "G404",
+   "horse_id": "HK_2021_G404",
+   "name": "VICTOR THE WINNER",
    "race": 10,
    "no": 1,
    "standby": false,
    "runner_status": "declared",
    "silks_vet_status": "ok",
    "silks_vet_scraped_at": null,
-   "silks_latest_vet_note": "14/11/2026: On arrival at the start was examined and found to be lame in its left front leg. Withdrawn from racing. (Passed: 03/12/2026)",
-   "silks_bleed_count_12m": 0.0,
-   "silks_tracheal_bleed_count_12m": 0.0,
-   "silks_active_vet_risk_penalty": 0.0,
-   "silks_has_health_risk": false,
-   "silks_gs_rank": 8,
+   "silks_latest_vet_note": null,
+   "silks_bleed_count_12m": null,
+   "silks_tracheal_bleed_count_12m": null,
+   "silks_active_vet_risk_penalty": null,
+   "silks_has_health_risk": null,
+   "silks_gs_rank": null,
    "official_vet_page_state": "vet_table",
-   "official_entry_count": 7,
+   "official_entry_count": 1,
    "official_entries": [
-    {
-     "date": "23/10/2021",
-     "date_iso": "2021-10-23",
-     "details": "Lame right hind.",
-     "passed": "08/11/2021",
-     "passed_iso": "2021-11-08"
-    },
-    {
-     "date": "08/01/2023",
-     "date_iso": "2023-01-08",
-     "details": "Substantial blood in trachea noted on post-race scoping.",
-     "passed": "27/01/2023",
-     "passed_iso": "2023-01-27"
-    },
-    {
-     "date": "12/04/2023",
-     "date_iso": "2023-04-12",
-     "details": "Lame left front and hind legs after racing.",
-     "passed": "12/05/2023",
-     "passed_iso": "2023-05-12"
-    },
-    {
-     "date": "11/08/2025",
-     "date_iso": "2025-08-11",
-     "details": "Eight years of age or above at season end.",
-     "passed": "19/08/2025",
-     "passed_iso": "2025-08-19"
-    },
-    {
-     "date": "14/02/2026",
-     "date_iso": "2026-02-14",
-     "details": "Heart irregularity noted after racing.",
-     "passed": "26/03/2026",
-     "passed_iso": "2026-03-26"
-    },
     {
      "date": "11/08/2026",
      "date_iso": "2026-08-11",
      "details": "Eight years of age or above at season end.",
-     "passed": "21/08/2026",
-     "passed_iso": "2026-08-21"
-    },
-    {
-     "date": "14/11/2026",
-     "date_iso": "2026-11-14",
-     "details": "On arrival at the start was examined and found to be lame in its left front leg. Withdrawn from racing.",
-     "passed": "03/12/2026",
-     "passed_iso": "2026-12-03"
+     "passed": "24/08/2026",
+     "passed_iso": "2026-08-24"
     }
    ],
    "official_latest_entry": {
-    "date": "14/11/2026",
-    "details": "On arrival at the start was examined and found to be lame in its left front leg. Withdrawn from racing.",
-    "passed": "03/12/2026"
+    "date": "11/08/2026",
+    "details": "Eight years of age or above at season end.",
+    "passed": "24/08/2026"
    },
    "bleed_count_12m_official": 0,
    "tracheal_bleed_count_12m_official": 0,
    "nostril_bleed_count_12m_official": 0,
-   "heart_irregularity_12m": 1,
-   "lameness_same_leg_12m": 1,
+   "heart_irregularity_12m": 0,
+   "lameness_same_leg_12m": 0,
    "recurrence_risk": false,
    "recurrence_reason": null,
    "recommended_has_health_risk": false,
-   "ledger_status": "cleared",
+   "ledger_status": null,
    "ledger_open_requirements": null,
    "active_requirement": false,
    "sources": [
-    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2020_E356",
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2021_G404",
     "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=10"
    ]
   },
@@ -7336,54 +7412,6 @@
    "active_requirement": false,
    "sources": [
     "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2024_K008",
-    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=10"
-   ]
-  },
-  {
-   "horse_code": "G404",
-   "horse_id": "HK_2021_G404",
-   "name": "VICTOR THE WINNER",
-   "race": 10,
-   "no": 1,
-   "standby": true,
-   "runner_status": "standby",
-   "silks_vet_status": "ok",
-   "silks_vet_scraped_at": null,
-   "silks_latest_vet_note": null,
-   "silks_bleed_count_12m": null,
-   "silks_tracheal_bleed_count_12m": null,
-   "silks_active_vet_risk_penalty": null,
-   "silks_has_health_risk": null,
-   "silks_gs_rank": null,
-   "official_vet_page_state": "vet_table",
-   "official_entry_count": 1,
-   "official_entries": [
-    {
-     "date": "11/08/2026",
-     "date_iso": "2026-08-11",
-     "details": "Eight years of age or above at season end.",
-     "passed": "24/08/2026",
-     "passed_iso": "2026-08-24"
-    }
-   ],
-   "official_latest_entry": {
-    "date": "11/08/2026",
-    "details": "Eight years of age or above at season end.",
-    "passed": "24/08/2026"
-   },
-   "bleed_count_12m_official": 0,
-   "tracheal_bleed_count_12m_official": 0,
-   "nostril_bleed_count_12m_official": 0,
-   "heart_irregularity_12m": 0,
-   "lameness_same_leg_12m": 0,
-   "recurrence_risk": false,
-   "recurrence_reason": null,
-   "recommended_has_health_risk": false,
-   "ledger_status": null,
-   "ledger_open_requirements": null,
-   "active_requirement": false,
-   "sources": [
-    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2021_G404",
     "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=10"
    ]
   },
