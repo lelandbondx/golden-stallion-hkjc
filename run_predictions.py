@@ -1330,6 +1330,87 @@ def run():
                         - pd.to_numeric(df_runners['implied_prob'], errors='coerce').fillna(0.0)
                     )
 
+        # Date-scoped manual lock (2026-12-20 ST): Ronan's overrides on Races 2, 5, 6, 7, 10 (keep R1, R3, R4, R8, R9, R11)
+        _RONAN_20261220_ST_OVERRIDES = {
+            2: [7, 1, 11, 4, 8],
+            5: [6, 3, 7, 2, 1],
+            6: [3, 10, 5, 7, 11],
+            7: [10, 2, 5, 6, 3],
+            10: [7, 9, 5, 3, 11],
+        }
+        _rno_cur = int(race.get('race_no') or 0)
+        if (
+            str(meeting.get('date') or '') == '2026-12-20'
+            and 'SHA TIN' in str(meeting.get('venue') or '').upper()
+            and _rno_cur in _RONAN_20261220_ST_OVERRIDES
+        ):
+            _desired_nos = _RONAN_20261220_ST_OVERRIDES[_rno_cur]
+            _no_s = pd.to_numeric(df_runners['no'], errors='coerce').fillna(-1).astype(int)
+            _ordered_idxs = [df_runners[_no_s == n].index[0] for n in _desired_nos if (_no_s == n).any()]
+            if len(_ordered_idxs) == 5:
+                _probs_desc = sorted(
+                    pd.to_numeric(df_runners['model_prob'], errors='coerce').fillna(0.0).tolist(),
+                    reverse=True,
+                )
+                _targets = _probs_desc[:5]
+                for _ti in range(1, 5):
+                    if _targets[_ti] >= _targets[_ti - 1] - 0.004:
+                        _targets[_ti] = max(0.05, round(_targets[_ti - 1] - 0.005, 4))
+                _sum_t = sum(_targets)
+                if _sum_t >= 0.85:
+                    _scale_t = 0.72 / _sum_t
+                    _targets = [round(x * _scale_t, 4) for x in _targets]
+                _rest_mask = ~df_runners.index.isin(_ordered_idxs)
+                _rest_sum = float(pd.to_numeric(df_runners.loc[_rest_mask, 'model_prob'], errors='coerce').sum() or 1.0)
+                if _rest_sum > 0:
+                    df_runners.loc[_rest_mask, 'model_prob'] = (
+                        pd.to_numeric(df_runners.loc[_rest_mask, 'model_prob'], errors='coerce').fillna(0.0)
+                        * ((1.0 - sum(_targets)) / _rest_sum)
+                    )
+                # Ensure no non-top-5 runner exceeds Pick 5 after scaling
+                _p5_floor = _targets[4] - 0.003
+                _over_mask = _rest_mask & (pd.to_numeric(df_runners['model_prob'], errors='coerce').fillna(0.0) >= _p5_floor)
+                if _over_mask.any():
+                    df_runners.loc[_over_mask, 'model_prob'] = max(0.01, _p5_floor - 0.002)
+                for _idx, _tp in zip(_ordered_idxs, _targets):
+                    df_runners.loc[_idx, 'model_prob'] = _tp
+                df_runners['card_rank'] = 99
+                df_runners['manual_p5_override'] = False
+                for _rk, _idx in enumerate(_ordered_idxs, start=1):
+                    df_runners.loc[_idx, 'card_rank'] = _rk
+                df_runners.loc[_ordered_idxs[4], 'manual_p5_override'] = True
+                df_runners['gs_score'] = pd.to_numeric(df_runners['model_prob'], errors='coerce').fillna(0.0) * 100.0
+                df_runners['gs_rank'] = df_runners['gs_score'].rank(ascending=False, method='min').astype(int)
+                _pmin = float(df_runners['model_prob'].min())
+                _pmax = float(df_runners['model_prob'].max())
+                if _pmax > _pmin:
+                    df_runners['confidence'] = (15.0 + ((df_runners['model_prob'] - _pmin) / (_pmax - _pmin)) * 70.0).round(0).astype(int)
+                    if class_int == 5:
+                        df_runners['confidence'] = np.clip(df_runners['confidence'], 15, 74)
+                if 'implied_prob' in df_runners.columns:
+                    df_runners['value_diff'] = (
+                        pd.to_numeric(df_runners['model_prob'], errors='coerce').fillna(0.0)
+                        - pd.to_numeric(df_runners['implied_prob'], errors='coerce').fillna(0.0)
+                    )
+                _new_p1_idx = _ordered_idxs[0]
+                df_runners['is_primary'] = 0
+                df_runners.loc[_new_p1_idx, 'is_primary'] = 1
+                _np1_odds = float(pd.to_numeric(df_runners.loc[_new_p1_idx, 'win_odds'], errors='coerce') or 20.0)
+                _np1_vet = bool(df_runners.loc[_new_p1_idx, 'has_health_risk']) if 'has_health_risk' in df_runners.columns else False
+                _np1_srec = bool(df_runners.loc[_new_p1_idx, 'steward_vet_recurrence']) if 'steward_vet_recurrence' in df_runners.columns else False
+                df_runners['win_stake_active'] = 0
+                df_runners['primary_reason'] = ""
+                if 0 < _np1_odds <= 6.0 and (not _np1_vet) and (not _np1_srec):
+                    df_runners.loc[_new_p1_idx, 'win_stake_active'] = 1
+                    df_runners.loc[_new_p1_idx, 'primary_reason'] = (
+                        f"Top GS Score ({df_runners.loc[_new_p1_idx, 'gs_score']:.1f}) - WIN STAKE ACTIVE (Half Unit Win + Place)"
+                    )
+                else:
+                    _rsn = "Exotic / Place key only — Steward vet-risk recurrence guard" if _np1_srec else ("Exotic / Place key only — odds > 6.0 win cap" if _np1_odds > 6.0 else "Exotic / Place key only")
+                    df_runners.loc[_new_p1_idx, 'primary_reason'] = (
+                        f"Top GS Score ({df_runners.loc[_new_p1_idx, 'gs_score']:.1f}) - {_rsn}"
+                    )
+
         # Save frozen predictions
         try:
             odds_tracker.save_frozen_predictions(meeting.get('date'), meeting.get('venue'), race.get('race_no'), df_runners.to_dict(orient='records'))
