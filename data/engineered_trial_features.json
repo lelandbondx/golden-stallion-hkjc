@@ -38,9 +38,8 @@
     },
     "BLUE LIGHTNING": {
         "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.7777777777777778,
+        "best_trial_pos_ratio": 0.8571428571428571,
         "trial_jockeys": [
-            "B AVDULLA",
             "B AVDULLA"
         ],
         "high_quality_trial": false,
@@ -124,11 +123,10 @@
         "trial_count_30d": 0,
         "best_trial_pos_ratio": 0.2,
         "trial_jockeys": [
-            "M L YEUNG",
             "M L YEUNG"
         ],
         "high_quality_trial": false,
-        "recent_top2_trials": 2
+        "recent_top2_trials": 1
     },
     "EFFORTLESS WIN": {
         "trial_count_30d": 0,
@@ -162,11 +160,10 @@
         "trial_count_30d": 0,
         "best_trial_pos_ratio": 0.1,
         "trial_jockeys": [
-            "K TEETAN",
             "K TEETAN"
         ],
         "high_quality_trial": true,
-        "recent_top2_trials": 2,
+        "recent_top2_trials": 1,
         "best_trial_speed_diff": 0.07000000000000028
     },
     "FLASH CURRENT": {
@@ -193,12 +190,10 @@
         "trial_count_30d": 0,
         "best_trial_pos_ratio": 0.2,
         "trial_jockeys": [
-            "C L CHAU",
-            "Z PURTON"
+            "C L CHAU"
         ],
-        "high_quality_trial": true,
-        "recent_top2_trials": 2,
-        "best_trial_speed_diff": -0.1599999999999966
+        "high_quality_trial": false,
+        "recent_top2_trials": 1
     },
     "GENIUS MASTERMIND": {
         "trial_count_30d": 0,
@@ -262,18 +257,16 @@
         "trial_jockeys": [
             "K C LEUNG",
             "K C LEUNG",
-            "K C LEUNG",
             "K C LEUNG"
         ],
         "high_quality_trial": false,
-        "recent_top2_trials": 3,
+        "recent_top2_trials": 2,
         "best_trial_speed_diff": 0.7000000000000028
     },
     "INCANTO STAR": {
         "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.6666666666666666,
+        "best_trial_pos_ratio": 0.9,
         "trial_jockeys": [
-            "J ORMAN",
             "J ORMAN"
         ],
         "high_quality_trial": false,
@@ -326,34 +319,32 @@
         "best_trial_speed_diff": -0.3200000000000003
     },
     "LOVELY MILES": {
-        "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.16666666666666666,
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.4,
         "trial_jockeys": [
-            "H T MO"
+            "A BADEL"
         ],
         "high_quality_trial": false,
         "recent_top2_trials": 1,
         "best_trial_speed_diff": -1.8700000000000045
     },
     "LUCRATIVE EIGHT": {
-        "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.25,
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.625,
         "trial_jockeys": [
-            "C L CHAU"
+            "H Y YUEN"
         ],
         "high_quality_trial": false,
         "recent_top2_trials": 1
     },
     "MASK WARRIOR": {
         "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.1111111111111111,
+        "best_trial_pos_ratio": 0.3,
         "trial_jockeys": [
-            "A BADEL",
             "A BADEL"
         ],
         "high_quality_trial": false,
-        "recent_top2_trials": 1,
-        "best_trial_speed_diff": -0.09000000000000341
+        "recent_top2_trials": 0
     },
     "MAX QUE": {
         "trial_count_30d": 0,
@@ -366,10 +357,9 @@
     },
     "MORGAN SUCCESS": {
         "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.5555555555555556,
+        "best_trial_pos_ratio": 0.7,
         "trial_jockeys": [
-            "R KINGSCOTE",
-            "L HEWITSON"
+            "R KINGSCOTE"
         ],
         "high_quality_trial": false,
         "recent_top2_trials": 0
@@ -816,10 +806,10 @@
         "recent_top2_trials": 0
     },
     "AMAZING AWARD": {
-        "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.8,
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.8571428571428571,
         "trial_jockeys": [
-            "K TEETAN"
+            "S MUTAZA"
         ],
         "high_quality_trial": false,
         "recent_top2_trials": 0
@@ -978,8 +968,7 @@
         "trial_jockeys": [
             "L FERRARIS",
             "L FERRARIS",
-            "L FERRARIS",
-            "J ORMAN"
+            "L FERRARIS"
         ],
         "high_quality_trial": false,
         "recent_top2_trials": 1
@@ -988,7 +977,6 @@
         "trial_count_30d": 0,
         "best_trial_pos_ratio": 0.3,
         "trial_jockeys": [
-            "C L CHAU",
             "C L CHAU",
             "C L CHAU"
         ],
@@ -1044,21 +1032,23 @@
         "recent_top2_trials": 0
     },
     "TOURBILLON GOLFER": {
-        "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.4,
-        "trial_jockeys": [
-            "M F POON"
-        ],
-        "high_quality_trial": false,
-        "recent_top2_trials": 0
-    },
-    "UNRIVALED KING": {
         "trial_count_30d": 1,
         "best_trial_pos_ratio": 0.2,
         "trial_jockeys": [
-            "K C LEUNG"
+            "L HEWITSON"
         ],
         "high_quality_trial": false,
+        "recent_top2_trials": 1
+    },
+    "UNRIVALED KING": {
+        "trial_count_30d": 0,
+        "best_trial_pos_ratio": 0.2,
+        "trial_jockeys": [
+            "A ATZENI",
+            "C M THABANA",
+            "K C LEUNG"
+        ],
+        "high_quality_trial": true,
         "recent_top2_trials": 2
     },
     "VIVA FIRECRACKER": {
@@ -1186,10 +1176,9 @@
         "recent_top2_trials": 0
     },
     "DYNAMIC GOLF": {
-        "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.1,
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.5714285714285714,
         "trial_jockeys": [
-            "H BENTLEY",
             "H BENTLEY"
         ],
         "high_quality_trial": false,
@@ -1386,13 +1375,12 @@
     },
     "NUMBERS": {
         "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.125,
+        "best_trial_pos_ratio": 0.14285714285714285,
         "trial_jockeys": [
-            "K C LEUNG",
             "K C LEUNG"
         ],
         "high_quality_trial": false,
-        "recent_top2_trials": 2,
+        "recent_top2_trials": 1,
         "best_trial_speed_diff": -1.0100000000000051
     },
     "ON THE LASH": {
@@ -1586,12 +1574,11 @@
     },
     "FASTOSO": {
         "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.3333333333333333,
+        "best_trial_pos_ratio": 0.4,
         "trial_jockeys": [
-            "K TEETAN",
             "K TEETAN"
         ],
-        "high_quality_trial": true,
+        "high_quality_trial": false,
         "recent_top2_trials": 0
     },
     "FIT FOR BEAUTY": {
@@ -1747,13 +1734,14 @@
         "recent_top2_trials": 0
     },
     "HELENE FEELING": {
-        "trial_count_30d": 0,
-        "best_trial_pos_ratio": 1.0,
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.1111111111111111,
         "trial_jockeys": [
             "E C W WONG"
         ],
         "high_quality_trial": false,
-        "recent_top2_trials": 0
+        "recent_top2_trials": 1,
+        "best_trial_speed_diff": -0.25
     },
     "JOLLY BONUS": {
         "trial_count_30d": 0,
@@ -1813,8 +1801,8 @@
         "recent_top2_trials": 0
     },
     "PACKING ANGEL": {
-        "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.625,
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.75,
         "trial_jockeys": [
             "H BENTLEY"
         ],
@@ -1881,10 +1869,10 @@
         "recent_top2_trials": 0
     },
     "WITHOUT RHYME": {
-        "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.25,
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.7777777777777778,
         "trial_jockeys": [
-            "M KELLADY"
+            "Y L CHUNG"
         ],
         "high_quality_trial": false,
         "recent_top2_trials": 1
@@ -1923,14 +1911,13 @@
     },
     "BLASTED TALENT": {
         "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.2857142857142857,
+        "best_trial_pos_ratio": 0.3,
         "trial_jockeys": [
             "E C W WONG",
-            "E C W WONG",
-            "K H CHAN"
+            "E C W WONG"
         ],
         "high_quality_trial": false,
-        "recent_top2_trials": 1
+        "recent_top2_trials": 0
     },
     "BREAK HEAVEN": {
         "trial_count_30d": 1,
@@ -2214,12 +2201,10 @@
         "recent_top2_trials": 1
     },
     "ROCK YOUR DREAM": {
-        "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.6363636363636364,
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.7272727272727273,
         "trial_jockeys": [
-            "K TEETAN",
-            "K TEETAN",
-            "L HEWITSON"
+            "K TEETAN"
         ],
         "high_quality_trial": false,
         "recent_top2_trials": 0
@@ -2303,10 +2288,10 @@
         "recent_top2_trials": 0
     },
     "VOYAGE HORIZON": {
-        "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.8333333333333334,
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 1.0,
         "trial_jockeys": [
-            "D J YANG"
+            "C L CHAU"
         ],
         "high_quality_trial": false,
         "recent_top2_trials": 0
@@ -2340,9 +2325,8 @@
     },
     "BOSSANOVA": {
         "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.3333333333333333,
+        "best_trial_pos_ratio": 0.4444444444444444,
         "trial_jockeys": [
-            "K C LEUNG",
             "K C LEUNG",
             "K C LEUNG"
         ],
@@ -2401,10 +2385,10 @@
         "best_trial_speed_diff": 0.030000000000001137
     },
     "GREATER BAE": {
-        "trial_count_30d": 0,
-        "best_trial_pos_ratio": 1.0,
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.625,
         "trial_jockeys": [
-            "K L CHUI"
+            "L FERRARIS"
         ],
         "high_quality_trial": false,
         "recent_top2_trials": 0
@@ -2451,8 +2435,7 @@
         "trial_jockeys": [
             "H T MO",
             "K TEETAN",
-            "Y L CHUNG",
-            "M F POON"
+            "Y L CHUNG"
         ],
         "high_quality_trial": false,
         "recent_top2_trials": 0
@@ -2510,7 +2493,6 @@
         "trial_jockeys": [
             "A BADEL",
             "A BADEL",
-            "A BADEL",
             "A BADEL"
         ],
         "high_quality_trial": false,
@@ -2545,8 +2527,8 @@
         "recent_top2_trials": 0
     },
     "ROYAL BLITZ": {
-        "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.6,
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.25,
         "trial_jockeys": [
             "M CHADWICK"
         ],
@@ -2940,9 +2922,8 @@
     },
     "PROUD BOX": {
         "trial_count_30d": 0,
-        "best_trial_pos_ratio": 0.7777777777777778,
+        "best_trial_pos_ratio": 0.8,
         "trial_jockeys": [
-            "H BENTLEY",
             "H BENTLEY",
             "H BENTLEY"
         ],
@@ -3130,9 +3111,10 @@
         "best_trial_speed_diff": 1.0400000000000063
     },
     "CONCORDE STAR": {
-        "trial_count_30d": 1,
-        "best_trial_pos_ratio": 0.9,
+        "trial_count_30d": 0,
+        "best_trial_pos_ratio": 0.75,
         "trial_jockeys": [
+            "J ORMAN",
             "J ORMAN"
         ],
         "high_quality_trial": false,
@@ -4218,5 +4200,244 @@
         "high_quality_trial": true,
         "recent_top2_trials": 3,
         "best_trial_speed_diff": -1.0
+    },
+    "ACE": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.5,
+        "trial_jockeys": [
+            "K C LEUNG"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "AESTHETIC AURA": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.25,
+        "trial_jockeys": [
+            "M L YEUNG"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 2
+    },
+    "BIG BIG WORLD": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.375,
+        "trial_jockeys": [
+            "K C LEUNG"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "BRAVEMARCH": {
+        "trial_count_30d": 2,
+        "best_trial_pos_ratio": 0.6363636363636364,
+        "trial_jockeys": [
+            "A ATZENI",
+            "A ATZENI"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "DAZZLING BLUE": {
+        "trial_count_30d": 3,
+        "best_trial_pos_ratio": 0.6363636363636364,
+        "trial_jockeys": [
+            "R RYAN",
+            "K C LEUNG",
+            "K C LEUNG"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 1
+    },
+    "DRAGON GENERATION": {
+        "trial_count_30d": 2,
+        "best_trial_pos_ratio": 0.6,
+        "trial_jockeys": [
+            "L HEWITSON",
+            "L HEWITSON"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "FORTUNE BONUS": {
+        "trial_count_30d": 2,
+        "best_trial_pos_ratio": 0.2,
+        "trial_jockeys": [
+            "M F POON",
+            "M F POON"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 1
+    },
+    "GLORIOUS RYDER": {
+        "trial_count_30d": 2,
+        "best_trial_pos_ratio": 0.5,
+        "trial_jockeys": [
+            "S SHAFRIZAL",
+            "R THOMAS"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "HEART INVINCIBLE": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.6666666666666666,
+        "trial_jockeys": [
+            "J ORMAN"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "JOLLY COMPANION": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.09090909090909091,
+        "trial_jockeys": [
+            "M GUYON"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 1,
+        "best_trial_speed_diff": -2.450000000000003
+    },
+    "KYRUS DRAGON": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.3,
+        "trial_jockeys": [
+            "P N WONG"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "LIVE WIRE": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.2222222222222222,
+        "trial_jockeys": [
+            "M CHADWICK"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 1
+    },
+    "NORTHERN FIRE BALL": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.08333333333333333,
+        "trial_jockeys": [
+            "P N WONG"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 1,
+        "best_trial_speed_diff": -0.02999999999999403
+    },
+    "NOVA TREE": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.7,
+        "trial_jockeys": [
+            "S SHAFRIZAL"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "POCKETING": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.375,
+        "trial_jockeys": [
+            "B AVDULLA"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "REGAL GEM": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.16666666666666666,
+        "trial_jockeys": [
+            "Z ZURIMAN"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 1,
+        "best_trial_speed_diff": -1.7900000000000063
+    },
+    "RIDING HIGH": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.1,
+        "trial_jockeys": [
+            "M CHADWICK"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 1,
+        "best_trial_speed_diff": -0.09000000000000341
+    },
+    "SETANTA": {
+        "trial_count_30d": 2,
+        "best_trial_pos_ratio": 0.6,
+        "trial_jockeys": [
+            "Y L CHUNG",
+            "Z ZURIMAN"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "SHAMZ": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.625,
+        "trial_jockeys": [
+            "M CHADWICK"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "SPECIAL HEDGE": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 1.0,
+        "trial_jockeys": [
+            "M F POON"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "SUPERB KID": {
+        "trial_count_30d": 2,
+        "best_trial_pos_ratio": 0.4166666666666667,
+        "trial_jockeys": [
+            "M L YEUNG",
+            "Y SALIM"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "SURE JOYFUL": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.4,
+        "trial_jockeys": [
+            "H DOYLE"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "VIGOR FLY": {
+        "trial_count_30d": 2,
+        "best_trial_pos_ratio": 0.125,
+        "trial_jockeys": [
+            "H BENTLEY",
+            "B AVDULLA"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 2,
+        "best_trial_speed_diff": -0.9899999999999949
+    },
+    "WARRIORS DREAM": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.4444444444444444,
+        "trial_jockeys": [
+            "K H CHAN"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
+    },
+    "WINNING DIAMOND": {
+        "trial_count_30d": 1,
+        "best_trial_pos_ratio": 0.6666666666666666,
+        "trial_jockeys": [
+            "R KINGSCOTE"
+        ],
+        "high_quality_trial": false,
+        "recent_top2_trials": 0
     }
 }
