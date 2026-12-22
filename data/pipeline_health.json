@@ -1,11 +1,11 @@
 {
   "overall_status": "fail",
-  "updated_at": "2026-12-22T14:47:23Z",
+  "updated_at": "2026-12-22T14:53:17Z",
   "components": {
     "scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:51:57Z",
-      "last_success_at": "2026-12-22T10:51:57Z",
+      "last_attempt_at": "2026-12-22T14:52:01Z",
+      "last_success_at": "2026-12-22T14:52:01Z",
       "metrics": {
         "source": "live_html_racecard",
         "feed_status": "ok",
@@ -17,8 +17,8 @@
     },
     "incident_memory": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:51:49Z",
-      "last_success_at": "2026-12-22T10:51:49Z",
+      "last_attempt_at": "2026-12-22T14:51:54Z",
+      "last_success_at": "2026-12-22T14:51:54Z",
       "metrics": {
         "horses": 2702,
         "flagged_horses": 1404
@@ -27,8 +27,8 @@
     },
     "run_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:53:11Z",
-      "last_success_at": "2026-12-22T10:53:11Z",
+      "last_attempt_at": "2026-12-22T14:53:17Z",
+      "last_success_at": "2026-12-22T14:53:17Z",
       "metrics": {
         "meeting_date": "2026-12-23",
         "venue": "Happy Valley",
@@ -38,8 +38,8 @@
     },
     "incident_engine": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:51:49Z",
-      "last_success_at": "2026-12-22T10:51:49Z",
+      "last_attempt_at": "2026-12-22T14:51:54Z",
+      "last_success_at": "2026-12-22T14:51:54Z",
       "metrics": {
         "ingested_incidents": 1879,
         "flagged_horses": 1404
@@ -48,8 +48,8 @@
     },
     "barrier_trials_scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:48:02Z",
-      "last_success_at": "2026-12-22T10:48:02Z",
+      "last_attempt_at": "2026-12-22T14:47:56Z",
+      "last_success_at": "2026-12-22T14:47:56Z",
       "metrics": {
         "meeting_date": "2026/12/23",
         "venue": "HV",
@@ -62,8 +62,8 @@
     },
     "trial_features": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:48:03Z",
-      "last_success_at": "2026-12-22T10:48:03Z",
+      "last_attempt_at": "2026-12-22T14:47:56Z",
+      "last_success_at": "2026-12-22T14:47:56Z",
       "metrics": {
         "total_horses": 467,
         "updated_horses": 467,
@@ -73,8 +73,8 @@
     },
     "veterinary_records": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T14:47:23Z",
-      "last_success_at": "2026-12-22T14:47:23Z",
+      "last_attempt_at": "2026-12-22T14:48:53Z",
+      "last_success_at": "2026-12-22T14:48:53Z",
       "metrics": {
         "status": "ok",
         "horses_scraped": 1005,
@@ -85,15 +85,15 @@
         "overecord_disagreements_count": 0,
         "overecord_disagreements": [],
         "latest_stats_rows_updated": 990,
-        "last_successful_commit_at": "2026-12-22T14:47:23Z",
+        "last_successful_commit_at": "2026-12-22T14:48:53Z",
         "source_url": "https://racing.hkjc.com/en-us/local/information/ovehorse"
       },
       "error": null
     },
     "horse_profiles_and_vet": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:49:26Z",
-      "last_success_at": "2026-12-22T10:49:26Z",
+      "last_attempt_at": "2026-12-22T14:48:53Z",
+      "last_success_at": "2026-12-22T14:48:53Z",
       "metrics": {
         "total_profiles": 1158,
         "updated_this_run": 108,
@@ -105,11 +105,11 @@
     },
     "trackwork_telemetry": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:51:47Z",
-      "last_success_at": "2026-12-22T10:51:47Z",
+      "last_attempt_at": "2026-12-22T14:51:52Z",
+      "last_success_at": "2026-12-22T14:51:52Z",
       "metrics": {
         "horses_harvested": 200,
-        "horses_with_30d_gallops": 196,
+        "horses_with_30d_gallops": 193,
         "horses_in_conghua": 0,
         "horses_with_body_weight": 192
       },
@@ -117,8 +117,8 @@
     },
     "precomputed_features": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:51:48Z",
-      "last_success_at": "2026-12-22T10:51:48Z",
+      "last_attempt_at": "2026-12-22T14:51:53Z",
+      "last_success_at": "2026-12-22T14:51:53Z",
       "metrics": {
         "winning_gears_horses": 1141,
         "running_styles_horses": 2894,
@@ -129,8 +129,8 @@
     },
     "telemetry_master_sync": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:51:49Z",
-      "last_success_at": "2026-12-22T10:51:49Z",
+      "last_attempt_at": "2026-12-22T14:51:54Z",
+      "last_success_at": "2026-12-22T14:51:54Z",
       "metrics": {
         "target_meeting": "2026-12-23",
         "venue": "HV",
@@ -142,8 +142,8 @@
     },
     "baseline_odds": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:51:57Z",
-      "last_success_at": "2026-12-22T10:51:57Z",
+      "last_attempt_at": "2026-12-22T14:52:01Z",
+      "last_success_at": "2026-12-22T14:52:01Z",
       "metrics": {
         "meeting_date": "2026-12-23",
         "venue": "Happy Valley",
@@ -176,8 +176,8 @@
     },
     "frozen_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:53:11Z",
-      "last_success_at": "2026-12-22T10:53:11Z",
+      "last_attempt_at": "2026-12-22T14:53:17Z",
+      "last_success_at": "2026-12-22T14:53:17Z",
       "metrics": {
         "file": "frozen_predictions_20261223.json",
         "races_cached": 9
@@ -186,10 +186,10 @@
     },
     "model_training": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:52:02Z",
-      "last_success_at": "2026-12-22T10:52:02Z",
+      "last_attempt_at": "2026-12-22T14:52:04Z",
+      "last_success_at": "2026-12-22T14:52:04Z",
       "metrics": {
-        "trained_at": "2026-12-22T10:51:59Z",
+        "trained_at": "2026-12-22T14:52:02Z",
         "feature_list_hash": "ff60299a1e20fd8e",
         "train_rows": 93659
       },
@@ -197,8 +197,8 @@
     },
     "bot_feed_coverage": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T10:53:08Z",
-      "last_success_at": "2026-12-22T10:53:08Z",
+      "last_attempt_at": "2026-12-22T14:53:15Z",
+      "last_success_at": "2026-12-22T14:53:15Z",
       "metrics": {
         "meeting_date": "2026-12-23",
         "venue": "HV",
@@ -210,7 +210,7 @@
     },
     "bot_feed_replay": {
       "status": "fail",
-      "last_attempt_at": "2026-12-22T10:53:06Z",
+      "last_attempt_at": "2026-12-22T14:53:10Z",
       "last_success_at": null,
       "metrics": {
         "ref": "trial-data"
