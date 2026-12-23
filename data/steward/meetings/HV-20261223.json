@@ -1,0 +1,129 @@
+{
+ "meeting_id": "HV-20261223",
+ "meeting_date": "2026-12-23",
+ "venue": "HV",
+ "description": "Happy Valley night, Turf C+3 Course, 9 races (297-305), going GOOD all races, penetrometer 2.72 (08:00) / 2.72 (17:40), meeting start 18:40 HKT, R9 advertised 22:50 HKT. Official results for all 9 races (108 finishers) and the full stewards' report (R1-R9, General, Summary) published. The sentence 'The Racing Incident Report is interim and will be finalised after the conclusion of the race meeting' is present only inside an HTML comment and is not displayed. Reviewed at the 24/12/2026 01:30 HKT run (~01:54-02:30 HKT), over 2h after the last race.",
+ "status": "FLAGGED",
+ "reviewed_at": "2026-12-24T02:30:00+08:00",
+ "records_count": 124,
+ "records_count_note": "15 HV 23/12 stewards-report rows (6 flags + 4 requirements, 1 suspension, 4 integrity incl. R8 dead-heat protest declined); 1 integrity row resolving the ST 20/12 R6 pending interview of M Guyon (General item 1); 107 vet-history rows for HV 23/12 declared runners and standbys not previously in ledger; 1 clearance (EMBLAZON, vet Passed Date 16/12/2026); 1 retirement note (CORNERSTONE).",
+ "horses_with_records": 57,
+ "summary": {
+  "bleeding": [
+   "PARROT BLESSING (L063) (R4, 7th): bled from both nostrils after the race (nostril bleeding; Summary 'Bleeder'): barrier trial + official vet exam"
+  ],
+  "tracheal_blood": [
+   "STANLEY EXPRESS (K476) (R6, 8th): substantial amount of blood in trachea (endoscopy): official vet exam",
+   "TOURBILLON GOLFER (K320) (R6, 9th): substantial amount of blood in trachea (endoscopy), also found to be a 'roarer' previously reported: official vet exam"
+  ],
+  "blood_in_mouth": [
+   "FLYING FORTUNE (L057) (R3, 12th): blood in its mouth (not nostril, not tracheal); no requirement stated"
+  ],
+  "irregular_heart": [],
+  "lameness": [],
+  "injury": [
+   "GLORIOUS JOURNEY (J137) (R2, 8th): laceration to the left front pastern; no requirement stated"
+  ],
+  "heat_stress": [],
+  "racing_manners": [
+   "DAZZLING BLUE (M122) (R7, 12th): overall performance and racing manners considered unacceptable (post-race vet no significant findings): barrier trial around a bend"
+  ],
+  "vet_scratchings": [],
+  "failed_vet_exams": [],
+  "stalls_test_requirements": [],
+  "riding_integrity": {
+   "suspensions": [
+    "M F Poon (SPECIAL HEDGE R1, careless riding Rule 100(1) inside final 200m): from Friday 1 January 2027 to Thursday 7 January 2027, resumes Thursday 7 January 2027 (2 HK racedays)"
+   ],
+   "warnings": [
+    "H Doyle (ONLY U R1) re riding her mount out to the finish",
+    "R Ryan (GLORIOUS JOURNEY R2) for shifting in near 1500m",
+    "General: M Guyon (GULU GOGO, ST 20/12 R6 adjourned inquiry) advised to exercise more care"
+   ],
+   "disqualifications_or_inquiries": [
+    "R8 dead heat for 1st LEADING AGILITY / MASK WARRIOR: Stewards considered a protest/objection and declined; result stands, no disqualification",
+    "General item 1: adjourned inquiry ST 20/12 R6 TANG HEART concluded, M Guyon (GULU GOGO) advised to exercise more care"
+   ],
+   "sampling": [
+    "Racing Laboratory tests of 28 horses (13.12.26) proved negative (General item 2)"
+   ]
+  }
+ },
+ "winners": {
+  "1": "SPECIAL HEDGE",
+  "2": "PRESIDENT PEGASUS",
+  "3": "FIVEFORTWO",
+  "4": "PRECISION MIND",
+  "5": "STORM RUNNER",
+  "6": "IRON SECURITY",
+  "7": "VIRTUS GLORY",
+  "8": "LEADING AGILITY / MASK WARRIOR (dead heat)",
+  "9": "POPE CODY"
+ },
+ "finish_positions_check": "Finishing positions taken from the official results Pla. column (localresults R1-R9, 108 finishers). Replay Bot trip_notes finish matches official Pla. for all 108 rows.",
+ "open_items_from_meeting": [
+  {
+   "horse_id": "HK_2025_L063",
+   "horse_name": "PARROT BLESSING",
+   "remaining": [
+    "barrier trial",
+    "official vet exam"
+   ],
+   "since": "2026-12-23"
+  },
+  {
+   "horse_id": "HK_2024_K476",
+   "horse_name": "STANLEY EXPRESS",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-23"
+  },
+  {
+   "horse_id": "HK_2024_K320",
+   "horse_name": "TOURBILLON GOLFER",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-23"
+  },
+  {
+   "horse_id": "HK_2026_M122",
+   "horse_name": "DAZZLING BLUE",
+   "remaining": [
+    "barrier trial (around a bend)"
+   ],
+   "since": "2026-12-23"
+  }
+ ],
+ "sources_checked": [
+  "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?Date=20261223 (full report R1-R9 + General + Summary)",
+  "https://racing.hkjc.com/en-us/local/information/localresults?racedate=2026/12/23&Racecourse=HV&RaceNo=1..9 (R10-R11 no race)",
+  "https://racing.hkjc.com/en-us/local/information/veterinaryrecord?racedate=2026/12/23&Racecourse=HV&RaceNo=1..9 (pre-race history only; no 23/12/2026 post-race entries)",
+  "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=... (125 HV 23/12 card horses incl. 17 standbys, all HTTP 200; 58 show 'No information is found.'; vet content unchanged vs 23/12 20:30 HKT run)",
+  "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=... (85 open/pending horses re-read, all HTTP 200)",
+  "https://racing.hkjc.com/en-us/local/information/ovedatabase (Veterinary Records Database as at Thursday, December 24, 2026)",
+  "https://racing.hkjc.com/en-us/local/information/changes?racedate=2026/12/23 (weight changes only: R3 #9 FLYING FORTUNE 119 lbs; R4 #12 HAPPY BRETHREN 118 lbs; no scratchings)",
+  "https://racing.hkjc.com/en-us/local/information/btresult (latest 22/12/2026, unchanged; 23/12 and 24/12 'No information')",
+  "MCS stalls-test result zips 23/12 and 24/12/2026 (2854-byte empty files: no results)",
+  "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=12 and https://racing.hkjc.com/en-us/local/information/entries",
+  "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/26&Racecourse=ST&RaceNo=1..11 ('No information', not published)",
+  "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?Date=20261220 (ST 20/12 report content unchanged)"
+ ],
+ "source_gaps": [
+  "Per-horse vet pages and HV 23/12 per-race vet pages show no 23/12/2026 entries yet for the new flags; findings rest on the stewards' report; Passed On unknown.",
+  "Per-horse vet pages of PARROT BLESSING (L063) and DAZZLING BLUE (M122) show 'No information is found.'",
+  "Stewards' report may be revised later (additional veterinary reports); re-read on next runs."
+ ],
+ "replay_bot_coverage": "Replay Bot /workspace/replays/2026-12-23/trip_notes.csv: 108 rows, generated 24/12/2026 ~01:09-01:12 HKT. Finish positions match official Pla. with 0 differences (including R8 dead heats). PARROT BLESSING (both nostrils, barrier trial + vet exam), STANLEY EXPRESS and TOURBILLON GOLFER (tracheal blood, vet exam; roarer noted), DAZZLING BLUE (racing manners, barrier trial around a bend) flagged vet_blocked with official wording and correct requirements. GLORIOUS JOURNEY laceration, FLYING FORTUNE blood in mouth, and M F Poon suspension (1-7 Jan 2027) quoted. limitations.json records the ST 20/12 R6 adjourned inquiry outcome for M Guyon. Replay Bot notes the 'interim' wording is only in an HTML comment, which matches the page source. Replay Bot states video analysis could not be run, so notes are stewards-sourced only. Nothing material missed or wrong.",
+ "replay_bot_agent_id": "dd4ab063-c9a5-4d02-b1f8-1c38a0de8980",
+ "next_meeting": {
+  "id": "ST-20261226",
+  "date": "2026-12-26",
+  "venue": "ST",
+  "session": "day",
+  "verified": true,
+  "card_published": false
+ },
+ "notes": "FLAGGED: 4 new open requirement horses, 1 suspension. Findings from the stewards' report; vet pages not yet updated with 23/12 entries. Not an all-clear."
+}
