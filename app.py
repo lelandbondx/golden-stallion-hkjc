@@ -132,19 +132,19 @@ def get_hero_banner_b64():
 
 @st.cache_data
 def get_royal_bg_b64():
-    return _load_asset_b64("silks_royal_bg.jpg")
+    return _load_asset_b64("silks_xmas_bg.jpg") or _load_asset_b64("silks_royal_bg.jpg")
 
 
 @st.cache_data
 def get_royal_bg_desktop_b64():
-    return _load_asset_b64("silks_royal_bg_desktop.jpg")
+    return _load_asset_b64("silks_xmas_bg_desktop.jpg") or _load_asset_b64("silks_royal_bg_desktop.jpg")
 
 
 def _build_royal_silk_bg_css() -> str:
-    """Return responsive CSS for Option G royal powder-blue, crimson, and gold silk background (mobile 9:16 + full-bleed PC 16:9)."""
+    """Return responsive CSS for Option 6 v2 Midnight Celestial Christmas background (mobile 9:16 + full-bleed PC 16:9)."""
     mobile_b64 = get_royal_bg_b64()
     desktop_b64 = get_royal_bg_desktop_b64() or mobile_b64
-    veil = "linear-gradient(180deg, rgba(14, 22, 34, 0.24) 0%, rgba(16, 12, 22, 0.22) 52%, rgba(16, 4, 9, 0.30) 100%)"
+    veil = "linear-gradient(180deg, rgba(6, 14, 30, 0.14) 0%, rgba(10, 22, 42, 0.10) 55%, rgba(8, 18, 36, 0.16) 100%)"
 
     if mobile_b64:
         mobile_bg = (
@@ -178,8 +178,8 @@ def _build_royal_silk_bg_css() -> str:
 
     return (
         "html, body, .stApp, [data-testid=\"stAppViewContainer\"] { "
-        "background: linear-gradient(180deg, #829ba9 0%, #8da1b0 25%, #92b0c0 50%, #797781 68%, #3f0e19 85%, #2e0a12 100%) !important; "
-        "background-color: #2e0a12 !important; "
+        "background: linear-gradient(180deg, #071328 0%, #0e2244 28%, #1d4272 56%, #4a7fb0 80%, #8fb9db 100%) !important; "
+        "background-color: #071328 !important; "
         "color: #ffffff !important; "
         "position: relative; "
         "z-index: 0; "
@@ -194,6 +194,27 @@ def _build_royal_silk_bg_css() -> str:
         "will-change: transform; "
         "} "
         f"{desktop_bg}"
+        "@keyframes silksSnowDrift { "
+        "0% { background-position: 0px 0px, 0px 0px; } "
+        "100% { background-position: 90px 420px, -60px 280px; } "
+        "} "
+        ".stApp::after { "
+        'content: ""; '
+        "position: fixed; "
+        "inset: 0; "
+        "z-index: 0; "
+        "pointer-events: none; "
+        "background-image: "
+        "radial-gradient(2px 2px at 18% 12%, rgba(255,255,255,0.58) 50%, transparent 100%), "
+        "radial-gradient(1.5px 1.5px at 78% 24%, rgba(253,224,71,0.45) 50%, transparent 100%), "
+        "radial-gradient(2px 2px at 42% 62%, rgba(255,255,255,0.48) 50%, transparent 100%), "
+        "radial-gradient(1.5px 1.5px at 88% 72%, rgba(255,255,255,0.52) 50%, transparent 100%), "
+        "radial-gradient(2px 2px at 12% 84%, rgba(186,230,253,0.50) 50%, transparent 100%); "
+        "background-size: 320px 320px, 240px 240px; "
+        "opacity: 0.65; "
+        "animation: silksSnowDrift 24s linear infinite; "
+        "} "
+        "@media (prefers-reduced-motion: reduce) { .stApp::after { animation: none !important; } } "
         "[data-testid=\"stAppViewContainer\"] > .main, "
         "[data-testid=\"stMain\"], "
         "[data-testid=\"stHeader\"], "
@@ -304,8 +325,8 @@ def _enforce_vip_access_gate():
         </style>
         <div class="vip-gate-shell">
             {_banner_img}
-            <div class="vip-gate-title">🔒 SILKS.AI VIP TERMINAL</div>
-            <div class="vip-gate-sub">Authorized Clients Only · 香港賽馬會智能預測終端</div>
+            <div class="vip-gate-title">🎄 SILKS.AI CHRISTMAS VIP TERMINAL ❄️</div>
+            <div class="vip-gate-sub">Happy Valley Christmas Special · 香港賽馬會智能預測終端</div>
         </div>
         """),
         unsafe_allow_html=True,
