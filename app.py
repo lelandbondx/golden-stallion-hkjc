@@ -141,88 +141,79 @@ def get_royal_bg_desktop_b64():
 
 
 def _build_royal_silk_bg_css() -> str:
-    """Return responsive CSS for Option 6 v2 Midnight Celestial Christmas background (mobile 9:16 + full-bleed PC 16:9)."""
-    mobile_b64 = get_royal_bg_b64()
-    desktop_b64 = get_royal_bg_desktop_b64() or mobile_b64
-    veil = "linear-gradient(180deg, rgba(6, 14, 30, 0.14) 0%, rgba(10, 22, 42, 0.10) 55%, rgba(8, 18, 36, 0.16) 100%)"
+    """Return bulletproof iOS-Safari + Android + Desktop CSS for Option 6 v2 Midnight Celestial Christmas background."""
+    # Prefer Streamlit static serving (/app/static/...) so mobile Safari never re-parses a 485KB inline <style> tag
+    # on every 60s refresh, with seamless base64 fallback if static/ assets are unavailable.
+    static_mobile_exists = os.path.exists(os.path.join(os.path.dirname(__file__), "static", "silks_xmas_bg.jpg")) or os.path.exists("static/silks_xmas_bg.jpg")
+    static_desktop_exists = os.path.exists(os.path.join(os.path.dirname(__file__), "static", "silks_xmas_bg_desktop.jpg")) or os.path.exists("static/silks_xmas_bg_desktop.jpg")
 
-    if mobile_b64:
-        mobile_bg = (
-            f"background-image: {veil}, url(\"data:image/jpeg;base64,{mobile_b64}\"); "
-            "background-size: cover; "
-            "background-position: center center; "
-            "background-repeat: no-repeat;"
-        )
+    veil = "linear-gradient(180deg, rgba(6, 14, 30, 0.14) 0%, rgba(10, 22, 42, 0.08) 54%, rgba(8, 18, 36, 0.14) 100%)"
+    fallback_grad = "linear-gradient(180deg, #071328 0%, #0e2244 28%, #1d4272 56%, #4a7fb0 80%, #8fb9db 100%)"
+
+    if static_mobile_exists:
+        mobile_url = 'url("/app/static/silks_xmas_bg.jpg?v=xmas2")'
     else:
-        mobile_bg = "background: transparent;"
+        mobile_b64 = get_royal_bg_b64()
+        mobile_url = f'url("data:image/jpeg;base64,{mobile_b64}")' if mobile_b64 else ""
 
-    if desktop_b64:
-        desktop_bg = (
-            "@media (min-width: 769px) { "
-            ".stApp::before, [data-testid=\"stAppViewContainer\"]::before { "
-            f"background-image: {veil}, url(\"data:image/jpeg;base64,{desktop_b64}\"); "
-            "background-size: cover; "
-            "background-position: center center; "
-            "background-repeat: no-repeat; "
-            "width: 100%; "
-            "inset: 0; "
-            "left: 0; "
-            "transform: none; "
-            "-webkit-mask-image: none; "
-            "mask-image: none; "
-            "} "
-            "} "
-        )
+    if static_desktop_exists:
+        desktop_url = 'url("/app/static/silks_xmas_bg_desktop.jpg?v=xmas2")'
     else:
-        desktop_bg = ""
+        desktop_b64 = get_royal_bg_desktop_b64() or get_royal_bg_b64()
+        desktop_url = f'url("data:image/jpeg;base64,{desktop_b64}")' if desktop_b64 else mobile_url
 
+    mobile_bg_rule = (
+        f"background-image: {veil}, {mobile_url} !important; "
+        "background-size: cover !important; "
+        "background-position: center center !important; "
+        "background-repeat: no-repeat !important; "
+        if mobile_url else
+        f"background-image: {fallback_grad} !important; "
+    )
+
+    desktop_media_rule = (
+        "@media (min-width: 769px) { "
+        ".stApp { "
+        f"background-image: {veil}, {desktop_url} !important; "
+        "background-size: cover !important; "
+        "background-position: center center !important; "
+        "background-repeat: no-repeat !important; "
+        "} "
+        "} "
+        if desktop_url else ""
+    )
+
+    # IMPORTANT FOR iOS SAFARI:
+    # In Streamlit 1.53+, .stApp is already a non-scrolling 100% viewport box (overflow: hidden) while
+    # [data-testid="stMain"] is the inner scroll container (overflow-y: auto).
+    # Applying the background directly to .stApp — with ZERO position:fixed pseudo-elements, ZERO will-change:transform,
+    # and ZERO animated ::after overlays — keeps the artwork rock-solid on every iPhone/Android browser with 60fps scroll.
     return (
-        "html, body, .stApp, [data-testid=\"stAppViewContainer\"] { "
-        "background: linear-gradient(180deg, #071328 0%, #0e2244 28%, #1d4272 56%, #4a7fb0 80%, #8fb9db 100%) !important; "
+        "html, body { "
         "background-color: #071328 !important; "
         "color: #ffffff !important; "
-        "position: relative; "
-        "z-index: 0; "
         "} "
-        ".stApp::before, [data-testid=\"stAppViewContainer\"]::before { "
-        'content: ""; '
-        "position: fixed; "
-        "inset: 0; "
-        "z-index: 0; "
-        "pointer-events: none; "
-        f"{mobile_bg} "
-        "will-change: transform; "
+        ".stApp { "
+        "background-color: #071328 !important; "
+        f"{mobile_bg_rule}"
+        "color: #ffffff !important; "
         "} "
-        f"{desktop_bg}"
-        "@keyframes silksSnowDrift { "
-        "0% { background-position: 0px 0px, 0px 0px; } "
-        "100% { background-position: 90px 420px, -60px 280px; } "
+        f"{desktop_media_rule}"
+        ".stApp::before, .stApp::after, [data-testid=\"stAppViewContainer\"]::before, [data-testid=\"stAppViewContainer\"]::after { "
+        "content: none !important; display: none !important; "
         "} "
-        ".stApp::after { "
-        'content: ""; '
-        "position: fixed; "
-        "inset: 0; "
-        "z-index: 0; "
-        "pointer-events: none; "
-        "background-image: "
-        "radial-gradient(2px 2px at 18% 12%, rgba(255,255,255,0.58) 50%, transparent 100%), "
-        "radial-gradient(1.5px 1.5px at 78% 24%, rgba(253,224,71,0.45) 50%, transparent 100%), "
-        "radial-gradient(2px 2px at 42% 62%, rgba(255,255,255,0.48) 50%, transparent 100%), "
-        "radial-gradient(1.5px 1.5px at 88% 72%, rgba(255,255,255,0.52) 50%, transparent 100%), "
-        "radial-gradient(2px 2px at 12% 84%, rgba(186,230,253,0.50) 50%, transparent 100%); "
-        "background-size: 320px 320px, 240px 240px; "
-        "opacity: 0.65; "
-        "animation: silksSnowDrift 24s linear infinite; "
-        "} "
-        "@media (prefers-reduced-motion: reduce) { .stApp::after { animation: none !important; } } "
+        "[data-testid=\"stAppViewContainer\"], "
         "[data-testid=\"stAppViewContainer\"] > .main, "
         "[data-testid=\"stMain\"], "
         "[data-testid=\"stHeader\"], "
         ".block-container, "
         "[data-testid=\"stMainBlockContainer\"] { "
-        "position: relative; "
-        "z-index: 1; "
         "background: transparent !important; "
+        "background-color: transparent !important; "
+        "} "
+        "[data-testid=\"stMain\"] { "
+        "-webkit-overflow-scrolling: touch !important; "
+        "overflow-x: hidden !important; "
         "} "
         "h3 { "
         "text-shadow: 0 2px 10px rgba(0, 0, 0, 0.92), 0 0 18px rgba(0, 0, 0, 0.8) !important; "
@@ -247,7 +238,7 @@ def _enforce_vip_access_gate():
 
     _b64 = get_hero_banner_b64()
     _banner_img = (
-        f'<img src="data:image/jpeg;base64,{_b64}" alt="SILKS.AI" style="width:100%; height:auto; display:block; border-radius:12px; border:1.5px solid rgba(250,204,21,0.75); box-shadow:0 0 24px rgba(250,204,21,0.22); margin-bottom:14px;" />'
+        f'<div class="vip-gate-banner-wrap"><img src="data:image/jpeg;base64,{_b64}" alt="SILKS.AI" style="width:100%; height:auto; display:block; border-radius:12px; border:1.5px solid rgba(250,204,21,0.75); box-shadow:0 0 24px rgba(250,204,21,0.22); margin-bottom:12px;" /></div>'
         if _b64 else ""
     )
 
@@ -261,47 +252,52 @@ def _enforce_vip_access_gate():
                 display: none !important;
             }}
             .block-container, [data-testid="stMainBlockContainer"] {{
-                max-width: 460px !important;
-                padding: 1.4rem 1rem 2.5rem 1rem !important;
+                max-width: 440px !important;
+                padding: 2.2rem 1rem 2rem 1rem !important;
                 margin: 0 auto !important;
             }}
             .vip-gate-shell {{
-                background: linear-gradient(155deg, rgba(45, 7, 16, 0.96), rgba(12, 5, 11, 0.98));
-                border: 2px solid rgba(250, 204, 21, 0.85);
+                background: linear-gradient(155deg, rgba(8, 19, 40, 0.84), rgba(6, 13, 28, 0.90));
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+                border: 1.8px solid rgba(250, 204, 21, 0.82);
                 border-radius: 16px;
-                padding: 20px 18px 14px 18px;
-                box-shadow: 0 0 32px rgba(250, 204, 21, 0.2), 0 14px 36px rgba(0, 0, 0, 0.72);
+                padding: 18px 16px 14px 16px;
+                box-shadow: 0 0 28px rgba(250, 204, 21, 0.18), 0 14px 36px rgba(0, 0, 0, 0.65);
                 text-align: center;
                 margin-bottom: 12px;
             }}
             .vip-gate-title {{
                 font-family: 'Montserrat', sans-serif;
-                font-size: 1.25rem;
+                font-size: 1.16rem;
                 font-weight: 900;
-                letter-spacing: 1.4px;
+                letter-spacing: 1.2px;
                 color: #fef08a;
                 margin: 2px 0 4px 0;
             }}
             .vip-gate-sub {{
                 font-family: 'Inter', sans-serif;
-                font-size: 0.84rem;
-                color: #cbd5e1;
-                margin-bottom: 4px;
+                font-size: 0.82rem;
+                color: #e0f2fe;
+                margin-bottom: 2px;
+            }}
+            .vip-mobile-sky-window {{
+                display: none;
             }}
             /* Prevent iOS Safari auto-zoom on mobile tap (>=16px) */
             div[data-testid="stTextInput"] input {{
                 font-size: 16px !important;
                 min-height: 46px !important;
-                background: rgba(10, 14, 24, 0.95) !important;
+                background: rgba(8, 16, 34, 0.90) !important;
                 color: #ffffff !important;
-                border: 1.5px solid rgba(56, 189, 248, 0.7) !important;
+                border: 1.5px solid rgba(125, 211, 252, 0.65) !important;
                 border-radius: 10px !important;
                 padding: 10px 12px !important;
             }}
             div[data-testid="stTextInput"] label {{
-                color: #7dd3fc !important;
+                color: #bae6fd !important;
                 font-weight: 800 !important;
-                font-size: 0.82rem !important;
+                font-size: 0.80rem !important;
                 letter-spacing: 0.7px !important;
             }}
             div[data-testid="stFormSubmitButton"] button {{
@@ -317,10 +313,50 @@ def _enforce_vip_access_gate():
                 box-shadow: 0 4px 16px rgba(250, 204, 21, 0.35) !important;
             }}
             div[data-testid="stForm"] {{
-                background: rgba(16, 6, 12, 0.92) !important;
-                border: 1.5px solid rgba(56, 189, 248, 0.45) !important;
-                border-radius: 14px !important;
-                padding: 16px !important;
+                background: linear-gradient(155deg, rgba(8, 19, 40, 0.82), rgba(6, 13, 28, 0.88)) !important;
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+                border: 1.5px solid rgba(125, 211, 252, 0.50) !important;
+                border-radius: 15px !important;
+                padding: 15px !important;
+                box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55) !important;
+            }}
+            @media (max-width: 768px) {{
+                .block-container, [data-testid="stMainBlockContainer"] {{
+                    max-width: 344px !important;
+                    padding: 0.85rem 0.75rem 1.5rem 0.75rem !important;
+                }}
+                .vip-gate-banner-wrap {{
+                    display: none !important;
+                }}
+                .vip-gate-shell {{
+                    border-radius: 16px;
+                    padding: 8px 10px;
+                    margin-bottom: 0;
+                    background: rgba(7, 17, 36, 0.82);
+                    border: 1.5px solid rgba(250, 204, 21, 0.78);
+                }}
+                .vip-gate-title {{
+                    font-size: 0.72rem;
+                    letter-spacing: 0.4px;
+                    margin: 0 0 2px 0;
+                    line-height: 1.3;
+                }}
+                .vip-gate-sub {{
+                    font-size: 0.67rem;
+                    margin: 0;
+                }}
+                .vip-mobile-sky-window {{
+                    display: block;
+                    height: 192px;
+                    pointer-events: none;
+                }}
+                div[data-testid="stForm"] {{
+                    max-width: 312px !important;
+                    margin: 0 auto !important;
+                    background: rgba(7, 17, 36, 0.80) !important;
+                    border: 1.5px solid rgba(250, 204, 21, 0.65) !important;
+                }}
             }}
         </style>
         <div class="vip-gate-shell">
@@ -328,6 +364,7 @@ def _enforce_vip_access_gate():
             <div class="vip-gate-title">🎄 SILKS.AI CHRISTMAS VIP TERMINAL ❄️</div>
             <div class="vip-gate-sub">Happy Valley Christmas Special · 香港賽馬會智能預測終端</div>
         </div>
+        <div class="vip-mobile-sky-window" aria-hidden="true"></div>
         """),
         unsafe_allow_html=True,
     )
@@ -387,27 +424,40 @@ def render_hero_banner_html(overlay_data=None):
     _yt_label = "WATCH LIVE HKJC RACE BROADCAST (LIVE NOW)" if _yt_is_live else "WATCH LIVE RACE STREAM / VIDEOS (@WHR-HK)"
 
     yt_live_bar = (
-        '<div style="display:flex; justify-content:center; margin:6px 0 12px 0;">'
-        f'<a href="{_yt_href}" target="_blank" rel="noopener noreferrer" '
+        '<div style="display:flex; justify-content:center; margin:4px 0 10px 0;">'
+        f'<a href="{_yt_href}" target="_blank" rel="noopener noreferrer" class="yt-live-pill" '
         'title="Watch Live Race Broadcast on @WHR-HK YouTube (opens live stream when active, or channel videos)" '
-        'style="display:inline-flex; align-items:center; gap:9px; padding:8px 18px; min-height:40px; border-radius:999px; '
-        'background:linear-gradient(90deg, rgba(185,28,28,0.92), rgba(127,29,29,0.96)); '
+        'style="display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:8px 16px; min-height:40px; border-radius:999px; '
+        'background:linear-gradient(90deg, rgba(165,24,28,0.88), rgba(110,18,28,0.92)); '
         'border:1.5px solid rgba(250,204,21,0.78); color:#ffffff !important; text-decoration:none !important; '
-        'font-family:\'Montserrat\',\'Inter\',sans-serif; font-size:0.84rem; font-weight:900; letter-spacing:0.7px; '
-        'box-shadow:0 4px 16px rgba(220,38,38,0.38), 0 0 14px rgba(250,204,21,0.18);">'
-        '<span style="display:inline-flex; align-items:center; justify-content:center; width:22px; height:16px; border-radius:4px; background:#ff0000; color:#ffffff; font-size:0.68rem; line-height:1;">▶</span>'
-        f'<span style="color:#ffffff !important;">{_yt_label}</span>'
-        '<span style="color:#fde047 !important; font-size:0.82rem;">↗</span>'
+        'font-family:\'Montserrat\',\'Inter\',sans-serif; font-size:0.80rem; font-weight:900; letter-spacing:0.6px; '
+        'box-shadow:0 4px 16px rgba(185,28,28,0.34), 0 0 14px rgba(250,204,21,0.18);">'
+        '<span style="display:inline-flex; align-items:center; justify-content:center; width:22px; height:16px; border-radius:4px; background:#ef4444; color:#ffffff; font-size:0.68rem; line-height:1; flex-shrink:0;">▶</span>'
+        f'<span style="color:#ffffff !important; text-decoration:none !important;">{_yt_label}</span>'
+        '<span style="color:#fde047 !important; font-size:0.82rem; flex-shrink:0;">↗</span>'
         '</a></div>'
+    )
+
+    mobile_celestial_header = (
+        '<div class="mobile-celestial-hero">'
+        f'<div class="mobile-xmas-pill">🎄 SILKS.AI · {venue_line} ❄️</div>'
+        '<div class="mobile-xmas-sub">香港賽馬會智能預測終端 · CELESTIAL VIP</div>'
+        '<div class="mobile-xmas-chips">'
+        f'<span class="banner-pill-base {tone_cls}">{dot_html}{status_pill}</span>'
+        f'<span class="banner-pill-bots">{bot_pill}</span>'
+        '</div>'
+        '<div class="mobile-celestial-sky-window" aria-hidden="true"></div>'
+        '</div>'
     )
 
     if b64:
         return clean_html(f'''
-        <div class="banner-outer-hero">
+        {mobile_celestial_header}
+        <div class="banner-outer-hero desktop-hero-only">
             <div class="banner-frame-vip">
                 <img src="data:image/jpeg;base64,{b64}" alt="SILKS.AI Banner" class="banner-hero-img-vip" />
                 <div class="banner-telemetry-bar">
-                    <div class="banner-venue-chip">{venue_line}</div>
+                    <div class="banner-venue-chip">🎄 {venue_line} ❄️</div>
                     <div class="banner-pills-right">
                         <span class="banner-pill-base {tone_cls}">{dot_html}{status_pill}</span>
                         <span class="banner-pill-bots">{bot_pill}</span>
@@ -415,10 +465,10 @@ def render_hero_banner_html(overlay_data=None):
                 </div>
             </div>
         </div>
-        <div class="hero-chinese-subtitle">香港賽馬會智能預測終端</div>
+        <div class="hero-chinese-subtitle desktop-hero-only">香港賽馬會智能預測終端</div>
         {yt_live_bar}
         ''')
-    return f'<div class="hero-chinese-subtitle">香港賽馬會智能預測終端</div>{yt_live_bar}'
+    return f'{mobile_celestial_header}<div class="hero-chinese-subtitle desktop-hero-only">香港賽馬會智能預測終端</div>{yt_live_bar}'
 
 
 def render_hero_banner(overlay_data=None):
@@ -529,33 +579,41 @@ st.markdown("""
     /* Option G: Royal Powder-Blue, Crimson & Gold Chinese Silk Canvas */
     __ROYAL_SILK_BG_CSS__
 
-    /* Ensure bare Streamlit controls/captions stay razor-sharp over powder-blue top silk */
+    /* Ensure bare Streamlit controls/captions stay razor-sharp over Midnight Celestial Christmas sky */
     [data-testid="stWidgetLabel"] p {
         display: inline-block;
-        background: rgba(18, 5, 11, 0.72);
+        background: rgba(7, 17, 36, 0.78);
         padding: 3px 10px;
         border-radius: 7px;
-        border: 1px solid rgba(165, 216, 255, 0.35);
+        border: 1px solid rgba(165, 216, 255, 0.42);
         color: #e0f2fe !important;
         font-weight: 800 !important;
     }
     div[data-baseweb="select"] > div {
-        background: rgba(20, 6, 12, 0.90) !important;
-        border: 1.5px solid rgba(250, 204, 21, 0.62) !important;
+        background: rgba(7, 17, 36, 0.84) !important;
+        border: 1.5px solid rgba(250, 204, 21, 0.68) !important;
         border-radius: 10px !important;
         color: #ffffff !important;
     }
+    div[data-testid="stTextInput"] input {
+        font-size: 16px !important;
+        min-height: 44px !important;
+        background: rgba(7, 17, 36, 0.84) !important;
+        color: #ffffff !important;
+        border: 1.5px solid rgba(125, 211, 252, 0.55) !important;
+        border-radius: 10px !important;
+    }
     [data-testid="stCaptionContainer"] p {
         display: inline-block;
-        background: rgba(18, 5, 11, 0.72);
+        background: rgba(7, 17, 36, 0.78);
         padding: 4px 10px;
         border-radius: 8px;
-        border: 1px solid rgba(165, 216, 255, 0.25);
+        border: 1px solid rgba(165, 216, 255, 0.35);
         color: #e2e8f0 !important;
     }
     div.stButton > button {
-        background: linear-gradient(145deg, rgba(44, 8, 18, 0.94), rgba(14, 18, 30, 0.96)) !important;
-        border: 1.5px solid rgba(250, 204, 21, 0.72) !important;
+        background: linear-gradient(145deg, rgba(12, 29, 58, 0.88), rgba(7, 15, 32, 0.92)) !important;
+        border: 1.5px solid rgba(250, 204, 21, 0.75) !important;
         color: #fef08a !important;
         font-weight: 800 !important;
         border-radius: 10px !important;
@@ -563,6 +621,12 @@ st.markdown("""
     div.stButton > button:hover {
         border-color: #a5d8ff !important;
         box-shadow: 0 0 14px rgba(165, 216, 255, 0.35) !important;
+    }
+    .mobile-celestial-hero {
+        display: none;
+    }
+    .yt-live-pill, .yt-live-pill:hover, .yt-live-pill span {
+        text-decoration: none !important;
     }
     
     /* Center the main container in the viewport */
@@ -624,8 +688,8 @@ st.markdown("""
         justify-content: space-between;
         gap: 8px;
         padding: 10px 14px;
-        background: linear-gradient(90deg, rgba(16, 4, 9, 0.96) 0%, rgba(15, 23, 42, 0.96) 100%);
-        border-top: 1px solid rgba(250, 204, 21, 0.42);
+        background: linear-gradient(90deg, rgba(7, 17, 36, 0.92) 0%, rgba(13, 30, 58, 0.92) 100%);
+        border-top: 1px solid rgba(250, 204, 21, 0.45);
     }
 
     .banner-venue-chip {
@@ -790,9 +854,9 @@ st.markdown("""
 
     .vip-crown-card {
         position: relative;
-        background: linear-gradient(145deg, rgba(68, 10, 22, 0.96), rgba(22, 3, 9, 0.98)) !important;
+        background: linear-gradient(145deg, rgba(12, 26, 52, 0.86), rgba(7, 15, 32, 0.90)) !important;
         border: 2px solid #facc15 !important;
-        box-shadow: 0 0 22px rgba(250, 204, 21, 0.34), 0 0 38px rgba(56, 189, 248, 0.22), 0 12px 30px rgba(0, 0, 0, 0.6) !important;
+        box-shadow: 0 0 22px rgba(250, 204, 21, 0.30), 0 0 38px rgba(56, 189, 248, 0.22), 0 12px 30px rgba(0, 0, 0, 0.55) !important;
     }
     .vip-crown-card::after {
         content: "";
@@ -875,12 +939,12 @@ st.markdown("""
     }
 
     .ticket-bar-vip {
-        background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(56, 7, 18, 0.96));
-        border: 1.5px solid rgba(250, 204, 21, 0.62);
+        background: linear-gradient(135deg, rgba(9, 20, 42, 0.84), rgba(7, 15, 32, 0.88));
+        border: 1.5px solid rgba(250, 204, 21, 0.65);
         border-radius: 14px;
         padding: 14px 18px;
         margin-bottom: 12px;
-        box-shadow: 0 0 22px rgba(250, 204, 21, 0.16), 0 10px 26px rgba(0, 0, 0, 0.5);
+        box-shadow: 0 0 22px rgba(250, 204, 21, 0.16), 0 10px 26px rgba(0, 0, 0, 0.45);
     }
 
     .ticket-group {
@@ -943,12 +1007,12 @@ st.markdown("""
 
     /* Night's Top 2-3 Win Locks Spotlight (Right at the Top of Live Matrix) */
     .locks-shell {
-        background: linear-gradient(145deg, rgba(50, 7, 17, 0.97), rgba(14, 4, 10, 0.99));
-        border: 2px solid rgba(250, 204, 21, 0.88);
+        background: linear-gradient(145deg, rgba(8, 18, 38, 0.82), rgba(6, 13, 28, 0.87));
+        border: 2px solid rgba(250, 204, 21, 0.82);
         border-radius: 16px;
         padding: 16px 18px;
         margin: 6px 0 14px 0;
-        box-shadow: 0 0 28px rgba(250, 204, 21, 0.24), 0 12px 30px rgba(0, 0, 0, 0.62);
+        box-shadow: 0 0 26px rgba(250, 204, 21, 0.20), 0 12px 28px rgba(0, 0, 0, 0.55);
     }
     .locks-header {
         display: flex;
@@ -971,15 +1035,15 @@ st.markdown("""
         align-items: stretch;
     }
     .lock-card {
-        background: linear-gradient(145deg, rgba(28, 6, 14, 0.96), rgba(11, 15, 28, 0.97));
-        border: 1.5px solid rgba(56, 189, 248, 0.6);
+        background: linear-gradient(145deg, rgba(10, 22, 44, 0.84), rgba(6, 13, 26, 0.88));
+        border: 1.5px solid rgba(125, 211, 252, 0.58);
         border-radius: 13px;
         padding: 13px 14px;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
         gap: 8px;
-        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.48);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
     }
     .lock-card-primary {
         border: 1.8px solid #facc15;
@@ -1108,12 +1172,12 @@ st.markdown("""
         color: #fef08a !important;
         text-align: center;
         letter-spacing: 4.5px;
-        margin: 6px auto 20px auto;
+        margin: 6px auto 16px auto;
         padding: 6px 20px;
         width: fit-content;
         border-radius: 999px;
-        background: rgba(20, 5, 11, 0.72);
-        border: 1px solid rgba(250, 204, 21, 0.45);
+        background: rgba(7, 17, 36, 0.78);
+        border: 1px solid rgba(250, 204, 21, 0.55);
         font-weight: 800;
         text-shadow: 0 2px 10px rgba(0, 0, 0, 0.92), 0 0 14px rgba(165, 216, 255, 0.25);
     }
@@ -1121,9 +1185,61 @@ st.markdown("""
     /* Responsive adjustments for mobile and tablets */
     @media (max-width: 768px) {
         .block-container, [data-testid="stMainBlockContainer"] {
-            padding-top: 0.4rem !important;
-            padding-left: 0.6rem !important;
-            padding-right: 0.6rem !important;
+            padding-top: 0.55rem !important;
+            padding-left: 0.85rem !important;
+            padding-right: 0.85rem !important;
+        }
+        .desktop-hero-only {
+            display: none !important;
+        }
+        .mobile-celestial-hero {
+            display: flex !important;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            width: 100%;
+            margin: 0 auto 4px auto;
+        }
+        .mobile-xmas-pill {
+            display: inline-block;
+            background: rgba(7, 17, 36, 0.84);
+            border: 1.5px solid rgba(250, 204, 21, 0.82);
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-family: 'Montserrat', 'Inter', sans-serif;
+            font-size: 0.70rem;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            color: #fef08a !important;
+            text-transform: uppercase;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.55), 0 0 14px rgba(250, 204, 21, 0.22);
+            max-width: 96%;
+            line-height: 1.28;
+        }
+        .mobile-xmas-sub {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.70rem;
+            font-weight: 800;
+            letter-spacing: 1.4px;
+            color: #e0f2fe !important;
+            margin: 4px 0 5px 0;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.95);
+        }
+        .mobile-xmas-chips {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            margin-bottom: 2px;
+        }
+        .mobile-xmas-chips .banner-pill-base,
+        .mobile-xmas-chips .banner-pill-bots {
+            background: rgba(7, 17, 36, 0.82) !important;
+        }
+        .mobile-celestial-sky-window {
+            width: 100%;
+            height: 135px;
+            pointer-events: none;
         }
         .banner-frame-vip {
             border-radius: 14px !important;
@@ -1163,16 +1279,17 @@ st.markdown("""
         }
     }
     
-    /* VIP Obsidian Crimson Glass Panels with Light Blue Accents */
+    /* VIP Midnight Celestial Obsidian Glass Panels with Gold & Ice-Blue Accents */
     .tech-panel { 
         position: relative;
-        background: linear-gradient(145deg, rgba(35, 6, 11, 0.94), rgba(20, 3, 6, 0.98)) !important;
-        backdrop-filter: blur(12px);
+        background: linear-gradient(145deg, rgba(8, 19, 40, 0.82), rgba(6, 13, 28, 0.87)) !important;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
         padding: 22px; 
         border-radius: 14px;
-        border: 1.5px solid rgba(56, 189, 248, 0.4); 
+        border: 1.5px solid rgba(125, 211, 252, 0.45); 
         margin: 12px 0; 
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(56, 189, 248, 0.2);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(186, 230, 253, 0.18);
         transition: all 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
         overflow: hidden;
     }
@@ -1206,17 +1323,17 @@ st.markdown("""
     /* 3D Expanders */
     .streamlit-expanderHeader { 
         font-family: 'Montserrat', sans-serif;
-        color: #38bdf8 !important; 
+        color: #7dd3fc !important; 
         font-weight: 800;
-        border: 1.5px solid rgba(56, 189, 248, 0.45) !important;
+        border: 1.5px solid rgba(125, 211, 252, 0.45) !important;
         border-radius: 8px;
-        background: linear-gradient(145deg, #3d050a, #240206) !important;
+        background: linear-gradient(145deg, rgba(10, 24, 50, 0.88), rgba(6, 14, 30, 0.92)) !important;
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
     }
     [data-testid="stExpander"] details {
-        background: rgba(30, 4, 8, 0.75);
+        background: rgba(7, 17, 36, 0.78);
         border-radius: 8px;
-        border: 1px solid rgba(56, 189, 248, 0.3);
+        border: 1px solid rgba(125, 211, 252, 0.35);
     }
     
     /* 3D Progress Bar in Light Blue */
@@ -1229,12 +1346,13 @@ st.markdown("""
     /* Elegant Tabs */
     .stTabs [data-baseweb="tab-list"] {
         gap: 10px;
-        border-bottom: 2px solid rgba(250, 204, 21, 0.42);
-        background: rgba(18, 5, 11, 0.76);
+        border-bottom: 2px solid rgba(250, 204, 21, 0.45);
+        background: rgba(7, 17, 36, 0.80);
         backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
         padding: 5px 12px;
         border-radius: 12px;
-        border: 1px solid rgba(165, 216, 255, 0.35);
+        border: 1px solid rgba(165, 216, 255, 0.38);
     }
     .stTabs [data-baseweb="tab"] {
         font-family: 'Montserrat', sans-serif;
