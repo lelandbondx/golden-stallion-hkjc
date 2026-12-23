@@ -3,14 +3,15 @@
   "producer": "grok_rising",
   "status": "ok",
   "branch": "trial-data",
-  "run_time_hkt": "2026-12-23T09:13:10+08:00",
-  "run_time_utc": "2026-12-23T01:13:10+00:00",
-  "manifest_written_at_hkt": "2026-12-23T09:17:20+08:00",
-  "manifest_written_at_utc": "2026-12-23T01:17:20+00:00",
+  "run_time_hkt": "2026-12-24T02:01:28+08:00",
+  "run_time_utc": "2026-12-23T18:01:28+00:00",
+  "manifest_written_at_hkt": "2026-12-24T02:03:31+08:00",
+  "manifest_written_at_utc": "2026-12-23T18:03:31+00:00",
   "data_commits": [
     "a9c4d944a5dc945943fc480c1719c5085cc41db9",
     "4b8ae51394574068afc5139fbf59fcba7c10d7e6",
-    "d9858678a84bb0a0e42d466c1e0c298c7240bb53"
+    "d9858678a84bb0a0e42d466c1e0c298c7240bb53",
+    "be9c97c8666f36c8d2fe36de466ba3b00f4856f9"
   ],
   "meetings": [
     {
@@ -122,9 +123,9 @@
         "gear": 1
       },
       "direction_counts": {
+        "upgrade_candidate": 28,
         "caution": 17,
-        "neutral": 13,
-        "upgrade_candidate": 28
+        "neutral": 13
       },
       "priority_counts": {
         "high": 12,
@@ -146,13 +147,13 @@
         "medical": 14
       },
       "direction_counts": {
-        "caution": 20,
         "neutral": 23,
-        "upgrade_candidate": 29
+        "upgrade_candidate": 29,
+        "caution": 20
       },
       "priority_counts": {
-        "high": 20,
-        "normal": 52
+        "normal": 52,
+        "high": 20
       },
       "clearance_required_true": 15,
       "verified_true": 69,
@@ -171,9 +172,9 @@
         "trial": 2
       },
       "direction_counts": {
+        "upgrade_candidate": 31,
         "caution": 13,
-        "neutral": 26,
-        "upgrade_candidate": 31
+        "neutral": 26
       },
       "priority_counts": {
         "high": 15,
@@ -196,9 +197,9 @@
         "trial": 18
       },
       "direction_counts": {
+        "upgrade_candidate": 58,
         "caution": 17,
-        "neutral": 45,
-        "upgrade_candidate": 58
+        "neutral": 45
       },
       "priority_counts": {
         "high": 18,
@@ -221,13 +222,13 @@
         "trial": 41
       },
       "direction_counts": {
-        "caution": 17,
         "neutral": 72,
+        "caution": 17,
         "upgrade_candidate": 27
       },
       "priority_counts": {
-        "high": 23,
-        "normal": 93
+        "normal": 93,
+        "high": 23
       },
       "clearance_required_true": 10,
       "verified_true": 116,
@@ -246,13 +247,13 @@
         "trial": 3
       },
       "direction_counts": {
+        "upgrade_candidate": 41,
         "caution": 20,
-        "neutral": 52,
-        "upgrade_candidate": 41
+        "neutral": 52
       },
       "priority_counts": {
-        "high": 24,
-        "normal": 89
+        "normal": 89,
+        "high": 24
       },
       "clearance_required_true": 10,
       "verified_true": 113,
@@ -271,13 +272,13 @@
         "trial": 4
       },
       "direction_counts": {
-        "caution": 12,
+        "upgrade_candidate": 49,
         "neutral": 52,
-        "upgrade_candidate": 49
+        "caution": 12
       },
       "priority_counts": {
-        "high": 18,
-        "normal": 95
+        "normal": 95,
+        "high": 18
       },
       "clearance_required_true": 6,
       "verified_true": 113,
@@ -296,13 +297,13 @@
         "trial": 6
       },
       "direction_counts": {
-        "caution": 27,
+        "upgrade_candidate": 69,
         "neutral": 63,
-        "upgrade_candidate": 69
+        "caution": 27
       },
       "priority_counts": {
-        "high": 25,
-        "normal": 134
+        "normal": 134,
+        "high": 25
       },
       "clearance_required_true": 14,
       "verified_true": 159,
@@ -311,25 +312,26 @@
     {
       "meeting_date": "2026-12-23",
       "venue": "HV",
-      "rows": 138,
-      "source_record_count": 138,
+      "rows": 88,
+      "source_record_count": 88,
       "flag_type_counts": {
-        "trip_excuse": 46,
-        "medical": 9,
+        "trip_excuse": 59,
+        "medical": 12,
+        "regulatory": 5,
         "gear": 10,
-        "trial": 73
+        "trial": 2
       },
       "direction_counts": {
-        "upgrade_candidate": 59,
-        "caution": 62,
-        "neutral": 17
+        "upgrade_candidate": 44,
+        "neutral": 30,
+        "caution": 14
       },
       "priority_counts": {
-        "normal": 107,
-        "high": 31
+        "normal": 78,
+        "high": 10
       },
-      "clearance_required_true": 0,
-      "verified_true": 138,
+      "clearance_required_true": 4,
+      "verified_true": 88,
       "verified_false": 0
     }
   ],
@@ -358,8 +360,8 @@
     "2026-12-16_HV.json": 113,
     "2026-12-20_ST.csv": 159,
     "2026-12-20_ST.json": 159,
-    "2026-12-23_HV.csv": 138,
-    "2026-12-23_HV.json": 138
+    "2026-12-23_HV.csv": 88,
+    "2026-12-23_HV.json": 88
   },
   "completeness": {
     "2026-11-11_HV": {
@@ -948,12 +950,28 @@
       "row_count_matches_source": true
     },
     "2026-12-23_HV": {
-      "rows": 138,
-      "rows_with_horse_code": 138,
-      "rows_with_race_no": 138,
-      "rows_with_source_url": 138,
+      "rows": 88,
+      "rows_with_horse_code": 88,
+      "rows_with_race_no": 85,
+      "rows_with_source_url": 88,
       "missing_horse_code": [],
-      "missing_race_no": [],
+      "missing_race_no": [
+        {
+          "horse_name": "GULU GOGO",
+          "horse_code": "L377",
+          "flag_type": "regulatory"
+        },
+        {
+          "horse_name": "GOLDEN DREAM",
+          "horse_code": "K329",
+          "flag_type": "trial"
+        },
+        {
+          "horse_name": "SELF IMPROVEMENT",
+          "horse_code": "H337",
+          "flag_type": "trial"
+        }
+      ],
       "row_count_matches_source": true
     }
   },
@@ -1025,9 +1043,9 @@
       "source_record_count": 159
     },
     "2026-12-23_HV": {
-      "json": "/workspace/silks_ev_summaries/2026-12-23_HV_prerace.json",
-      "md": "/workspace/silks_ev_summaries/2026-12-23_HV_prerace.md",
-      "source_record_count": 138
+      "json": "/workspace/silks_ev_summaries/2026-12-23_HV.json",
+      "md": "/workspace/silks_ev_summaries/2026-12-23_HV.md",
+      "source_record_count": 88
     }
   },
   "files": [
@@ -1109,10 +1127,10 @@
     "2026-12-20_ST.csv": "e796d21a4176d54f1d757e90a216bf00ab0e8279660f794a0246ea4de61ce5fe",
     "2026-12-20_ST.json": "638ff61693d6dd844304a0cd6d8dbb7b74b7457d43f517c207e6bb689c2bfb34",
     "2026-12-20_ST.md": "d88fe2c31873f310bef2aef68b9a59e95acd1bed3f031025c9b216868d9c0171",
-    "schema.md": "dcb63f33857e8a027790b121080ac8ca83fc487adf8a25255928ae634f8ec854",
-    "2026-12-23_HV.csv": "2fd800edb8366146c673bb867aea69a515e59a026f042d3b4b2891345ef7c100",
-    "2026-12-23_HV.json": "aa368720f8f4b8d627efb24cd1366d9e29baa9517af7206879581869f686dd2f",
-    "2026-12-23_HV.md": "07bbb7d13006efbdd58acfc20c5e830b6ae222356852be6eb21a16f2eb6f0199"
+    "schema.md": "0767ce111286a33e01102a437ea2c2980fbf437b1e823c73a50b022629430f47",
+    "2026-12-23_HV.csv": "01bb375f28c74882692ea7cb0d4954aa367ba5e9cc9e5f63c8ac87bccd61eeac",
+    "2026-12-23_HV.json": "256484a7a93021e31a999a5b7b1173108d94c8ab5f99710832e53b153129e98c",
+    "2026-12-23_HV.md": "878c3efed5286edabbda741c79d43a89cb26a779b9c5bb12f791bab98ef1f0e6"
   },
   "size_bytes": {
     "2026-11-11_HV.csv": 11928,
@@ -1151,15 +1169,16 @@
     "2026-12-20_ST.csv": 210399,
     "2026-12-20_ST.json": 270502,
     "2026-12-20_ST.md": 27417,
-    "schema.md": 17797,
-    "2026-12-23_HV.csv": 142322,
-    "2026-12-23_HV.json": 249392,
-    "2026-12-23_HV.md": 42163
+    "schema.md": 20296,
+    "2026-12-23_HV.csv": 124973,
+    "2026-12-23_HV.json": 158118,
+    "2026-12-23_HV.md": 28307
   },
   "superseded": {
     "2026-12-06_ST": "pre-race flags (145 rows) committed at af482cc (manifest ac09dae) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-06_ST_prerace.*",
     "2026-12-09_HV": "pre-race flags (117 rows) committed at de71db6 (manifest 4723c6a) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-09_HV_prerace.*",
     "2026-12-16_HV": "pre-race flags (108 rows) committed at b5ab94b (manifest 057c652) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-16_HV_prerace.*",
-    "2026-12-20_ST": "declaration-day pre-race flags (161 rows) committed at 49773f9 (manifest 8b30b24) and race-morning rebuild (162 rows) committed at a9c4d94 (manifest d9de1b9) replaced in place by post-meeting flags (159 rows) at 4b8ae51"
+    "2026-12-20_ST": "declaration-day pre-race flags (161 rows) committed at 49773f9 (manifest 8b30b24) and race-morning rebuild (162 rows) committed at a9c4d94 (manifest d9de1b9) replaced in place by post-meeting flags (159 rows) at 4b8ae51",
+    "2026-12-23_HV": "race-morning pre-race flags (138 rows) committed at d985867 (manifest cd39e5e) replaced in place by post-meeting flags (88 rows) at be9c97c; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-23_HV_prerace.*"
   }
 }
