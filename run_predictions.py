@@ -102,6 +102,9 @@ def run():
                         "coverage_ratio": round(_matched / float(_decl), 4) if _decl else 1.0,
                     },
                 )
+                for _bf_name, _bf_info in (_bf_sum.get("folders") or {}).items():
+                    if _bf_info.get("status") == "ok" and _bf_name in ("trial_bot", "steward", "replay", "grok_rising", "grok_bot"):
+                        _record_bf_health(f"bot_feed_{_bf_name}", "ok", metrics={"matched_total": _bf_info.get("matched_total")})
     except Exception as e:
         print("Warning in merge_bot_features:", e)
 

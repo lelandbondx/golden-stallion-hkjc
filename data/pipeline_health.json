@@ -1,11 +1,11 @@
 {
-  "overall_status": "fail",
-  "updated_at": "2026-12-22T17:33:47Z",
+  "overall_status": "ok",
+  "updated_at": "2026-12-23T01:27:03Z",
   "components": {
     "scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T17:32:29Z",
-      "last_success_at": "2026-12-22T17:32:29Z",
+      "last_attempt_at": "2026-12-23T01:26:01Z",
+      "last_success_at": "2026-12-23T01:26:01Z",
       "metrics": {
         "source": "live_html_racecard",
         "feed_status": "ok",
@@ -27,8 +27,8 @@
     },
     "run_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T17:33:47Z",
-      "last_success_at": "2026-12-22T17:33:47Z",
+      "last_attempt_at": "2026-12-23T01:26:32Z",
+      "last_success_at": "2026-12-23T01:26:32Z",
       "metrics": {
         "meeting_date": "2026-12-23",
         "venue": "Happy Valley",
@@ -176,8 +176,8 @@
     },
     "frozen_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T17:33:47Z",
-      "last_success_at": "2026-12-22T17:33:47Z",
+      "last_attempt_at": "2026-12-23T01:26:32Z",
+      "last_success_at": "2026-12-23T01:26:32Z",
       "metrics": {
         "file": "frozen_predictions_20261223.json",
         "races_cached": 9
@@ -197,8 +197,8 @@
     },
     "bot_feed_coverage": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T17:33:45Z",
-      "last_success_at": "2026-12-22T17:33:45Z",
+      "last_attempt_at": "2026-12-23T01:26:29Z",
+      "last_success_at": "2026-12-23T01:26:29Z",
       "metrics": {
         "meeting_date": "2026-12-23",
         "venue": "HV",
@@ -209,13 +209,54 @@
       "error": null
     },
     "bot_feed_replay": {
-      "status": "fail",
-      "last_attempt_at": "2026-12-22T17:33:39Z",
-      "last_success_at": null,
+      "status": "ok",
+      "last_attempt_at": "2026-12-23T01:27:03Z",
+      "last_success_at": "2026-12-23T01:27:03Z",
       "metrics": {
-        "ref": "trial-data"
+        "ref": "trial-data",
+        "checksums_verified": 0
       },
-      "error": "sha256 mismatch on 2026-11-04_HV.csv: expected 0bf76f96ece1..., got 24739446f097..."
+      "error": null
+    },
+    "bot_feed_trial_bot": {
+      "status": "ok",
+      "last_attempt_at": "2026-12-23T01:27:03Z",
+      "last_success_at": "2026-12-23T01:27:03Z",
+      "metrics": {
+        "ref": "trial-data",
+        "checksums_verified": 4
+      },
+      "error": null
+    },
+    "bot_feed_steward": {
+      "status": "ok",
+      "last_attempt_at": "2026-12-23T01:27:03Z",
+      "last_success_at": "2026-12-23T01:27:03Z",
+      "metrics": {
+        "ref": "trial-data",
+        "checksums_verified": 2
+      },
+      "error": null
+    },
+    "bot_feed_grok_rising": {
+      "status": "ok",
+      "last_attempt_at": "2026-12-23T01:27:03Z",
+      "last_success_at": "2026-12-23T01:27:03Z",
+      "metrics": {
+        "ref": "trial-data",
+        "checksums_verified": 2
+      },
+      "error": null
+    },
+    "bot_feed_grok_bot": {
+      "status": "ok",
+      "last_attempt_at": "2026-12-23T01:27:03Z",
+      "last_success_at": "2026-12-23T01:27:03Z",
+      "metrics": {
+        "ref": "trial-data",
+        "checksums_verified": 0
+      },
+      "error": null
     }
   },
   "feed_status": "ok"

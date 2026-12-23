@@ -1,0 +1,25 @@
+{"component": "scraper", "status": "ok", "timestamp": "2026-12-23T00:47:03Z", "metrics": {"source": "live_html_racecard", "feed_status": "ok", "meeting_date": "2026-12-23", "meetings_count": 2, "races_count": 9}, "error": null}
+{"component": "scraper", "status": "ok", "timestamp": "2026-12-23T01:26:01Z", "metrics": {"source": "live_html_racecard", "feed_status": "ok", "meeting_date": "2026-12-23", "meetings_count": 2, "races_count": 9}, "error": null}
+{"component": "bot_feed_coverage", "status": "ok", "timestamp": "2026-12-23T01:26:29Z", "metrics": {"meeting_date": "2026-12-23", "venue": "HV", "matched": 108, "declared": 108, "coverage_ratio": 1.0}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-23T01:26:30Z", "metrics": {"file": "frozen_predictions_20261223.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-23T01:26:30Z", "metrics": {"file": "frozen_predictions_20261223.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-23T01:26:31Z", "metrics": {"file": "frozen_predictions_20261223.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-23T01:26:31Z", "metrics": {"file": "frozen_predictions_20261223.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-23T01:26:31Z", "metrics": {"file": "frozen_predictions_20261223.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-23T01:26:31Z", "metrics": {"file": "frozen_predictions_20261223.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-23T01:26:31Z", "metrics": {"file": "frozen_predictions_20261223.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-23T01:26:32Z", "metrics": {"file": "frozen_predictions_20261223.json", "races_cached": 9}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-23T01:26:32Z", "metrics": {"file": "frozen_predictions_20261223.json", "races_cached": 9}, "error": null}
+{"component": "run_predictions", "status": "ok", "timestamp": "2026-12-23T01:26:32Z", "metrics": {"meeting_date": "2026-12-23", "venue": "Happy Valley", "races_predicted": 9}, "error": null}
+{"component": "bot_feed_replay", "status": "ok", "timestamp": "2026-12-23T01:27:01Z", "metrics": {"ref": "trial-data", "checksums_verified": 29}, "error": null}
+{"component": "bot_feed_replay", "status": "ok", "timestamp": "2026-12-23T01:27:03Z", "metrics": {"ref": "trial-data", "checksums_verified": 0}, "error": null}
+{"component": "bot_feed_trial_bot", "status": "ok", "timestamp": "2026-12-23T01:27:03Z", "metrics": {"ref": "trial-data", "checksums_verified": 4}, "error": null}
+{"component": "bot_feed_steward", "status": "ok", "timestamp": "2026-12-23T01:27:03Z", "metrics": {"ref": "trial-data", "checksums_verified": 2}, "error": null}
+{"component": "bot_feed_replay", "status": "ok", "timestamp": "2026-12-23T01:27:03Z", "metrics": {"ref": "trial-data", "checksums_verified": 0}, "error": null}
+{"component": "bot_feed_grok_rising", "status": "ok", "timestamp": "2026-12-23T01:27:03Z", "metrics": {"ref": "trial-data", "checksums_verified": 2}, "error": null}
+{"component": "bot_feed_grok_bot", "status": "ok", "timestamp": "2026-12-23T01:27:03Z", "metrics": {"ref": "trial-data", "checksums_verified": 0}, "error": null}
+{"component": "bot_feed_trial_bot", "status": "ok", "timestamp": "2026-12-23T01:27:03Z", "metrics": {"ref": "trial-data", "checksums_verified": 4}, "error": null}
+{"component": "bot_feed_steward", "status": "ok", "timestamp": "2026-12-23T01:27:03Z", "metrics": {"ref": "trial-data", "checksums_verified": 2}, "error": null}
+{"component": "bot_feed_replay", "status": "ok", "timestamp": "2026-12-23T01:27:03Z", "metrics": {"ref": "trial-data", "checksums_verified": 0}, "error": null}
+{"component": "bot_feed_grok_rising", "status": "ok", "timestamp": "2026-12-23T01:27:03Z", "metrics": {"ref": "trial-data", "checksums_verified": 2}, "error": null}
+{"component": "bot_feed_grok_bot", "status": "ok", "timestamp": "2026-12-23T01:27:03Z", "metrics": {"ref": "trial-data", "checksums_verified": 0}, "error": null}
