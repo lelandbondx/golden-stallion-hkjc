@@ -1,0 +1,1040 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "venue": "Sha Tin",
+  "venue_code": "ST",
+  "going": "GOOD",
+  "course": "C+3",
+  "weather": "Official HKJC Dividends Verified",
+  "status": "CLOSED",
+  "final_race_post_hkt": "2026-12-20T17:50:00+08:00",
+  "races_meta": [
+    {
+      "race_no": 1,
+      "time": "2026-12-20T12:30:00+08:00",
+      "class_dist": "Class 4 - 1400m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 2,
+      "time": "2026-12-20T13:00:00+08:00",
+      "class_dist": "Class 5 - 1600m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 3,
+      "time": "2026-12-20T13:30:00+08:00",
+      "class_dist": "Class 4 - 1000m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 4,
+      "time": "2026-12-20T14:05:00+08:00",
+      "class_dist": "Class 5 - 1200m",
+      "track": "ALL WEATHER TRACK",
+      "course": "ALL WEATHER TRACK",
+      "going": "SEALED"
+    },
+    {
+      "race_no": 5,
+      "time": "2026-12-20T14:35:00+08:00",
+      "class_dist": "Class 3 - 1200m",
+      "track": "ALL WEATHER TRACK",
+      "course": "ALL WEATHER TRACK",
+      "going": "SEALED"
+    },
+    {
+      "race_no": 6,
+      "time": "2026-12-20T15:05:00+08:00",
+      "class_dist": "Class 4 - 1400m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 7,
+      "time": "2026-12-20T15:40:00+08:00",
+      "class_dist": "Class 4 - 1600m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 8,
+      "time": "2026-12-20T16:10:00+08:00",
+      "class_dist": "Class 3 - 1400m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 9,
+      "time": "2026-12-20T16:40:00+08:00",
+      "class_dist": "Class 3 - 1400m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 10,
+      "time": "2026-12-20T17:15:00+08:00",
+      "class_dist": "Class 2 - 1200m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    },
+    {
+      "race_no": 11,
+      "time": "2026-12-20T17:50:00+08:00",
+      "class_dist": "Class 3 - 1600m",
+      "track": "TURF",
+      "course": "C+3",
+      "going": "GOOD"
+    }
+  ],
+  "summary": {
+    "total_races": 11,
+    "winners_captured": 7,
+    "pick1_wins": 1,
+    "pick1_places": 4,
+    "q4_hits": 2,
+    "trio5_hits": 3,
+    "tierce5_hits": 3,
+    "f4_hits": 1,
+    "quartet5_hits": 1,
+    "strike_rate_pct": 63.6,
+    "p1_place_rate_pct": 36.4,
+    "core_staked": 4950,
+    "core_returned": 6878.5,
+    "core_profit": 1928.5,
+    "core_roi_pct": 39.0,
+    "headline_bombs_val": "👑 741.6x Quartet &amp; 541.7x Tierce",
+    "headline_bombs_sub": "3 Full 1–2–3 Sweeps (R6, R8 77/1, R9)",
+    "q_roi_sub": "+183.0% Trio · +72.5% Tierce · +58.1% Full Exotics",
+    "victory_bombs_html": "R6 Quartet <b>741.6x</b> &middot; R8 Tierce (77/1 Sleeper) <b>541.7x</b> &middot; R9 Tierce <b>360.9x</b> &middot; R6 Tierce <b>236.0x</b> &middot; R8 Trio <b>230.8x</b> &middot; R8 QPL <b>108.9x</b>",
+    "pools": [
+      {
+        "name": "Trio Box (Top 5)",
+        "hits": "3/11",
+        "staked": 1100,
+        "returned": 3113.0,
+        "profit": 2013.0,
+        "roi_pct": 183.0
+      },
+      {
+        "name": "Tierce Box (Top 1–5)",
+        "hits": "3/11",
+        "staked": 6600,
+        "returned": 11386.0,
+        "profit": 4786.0,
+        "roi_pct": 72.5
+      },
+      {
+        "name": "Dual-Stake Win (P1 + P5)",
+        "hits": "3/11",
+        "staked": 220,
+        "returned": 248.0,
+        "profit": 28.0,
+        "roi_pct": 12.7
+      },
+      {
+        "name": "Forecast Box (Top 1–5)",
+        "hits": "5/11",
+        "staked": 2200,
+        "returned": 2427.0,
+        "profit": 227.0,
+        "roi_pct": 10.3
+      },
+      {
+        "name": "Quinella Box (Top 1–5)",
+        "hits": "5/11",
+        "staked": 1100,
+        "returned": 1116.5,
+        "profit": 16.5,
+        "roi_pct": 1.5
+      },
+      {
+        "name": "Full Exotics + Tierce (Top 5)",
+        "hits": "11/11",
+        "staked": 11550,
+        "returned": 18264.5,
+        "profit": 6714.5,
+        "roi_pct": 58.1
+      }
+    ]
+  },
+  "races": {
+    "1": {
+      "race_no": 1,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 1,
+          "name": "SECRET HEDGE",
+          "code": "L438",
+          "odds": "7.8",
+          "pick_rank": 1
+        },
+        {
+          "pla": 2,
+          "no": 6,
+          "name": "I WIN I WIN",
+          "code": "L388",
+          "odds": "1.4",
+          "pick_rank": 2
+        },
+        {
+          "pla": 3,
+          "no": 11,
+          "name": "QUANTUM WUKONG",
+          "code": "L393",
+          "odds": "18",
+          "pick_rank": null
+        },
+        {
+          "pla": 4,
+          "no": 12,
+          "name": "CHANCHENG SPARKLE",
+          "code": "L051",
+          "odds": "33",
+          "pick_rank": null
+        }
+      ],
+      "dividends": {
+        "win": 78.5,
+        "place": [
+          {
+            "no": 1,
+            "div": 17.5
+          },
+          {
+            "no": 6,
+            "div": 11.0
+          },
+          {
+            "no": 11,
+            "div": 33.5
+          }
+        ],
+        "quinella": 43.0,
+        "forecast": 168.0,
+        "trio": 225.0,
+        "tierce": 1449.0,
+        "first4": 488.0,
+        "quartet": 11689.0,
+        "double": {}
+      },
+      "hits": {
+        "winner_pick_rank": 1,
+        "p1_place": true,
+        "q4_hit": true,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "WIN #1 (Pick 1)",
+          "div": 78.5
+        },
+        {
+          "label": "QUINELLA (1-6)",
+          "div": 43.0
+        },
+        {
+          "label": "FORECAST (1➔6)",
+          "div": 168.0
+        }
+      ]
+    },
+    "2": {
+      "race_no": 2,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 10,
+          "name": "FLYING SNIPER",
+          "code": "L270",
+          "odds": "26",
+          "pick_rank": null
+        },
+        {
+          "pla": 2,
+          "no": 13,
+          "name": "SOARING BRONCO",
+          "code": "J162",
+          "odds": "4.4",
+          "pick_rank": null
+        },
+        {
+          "pla": 3,
+          "no": 7,
+          "name": "AMAZING DUCK",
+          "code": "H392",
+          "odds": "15",
+          "pick_rank": 1
+        },
+        {
+          "pla": 4,
+          "no": 6,
+          "name": "WORD OF KINDNESS",
+          "code": "K569",
+          "odds": "94",
+          "pick_rank": null
+        }
+      ],
+      "dividends": {
+        "win": 264.5,
+        "place": [
+          {
+            "no": 10,
+            "div": 58.5
+          },
+          {
+            "no": 13,
+            "div": 18.5
+          },
+          {
+            "no": 7,
+            "div": 44.5
+          }
+        ],
+        "quinella": 512.5,
+        "forecast": 1621.0,
+        "trio": 2510.0,
+        "tierce": 21567.0,
+        "first4": 56324.0,
+        "quartet": 1571959.0,
+        "double": {}
+      },
+      "hits": {
+        "winner_pick_rank": null,
+        "p1_place": true,
+        "q4_hit": false,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": []
+    },
+    "3": {
+      "race_no": 3,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 14,
+          "name": "ZOUPER FELLOW",
+          "code": "K284",
+          "odds": "7.2",
+          "pick_rank": 5
+        },
+        {
+          "pla": 2,
+          "no": 4,
+          "name": "FLOWING RICHES",
+          "code": "K293",
+          "odds": "4.3",
+          "pick_rank": 2
+        },
+        {
+          "pla": 3,
+          "no": 8,
+          "name": "MASTERHORSEMAN",
+          "code": "L253",
+          "odds": "35",
+          "pick_rank": null
+        },
+        {
+          "pla": 4,
+          "no": 5,
+          "name": "ALOHA DRAGON",
+          "code": "M073",
+          "odds": "42",
+          "pick_rank": null
+        }
+      ],
+      "dividends": {
+        "win": 72.5,
+        "place": [
+          {
+            "no": 14,
+            "div": 22.0
+          },
+          {
+            "no": 4,
+            "div": 16.5
+          },
+          {
+            "no": 8,
+            "div": 74.0
+          }
+        ],
+        "quinella": 130.0,
+        "forecast": 303.0,
+        "trio": 774.0,
+        "tierce": 4823.0,
+        "first4": 3774.0,
+        "quartet": 64000.0,
+        "double": {}
+      },
+      "hits": {
+        "winner_pick_rank": 5,
+        "p1_place": false,
+        "q4_hit": false,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "WIN #14 (Pick 5)",
+          "div": 72.5
+        },
+        {
+          "label": "QUINELLA (14-4)",
+          "div": 130.0
+        },
+        {
+          "label": "FORECAST (14➔4)",
+          "div": 303.0
+        }
+      ]
+    },
+    "4": {
+      "race_no": 4,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 10,
+          "name": "VIVA CHALEUR",
+          "code": "G368",
+          "odds": "9.6",
+          "pick_rank": null
+        },
+        {
+          "pla": 2,
+          "no": 4,
+          "name": "LIGHTNING ACE",
+          "code": "L136",
+          "odds": "16",
+          "pick_rank": 4
+        },
+        {
+          "pla": 3,
+          "no": 9,
+          "name": "WAVE GARDEN",
+          "code": "K209",
+          "odds": "6.9",
+          "pick_rank": 3
+        },
+        {
+          "pla": 4,
+          "no": 5,
+          "name": "SUPER DRAGON",
+          "code": "K389",
+          "odds": "7.2",
+          "pick_rank": 2
+        }
+      ],
+      "dividends": {
+        "win": 96.0,
+        "place": [
+          {
+            "no": 10,
+            "div": 27.0
+          },
+          {
+            "no": 4,
+            "div": 36.5
+          },
+          {
+            "no": 9,
+            "div": 21.0
+          }
+        ],
+        "quinella": 647.0,
+        "forecast": 1349.0,
+        "trio": 1312.0,
+        "tierce": 8704.0,
+        "first4": 1737.0,
+        "quartet": 47343.0,
+        "double": {}
+      },
+      "hits": {
+        "winner_pick_rank": null,
+        "p1_place": false,
+        "q4_hit": false,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": []
+    },
+    "5": {
+      "race_no": 5,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 3,
+          "name": "KEMPES",
+          "code": "J265",
+          "odds": "5.8",
+          "pick_rank": 2
+        },
+        {
+          "pla": 2,
+          "no": 5,
+          "name": "DO YOU JUST",
+          "code": "L094",
+          "odds": "14",
+          "pick_rank": null
+        },
+        {
+          "pla": 3,
+          "no": 1,
+          "name": "CHILL BUDDY",
+          "code": "K469",
+          "odds": "12",
+          "pick_rank": 5
+        },
+        {
+          "pla": 4,
+          "no": 7,
+          "name": "SKY CAP",
+          "code": "K125",
+          "odds": "30",
+          "pick_rank": 3
+        }
+      ],
+      "dividends": {
+        "win": 58.5,
+        "place": [
+          {
+            "no": 3,
+            "div": 18.0
+          },
+          {
+            "no": 5,
+            "div": 43.0
+          },
+          {
+            "no": 1,
+            "div": 36.0
+          }
+        ],
+        "quinella": 416.0,
+        "forecast": 793.0,
+        "trio": 1020.0,
+        "tierce": 4252.0,
+        "first4": 3256.0,
+        "quartet": 64018.0,
+        "double": {}
+      },
+      "hits": {
+        "winner_pick_rank": 2,
+        "p1_place": false,
+        "q4_hit": false,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "WIN #3 (Pick 2)",
+          "div": 58.5
+        }
+      ]
+    },
+    "6": {
+      "race_no": 6,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 11,
+          "name": "PEGASUS ELITE",
+          "code": "L440",
+          "odds": "9.7",
+          "pick_rank": 5
+        },
+        {
+          "pla": 2,
+          "no": 7,
+          "name": "BREAK HEAVEN",
+          "code": "L342",
+          "odds": "5.8",
+          "pick_rank": 4
+        },
+        {
+          "pla": 3,
+          "no": 10,
+          "name": "NOT USUAL DOUBLE",
+          "code": "L464",
+          "odds": "4.9",
+          "pick_rank": 2
+        },
+        {
+          "pla": 4,
+          "no": 3,
+          "name": "GLORY PATCH",
+          "code": "L534",
+          "odds": "3.2",
+          "pick_rank": 1
+        }
+      ],
+      "dividends": {
+        "win": 97.0,
+        "place": [
+          {
+            "no": 11,
+            "div": 26.0
+          },
+          {
+            "no": 7,
+            "div": 23.5
+          },
+          {
+            "no": 10,
+            "div": 17.0
+          }
+        ],
+        "quinella": 319.5,
+        "forecast": 783.0,
+        "trio": 335.0,
+        "tierce": 2360.0,
+        "first4": 222.0,
+        "quartet": 7416.0,
+        "double": {}
+      },
+      "hits": {
+        "winner_pick_rank": 5,
+        "p1_place": false,
+        "q4_hit": false,
+        "trio5_hit": true,
+        "f4_5_hit": true
+      },
+      "cashed_badges": [
+        {
+          "label": "WIN #11 (Pick 5)",
+          "div": 97.0
+        },
+        {
+          "label": "QUINELLA (11-7)",
+          "div": 319.5
+        },
+        {
+          "label": "FORECAST (11➔7)",
+          "div": 783.0
+        },
+        {
+          "label": "TRIO SWEEP",
+          "div": 335.0
+        },
+        {
+          "label": "TIERCE SWEEP",
+          "div": 2360.0
+        },
+        {
+          "label": "FIRST 4 SWEEP",
+          "div": 222.0
+        },
+        {
+          "label": "QUARTET SWEEP",
+          "div": 7416.0
+        }
+      ]
+    },
+    "7": {
+      "race_no": 7,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 14,
+          "name": "LUCKY TOGETHER",
+          "code": "L079",
+          "odds": "26",
+          "pick_rank": null
+        },
+        {
+          "pla": 2,
+          "no": 6,
+          "name": "GORGEOUS VICTORY",
+          "code": "L087",
+          "odds": "5.5",
+          "pick_rank": 4
+        },
+        {
+          "pla": 3,
+          "no": 2,
+          "name": "SHANNON GLOW",
+          "code": "L445",
+          "odds": "2.8",
+          "pick_rank": 2
+        },
+        {
+          "pla": 4,
+          "no": 7,
+          "name": "CAVA PIONEER",
+          "code": "L359",
+          "odds": "10",
+          "pick_rank": null
+        }
+      ],
+      "dividends": {
+        "win": 260.5,
+        "place": [
+          {
+            "no": 14,
+            "div": 60.5
+          },
+          {
+            "no": 6,
+            "div": 19.0
+          },
+          {
+            "no": 2,
+            "div": 15.0
+          }
+        ],
+        "quinella": 638.0,
+        "forecast": 1953.0,
+        "trio": 552.0,
+        "tierce": 7868.0,
+        "first4": 2133.0,
+        "quartet": 56208.0,
+        "double": {}
+      },
+      "hits": {
+        "winner_pick_rank": null,
+        "p1_place": false,
+        "q4_hit": false,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": []
+    },
+    "8": {
+      "race_no": 8,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 3,
+          "name": "FIT FOR BEAUTY",
+          "code": "K489",
+          "odds": "2.2",
+          "pick_rank": 2
+        },
+        {
+          "pla": 2,
+          "no": 5,
+          "name": "BROWNNEEDSFURTHER",
+          "code": "K325",
+          "odds": "12",
+          "pick_rank": 3
+        },
+        {
+          "pla": 3,
+          "no": 14,
+          "name": "STAY COSMIC",
+          "code": "L372",
+          "odds": "77",
+          "pick_rank": 5
+        },
+        {
+          "pla": 4,
+          "no": 13,
+          "name": "IT IS YOU",
+          "code": "L338",
+          "odds": "9.7",
+          "pick_rank": null
+        }
+      ],
+      "dividends": {
+        "win": 22.5,
+        "place": [
+          {
+            "no": 3,
+            "div": 13.5
+          },
+          {
+            "no": 5,
+            "div": 38.5
+          },
+          {
+            "no": 14,
+            "div": 142.5
+          }
+        ],
+        "quinella": 145.5,
+        "forecast": 194.0,
+        "trio": 2308.0,
+        "tierce": 5417.0,
+        "first4": 4769.0,
+        "quartet": 52800.0,
+        "double": {}
+      },
+      "hits": {
+        "winner_pick_rank": 2,
+        "p1_place": false,
+        "q4_hit": true,
+        "trio5_hit": true,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "WIN #3 (Pick 2)",
+          "div": 22.5
+        },
+        {
+          "label": "QUINELLA (3-5)",
+          "div": 145.5
+        },
+        {
+          "label": "FORECAST (3➔5)",
+          "div": 194.0
+        },
+        {
+          "label": "TRIO SWEEP",
+          "div": 2308.0
+        },
+        {
+          "label": "TIERCE SWEEP",
+          "div": 5417.0
+        }
+      ]
+    },
+    "9": {
+      "race_no": 9,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 5,
+          "name": "HONG KONG SPIRIT",
+          "code": "M157",
+          "odds": "6.2",
+          "pick_rank": 2
+        },
+        {
+          "pla": 2,
+          "no": 6,
+          "name": "MEGA CAPTAIN",
+          "code": "L287",
+          "odds": "15",
+          "pick_rank": 5
+        },
+        {
+          "pla": 3,
+          "no": 2,
+          "name": "YOUNG ARCHER",
+          "code": "L478",
+          "odds": "3.4",
+          "pick_rank": 1
+        },
+        {
+          "pla": 4,
+          "no": 14,
+          "name": "SILK MASTER",
+          "code": "L521",
+          "odds": "15",
+          "pick_rank": null
+        }
+      ],
+      "dividends": {
+        "win": 62.5,
+        "place": [
+          {
+            "no": 5,
+            "div": 18.5
+          },
+          {
+            "no": 6,
+            "div": 38.0
+          },
+          {
+            "no": 2,
+            "div": 13.5
+          }
+        ],
+        "quinella": 478.5,
+        "forecast": 979.0,
+        "trio": 470.0,
+        "tierce": 3609.0,
+        "first4": 1268.0,
+        "quartet": 28299.0,
+        "double": {}
+      },
+      "hits": {
+        "winner_pick_rank": 2,
+        "p1_place": true,
+        "q4_hit": false,
+        "trio5_hit": true,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "WIN #5 (Pick 2)",
+          "div": 62.5
+        },
+        {
+          "label": "QUINELLA (5-6)",
+          "div": 478.5
+        },
+        {
+          "label": "FORECAST (5➔6)",
+          "div": 979.0
+        },
+        {
+          "label": "TRIO SWEEP",
+          "div": 470.0
+        },
+        {
+          "label": "TIERCE SWEEP",
+          "div": 3609.0
+        }
+      ]
+    },
+    "10": {
+      "race_no": 10,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 12,
+          "name": "CROSSBORDERPEGASUS",
+          "code": "K008",
+          "odds": "2.5",
+          "pick_rank": null
+        },
+        {
+          "pla": 2,
+          "no": 7,
+          "name": "MEGASTAR HEART",
+          "code": "L056",
+          "odds": "3",
+          "pick_rank": 1
+        },
+        {
+          "pla": 3,
+          "no": 5,
+          "name": "JOHANNES BRAHMS",
+          "code": "K014",
+          "odds": "15",
+          "pick_rank": 3
+        },
+        {
+          "pla": 4,
+          "no": 3,
+          "name": "TURQUOISE VELOCITY",
+          "code": "K533",
+          "odds": "10",
+          "pick_rank": 4
+        }
+      ],
+      "dividends": {
+        "win": 25.5,
+        "place": [
+          {
+            "no": 12,
+            "div": 13.0
+          },
+          {
+            "no": 7,
+            "div": 11.5
+          },
+          {
+            "no": 5,
+            "div": 33.0
+          }
+        ],
+        "quinella": 36.0,
+        "forecast": 66.0,
+        "trio": 172.0,
+        "tierce": 551.0,
+        "first4": 251.0,
+        "quartet": 3054.0,
+        "double": {}
+      },
+      "hits": {
+        "winner_pick_rank": null,
+        "p1_place": true,
+        "q4_hit": false,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": []
+    },
+    "11": {
+      "race_no": 11,
+      "top4_actual": [
+        {
+          "pla": 1,
+          "no": 3,
+          "name": "MR INCREDIBLE",
+          "code": "L232",
+          "odds": "5",
+          "pick_rank": 3
+        },
+        {
+          "pla": 2,
+          "no": 8,
+          "name": "ENDUED",
+          "code": "K033",
+          "odds": "11",
+          "pick_rank": null
+        },
+        {
+          "pla": 3,
+          "no": 14,
+          "name": "EMBRACE ABERDEEN",
+          "code": "L020",
+          "odds": "11",
+          "pick_rank": null
+        },
+        {
+          "pla": 4,
+          "no": 2,
+          "name": "MIGHTY MASTS",
+          "code": "L153",
+          "odds": "12",
+          "pick_rank": 4
+        }
+      ],
+      "dividends": {
+        "win": 50.5,
+        "place": [
+          {
+            "no": 3,
+            "div": 19.5
+          },
+          {
+            "no": 8,
+            "div": 35.0
+          },
+          {
+            "no": 14,
+            "div": 32.0
+          }
+        ],
+        "quinella": 346.0,
+        "forecast": 518.0,
+        "trio": 886.0,
+        "tierce": 5098.0,
+        "first4": 2017.0,
+        "quartet": 42478.0,
+        "double": {}
+      },
+      "hits": {
+        "winner_pick_rank": 3,
+        "p1_place": false,
+        "q4_hit": false,
+        "trio5_hit": false,
+        "f4_5_hit": false
+      },
+      "cashed_badges": [
+        {
+          "label": "WIN #3 (Pick 3)",
+          "div": 50.5
+        }
+      ]
+    }
+  }
+}
