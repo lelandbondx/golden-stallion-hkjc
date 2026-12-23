@@ -4,8 +4,8 @@
   "meeting_date": "2026-12-23",
   "venue": "HV",
   "venue_name": "Happy Valley",
-  "retrieved_at_hkt": "2026-12-23T11:07:11+08:00",
-  "retrieved_at_utc": "2026-12-23T03:07:11Z",
+  "retrieved_at_hkt": "2026-12-23T17:19:41+08:00",
+  "retrieved_at_utc": "2026-12-23T09:19:41Z",
   "hkjc_track": {
     "surface": "TURF",
     "course": "C+3",
@@ -31,15 +31,15 @@
   "hko_weather": {
     "station": "Happy Valley",
     "temp_c": 22.0,
-    "humidity_pct": 73.0,
+    "humidity_pct": 66.0,
     "rain_mm_last_1h": 0.0,
     "rain_mm_24h": null,
-    "wind_dir": "East to northeast force 4, force 5 at first, occasionally force 6 offshore and on high ground.",
+    "wind_dir": null,
     "wind_kmh": null,
     "active_warnings": [],
-    "rain_risk_level": "LOW",
+    "rain_risk_level": "NONE",
     "downgrade_risk_flag": false,
-    "forecast_through_last_race": "HKO local forecast (2026-12-23T10:45:00+08:00): Mainly fine. Warm during the day. Moderate east to northeasterly winds, fresh at first, occasionally strong offshore and on high ground. 9-day forecast for 2026-12-23: Mainly fine. Wind: East to northeast force 4, force 5 at first, occasionally force 6 offshore and on high ground. Probability of Significant Rain (PSR): Low. Active warnings: none."
+    "forecast_through_last_race": "HKO local forecast (2026-12-23T16:45:00+08:00): Mainly fine. Cloudy periods in the morning and at night. The minimum temperature tomorrow morning will be about 19 degrees in the urban areas, and a couple of degrees lower in the New Territories. The maximum temperature will be around 23 degrees during the day. Moderate east to northeasterly winds. HKO 9-day forecast (issued 2026-12-23T16:30:00+08:00) no longer lists 2026-12-23 (it starts from 2026-12-24), so no PSR or 9-day wind for today is published. Active warnings: none."
   },
   "sources": [
     "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/23&Racecourse=HV&RaceNo=1",
@@ -65,12 +65,14 @@
     "Penetrometer: 2.72, reading as of 2026-12-23T08:00:00+08:00, from HKJC Weather and Track Condition meeting data (HKJC public GraphQL commonMeetings.penetrometerReadings).",
     "GoingStick: not published by HKJC; set to null. Clegg Hammer: no hammer readings listed by HKJC for this meeting; set to null. Irrigation/watering amount and going changes: not published on the HKJC pages fetched; set to null.",
     "Per-race card from HKJC racecard (HKT): R1 18:40 Turf \"C+3\" Course going GOOD; R2 19:10 Turf \"C+3\" Course going GOOD; R3 19:40 Turf \"C+3\" Course going GOOD; R4 20:10 Turf \"C+3\" Course going GOOD; R5 20:40 Turf \"C+3\" Course going GOOD; R6 21:10 Turf \"C+3\" Course going GOOD; R7 21:45 Turf \"C+3\" Course going GOOD; R8 22:15 Turf \"C+3\" Course going GOOD; R9 22:50 Turf \"C+3\" Course going GOOD.",
-    "Relative humidity is HKO's Hong Kong Observatory reading (2026-12-23T11:00:00+08:00); HKO publishes no Happy Valley-specific humidity.",
-    "rain_mm_last_1h = HKO hourlyRainfall AWS Happy Valley (RF027), obsTime 2026-12-23T10:45:00+08:00.",
+    "Relative humidity is HKO's Hong Kong Observatory reading (2026-12-23T17:00:00+08:00); HKO publishes no Happy Valley-specific humidity.",
+    "rain_mm_last_1h = HKO hourlyRainfall AWS Happy Valley (RF027), obsTime 2026-12-23T17:00:00+08:00.",
     "rain_mm_24h: HKO open data (rhrread/hourlyRainfall) publishes no past-24h rainfall total for this station; set to null.",
-    "rain_risk_level=LOW, downgrade_risk_flag=false derived from: HKO PSR 'Low' for 2026-12-23, active warnings, forecast text, and last-hour rain (0 warnings, 0.0 mm). Rule: HIGH if rainstorm/thunderstorm/TC warning or PSR>=Medium High; MODERATE if PSR Medium or showers/heavy rain wording or >=2 mm/h; LOW if PSR Low/Medium Low or rain-patch wording; else NONE. Flag true for MODERATE/HIGH.",
+    "rain_risk_level=NONE, downgrade_risk_flag=false derived from: HKO PSR not published for 2026-12-23 (9-day forecast now starts 2026-12-24), active warnings, forecast text, and last-hour rain (0 warnings, 0.0 mm). Rule: HIGH if rainstorm/thunderstorm/TC warning or PSR>=Medium High; MODERATE if PSR Medium or showers/heavy rain wording or >=2 mm/h; LOW if PSR Low/Medium Low or rain-patch wording; else NONE. Flag true for MODERATE/HIGH.",
     "wind_kmh null: HKO publishes forecast wind as Beaufort force text, not numeric km/h; wind_dir is the HKO 9-day forecast wind text.",
     "HKJC starter list (declared starters PDF) header: '23 | 12 | 2026 Wednesday \u661f\u671f\u4e09 Turf (\"C+3\" Course - Worked Back)'; 'Data as at: 11:30 on 22 Dec 2026'. The starter list shows no going for this meeting.",
-    "Last race on HKJC racecard: race 9 at 22:50 HKT."
+    "Last race on HKJC racecard: race 9 at 22:50 HKT.",
+    "T-90 check (17:10 HKT run): official going GOOD for races 1-9 on the HKJC racecard and in HKJC Weather and Track Condition meeting data, unchanged from the 07:00 and 11:00 HKT runs (GOOD); going_changed_from left null because no going change since the morning. Course \"C+3\" unchanged. Penetrometer 2.72 (reading as of 2026-12-23T08:00 HKT) unchanged since the 11:00 run. HKJC Changes page for 2026-12-23 lists no changes for races 1-9.",
+    "wind_dir null: HKO 9-day forecast entry for today is no longer published; HKO local forecast wind text: Moderate east to northeasterly winds."
   ]
 }
