@@ -1333,21 +1333,30 @@ def run():
                         - pd.to_numeric(df_runners['implied_prob'], errors='coerce').fillna(0.0)
                     )
 
-        # Date-scoped manual lock (2026-12-20 ST): Ronan's overrides on Races 2, 5, 6, 7, 10 (keep R1, R3, R4, R8, R9, R11)
-        _RONAN_20261220_ST_OVERRIDES = {
-            2: [7, 1, 11, 4, 8],
-            5: [6, 3, 7, 2, 1],
-            6: [3, 10, 5, 7, 11],
-            7: [10, 2, 5, 6, 3],
-            10: [7, 9, 5, 3, 11],
+        # Date-scoped manual locks (keep historical meeting overrides isolated by date + venue)
+        _DATE_SCOPED_OVERRIDES = {
+            ('2026-12-20', 'SHA TIN'): {
+                2: [7, 1, 11, 4, 8],
+                5: [6, 3, 7, 2, 1],
+                6: [3, 10, 5, 7, 11],
+                7: [10, 2, 5, 6, 3],
+                10: [7, 9, 5, 3, 11],
+            },
+            ('2026-12-23', 'HAPPY VALLEY'): {
+                1: [9, 1, 6, 8, 7],
+                6: [3, 9, 5, 2, 7],
+            },
         }
         _rno_cur = int(race.get('race_no') or 0)
-        if (
-            str(meeting.get('date') or '') == '2026-12-20'
-            and 'SHA TIN' in str(meeting.get('venue') or '').upper()
-            and _rno_cur in _RONAN_20261220_ST_OVERRIDES
-        ):
-            _desired_nos = _RONAN_20261220_ST_OVERRIDES[_rno_cur]
+        _m_date_cur = str(meeting.get('date') or '')
+        _m_venue_u = str(meeting.get('venue') or '').upper()
+        _matched_overrides = None
+        for (_ov_d, _ov_v), _ov_map in _DATE_SCOPED_OVERRIDES.items():
+            if _m_date_cur == _ov_d and _ov_v in _m_venue_u:
+                _matched_overrides = _ov_map
+                break
+        if _matched_overrides and _rno_cur in _matched_overrides:
+            _desired_nos = _matched_overrides[_rno_cur]
             _no_s = pd.to_numeric(df_runners['no'], errors='coerce').fillna(-1).astype(int)
             _ordered_idxs = [df_runners[_no_s == n].index[0] for n in _desired_nos if (_no_s == n).any()]
             if len(_ordered_idxs) == 5:
