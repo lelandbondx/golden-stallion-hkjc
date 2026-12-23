@@ -3,8 +3,8 @@
  "feed": "data/replay",
  "branch": "trial-data",
  "schema_version": 2,
- "run_time_hkt": "2026-12-20T19:48:00+08:00",
- "run_time_utc": "2026-12-20T11:48:00Z",
+ "run_time_hkt": "2026-12-23T08:56:07+08:00",
+ "run_time_utc": "2026-12-23T00:56:07Z",
  "meetings": [
   {
    "date": "2026-11-04",
@@ -12,14 +12,16 @@
    "venue_name": "Happy Valley",
    "csv": "2026-11-04_HV.csv",
    "json": "2026-11-04_HV.json",
-   "row_count": 2,
+   "row_count": 4,
    "races_reviewed": [
+    3,
     5,
-    6
+    6,
+    8
    ],
-   "generated_at": "2026-12-18T11:41:12+08:00",
+   "generated_at": "2026-12-21T16:33:31+08:00",
    "source_fetched_at": null,
-   "note": "Targeted pre-race backfill (2 runners for 2026-12-20 ST card: R5 CORNERSTONE K519, R6 SIGHT GENIUS L490)."
+   "note": "Targeted pre-race backfill (4 runners: R5 CORNERSTONE K519, R6 SIGHT GENIUS L490 for 2026-12-20 ST; R3 MEGA AWESOME L323, R8 LIVE WIRE L142 for 2026-12-23 HV)."
   },
   {
    "date": "2026-11-08",
@@ -38,10 +40,10 @@
     10,
     11
    ],
-   "row_count": 111,
+   "row_count": 112,
    "csv": "2026-11-08_ST.csv",
    "json": "2026-11-08_ST.json",
-   "generated_at": "2026-12-18T11:41:12+08:00",
+   "generated_at": "2026-12-21T16:33:08+08:00",
    "source_fetched_at": "2026-11-12T13:04:59+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -66,10 +68,10 @@
     8,
     9
    ],
-   "row_count": 71,
+   "row_count": 74,
    "csv": "2026-11-11_HV.csv",
    "json": "2026-11-11_HV.json",
-   "generated_at": "2026-12-15T07:00:23+08:00",
+   "generated_at": "2026-12-21T16:33:08+08:00",
    "source_fetched_at": "2026-11-12T13:05:17+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -96,10 +98,10 @@
     10,
     11
    ],
-   "row_count": 125,
+   "row_count": 126,
    "csv": "2026-11-14_ST.csv",
    "json": "2026-11-14_ST.json",
-   "generated_at": "2026-12-18T11:41:12+08:00",
+   "generated_at": "2026-12-21T16:33:08+08:00",
    "source_fetched_at": "2026-11-14T20:28:22+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -278,7 +280,7 @@
    "row_count": 108,
    "csv": "2026-12-02_HV.csv",
    "json": "2026-12-02_HV.json",
-   "generated_at": "2026-12-09T07:30:38+08:00",
+   "generated_at": "2026-12-21T16:33:09+08:00",
    "source_fetched_at": "2026-12-03T01:26:42+08:00",
    "validation": "OVERALL PASS",
    "limitations": [
@@ -469,7 +471,7 @@
    ]
   }
  ],
- "total_rows": 1545,
+ "total_rows": 1552,
  "completeness_notes": [
   "2026-11-14 ST R6 abandoned (no result, no replay); R1-R5 and R7-R11 reviewed.",
   "2026-11-18 HV: all 9 races (198-206) reviewed from official replays + stewards report; R6 PRESTIGE WIN withdrawn 17.11.26 (stewards-only row, blank finish).",
@@ -488,7 +490,8 @@
   "2026-12-16 HV race-morning audit (run 2026-12-15 HKT): 11 rows added for runners on the 16 Dec HV card (9 declared + 2 standby starters) whose latest HKJC run had no row: 2026-11-08 ST R1 BRIGHT INHERITANCE, R6 MY WYNDFALL; 2026-11-11 HV R3 SILVER BLAZE; 2026-11-14 ST R4 FAST SPEED, R5 JUMBO BLESSING; 2026-11-18 HV R2 SPICY SPANGLE, R4 COMIC, R4 POET'S REIGN (SB1 R6), R5 TURF QUEST, R6 MASTER RESOLUTE; 2026-11-22 ST R2 CURLING SWEET (SB1 R5). Each checked live against LocalResults on 2026-12-15 HKT; stewards text from the stored RaceReportFull pages (header dates confirmed; the live page currently falls back to 13/12/2026); last 400m from stored DisplaySectionalTime pages (11/11 horse_last_400m_sec filled). No replay video re-watched; source=replay+stewards only where an existing replay review mentions the horse (BRIGHT INHERITANCE, MY WYNDFALL, SPICY SPANGLE). Flags from own stewards entries only: BRIGHT INHERITANCE bumped;crowded, SILVER BLAZE bumped, SPICY SPANGLE bumped (mutual contact on jumping). 2026-11-14 ST R3 SPEEDY TRIDENT: clearance_required blanked because the barrier-trial requirement is officially satisfied (HKJC Barrier Trial Results 23/11/2026 Conghua Turf 1200m Batch 9: 7th, 1-3/4L, 1.11.33, Passed); official text kept in stewards_excuse. all_trip_notes 1263 -> 1274 rows; no earlier row dropped or duplicated; apart from SPEEDY TRIDENT, the only change to existing rows is generated_at for the 5 rebuilt meetings.",
   "2026-12-16 HV post-meeting review: all 9 races (277-285) replay-reviewed and cross-checked against official results, DisplaySectionalTime sectionals and the complete stewards' report (R1-R9, General, Summary); 108 rows (108 starters, no withdrawals); 108/108 horse_last_400m_sec filled. 41 replay claims dropped/corrected (listed in the meeting limitations). Bleeders: R9 PEGAS, RED SEA (bled from both nostrils; barrier trial + official veterinary examination). Blood in the trachea (endoscopic, NOT a bleeder): R5 UNSTOPPAPLE, R6 FORTUNE STAR, R9 LIGHTNESS OF MUSIC (official veterinary examination). R2 MAJESTIC DELIGHT disappointing performance: barrier trial to the satisfaction of the Stewards + official veterinary examination. Suspension R3 Apprentice H Y Yuen (FALCON HUNTER), 1 HK raceday, Wed 6 Jan 2027. R5 dead heat for 3rd. Adjourned HV 2026-12-09 R6 inquiry (CLOUD NINE / HAPPY BRETHREN) resolved in this meeting's General item 1 (L Hewitson warned); recorded in the 2026-12-16 HV limitations, 2026-12-09 rows unchanged. No official finish clock: R9 advertised 22:50 HKT; R9 replay CDN Last-Modified 22:58:33 HKT; review started ~01:40 HKT 17 Dec. Upsert replaced only the 2026-12-16 HV rows: all_trip_notes 1274 -> 1382 rows, no earlier row dropped, changed or duplicated.",
   "2026-12-20 ST pre-race backfill & clearance audit (run 2026-12-18 HKT): 14 rows added (13 declared + 1 standby starter R4 SB2 SHINYU KOKOROE K263): 2026-11-04 HV R5 CORNERSTONE (K519), R6 SIGHT GENIUS (L490); 2026-11-08 ST R2 SHINYU KOKOROE (K263), R4 PUDDING GOGO (L450), R9 THAT'S GOLD (L493), R11 INFINITE RESOLVE (K369), R11 MR INCREDIBLE (L232); 2026-11-14 ST R1 DA DA DA (M008), R1 GREEN SUMMIT (L250), R9 SMART FAT CAT (K280); 2026-11-22 ST R2 ALOHA DRAGON (M073), R2 SISUKAS (M083), R10 CHILL BUDDY (K469), R11 KEMPES (J265). 2026-11-04 HV is a targeted 2-runner backfill sourced from official HKJC LocalResults (including embedded Race Incident Report, since RaceReportFull fell back to 2026-12-16) and DisplaySectionalTime. 4 stale clearance_required blockers officially verified as passed and set strictly blank (''): AMAZING DUCK (H392, 2026-11-29 ST R1, vet passed 2026-12-14), VIEW OF COSMOS (L060, 2026-11-14 ST R3, trial & vet passed 2026-11-26), FIRE DRAGON (L563, 2026-11-22 ST R11, trial & vet passed 2026-12-10), LUCKY WITH YOU (E356, 2026-11-14 ST R7, vet passed 2026-12-03). all_trip_notes.csv 1382 -> 1396 rows across 13 meetings, all 39 columns preserved; no existing rows dropped or duplicated.",
-  "2026-12-20 ST post-meeting review: all 11 races (286-296) replay-reviewed and cross-checked against official results, DisplaySectionalTime sectionals and the complete stewards' report (R1-R11, General, Summary); 149 rows (148 starters + 1 withdrawn R10 LUCKY WITH YOU E356); 148/148 starter horse_last_400m_sec filled (blank for withdrawn Lucky With You); 11/11 race_last_400m_sec filled. 37 watchVideo claims dropped/corrected (listed in meeting limitations). Bleeders: R2 AUTOMATED, R6 CORNERSTONE, R8 ALMIGHTY LIGHTNING (bled from both nostrils; barrier trial + official veterinary examination). Irregular heart rhythm: R2 HE WAS ME (barrier trial + official veterinary examination). Blood in the trachea (endoscopic, NOT bleeding from both nostrils): R4 WINNING NOW (official veterinary examination only). Disappointing/unacceptable performance (barrier trial + official veterinary examination): R1 SAINT JOSE PATCH, R5 KINDHEARTED, R5 GOUKEN, R6 HANG'S WARRIOR, R11 NYX GLUCK, R11 CONTINENT EXPRESS. Barrier manners (barrier trial only): R4 CELESTIAL STRIDER. Action concern (official vet exam): R7 ALL ARE MINE. Vet withdrawal (official vet exam): R10 LUCKY WITH YOU (colic). Suspensions: R6 J Orman (TANG HEART) and R10 D B McMonagle (MEGASTAR HEART), each 1 HK raceday (Wed 6 Jan 2027 HV). Upsert appended only 2026-12-20 ST rows: all_trip_notes 1396 -> 1545 rows (39 columns), zero earlier rows dropped, changed or regressed."
+  "2026-12-20 ST post-meeting review: all 11 races (286-296) replay-reviewed and cross-checked against official results, DisplaySectionalTime sectionals and the complete stewards' report (R1-R11, General, Summary); 149 rows (148 starters + 1 withdrawn R10 LUCKY WITH YOU E356); 148/148 starter horse_last_400m_sec filled (blank for withdrawn Lucky With You); 11/11 race_last_400m_sec filled. 37 watchVideo claims dropped/corrected (listed in meeting limitations). Bleeders: R2 AUTOMATED, R6 CORNERSTONE, R8 ALMIGHTY LIGHTNING (bled from both nostrils; barrier trial + official veterinary examination). Irregular heart rhythm: R2 HE WAS ME (barrier trial + official veterinary examination). Blood in the trachea (endoscopic, NOT bleeding from both nostrils): R4 WINNING NOW (official veterinary examination only). Disappointing/unacceptable performance (barrier trial + official veterinary examination): R1 SAINT JOSE PATCH, R5 KINDHEARTED, R5 GOUKEN, R6 HANG'S WARRIOR, R11 NYX GLUCK, R11 CONTINENT EXPRESS. Barrier manners (barrier trial only): R4 CELESTIAL STRIDER. Action concern (official vet exam): R7 ALL ARE MINE. Vet withdrawal (official vet exam): R10 LUCKY WITH YOU (colic). Suspensions: R6 J Orman (TANG HEART) and R10 D B McMonagle (MEGASTAR HEART), each 1 HK raceday (Wed 6 Jan 2027 HV). Upsert appended only 2026-12-20 ST rows: all_trip_notes 1396 -> 1545 rows (39 columns), zero earlier rows dropped, changed or regressed.",
+  "2026-12-23 HV sha256 fix & pre-race rebuild (run 2026-12-23 HKT): the 2026-12-21 declaration pre-audit had published the per-meeting files for 2026-11-04_HV, 2026-11-08_ST, 2026-11-11_HV, 2026-11-14_ST and 2026-12-02_HV but not the rebuilt all_trip_notes.csv or manifest.json, so the manifest sha256 values for those files and all_trip_notes.csv were stale. This commit publishes the 1552-row all_trip_notes.csv; manifest.json follows as its own final commit. HAPPY YOUMZAIN (L529) clearance_required kept: trackwork lists Sha Tin 'Stall Test' gallops on 28/09/2026 and 10/12/2026 with no pass/fail result; not in barrier trial results 30/11-22/12/2026; not listed in the 23/12 HV veterinary records; declared R8 #6 on 23/12/2026, which is not proof of a pass."
  ],
  "appended_csv_columns": [
   "meeting_date",
@@ -497,18 +500,18 @@
   "retrieved_at_hkt",
   "retrieved_at_utc"
  ],
- "validation_status": "PASS (tools/validate.py OVERALL PASS for 2026-12-20 ST; 39-col repo_push verified; earlier 1396 rows byte-identical; sha256 verified against trial-data)",
+ "validation_status": "PASS (tools/validate.py OVERALL PASS for all 14 meetings 2026-11-04_HV to 2026-12-20_ST; 39-col repo_push verified; all_trip_notes.csv = exact union of the 14 per-meeting CSVs, 1552 rows; 2026-12-23 HV sha256 fix & pre-race rebuild: publishes the 2026-12-21 declaration pre-audit all_trip_notes.csv (+7 backfilled rows, 5 clearances verified & cleared) whose earlier push did not complete; sha256 covers every CSV and JSON in data/replay incl. schema.json and prerace/; HAPPY YOUMZAIN (L529) 2026-11-29 ST R11 stalls-test clearance left in place: no official pass found on re-check 2026-12-23)",
  "sha256": {
-  "all_trip_notes.csv": "498c5cd486ee3917342fe1790f67ab2f04be0344300941ce39678cd0b69f8f41",
+  "all_trip_notes.csv": "bf624ee4854f84dcdf8fce40b85c5da689eec89d5124edd580fa95585b407222",
   "latest.json": "1bbb56188c225bca1a3f892a2b8a5639589a89fa33fa6846a8ddc7ccc6302911",
-  "2026-11-04_HV.csv": "0bf76f96ece15f609dcc1854b8c1e13a5ea5ef2b92b7e73dfa1b4fa003fa696f",
-  "2026-11-04_HV.json": "d9a8389a6888d8cb8623fea4c666dd966539fccd3271816b19ad8f5e05180939",
-  "2026-11-08_ST.csv": "72631399910a23c8f65bc2fd89ed308cd5bb5210eb1b2ade83517d623e5ade0e",
-  "2026-11-08_ST.json": "acadf68dc4e09957676c38e0027f029a8db44a6ff7b446baf3f817c6b59efae9",
-  "2026-11-11_HV.csv": "8f800e44694ca66f5d36f6716b947212a7d5238e23d0679bc25672c283c46321",
-  "2026-11-11_HV.json": "7305ab1ef6159fc81c32b30231f65c1791d053df270cfe73e25d03db197e425a",
-  "2026-11-14_ST.csv": "a144a55abdd09a69ce3029936e0272a6c12cc51089f1fbaae21f18c1b1aecc6e",
-  "2026-11-14_ST.json": "d7d6803aa9f445d02c261888f9cdcb9e238bd08aa66d958a2076ca6ad6154b09",
+  "2026-11-04_HV.csv": "24739446f0974082be74b28bdffc962f6d6830381e9339b3c293335a45dbc51e",
+  "2026-11-04_HV.json": "9fc53077de8e7e621757574f2da146205a77a91c5847dd09e8e92880e0723edc",
+  "2026-11-08_ST.csv": "66c7c1a371d01a1f8d5b13f2ba5c33255bbb7b23b02c2b3256b25c949fcc2370",
+  "2026-11-08_ST.json": "06117cf4bc6feac255ad3346ef0dc9c043d97f5d9f286d29ae55d93b9d3a1dd6",
+  "2026-11-11_HV.csv": "5d167c7e78ce3546c8489ccc12478222edaa93f0f6b7fd0ec37b7aa239e525e0",
+  "2026-11-11_HV.json": "af6825eff7e8fbc84ce000aaaeeb5fb9f5e9f8ab95acd5500e7ad6ca8cecd817",
+  "2026-11-14_ST.csv": "5e1fe587dbf925545ba7bf827e5d2e1224c558b0293716b25697b9402df681d9",
+  "2026-11-14_ST.json": "2193595f9b6824abfbc321d4e803bb10fb5f39612ccdb995e24ddeb049722ee5",
   "2026-11-18_HV.csv": "931bab68425a351df2441a9c81c31b2b5978227c69451c851288bce4579c672b",
   "2026-11-18_HV.json": "78672aeb1c48e688750fe194f44f2f4932e9342b32daca350f11f08d5f85ab29",
   "2026-11-22_ST.csv": "d03a3a915ca6c435956a9e2fd37198bbc4c089f9d6eb14d35d16590e10dbe2da",
@@ -517,8 +520,8 @@
   "2026-11-25_HV.json": "cb2f3869c32794d28a845f71a0f54f891ef1d92092c9687e5fe0812e7eddba73",
   "2026-11-29_ST.csv": "02a4a76814895c9dfbcff9d73622851d16fd547d692642d54504383e3edd11ae",
   "2026-11-29_ST.json": "edd736efbc817dc8e08cd0914a5246b86d6e144704de86bc43218df625d54cec",
-  "2026-12-02_HV.csv": "c14d7cec8e20e92f4c8bbb9f14f8d71bf66cabfd67479ceb0a469ad2a7036897",
-  "2026-12-02_HV.json": "48c4eb9717bacf8de3b113670737bd4fb4aa66560fcfa96701365da3b28577c3",
+  "2026-12-02_HV.csv": "d189b1583f2cc9c82e41c8aa083893fe88d4fe7b8f517cbb495c130142f19b85",
+  "2026-12-02_HV.json": "7dbaca7fbebc8e68dab273980dbb0048651b85ecc54ad2ef20add637d10484fa",
   "2026-12-06_ST.csv": "8a515c849197f2651705d05bc7f21981cfaafaebe67f12b721912d3060e5647d",
   "2026-12-06_ST.json": "8326802c1ecc0576afa4274a87e8b80dc4fd6766d46e705b390586fac7dc5a50",
   "2026-12-09_HV.csv": "43820b6797665ebead80ac2fe5f02939007e5ed42fc5441cbce3f81a37a98047",
@@ -528,7 +531,10 @@
   "2026-12-16_HV.csv": "516b585ec569c5fb2602da6fbea64a75d6073f748fb58f20d3b95b711183629a",
   "2026-12-16_HV.json": "a202302fce95b578394fef90bfde19f0a31f878a24ccefff854450b215b68e22",
   "2026-12-20_ST.csv": "b59fa6c74c5d61517541ffc3f1490132bd2bcf1aee87a85310c85fa10936c60a",
-  "2026-12-20_ST.json": "b1833f38075d92ffc96e563d4597fecd2f689fc367128fc3f2b485a1d5c434c7"
+  "2026-12-20_ST.json": "b1833f38075d92ffc96e563d4597fecd2f689fc367128fc3f2b485a1d5c434c7",
+  "schema.json": "6522817ae2ea9ba21c90dfc00a2aaa4eaf977d2d62eb0ca82ceed2cb1d75814d",
+  "prerace/2026-11-18_HV.csv": "1ca432fe5fc7ca409da4e1400770e343724b7a2f855ebb817234f0fe22f72768",
+  "prerace/2026-11-18_HV.json": "d82a6b09847cbc1b09a9fdad85bd454b49686a2719f3d0a5de2ad5e277439ad5"
  },
- "sha256_note": "sha256 of each data file as stored on trial-data; verified after the 2026-12-20 ST post-meeting data commits by matching every file's git blob SHA and size on trial-data to the local bytes; documentation files not listed unless previously listed."
+ "sha256_note": "sha256 of every CSV and JSON file in data/replay (including schema.json and prerace/) as stored on trial-data; computed from local bytes after confirming each file's git blob SHA and size on trial-data equals the local file (git blob SHA is content-addressed); README.md and schema.md are documentation and not listed."
 }
