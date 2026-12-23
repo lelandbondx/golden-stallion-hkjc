@@ -151,13 +151,13 @@ def _build_royal_silk_bg_css() -> str:
     fallback_grad = "linear-gradient(180deg, #071328 0%, #0e2244 28%, #1d4272 56%, #4a7fb0 80%, #8fb9db 100%)"
 
     if static_mobile_exists:
-        mobile_url = 'url("/app/static/silks_xmas_bg.jpg?v=xmas2")'
+        mobile_url = 'url("/app/static/silks_xmas_bg.jpg?v=xmas3")'
     else:
         mobile_b64 = get_royal_bg_b64()
         mobile_url = f'url("data:image/jpeg;base64,{mobile_b64}")' if mobile_b64 else ""
 
     if static_desktop_exists:
-        desktop_url = 'url("/app/static/silks_xmas_bg_desktop.jpg?v=xmas2")'
+        desktop_url = 'url("/app/static/silks_xmas_bg_desktop.jpg?v=xmas3")'
     else:
         desktop_b64 = get_royal_bg_desktop_b64() or get_royal_bg_b64()
         desktop_url = f'url("data:image/jpeg;base64,{desktop_b64}")' if desktop_b64 else mobile_url
@@ -257,13 +257,13 @@ def _enforce_vip_access_gate():
                 margin: 0 auto !important;
             }}
             .vip-gate-shell {{
-                background: linear-gradient(155deg, rgba(8, 19, 40, 0.84), rgba(6, 13, 28, 0.90));
-                backdrop-filter: blur(10px);
-                -webkit-backdrop-filter: blur(10px);
+                background: linear-gradient(155deg, rgba(8, 19, 40, 0.72), rgba(6, 13, 28, 0.78));
+                backdrop-filter: blur(4px);
+                -webkit-backdrop-filter: blur(4px);
                 border: 1.8px solid rgba(250, 204, 21, 0.82);
                 border-radius: 16px;
                 padding: 18px 16px 14px 16px;
-                box-shadow: 0 0 28px rgba(250, 204, 21, 0.18), 0 14px 36px rgba(0, 0, 0, 0.65);
+                box-shadow: 0 0 28px rgba(250, 204, 21, 0.18), 0 14px 36px rgba(0, 0, 0, 0.60);
                 text-align: center;
                 margin-bottom: 12px;
             }}
@@ -313,13 +313,13 @@ def _enforce_vip_access_gate():
                 box-shadow: 0 4px 16px rgba(250, 204, 21, 0.35) !important;
             }}
             div[data-testid="stForm"] {{
-                background: linear-gradient(155deg, rgba(8, 19, 40, 0.82), rgba(6, 13, 28, 0.88)) !important;
-                backdrop-filter: blur(10px);
-                -webkit-backdrop-filter: blur(10px);
-                border: 1.5px solid rgba(125, 211, 252, 0.50) !important;
+                background: linear-gradient(155deg, rgba(8, 19, 40, 0.70), rgba(6, 13, 28, 0.76)) !important;
+                backdrop-filter: blur(4px);
+                -webkit-backdrop-filter: blur(4px);
+                border: 1.5px solid rgba(125, 211, 252, 0.55) !important;
                 border-radius: 15px !important;
                 padding: 15px !important;
-                box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55) !important;
+                box-shadow: 0 10px 28px rgba(0, 0, 0, 0.50) !important;
             }}
             @media (max-width: 768px) {{
                 .block-container, [data-testid="stMainBlockContainer"] {{
@@ -333,7 +333,7 @@ def _enforce_vip_access_gate():
                     border-radius: 16px;
                     padding: 8px 10px;
                     margin-bottom: 0;
-                    background: rgba(7, 17, 36, 0.82);
+                    background: rgba(7, 17, 36, 0.72);
                     border: 1.5px solid rgba(250, 204, 21, 0.78);
                 }}
                 .vip-gate-title {{
@@ -354,7 +354,7 @@ def _enforce_vip_access_gate():
                 div[data-testid="stForm"] {{
                     max-width: 312px !important;
                     margin: 0 auto !important;
-                    background: rgba(7, 17, 36, 0.80) !important;
+                    background: rgba(7, 17, 36, 0.70) !important;
                     border: 1.5px solid rgba(250, 204, 21, 0.65) !important;
                 }}
             }}
@@ -786,10 +786,10 @@ st.markdown("""
         text-align: center;
         box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
     }
-    .kpi-emerald { background: linear-gradient(145deg, rgba(6, 78, 59, 0.86), rgba(10, 14, 24, 0.94)); border: 1.5px solid rgba(52, 211, 153, 0.72); }
-    .kpi-gold    { background: linear-gradient(145deg, rgba(120, 53, 15, 0.86), rgba(18, 8, 12, 0.94)); border: 1.5px solid rgba(250, 204, 21, 0.75); }
-    .kpi-sky     { background: linear-gradient(145deg, rgba(12, 74, 110, 0.86), rgba(10, 14, 24, 0.94)); border: 1.5px solid rgba(56, 189, 248, 0.72); }
-    .kpi-rose    { background: linear-gradient(145deg, rgba(136, 19, 55, 0.86), rgba(16, 4, 8, 0.94)); border: 1.5px solid rgba(251, 113, 133, 0.68); }
+    .kpi-emerald { background: linear-gradient(145deg, rgba(6, 78, 59, 0.66), rgba(8, 16, 32, 0.74)); border: 1.5px solid rgba(52, 211, 153, 0.76); text-shadow: 0 1px 4px rgba(0,0,0,0.85); }
+    .kpi-gold    { background: linear-gradient(145deg, rgba(120, 53, 15, 0.66), rgba(14, 14, 28, 0.74)); border: 1.5px solid rgba(250, 204, 21, 0.78); text-shadow: 0 1px 4px rgba(0,0,0,0.85); }
+    .kpi-sky     { background: linear-gradient(145deg, rgba(12, 74, 110, 0.66), rgba(8, 16, 32, 0.74)); border: 1.5px solid rgba(56, 189, 248, 0.76); text-shadow: 0 1px 4px rgba(0,0,0,0.85); }
+    .kpi-rose    { background: linear-gradient(145deg, rgba(136, 19, 55, 0.66), rgba(12, 12, 26, 0.74)); border: 1.5px solid rgba(251, 113, 133, 0.72); text-shadow: 0 1px 4px rgba(0,0,0,0.85); }
     .kpi-val { font-size: 1.25rem; font-weight: 900; line-height: 1.2; }
     .kpi-sub { font-size: 0.76rem; color: #e2e8f0; font-weight: 700; margin-top: 3px; }
 
@@ -806,12 +806,13 @@ st.markdown("""
     }
 
     .race-outcome-bar {
-        background: linear-gradient(135deg, rgba(6, 78, 59, 0.45) 0%, rgba(18, 5, 12, 0.94) 100%);
-        border: 1.5px solid rgba(74, 222, 128, 0.55);
+        background: linear-gradient(135deg, rgba(6, 78, 59, 0.52) 0%, rgba(7, 17, 36, 0.70) 100%);
+        border: 1.5px solid rgba(74, 222, 128, 0.62);
         border-radius: 14px;
         padding: 12px 16px;
         margin-bottom: 12px;
-        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
     }
     .outcome-chips-row {
         display: flex;
@@ -854,9 +855,10 @@ st.markdown("""
 
     .vip-crown-card {
         position: relative;
-        background: linear-gradient(145deg, rgba(12, 26, 52, 0.86), rgba(7, 15, 32, 0.90)) !important;
+        background: linear-gradient(145deg, rgba(10, 24, 48, 0.64), rgba(6, 14, 30, 0.72)) !important;
         border: 2px solid #facc15 !important;
-        box-shadow: 0 0 22px rgba(250, 204, 21, 0.30), 0 0 38px rgba(56, 189, 248, 0.22), 0 12px 30px rgba(0, 0, 0, 0.55) !important;
+        box-shadow: 0 0 22px rgba(250, 204, 21, 0.30), 0 0 38px rgba(56, 189, 248, 0.22), 0 12px 30px rgba(0, 0, 0, 0.50) !important;
+        text-shadow: 0 1px 5px rgba(0, 0, 0, 0.90);
     }
     .vip-crown-card::after {
         content: "";
@@ -939,12 +941,13 @@ st.markdown("""
     }
 
     .ticket-bar-vip {
-        background: linear-gradient(135deg, rgba(9, 20, 42, 0.84), rgba(7, 15, 32, 0.88));
-        border: 1.5px solid rgba(250, 204, 21, 0.65);
+        background: linear-gradient(135deg, rgba(8, 19, 40, 0.62), rgba(5, 12, 26, 0.70));
+        border: 1.5px solid rgba(250, 204, 21, 0.68);
         border-radius: 14px;
         padding: 14px 18px;
         margin-bottom: 12px;
-        box-shadow: 0 0 22px rgba(250, 204, 21, 0.16), 0 10px 26px rgba(0, 0, 0, 0.45);
+        box-shadow: 0 0 22px rgba(250, 204, 21, 0.16), 0 10px 26px rgba(0, 0, 0, 0.42);
+        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.88);
     }
 
     .ticket-group {
@@ -1007,12 +1010,13 @@ st.markdown("""
 
     /* Night's Top 2-3 Win Locks Spotlight (Right at the Top of Live Matrix) */
     .locks-shell {
-        background: linear-gradient(145deg, rgba(8, 18, 38, 0.82), rgba(6, 13, 28, 0.87));
+        background: linear-gradient(145deg, rgba(7, 17, 36, 0.42), rgba(5, 12, 26, 0.48));
         border: 2px solid rgba(250, 204, 21, 0.82);
         border-radius: 16px;
         padding: 16px 18px;
         margin: 6px 0 14px 0;
-        box-shadow: 0 0 26px rgba(250, 204, 21, 0.20), 0 12px 28px rgba(0, 0, 0, 0.55);
+        box-shadow: 0 0 24px rgba(250, 204, 21, 0.18), 0 10px 26px rgba(0, 0, 0, 0.45);
+        text-shadow: 0 1px 5px rgba(0, 0, 0, 0.92);
     }
     .locks-header {
         display: flex;
@@ -1035,15 +1039,16 @@ st.markdown("""
         align-items: stretch;
     }
     .lock-card {
-        background: linear-gradient(145deg, rgba(10, 22, 44, 0.84), rgba(6, 13, 26, 0.88));
-        border: 1.5px solid rgba(125, 211, 252, 0.58);
+        background: linear-gradient(145deg, rgba(8, 19, 40, 0.58), rgba(5, 12, 26, 0.66));
+        border: 1.5px solid rgba(125, 211, 252, 0.62);
         border-radius: 13px;
         padding: 13px 14px;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
         gap: 8px;
-        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.42);
+        text-shadow: 0 1px 5px rgba(0, 0, 0, 0.92);
     }
     .lock-card-primary {
         border: 1.8px solid #facc15;
@@ -1279,17 +1284,18 @@ st.markdown("""
         }
     }
     
-    /* VIP Midnight Celestial Obsidian Glass Panels with Gold & Ice-Blue Accents */
+    /* VIP Midnight Celestial Translucent Glass Panels with Gold & Ice-Blue Accents */
     .tech-panel { 
         position: relative;
-        background: linear-gradient(145deg, rgba(8, 19, 40, 0.82), rgba(6, 13, 28, 0.87)) !important;
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
+        background: linear-gradient(145deg, rgba(8, 19, 40, 0.60), rgba(5, 12, 26, 0.68)) !important;
+        backdrop-filter: blur(2.5px);
+        -webkit-backdrop-filter: blur(2.5px);
         padding: 22px; 
         border-radius: 14px;
-        border: 1.5px solid rgba(125, 211, 252, 0.45); 
+        border: 1.5px solid rgba(125, 211, 252, 0.50); 
         margin: 12px 0; 
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(186, 230, 253, 0.18);
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(186, 230, 253, 0.22);
+        text-shadow: 0 1px 5px rgba(0, 0, 0, 0.90);
         transition: all 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
         overflow: hidden;
     }
@@ -1325,15 +1331,15 @@ st.markdown("""
         font-family: 'Montserrat', sans-serif;
         color: #7dd3fc !important; 
         font-weight: 800;
-        border: 1.5px solid rgba(125, 211, 252, 0.45) !important;
+        border: 1.5px solid rgba(125, 211, 252, 0.50) !important;
         border-radius: 8px;
-        background: linear-gradient(145deg, rgba(10, 24, 50, 0.88), rgba(6, 14, 30, 0.92)) !important;
+        background: linear-gradient(145deg, rgba(10, 24, 50, 0.72), rgba(6, 14, 30, 0.78)) !important;
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
     }
     [data-testid="stExpander"] details {
-        background: rgba(7, 17, 36, 0.78);
+        background: rgba(7, 17, 36, 0.42);
         border-radius: 8px;
-        border: 1px solid rgba(125, 211, 252, 0.35);
+        border: 1px solid rgba(125, 211, 252, 0.40);
     }
     
     /* 3D Progress Bar in Light Blue */
@@ -3483,7 +3489,7 @@ with tab1:
             col_bb1, col_bb2 = st.columns(2)
             with col_bb1:
                 st.markdown(clean_html(f'''
-                <div class="tech-panel pick-card-1" style="background: linear-gradient(145deg, rgba(42, 6, 13, 0.96), rgba(24, 3, 7, 0.98)); min-height: 160px; {check_highlight(top_pick_today, search_term)}">
+                <div class="tech-panel pick-card-1" style="min-height: 160px; {check_highlight(top_pick_today, search_term)}">
                     {get_match_badge(top_pick_today, search_term)}
                     <div class="data-label" style="color:#38bdf8; font-size:0.90rem; font-weight:800;">🏆 HIGHEST EXPECTED VALUE (EV) SELECTION</div>
                     <div class="data-value" style="font-size:1.8rem; font-family:'Montserrat'; font-weight:800; margin-top: 5px; color:#ffffff;">Race {top_pick_today['race_no']} – {format_horse_link(top_pick_today, '#', show_silks=True, silks_size=28)}</div>
@@ -3510,7 +3516,7 @@ with tab1:
                     top_gs_pick = _non_dup[0] if _non_dup else global_best_bets_sorted_by_gs[0]
                 if top_gs_pick:
                     st.markdown(clean_html(f'''
-                    <div class="tech-panel pick-card-1" style="background: linear-gradient(145deg, rgba(42, 6, 13, 0.96), rgba(24, 3, 7, 0.98)); min-height: 160px; {check_highlight(top_gs_pick, search_term)}">
+                    <div class="tech-panel pick-card-1" style="min-height: 160px; {check_highlight(top_gs_pick, search_term)}">
                         {get_match_badge(top_gs_pick, search_term)}
                         <div class="data-label" style="color:#38bdf8; font-size:0.90rem; font-weight:800;">💎 AI STRONGEST CONFIDENCE (BEST BET)</div>
                         <div class="data-value" style="font-size:1.8rem; font-family:'Montserrat'; font-weight:800; margin-top: 5px; color:#ffffff;">Race {top_gs_pick['race_no']} – {format_horse_link(top_gs_pick, '#', show_silks=True, silks_size=28)}</div>
@@ -3566,7 +3572,7 @@ with tab1:
                 l2 = get_leg_bet_type(b2)
 
                 st.markdown(clean_html(f'''
-                <div style="margin-top:10px; padding: 16px 20px; background: linear-gradient(145deg, rgba(38, 5, 12, 0.95), rgba(20, 3, 6, 0.98)); border-radius: 10px; border: 1.5px solid rgba(56, 189, 248, 0.55); font-family:'Inter'; color:#f8fafc; box-shadow: 0 6px 18px rgba(0,0,0,0.5);">
+                <div style="margin-top:10px; padding: 16px 20px; background: linear-gradient(145deg, rgba(8, 19, 40, 0.62), rgba(5, 12, 26, 0.70)); border-radius: 10px; border: 1.5px solid rgba(125, 211, 252, 0.55); font-family:'Inter'; color:#f8fafc; box-shadow: 0 6px 18px rgba(0,0,0,0.42); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; margin-bottom:8px;">
                         <span style="color:#38bdf8; font-family:'Montserrat'; font-weight:800; font-size:1.15rem; letter-spacing:0.5px;">🎯 AI-CALCULATED 2x3 ALL UP (過關 2串3 BANKER)</span>
                         <span style="font-size:0.80rem; background:rgba(56, 189, 248, 0.15); border:1px solid #38bdf8; border-radius:4px; padding:2px 8px; color:#38bdf8; font-weight:700;">CROSS-POOL INTELLIGENCE</span>
@@ -3602,7 +3608,7 @@ with tab1:
                 dual_html = '<div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:8px;">'
                 for bet in dual_staking_bets:
                     dual_html += clean_html(f'''
-                    <div style="background: linear-gradient(145deg, rgba(38, 5, 12, 0.95), rgba(20, 3, 6, 0.98)); padding: 12px 18px; border-radius: 8px; border: 1.5px solid rgba(56, 189, 248, 0.45); font-size:0.95rem; color:#f8fafc; line-height:1.5; min-width: 250px; box-shadow: 0 4px 14px rgba(0,0,0,0.4);">
+                    <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.62), rgba(5, 12, 26, 0.70)); padding: 12px 18px; border-radius: 8px; border: 1.5px solid rgba(125, 211, 252, 0.48); font-size:0.95rem; color:#f8fafc; line-height:1.5; min-width: 250px; box-shadow: 0 4px 14px rgba(0,0,0,0.40); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                         <b style="color:#38bdf8;">Race {bet['race_no']} Bet Selection:</b><br>
                         🎯 Anchor (Rank 1): <span style="color:#ffffff; font-weight:800;">{bet['p1_link']}</span> (<span style="color:#38bdf8; font-weight:700;">{safe_fmt(bet.get('p1_odds'))}</span>)<br>
                         💣 Sleeper (Rank 5): <span style="color:#38bdf8; font-weight:800;">{bet['p5_link']}</span> (<span style="color:#38bdf8; font-weight:700;">{safe_fmt(bet.get('p5_odds'))}</span>)
@@ -3619,7 +3625,7 @@ with tab1:
                 for alert in sorted_steam[:6]: # Show top 6
                     pct_str = f"{safe_num(alert.get('pct')) * 100:.0f}%"
                     steam_html += clean_html(f'''
-                    <div style="background: linear-gradient(145deg, rgba(38, 5, 12, 0.95), rgba(20, 3, 6, 0.98)); padding: 12px 18px; border-radius: 8px; border: 1.5px solid rgba(56, 189, 248, 0.5); font-size:0.95rem; color:#f8fafc; line-height:1.5; box-shadow: 0 4px 14px rgba(0,0,0,0.4);">
+                    <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.62), rgba(5, 12, 26, 0.70)); padding: 12px 18px; border-radius: 8px; border: 1.5px solid rgba(125, 211, 252, 0.52); font-size:0.95rem; color:#f8fafc; line-height:1.5; box-shadow: 0 4px 14px rgba(0,0,0,0.40); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                         <b style="color:#ffffff;">R{alert.get('race_no')} {alert.get('link')}</b><br>
                         <span style="color:#38bdf8; font-weight:800;">Steam: {pct_str}</span> (<span style="color:#cbd5e1;">{safe_fmt(alert.get('base'))} → <b style="color:#38bdf8;">{safe_fmt(alert.get('curr'))}</b></span>) | <i style="color:#94a3b8;">{alert.get('jockey', 'Unknown')}</i>
                     </div>
@@ -3739,7 +3745,7 @@ with tab1:
             time_badge_html = ""
             if hkt_time_str != "TBD":
                 time_badge_html = f'''
-                <div style="background: linear-gradient(145deg, rgba(14, 165, 233, 0.22), rgba(15, 23, 42, 0.95)); padding: 8px 16px; border-radius: 8px; border: 1.5px solid #38bdf8; box-shadow: 0 4px 14px rgba(0,0,0,0.4); display:flex; align-items:center;">
+                <div style="background: linear-gradient(145deg, rgba(14, 165, 233, 0.24), rgba(8, 19, 40, 0.68)); padding: 8px 16px; border-radius: 8px; border: 1.5px solid #38bdf8; box-shadow: 0 4px 14px rgba(0,0,0,0.38); display:flex; align-items:center; text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                     <span style="font-size:0.85rem; color:#38bdf8; text-transform:uppercase; font-weight:800; letter-spacing:0.5px;">🕒 Post Time:</span>
                     <span style="font-size:0.95rem; color:#ffffff; font-weight:800; margin-left:6px;">{hkt_time_str}</span>
                     <span style="font-size:0.85rem; color:#cbd5e1; font-weight:700; margin-left:6px;">({est_time_str})</span>
@@ -3752,11 +3758,11 @@ with tab1:
             </div>
             <div style="display:flex; gap: 15px; margin-bottom:15px; flex-wrap:wrap;">
                 {time_badge_html}
-                <div style="background: linear-gradient(145deg, rgba(38, 5, 12, 0.95), rgba(20, 3, 6, 0.98)); padding: 8px 16px; border-radius: 8px; border: 1.5px solid rgba(56, 189, 248, 0.45); box-shadow: 0 4px 14px rgba(0,0,0,0.4);">
+                <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.64), rgba(5, 12, 26, 0.72)); padding: 8px 16px; border-radius: 8px; border: 1.5px solid rgba(125, 211, 252, 0.48); box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                     <span style="font-size:0.85rem; color:#38bdf8; text-transform:uppercase; font-weight:700;">⏱️ Standard Time:</span>
                     <span style="font-size:0.95rem; color:#ffffff; font-weight:800; margin-left:5px;">{std_time}</span>
                 </div>
-                <div style="background: linear-gradient(145deg, rgba(38, 5, 12, 0.95), rgba(20, 3, 6, 0.98)); padding: 8px 16px; border-radius: 8px; border: 1.5px solid rgba(56, 189, 248, 0.45); box-shadow: 0 4px 14px rgba(0,0,0,0.4);">
+                <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.64), rgba(5, 12, 26, 0.72)); padding: 8px 16px; border-radius: 8px; border: 1.5px solid rgba(125, 211, 252, 0.48); box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                     <span style="font-size:0.85rem; color:#38bdf8; text-transform:uppercase; font-weight:700;">🏆 Course Record:</span>
                     <span style="font-size:0.95rem; color:#ffffff; font-weight:800; margin-left:5px;">{rec_time} ({rec_horse})</span>
                 </div>
@@ -3767,20 +3773,20 @@ with tab1:
             if "ALL WEATHER" in race_track_type or "AWT" in race_track_type:
                 if "SEALED" in race_going_type:
                     st.markdown(clean_html('''
-                    <div style="background: linear-gradient(145deg, rgba(45, 12, 8, 0.95), rgba(25, 4, 4, 0.98)); padding: 12px 18px; border-radius: 8px; border: 1.5px dashed #f59e0b; margin-bottom: 15px; font-size:0.95rem; color:#fef3c7; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.4);">
+                    <div style="background: linear-gradient(145deg, rgba(36, 18, 6, 0.68), rgba(14, 14, 26, 0.74)); padding: 12px 18px; border-radius: 8px; border: 1.5px dashed #f59e0b; margin-bottom: 15px; font-size:0.95rem; color:#fef3c7; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                         ⚡ <b style="color:#f59e0b;">TRACK BIAS ALERT (AWT SEALED)</b>: The dirt track is compacted/sealed due to wet weather. Expect strong speed bias favoring low draws and on-speed runners.
                     </div>
                     '''), unsafe_allow_html=True)
                 elif "WET SLOW" in race_going_type or race_going_type == "SLOW":
                     st.markdown(clean_html(f'''
-                    <div style="background: linear-gradient(145deg, rgba(45, 12, 8, 0.95), rgba(25, 4, 4, 0.98)); padding: 12px 18px; border-radius: 8px; border: 1.5px dashed #f59e0b; margin-bottom: 15px; font-size:0.95rem; color:#fef3c7; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.4);">
+                    <div style="background: linear-gradient(145deg, rgba(36, 18, 6, 0.68), rgba(14, 14, 26, 0.74)); padding: 12px 18px; border-radius: 8px; border: 1.5px dashed #f59e0b; margin-bottom: 15px; font-size:0.95rem; color:#fef3c7; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                         🌧️ <b style="color:#f59e0b;">TRACK BIAS ALERT (AWT {race_going_type})</b>: Moisture has softened the dirt surface; deep/sticky footing increases stamina demands and can tire contested early speed.
                     </div>
                     '''), unsafe_allow_html=True)
             else:
                 if race_going_type in ["GOOD TO YIELDING", "YIELDING", "YIELDING TO SOFT", "SOFT", "HEAVY"]:
                     st.markdown(clean_html(f'''
-                    <div style="background: linear-gradient(145deg, rgba(12, 28, 48, 0.95), rgba(6, 15, 28, 0.98)); padding: 12px 18px; border-radius: 8px; border: 1.5px dashed #38bdf8; margin-bottom: 15px; font-size:0.95rem; color:#e0f2fe; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.4);">
+                    <div style="background: linear-gradient(145deg, rgba(10, 24, 46, 0.66), rgba(6, 14, 28, 0.72)); padding: 12px 18px; border-radius: 8px; border: 1.5px dashed #38bdf8; margin-bottom: 15px; font-size:0.95rem; color:#e0f2fe; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                         🌧️ <b style="color:#38bdf8;">TRACK BIAS ALERT (WET TURF - {race_going_type})</b>: Turf track has degraded. On-speed runners (leaders) are highly favored; off-pace closers may struggle to make ground.
                     </div>
                     '''), unsafe_allow_html=True)
@@ -3798,7 +3804,7 @@ with tab1:
                 border_color = "rgba(56, 189, 248, 0.3)"
                 
             st.markdown(clean_html(f'''
-            <div style="background: linear-gradient(145deg, rgba(38, 5, 12, 0.95), rgba(20, 3, 6, 0.98)); padding: 12px 18px; border-radius: 8px; border: 1.5px solid {border_color}; margin-bottom: 15px; font-size:0.95rem; color:#f8fafc; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.4);">
+            <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.62), rgba(5, 12, 26, 0.70)); padding: 12px 18px; border-radius: 8px; border: 1.5px solid {border_color}; margin-bottom: 15px; font-size:0.95rem; color:#f8fafc; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                 {pace_summary}
             </div>
             '''), unsafe_allow_html=True)
@@ -3812,7 +3818,7 @@ with tab1:
             if is_open_contest:
                 contest_reason = "Class 5 contest with compressed ratings and historically volatile outcomes." if is_class_5 else "Wide-open field with tightly compressed win probabilities."
                 st.markdown(clean_html(f'''
-                <div style="background: linear-gradient(145deg, rgba(45, 12, 8, 0.95), rgba(25, 4, 4, 0.98)); padding: 12px 18px; border-radius: 8px; border: 1.5px dashed #f59e0b; margin-bottom: 15px; font-size:0.95rem; color:#fef3c7; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.4);">
+                <div style="background: linear-gradient(145deg, rgba(36, 18, 6, 0.68), rgba(14, 14, 26, 0.74)); padding: 12px 18px; border-radius: 8px; border: 1.5px dashed #f59e0b; margin-bottom: 15px; font-size:0.95rem; color:#fef3c7; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                     ⚠️ <b style="color:#f59e0b;">HIGH VOLATILITY / OPEN CONTEST ALERT</b>: {contest_reason} AI confidence is guarded. We recommend conservative single-win stakes and prioritizing Dual-Staking (Win/Place) and exotic structures (Quinella Place / Tierce).
                 </div>
                 '''), unsafe_allow_html=True)
@@ -3983,7 +3989,7 @@ with tab1:
                 with st.expander("⚡ TACTICAL EDGE & OUTLIER RADAR (STEWARDS & VET MONITOR)", expanded=False):
                     radar_html = '<div style="display:flex; flex-direction:column; gap:8px;">'
                     for item in tactical_radar_items:
-                        radar_html += f'''<div style="background:linear-gradient(145deg, rgba(38, 5, 12, 0.95), rgba(20, 3, 6, 0.98)); border-left:4px solid {item['color']}; padding:10px 14px; border-radius:6px; font-size:0.92rem; color:#f8fafc; font-family:\'Inter\', sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,0.4);">
+                        radar_html += f'''<div style="background:linear-gradient(145deg, rgba(8, 19, 40, 0.62), rgba(5, 12, 26, 0.70)); border-left:4px solid {item['color']}; padding:10px 14px; border-radius:6px; font-size:0.92rem; color:#f8fafc; font-family:\'Inter\', sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                             <span style="color:{item['color']}; font-weight:700; font-size:0.82rem; text-transform:uppercase; margin-right:8px;">[{item['type']}]</span>{item['text']}
                         </div>'''
                     radar_html += '</div>'
@@ -3995,7 +4001,7 @@ with tab1:
                 do_you_just_no = next((r.get('no') for r in race.get('runners', []) if str(r.get('code', '')).upper() == 'L094'), 12)
                 dyj_link = format_horse_link({'no': do_you_just_no, 'name': 'DO YOU JUST', 'code': 'L094'}, '#')
                 st.markdown(clean_html(f'''
-                <div style="background: linear-gradient(145deg, rgba(38, 5, 12, 0.95), rgba(20, 3, 6, 0.98)); padding: 14px 20px; border-radius: 8px; border: 2px solid #38bdf8; margin-bottom: 15px; font-size:0.95rem; color:#f8fafc; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.4);">
+                <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.64), rgba(5, 12, 26, 0.72)); padding: 14px 20px; border-radius: 8px; border: 2px solid #38bdf8; margin-bottom: 15px; font-size:0.95rem; color:#f8fafc; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                     🚨 <b style="color:#38bdf8;">EXOTIC SLEEPER ALERT (TACTICAL INSIDER PICK)</b>: <b style="color:#ffffff;">{dyj_link}</b> (Code L094) has won his last 2 races. Form indicates high effectiveness when putting Cheek Pieces (CP) back on and removing the Hood. Crucial exotic addition for exotic ticket structures!
                 </div>
                 '''), unsafe_allow_html=True)
@@ -4304,7 +4310,7 @@ with tab1:
                 bold_pick = longshots.iloc[0]
                 with st.expander(f"🔥 HIGH-CONVEXITY OPPORTUNITIES & EXOTIC STRUCTURES", expanded=False):
                     st.markdown(clean_html(f'''
-                    <div style="background: linear-gradient(145deg, rgba(38, 5, 12, 0.96), rgba(20, 3, 6, 0.98)); padding: 20px; border-radius: 8px; border: 1.5px dashed rgba(56, 189, 248, 0.6); margin-bottom: 5px; box-shadow: 0 4px 14px rgba(0,0,0,0.4);">
+                    <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.64), rgba(5, 12, 26, 0.72)); padding: 20px; border-radius: 8px; border: 1.5px dashed rgba(125, 211, 252, 0.65); margin-bottom: 5px; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                         <div style="color:#38bdf8; font-family:'Montserrat'; font-weight:800; font-size:1.15rem; margin-bottom:8px; letter-spacing: 1px;">STATISTICAL OUTLIER DETECTED: {format_horse_link(bold_pick, '#')}</div>
                         <div style="color:#f8fafc; font-size:1rem; margin-bottom: 15px; line-height:1.5;">
                             Our quantitative models have identified a significant probabilistic upside on <b style="color:#ffffff;">{format_horse_link(bold_pick, '#')}</b> relative to the current market implied probability at <b style="color:#38bdf8;">{safe_fmt(bold_pick.get('win_odds'), decimals=0)}</b> odds. 
@@ -4337,7 +4343,7 @@ with tab1:
                     for _, r_row in df_by_no.iterrows()
                 ])
                 st.markdown(clean_html(f'''
-                <div style="background: linear-gradient(145deg, rgba(38, 5, 12, 0.96), rgba(20, 3, 6, 0.98)); padding: 12px 16px; border-radius: 8px; border: 1px solid rgba(56, 189, 248, 0.45); margin-bottom: 10px;">
+                <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.64), rgba(5, 12, 26, 0.72)); padding: 12px 16px; border-radius: 8px; border: 1px solid rgba(125, 211, 252, 0.48); margin-bottom: 10px; text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                     <div style="color:#38bdf8; font-family:'Montserrat'; font-weight:800; font-size:0.85rem; margin-bottom:6px; letter-spacing:0.5px;">🐎 DIRECT HKJC PROFILES — ALL RACE {race.get('race_no')} RUNNERS (TAP ANY HORSE):</div>
                     <div style="display:flex; flex-wrap:wrap; gap:4px;">{runner_pills_html}</div>
                 </div>
