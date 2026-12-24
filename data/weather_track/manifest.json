@@ -2,17 +2,18 @@
   "schema_version": "1.0",
   "feed": "weather_track",
   "status": "ok",
-  "run_time_hkt": "2026-12-23T17:22:08+08:00",
-  "run_time_utc": "2026-12-23T09:22:08Z",
-  "latest_meeting": "2026-12-23_HV",
+  "run_time_hkt": "2026-12-24T16:37:56+08:00",
+  "run_time_utc": "2026-12-24T08:37:56Z",
+  "latest_meeting": "2026-12-26_ST",
   "row_counts": {
-    "history.csv": 11
+    "history.csv": 12
   },
   "sha256": {
     "2026-12-16_HV.json": "d3b322be3f1574e588530f24c3ae5213ee76f20d5628917ad329389f000e381b",
     "2026-12-20_ST.json": "f440f2faa92b87c223d26be92ad6dd7a104e81bf189e34d9a074cd832ecb7458",
     "2026-12-23_HV.json": "8c1766ffd0d7febbe0ef8b3dc8c3c3173faa0120f9947b85abb3123b3d92086d",
-    "history.csv": "4305eb7779fd7fdc2eeb6e03752b32bcb5c06f17030d2ec96c6534c4c9665783",
-    "latest.json": "8c1766ffd0d7febbe0ef8b3dc8c3c3173faa0120f9947b85abb3123b3d92086d"
+    "2026-12-26_ST.json": "68ba90361435f08e3c14602c2fdd75b0acb669ed67bcac6131d264248af8c354",
+    "history.csv": "c78d839eb21041d555cfb5dccaf020e880f8a6ada402023241f2926522fc31e1",
+    "latest.json": "68ba90361435f08e3c14602c2fdd75b0acb669ed67bcac6131d264248af8c354"
   }
 }
