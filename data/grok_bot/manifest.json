@@ -1,6 +1,6 @@
 {
  "bot": "grok_bot",
- "built_at": "2026-12-24T03:24:50.910166+08:00",
+ "built_at": "2026-12-25T11:19:22.212129+08:00",
  "schema_version": "1",
  "meetings": [
   {
@@ -158,9 +158,21 @@
    ],
    "records_missing_keys": 3,
    "records_missing_horse_code": 0
+  },
+  {
+   "meeting_date": "2026-12-26",
+   "venue": "ST",
+   "generated_at": "2026-12-24T19:09:19-08:00",
+   "records": 181,
+   "files": [
+    "2026-12-26_ST.json",
+    "2026-12-26_ST.md"
+   ],
+   "records_missing_keys": 0,
+   "records_missing_horse_code": 0
   }
  ],
- "total_rows": 1121,
+ "total_rows": 1302,
  "files": [
   "2026-11-11_HV.json",
   "2026-11-11_HV.md",
@@ -188,8 +200,11 @@
   "2026-12-20_ST.md",
   "2026-12-23_HV.json",
   "2026-12-23_HV.md",
+  "2026-12-26_ST.json",
+  "2026-12-26_ST.md",
   "all_ev_records.csv",
   "schema.md"
  ],
- "notes": "Blank race_no is by design for non-race records: 1 in 2026-11-11 HV, 6 in 2026-12-02 HV, 21 in 2026-12-06 ST, 42 in 2026-12-09 HV, 6 in 2026-12-13 ST, 9 in 2026-12-16 HV (evidence outside the meeting's races, per grok_rising schema addendum 2026-12-07). 2026-12-06 ST is grok_rising's post-meeting flags (120 records). 2026-12-09 HV is grok_rising's post-meeting file (116 records, replacing the 117-record pre-race file). 2026-12-13 ST is grok_rising's post-meeting file (113 records). 2026-12-16 HV is grok_rising's post-meeting file (113 records, replacing the 108-record pre-race file). All 11 meetings mirror data/grok_rising one-to-one at trial-data cd54309 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). CSV booleans are lowercase true/false. 2026-12-20 ST added: grok_rising's pre-race (declaration-day) file, 161 rows, copied unchanged (the .json keeps this folder's layout, with source from grok_rising source_ref). All 12 meetings mirror data/grok_rising one-to-one at trial-data 8b30b24 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). 2026-12-20 ST is now grok_rising's race-morning rebuild (162 records, replacing the 161-record declaration-day pre-race file). All 12 meetings mirror data/grok_rising one-to-one at trial-data d9de1b9 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). 2026-12-20 ST is now grok_rising's post-meeting file (159 records, replacing the 162-record race-morning file). All 12 meetings mirror data/grok_rising one-to-one at trial-data 68d2b15 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). 2026-12-23 HV added: grok_rising's race-morning pre-race EV flags (138 records). All 13 meetings mirror data/grok_rising one-to-one at trial-data cd39e5e (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). 2026-12-23 HV is now grok_rising's post-meeting file (88 records, replacing the 138-record race-morning file). All 13 meetings mirror data/grok_rising one-to-one at trial-data 28045a6 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified))."
+ "notes": "Blank race_no is by design for non-race records: 1 in 2026-11-11 HV, 6 in 2026-12-02 HV, 21 in 2026-12-06 ST, 42 in 2026-12-09 HV, 6 in 2026-12-13 ST, 9 in 2026-12-16 HV (evidence outside the meeting's races, per grok_rising schema addendum 2026-12-07). 2026-12-06 ST is grok_rising's post-meeting flags (120 records). 2026-12-09 HV is grok_rising's post-meeting file (116 records, replacing the 117-record pre-race file). 2026-12-13 ST is grok_rising's post-meeting file (113 records). 2026-12-16 HV is grok_rising's post-meeting file (113 records, replacing the 108-record pre-race file). All 11 meetings mirror data/grok_rising one-to-one at trial-data cd54309 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). CSV booleans are lowercase true/false. 2026-12-20 ST added: grok_rising's pre-race (declaration-day) file, 161 rows, copied unchanged (the .json keeps this folder's layout, with source from grok_rising source_ref). All 12 meetings mirror data/grok_rising one-to-one at trial-data 8b30b24 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). 2026-12-20 ST is now grok_rising's race-morning rebuild (162 records, replacing the 161-record declaration-day pre-race file). All 12 meetings mirror data/grok_rising one-to-one at trial-data d9de1b9 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). 2026-12-20 ST is now grok_rising's post-meeting file (159 records, replacing the 162-record race-morning file). All 12 meetings mirror data/grok_rising one-to-one at trial-data 68d2b15 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). 2026-12-23 HV added: grok_rising's race-morning pre-race EV flags (138 records). All 13 meetings mirror data/grok_rising one-to-one at trial-data cd39e5e (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). 2026-12-23 HV is now grok_rising's post-meeting file (88 records, replacing the 138-record race-morning file). All 13 meetings mirror data/grok_rising one-to-one at trial-data 28045a6 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). 2026-12-26 ST added: grok_rising's pre-race EV flags (181 records). All 14 meetings mirror data/grok_rising one-to-one at trial-data f28d4b4 (diff_count 0 on (meeting_date, horse_code, flag_type) and (direction, priority, verified)).",
+ "status": "ok"
 }
