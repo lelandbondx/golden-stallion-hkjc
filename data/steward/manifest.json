@@ -2,13 +2,13 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-23T09:06:44+08:00",
-  "run_time_utc": "2026-12-23T01:06:44+00:00",
+  "run_time_hkt": "2026-12-25T11:02:00+08:00",
+  "run_time_utc": "2026-12-25T03:02:00+00:00",
   "source_last_run": "2026-12-21T05:09:49-08:00",
   "row_counts": {
-    "records.jsonl": 945,
-    "records.csv": 945,
-    "horses_latest.json": 394,
+    "records.jsonl": 1076,
+    "records.csv": 1076,
+    "horses_latest.json": 441,
     "schema.md": 1,
     "meetings/HV-20261104.json": 1,
     "meetings/HV-20261111.json": 1,
@@ -41,7 +41,10 @@
     "prerace/ST-20261220.csv": 169,
     "meetings/ST-20261220.json": 1,
     "prerace/HV-20261223.json": 1,
-    "prerace/HV-20261223.csv": 125
+    "prerace/HV-20261223.csv": 125,
+    "meetings/HV-20261223.json": 1,
+    "prerace/ST-20261226.json": 1,
+    "prerace/ST-20261226.csv": 165
   },
   "meetings_covered": [
     {
@@ -51,7 +54,7 @@
     },
     {
       "meeting_id": "HV-20261111",
-      "records_in_jsonl": 18,
+      "records_in_jsonl": 20,
       "has_meeting_file": true
     },
     {
@@ -71,7 +74,7 @@
     },
     {
       "meeting_id": "HV-20261209",
-      "records_in_jsonl": 35,
+      "records_in_jsonl": 37,
       "has_meeting_file": true
     },
     {
@@ -91,7 +94,7 @@
     },
     {
       "meeting_id": "ST-20261122",
-      "records_in_jsonl": 51,
+      "records_in_jsonl": 53,
       "has_meeting_file": true
     },
     {
@@ -111,7 +114,12 @@
     },
     {
       "meeting_id": "ST-20261220",
-      "records_in_jsonl": 44,
+      "records_in_jsonl": 46,
+      "has_meeting_file": true
+    },
+    {
+      "meeting_id": "HV-20261223",
+      "records_in_jsonl": 16,
       "has_meeting_file": true
     },
     {
@@ -121,7 +129,7 @@
     },
     {
       "meeting_id": null,
-      "records_in_jsonl": 474,
+      "records_in_jsonl": 581,
       "has_meeting_file": false,
       "note": "history-only vet records not tied to a reviewed meeting"
     }
@@ -140,7 +148,8 @@
     "HV-20261209",
     "ST-20261213",
     "HV-20261216",
-    "ST-20261220"
+    "ST-20261220",
+    "HV-20261223"
   ],
   "meeting_status": {
     "HV-20261104": "FLAGGED",
@@ -156,16 +165,17 @@
     "HV-20261209": "FLAGGED",
     "ST-20261213": "FLAGGED",
     "HV-20261216": "FLAGGED",
-    "ST-20261220": "FLAGGED"
+    "ST-20261220": "FLAGGED",
+    "HV-20261223": "FLAGGED"
   },
   "completeness": {
     "records_jsonl_csv_match": true,
     "records_validated": true,
-    "horses_snapshot_count": 394,
-    "meeting_files": 17,
-    "reviewed_meetings_in_state": 14,
+    "horses_snapshot_count": 441,
+    "meeting_files": 18,
+    "reviewed_meetings_in_state": 15,
     "open_items": 81,
-    "records_without_meeting": 474,
+    "records_without_meeting": 581,
     "meeting_ids_in_records_missing_file": [
       "ST-20261028"
     ]
@@ -451,14 +461,6 @@
       "since": "2026-11-11"
     },
     {
-      "horse_id": "HK_2023_J050",
-      "horse_name": "AWESOME FLUKE",
-      "remaining": [
-        "stalls test"
-      ],
-      "since": "2026-11-11"
-    },
-    {
       "horse_id": "HK_2025_L028",
       "horse_name": "HELENE SUPAFEELING",
       "remaining": [
@@ -615,14 +617,6 @@
     {
       "horse_id": "HK_2025_L409",
       "horse_name": "GREAT LEGEND",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-22"
-    },
-    {
-      "horse_id": "HK_2024_K122",
-      "horse_name": "EMBLAZON",
       "remaining": [
         "official vet exam"
       ],
@@ -814,14 +808,6 @@
       "since": "2026-12-09"
     },
     {
-      "horse_id": "HK_2023_J222",
-      "horse_name": "ENJOY GOLF",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-12-09"
-    },
-    {
       "horse_id": "HK_2024_K398",
       "horse_name": "AUDACIOUS PURSUIT",
       "remaining": [
@@ -834,14 +820,6 @@
       "horse_name": "TACTICAL COMMAND",
       "remaining": [
         "barrier trial + official vet exam"
-      ],
-      "since": "2026-12-09"
-    },
-    {
-      "horse_id": "HK_2025_L024",
-      "horse_name": "TURIN CHAMPIONS",
-      "remaining": [
-        "official vet exam"
       ],
       "since": "2026-12-09"
     },
@@ -1017,15 +995,6 @@
       "since": "2026-12-20"
     },
     {
-      "horse_id": "HK_2024_K519",
-      "horse_name": "CORNERSTONE",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-20"
-    },
-    {
       "horse_id": "HK_2025_L126",
       "horse_name": "ALMIGHTY LIGHTNING",
       "remaining": [
@@ -1051,10 +1020,51 @@
         "official vet exam"
       ],
       "since": "2026-12-20"
+    },
+    {
+      "horse_id": "HK_2026_M122",
+      "horse_name": "DAZZLING BLUE",
+      "remaining": [
+        "barrier trial (around a bend)"
+      ],
+      "since": "2026-12-23"
+    },
+    {
+      "horse_id": "HK_2025_L063",
+      "horse_name": "PARROT BLESSING",
+      "remaining": [
+        "barrier trial",
+        "official vet exam"
+      ],
+      "since": "2026-12-23"
+    },
+    {
+      "horse_id": "HK_2024_K476",
+      "horse_name": "STANLEY EXPRESS",
+      "remaining": [
+        "official vet exam"
+      ],
+      "since": "2026-12-23"
+    },
+    {
+      "horse_id": "HK_2024_K320",
+      "horse_name": "TOURBILLON GOLFER",
+      "remaining": [
+        "official vet exam"
+      ],
+      "since": "2026-12-23"
+    },
+    {
+      "horse_id": "HK_2025_L057",
+      "horse_name": "FLYING FORTUNE",
+      "remaining": [
+        "official vet exam"
+      ],
+      "since": "2026-12-24"
     }
   ],
   "sha256": {
-    "horses_latest.json": "720e8edd3164440b277ba432ed0ff0e3aa7010e5ee7a3be27303e8d97743c31d",
+    "horses_latest.json": "34cb50fa8adce58324d006273d19673dc2fa29d14ad4eb4089b6c6bcfa534a0f",
     "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
     "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
     "meetings/HV-20261118.json": "6354e1141518f1dffb5da316d26cff9cb8a6830380dd792108418fbd7734db50",
@@ -1078,18 +1088,21 @@
     "prerace/HV-20261209.json": "7c1a73c62deef006fbb4f3103b84e24eb1f1ebb415f8742482980f034855710c",
     "prerace/HV-20261216.csv": "b7c931cb5edb5fa499c6b642aa3b4c74f8054ea11f69fd048419a42989c321f2",
     "prerace/HV-20261216.json": "5624e6086eaa68fc59bad04be316ecef5d7c90e73b96f46ffdab52072bfe866a",
-    "prerace/README.md": "06e369d22feb21f8f36b96bd7a1513d3fff9fc97c00f5844fb8400d746f7978a",
+    "prerace/README.md": "0a59f9199620d0b702b486853846d4a9ad75db3037d5a13eb47316716f788e7c",
     "prerace/ST-20261206.csv": "ba63bdfaa7dc264e315972022c02913bcbae7958411767984a3cb574815bf198",
     "prerace/ST-20261206.json": "ece02636c5bc716b8e18fc4b0a44e48971d76cb54c1e51468ff2c58caf6c2fce",
     "prerace/ST-20261213.csv": "df86bf6f433f51a08d44ac1b274d1904bff58cc4d274b052bad122c803581333",
     "prerace/ST-20261213.json": "25158abbd8b7b316286101ea2d7ac9cd953780751f52fb55eb27f49d0fb0ad93",
     "prerace/ST-20261220.csv": "435150dc07c6152d19e0445b382a1d90dd5966aff9308b09f3d6b25c991fe2d3",
     "prerace/ST-20261220.json": "303c644462102467765426cd9ce4c7e963aff709525d743ff872a88a30a0902c",
-    "records.csv": "fbb684f12783603885a81338af2b59afe50a4765f4da50f73d40d13cf7d40a7a",
-    "records.jsonl": "4c20f2f12ae9bd3bb32513cef72215754d8d61b30d4c334f458aef317649aaf5",
+    "records.csv": "46bfcfc9a32fbf320e0acc779104d8ab6b8e8b67240be317c2403a98fc131bb6",
+    "records.jsonl": "ae89e0a368eb8cb6c8dd73d2a19e042b75bc77612efeffa2b476d94c7a997560",
     "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
     "prerace/HV-20261223.json": "1efed82cfe7e1dad2165beaf3701d785071cbf80c18f660ff4ac063a999f0bfe",
-    "prerace/HV-20261223.csv": "5b96d89446338a9505ebf0d35b175dbc009d06870c93829bfc3a3ee140fbeb7b"
+    "prerace/HV-20261223.csv": "5b96d89446338a9505ebf0d35b175dbc009d06870c93829bfc3a3ee140fbeb7b",
+    "meetings/HV-20261223.json": "67d2e199a81561fcb7a2832f4efcebe010e80fb33f38410aed923b81268523a7",
+    "prerace/ST-20261226.json": "91653cec3acdac1fae4c73e247aada2a98e54928832098bcdc860e751edd3bb0",
+    "prerace/ST-20261226.csv": "4b616098af8d11391bed903dc117571be36d015f9283c6b999296712d3553a13"
   },
   "repo": "lelandbondx/golden-stallion-hkjc",
   "branch": "trial-data",
@@ -1104,9 +1117,11 @@
       "e4c735476fbe1a73417d2f3f16144424fa9cb968",
       "7b7f609f74befb1e42980fd38c1879d28881b4d1",
       "2a08910a7f042569dcdb7f2bff1a9ef69090c2a2",
-      "dba460166ffa56c0765246de431d88f2a3e513ba"
+      "dba460166ffa56c0765246de431d88f2a3e513ba",
+      "74d0c08e20a6473a5e711cb8c0e500f715fd1882",
+      "8fa2bb355618296afb2c96ea97b9b35bd4c6c393"
     ],
-    "data_commit": "dba460166ffa56c0765246de431d88f2a3e513ba",
-    "manifest_rule": "Started from current remote manifest on trial-data (commit dba46016, manifest from 9fa1c8b1); all 13 existing prerace/ entries kept; prerace/HV-20261223.json and .csv added. sha256 computed from files committed on trial-data at dba46016 (git blob ids matched). HV 23/12 race-day pre-race audit; HAPPY YOUMZAIN L529 stalls test cleared, passed_on 2026-12-10."
+    "data_commit": "8fa2bb355618296afb2c96ea97b9b35bd4c6c393",
+    "manifest_rule": "Started from current remote manifest on trial-data (tip 8fa2bb35, manifest from 2a77f80f); all 15 existing prerace/ entries kept; prerace/ST-20261226.json and .csv added; meetings/HV-20261223.json added. sha256 and row_counts computed from files committed on trial-data at 8fa2bb35. ST 26/12 pre-race audit; records 1076."
   }
 }
