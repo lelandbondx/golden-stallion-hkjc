@@ -132,32 +132,32 @@ def get_hero_banner_b64():
 
 @st.cache_data
 def get_royal_bg_b64():
-    return _load_asset_b64("silks_xmas_bg.jpg") or _load_asset_b64("silks_royal_bg.jpg")
+    return _load_asset_b64("silks_boxing_bg.jpg") or _load_asset_b64("silks_xmas_bg.jpg") or _load_asset_b64("silks_royal_bg.jpg")
 
 
 @st.cache_data
 def get_royal_bg_desktop_b64():
-    return _load_asset_b64("silks_xmas_bg_desktop.jpg") or _load_asset_b64("silks_royal_bg_desktop.jpg")
+    return _load_asset_b64("silks_boxing_bg_desktop.jpg") or _load_asset_b64("silks_xmas_bg_desktop.jpg") or _load_asset_b64("silks_royal_bg_desktop.jpg")
 
 
 def _build_royal_silk_bg_css() -> str:
-    """Return bulletproof iOS-Safari + Android + Desktop CSS for Option 6 v2 Midnight Celestial Christmas background."""
-    # Prefer Streamlit static serving (/app/static/...) so mobile Safari never re-parses a 485KB inline <style> tag
+    """Return bulletproof iOS-Safari + Android + Desktop CSS for Boxing Day Crimson & Gold Presents background."""
+    # Prefer Streamlit static serving (/app/static/...) so mobile Safari never re-parses a large inline <style> tag
     # on every 60s refresh, with seamless base64 fallback if static/ assets are unavailable.
-    static_mobile_exists = os.path.exists(os.path.join(os.path.dirname(__file__), "static", "silks_xmas_bg.jpg")) or os.path.exists("static/silks_xmas_bg.jpg")
-    static_desktop_exists = os.path.exists(os.path.join(os.path.dirname(__file__), "static", "silks_xmas_bg_desktop.jpg")) or os.path.exists("static/silks_xmas_bg_desktop.jpg")
+    static_mobile_exists = os.path.exists(os.path.join(os.path.dirname(__file__), "static", "silks_boxing_bg.jpg")) or os.path.exists("static/silks_boxing_bg.jpg")
+    static_desktop_exists = os.path.exists(os.path.join(os.path.dirname(__file__), "static", "silks_boxing_bg_desktop.jpg")) or os.path.exists("static/silks_boxing_bg_desktop.jpg")
 
-    veil = "linear-gradient(180deg, rgba(6, 14, 30, 0.14) 0%, rgba(10, 22, 42, 0.08) 54%, rgba(8, 18, 36, 0.14) 100%)"
-    fallback_grad = "linear-gradient(180deg, #071328 0%, #0e2244 28%, #1d4272 56%, #4a7fb0 80%, #8fb9db 100%)"
+    veil = "linear-gradient(180deg, rgba(46, 5, 13, 0.14) 0%, rgba(58, 7, 16, 0.08) 54%, rgba(42, 4, 11, 0.16) 100%)"
+    fallback_grad = "linear-gradient(180deg, #5a0c18 0%, #7a1424 46%, #4a0814 100%)"
 
     if static_mobile_exists:
-        mobile_url = 'url("/app/static/silks_xmas_bg.jpg?v=xmas3")'
+        mobile_url = 'url("/app/static/silks_boxing_bg.jpg?v=boxing1")'
     else:
         mobile_b64 = get_royal_bg_b64()
         mobile_url = f'url("data:image/jpeg;base64,{mobile_b64}")' if mobile_b64 else ""
 
     if static_desktop_exists:
-        desktop_url = 'url("/app/static/silks_xmas_bg_desktop.jpg?v=xmas3")'
+        desktop_url = 'url("/app/static/silks_boxing_bg_desktop.jpg?v=boxing1")'
     else:
         desktop_b64 = get_royal_bg_desktop_b64() or get_royal_bg_b64()
         desktop_url = f'url("data:image/jpeg;base64,{desktop_b64}")' if desktop_b64 else mobile_url
@@ -190,11 +190,11 @@ def _build_royal_silk_bg_css() -> str:
     # and ZERO animated ::after overlays — keeps the artwork rock-solid on every iPhone/Android browser with 60fps scroll.
     return (
         "html, body { "
-        "background-color: #071328 !important; "
+        "background-color: #5a0c18 !important; "
         "color: #ffffff !important; "
         "} "
         ".stApp { "
-        "background-color: #071328 !important; "
+        "background-color: #5a0c18 !important; "
         f"{mobile_bg_rule}"
         "color: #ffffff !important; "
         "} "
@@ -238,7 +238,7 @@ def _enforce_vip_access_gate():
 
     _b64 = get_hero_banner_b64()
     _banner_img = (
-        f'<div class="vip-gate-banner-wrap"><img src="data:image/jpeg;base64,{_b64}" alt="SILKS.AI" style="width:100%; height:auto; display:block; border-radius:12px; border:1.5px solid rgba(250,204,21,0.75); box-shadow:0 0 24px rgba(250,204,21,0.22); margin-bottom:12px;" /></div>'
+        f'<div class="vip-gate-banner-wrap"><img src="data:image/jpeg;base64,{_b64}" alt="SILKS.AI" class="vip-gate-banner-img" /></div>'
         if _b64 else ""
     )
 
@@ -253,56 +253,71 @@ def _enforce_vip_access_gate():
             }}
             .block-container, [data-testid="stMainBlockContainer"] {{
                 max-width: 440px !important;
-                padding: 2.2rem 1rem 2rem 1rem !important;
+                padding: 1.8rem 1rem 2rem 1rem !important;
                 margin: 0 auto !important;
             }}
             .vip-gate-shell {{
-                background: linear-gradient(155deg, rgba(8, 19, 40, 0.72), rgba(6, 13, 28, 0.78));
+                background: linear-gradient(155deg, rgba(66, 11, 22, 0.68), rgba(38, 5, 13, 0.76));
                 backdrop-filter: blur(4px);
                 -webkit-backdrop-filter: blur(4px);
-                border: 1.8px solid rgba(250, 204, 21, 0.82);
+                border: 1.8px solid rgba(235, 200, 128, 0.84);
                 border-radius: 16px;
-                padding: 18px 16px 14px 16px;
-                box-shadow: 0 0 28px rgba(250, 204, 21, 0.18), 0 14px 36px rgba(0, 0, 0, 0.60);
+                padding: 16px 16px 14px 16px;
+                box-shadow: 0 0 28px rgba(235, 200, 128, 0.18), 0 14px 36px rgba(0, 0, 0, 0.58);
                 text-align: center;
                 margin-bottom: 12px;
             }}
+            .vip-gate-banner-wrap {{
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                margin-bottom: 10px;
+            }}
+            .vip-gate-banner-img {{
+                width: 88%;
+                max-width: 340px;
+                height: auto;
+                display: block;
+                border-radius: 12px;
+                border: 1.8px solid rgba(235, 200, 128, 0.85);
+                box-shadow: 0 8px 24px rgba(28, 3, 9, 0.65), 0 0 18px rgba(235, 200, 128, 0.18);
+                filter: brightness(0.95);
+            }}
             .vip-gate-title {{
                 font-family: 'Montserrat', sans-serif;
-                font-size: 1.16rem;
+                font-size: 1.12rem;
                 font-weight: 900;
-                letter-spacing: 1.2px;
+                letter-spacing: 1.1px;
                 color: #fef08a;
                 margin: 2px 0 4px 0;
+                text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
             }}
             .vip-gate-sub {{
                 font-family: 'Inter', sans-serif;
                 font-size: 0.82rem;
-                color: #e0f2fe;
+                color: #fde68a;
                 margin-bottom: 2px;
-            }}
-            .vip-mobile-sky-window {{
-                display: none;
+                text-shadow: 0 1px 6px rgba(0, 0, 0, 0.85);
             }}
             /* Prevent iOS Safari auto-zoom on mobile tap (>=16px) */
             div[data-testid="stTextInput"] input {{
                 font-size: 16px !important;
                 min-height: 46px !important;
-                background: rgba(8, 16, 34, 0.90) !important;
+                background: rgba(48, 7, 16, 0.88) !important;
                 color: #ffffff !important;
-                border: 1.5px solid rgba(125, 211, 252, 0.65) !important;
+                border: 1.5px solid rgba(235, 200, 128, 0.70) !important;
                 border-radius: 10px !important;
                 padding: 10px 12px !important;
             }}
             div[data-testid="stTextInput"] label {{
-                color: #bae6fd !important;
+                color: #fde68a !important;
                 font-weight: 800 !important;
                 font-size: 0.80rem !important;
                 letter-spacing: 0.7px !important;
             }}
             div[data-testid="stFormSubmitButton"] button {{
-                background: linear-gradient(90deg, #facc15, #f59e0b) !important;
-                color: #090d16 !important;
+                background: linear-gradient(90deg, #facc15, #eab308) !important;
+                color: #2b060e !important;
                 font-family: 'Montserrat', sans-serif !important;
                 font-weight: 900 !important;
                 font-size: 0.95rem !important;
@@ -313,58 +328,53 @@ def _enforce_vip_access_gate():
                 box-shadow: 0 4px 16px rgba(250, 204, 21, 0.35) !important;
             }}
             div[data-testid="stForm"] {{
-                background: linear-gradient(155deg, rgba(8, 19, 40, 0.70), rgba(6, 13, 28, 0.76)) !important;
+                background: linear-gradient(155deg, rgba(66, 11, 22, 0.66), rgba(38, 5, 13, 0.74)) !important;
                 backdrop-filter: blur(4px);
                 -webkit-backdrop-filter: blur(4px);
-                border: 1.5px solid rgba(125, 211, 252, 0.55) !important;
+                border: 1.5px solid rgba(235, 200, 128, 0.68) !important;
                 border-radius: 15px !important;
                 padding: 15px !important;
                 box-shadow: 0 10px 28px rgba(0, 0, 0, 0.50) !important;
             }}
             @media (max-width: 768px) {{
                 .block-container, [data-testid="stMainBlockContainer"] {{
-                    max-width: 344px !important;
-                    padding: 0.85rem 0.75rem 1.5rem 0.75rem !important;
-                }}
-                .vip-gate-banner-wrap {{
-                    display: none !important;
+                    max-width: 376px !important;
+                    padding: 1.15rem 0.75rem 1.5rem 0.75rem !important;
                 }}
                 .vip-gate-shell {{
                     border-radius: 16px;
-                    padding: 8px 10px;
-                    margin-bottom: 0;
-                    background: rgba(7, 17, 36, 0.72);
-                    border: 1.5px solid rgba(250, 204, 21, 0.78);
+                    padding: 12px 10px 11px 10px;
+                    margin-bottom: 10px;
+                    background: linear-gradient(155deg, rgba(66, 11, 22, 0.68), rgba(38, 5, 13, 0.76));
+                    border: 1.6px solid rgba(235, 200, 128, 0.82);
+                }}
+                .vip-gate-banner-img {{
+                    width: 92% !important;
+                    max-width: 320px !important;
                 }}
                 .vip-gate-title {{
-                    font-size: 0.72rem;
-                    letter-spacing: 0.4px;
-                    margin: 0 0 2px 0;
+                    font-size: 0.88rem;
+                    letter-spacing: 0.6px;
+                    margin: 0 0 3px 0;
                     line-height: 1.3;
                 }}
                 .vip-gate-sub {{
-                    font-size: 0.67rem;
+                    font-size: 0.74rem;
                     margin: 0;
                 }}
-                .vip-mobile-sky-window {{
-                    display: block;
-                    height: 192px;
-                    pointer-events: none;
-                }}
                 div[data-testid="stForm"] {{
-                    max-width: 312px !important;
+                    max-width: 348px !important;
                     margin: 0 auto !important;
-                    background: rgba(7, 17, 36, 0.70) !important;
-                    border: 1.5px solid rgba(250, 204, 21, 0.65) !important;
+                    background: linear-gradient(155deg, rgba(66, 11, 22, 0.66), rgba(38, 5, 13, 0.74)) !important;
+                    border: 1.5px solid rgba(235, 200, 128, 0.72) !important;
                 }}
             }}
         </style>
         <div class="vip-gate-shell">
             {_banner_img}
-            <div class="vip-gate-title">🎄 SILKS.AI CHRISTMAS VIP TERMINAL ❄️</div>
-            <div class="vip-gate-sub">Happy Valley Christmas Special · 香港賽馬會智能預測終端</div>
+            <div class="vip-gate-title">🎁 SILKS.AI BOXING DAY VIP TERMINAL 🐎</div>
+            <div class="vip-gate-sub">Sha Tin Boxing Day Special · 香港賽馬會智能預測終端</div>
         </div>
-        <div class="vip-mobile-sky-window" aria-hidden="true"></div>
         """),
         unsafe_allow_html=True,
     )
@@ -438,37 +448,42 @@ def render_hero_banner_html(overlay_data=None):
         '</a></div>'
     )
 
-    mobile_celestial_header = (
-        '<div class="mobile-celestial-hero">'
-        f'<div class="mobile-xmas-pill">🎄 SILKS.AI · {venue_line} ❄️</div>'
-        '<div class="mobile-xmas-sub">香港賽馬會智能預測終端 · CELESTIAL VIP</div>'
-        '<div class="mobile-xmas-chips">'
-        f'<span class="banner-pill-base {tone_cls}">{dot_html}{status_pill}</span>'
-        f'<span class="banner-pill-bots">{bot_pill}</span>'
-        '</div>'
-        '<div class="mobile-celestial-sky-window" aria-hidden="true"></div>'
-        '</div>'
-    )
-
     if b64:
         return clean_html(f'''
-        {mobile_celestial_header}
-        <div class="banner-outer-hero desktop-hero-only">
-            <div class="banner-frame-vip">
-                <img src="data:image/jpeg;base64,{b64}" alt="SILKS.AI Banner" class="banner-hero-img-vip" />
-                <div class="banner-telemetry-bar">
-                    <div class="banner-venue-chip">🎄 {venue_line} ❄️</div>
-                    <div class="banner-pills-right">
+        <div class="banner-outer-hero">
+            <div class="boxing-hero-card">
+                <div class="boxing-hero-img-col">
+                    <img src="data:image/jpeg;base64,{b64}" alt="SILKS.AI Banner" class="boxing-hero-banner-img" />
+                </div>
+                <div class="boxing-hero-meta-col">
+                    <div class="boxing-hero-eyebrow">🎁 BOXING DAY EDITION · {venue_line}</div>
+                    <div class="boxing-hero-title">SILKS.AI VIP TERMINAL</div>
+                    <div class="boxing-hero-sub">香港賽馬會智能預測終端 · SHA TIN BOXING DAY VIP</div>
+                    <div class="boxing-hero-pills">
                         <span class="banner-pill-base {tone_cls}">{dot_html}{status_pill}</span>
                         <span class="banner-pill-bots">{bot_pill}</span>
                     </div>
                 </div>
             </div>
         </div>
-        <div class="hero-chinese-subtitle desktop-hero-only">香港賽馬會智能預測終端</div>
         {yt_live_bar}
         ''')
-    return f'{mobile_celestial_header}<div class="hero-chinese-subtitle desktop-hero-only">香港賽馬會智能預測終端</div>{yt_live_bar}'
+    return clean_html(f'''
+        <div class="banner-outer-hero">
+            <div class="boxing-hero-card">
+                <div class="boxing-hero-meta-col" style="text-align:center; align-items:center;">
+                    <div class="boxing-hero-eyebrow">🎁 BOXING DAY EDITION · {venue_line}</div>
+                    <div class="boxing-hero-title">SILKS.AI VIP TERMINAL</div>
+                    <div class="boxing-hero-sub">香港賽馬會智能預測終端 · SHA TIN BOXING DAY VIP</div>
+                    <div class="boxing-hero-pills">
+                        <span class="banner-pill-base {tone_cls}">{dot_html}{status_pill}</span>
+                        <span class="banner-pill-bots">{bot_pill}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {yt_live_bar}
+    ''')
 
 
 def render_hero_banner(overlay_data=None):
@@ -579,48 +594,48 @@ st.markdown("""
     /* Option G: Royal Powder-Blue, Crimson & Gold Chinese Silk Canvas */
     __ROYAL_SILK_BG_CSS__
 
-    /* Ensure bare Streamlit controls/captions stay razor-sharp over Midnight Celestial Christmas sky */
+    /* Ensure bare Streamlit controls/captions stay razor-sharp over Boxing Day Crimson & Gold Presents */
     [data-testid="stWidgetLabel"] p {
         display: inline-block;
-        background: rgba(7, 17, 36, 0.78);
+        background: rgba(58, 9, 19, 0.78);
         padding: 3px 10px;
         border-radius: 7px;
-        border: 1px solid rgba(165, 216, 255, 0.42);
-        color: #e0f2fe !important;
+        border: 1px solid rgba(235, 200, 128, 0.50);
+        color: #fef08a !important;
         font-weight: 800 !important;
     }
     div[data-baseweb="select"] > div {
-        background: rgba(7, 17, 36, 0.84) !important;
-        border: 1.5px solid rgba(250, 204, 21, 0.68) !important;
+        background: rgba(52, 8, 17, 0.84) !important;
+        border: 1.5px solid rgba(235, 200, 128, 0.72) !important;
         border-radius: 10px !important;
         color: #ffffff !important;
     }
     div[data-testid="stTextInput"] input {
         font-size: 16px !important;
         min-height: 44px !important;
-        background: rgba(7, 17, 36, 0.84) !important;
+        background: rgba(52, 8, 17, 0.84) !important;
         color: #ffffff !important;
-        border: 1.5px solid rgba(125, 211, 252, 0.55) !important;
+        border: 1.5px solid rgba(235, 200, 128, 0.62) !important;
         border-radius: 10px !important;
     }
     [data-testid="stCaptionContainer"] p {
         display: inline-block;
-        background: rgba(7, 17, 36, 0.78);
+        background: rgba(58, 9, 19, 0.78);
         padding: 4px 10px;
         border-radius: 8px;
-        border: 1px solid rgba(165, 216, 255, 0.35);
-        color: #e2e8f0 !important;
+        border: 1px solid rgba(235, 200, 128, 0.42);
+        color: #fff7ed !important;
     }
     div.stButton > button {
-        background: linear-gradient(145deg, rgba(12, 29, 58, 0.88), rgba(7, 15, 32, 0.92)) !important;
-        border: 1.5px solid rgba(250, 204, 21, 0.75) !important;
+        background: linear-gradient(145deg, rgba(84, 15, 28, 0.88), rgba(48, 7, 16, 0.92)) !important;
+        border: 1.5px solid rgba(235, 200, 128, 0.78) !important;
         color: #fef08a !important;
         font-weight: 800 !important;
         border-radius: 10px !important;
     }
     div.stButton > button:hover {
-        border-color: #a5d8ff !important;
-        box-shadow: 0 0 14px rgba(165, 216, 255, 0.35) !important;
+        border-color: #fde047 !important;
+        box-shadow: 0 0 14px rgba(250, 204, 21, 0.35) !important;
     }
     .mobile-celestial-hero {
         display: none;
@@ -650,14 +665,94 @@ st.markdown("""
         margin-right: auto !important;
     }
     
-    /* Top Hero Banner - Uncropped Stallion + Glowing Gold/Cyan Luxury Frame */
+    /* Boxing Day Crimson & Gold Frosted Hero Card — Compact & Non-Distracting on Desktop, Wider Banner on Mobile */
     .banner-outer-hero {
         display: flex !important;
         justify-content: center !important;
         align-items: center !important;
         width: 100% !important;
-        margin: 0 auto 8px auto !important;
-        text-align: center !important;
+        margin: 0 auto 10px auto !important;
+    }
+
+    .boxing-hero-card {
+        width: 100%;
+        max-width: 960px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+        padding: 13px 18px;
+        border-radius: 18px;
+        background: linear-gradient(145deg, rgba(64, 11, 22, 0.68), rgba(38, 6, 14, 0.78));
+        backdrop-filter: blur(4px);
+        -webkit-backdrop-filter: blur(4px);
+        border: 1.8px solid rgba(235, 200, 128, 0.82);
+        box-shadow: 0 0 24px rgba(235, 200, 128, 0.16), 0 14px 36px rgba(0, 0, 0, 0.56);
+    }
+
+    .boxing-hero-img-col {
+        flex: 0 0 auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .boxing-hero-banner-img {
+        width: 256px;
+        max-width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 12px;
+        border: 1.8px solid rgba(235, 200, 128, 0.88);
+        box-shadow: 0 6px 20px rgba(26, 2, 8, 0.65), 0 0 14px rgba(235, 200, 128, 0.18);
+        filter: brightness(0.95);
+    }
+
+    .boxing-hero-meta-col {
+        flex: 1 1 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        gap: 5px;
+        min-width: 0;
+    }
+
+    .boxing-hero-eyebrow {
+        font-family: 'Montserrat', 'Inter', sans-serif;
+        font-size: 0.78rem;
+        font-weight: 900;
+        letter-spacing: 1.3px;
+        color: #fde68a !important;
+        text-transform: uppercase;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+    }
+
+    .boxing-hero-title {
+        font-family: 'Montserrat', 'Inter', sans-serif;
+        font-size: 1.72rem;
+        font-weight: 900;
+        letter-spacing: 1.2px;
+        color: #fffbeb !important;
+        line-height: 1.12;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.90);
+    }
+
+    .boxing-hero-sub {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.86rem;
+        font-weight: 700;
+        letter-spacing: 1.4px;
+        color: #f3e8d8 !important;
+        margin-bottom: 4px;
+        text-shadow: 0 1px 6px rgba(0, 0, 0, 0.88);
+    }
+
+    .boxing-hero-pills {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 7px;
     }
 
     .banner-frame-vip {
@@ -666,9 +761,9 @@ st.markdown("""
         margin: 0 auto !important;
         border-radius: 18px !important;
         overflow: hidden !important;
-        border: 2px solid rgba(250, 204, 21, 0.82) !important;
-        background: linear-gradient(180deg, #1b0308 0%, #090d16 100%) !important;
-        box-shadow: 0 0 26px rgba(250, 204, 21, 0.28), 0 0 46px rgba(56, 189, 248, 0.22), 0 18px 42px rgba(0, 0, 0, 0.72) !important;
+        border: 2px solid rgba(235, 200, 128, 0.82) !important;
+        background: linear-gradient(180deg, #3a0712 0%, #24040b 100%) !important;
+        box-shadow: 0 0 26px rgba(235, 200, 128, 0.24), 0 18px 42px rgba(0, 0, 0, 0.70) !important;
     }
 
     .banner-hero-img-vip,
@@ -688,8 +783,8 @@ st.markdown("""
         justify-content: space-between;
         gap: 8px;
         padding: 10px 14px;
-        background: linear-gradient(90deg, rgba(7, 17, 36, 0.92) 0%, rgba(13, 30, 58, 0.92) 100%);
-        border-top: 1px solid rgba(250, 204, 21, 0.45);
+        background: linear-gradient(90deg, rgba(60, 10, 20, 0.90) 0%, rgba(40, 6, 14, 0.92) 100%);
+        border-top: 1px solid rgba(235, 200, 128, 0.48);
     }
 
     .banner-venue-chip {
@@ -742,9 +837,9 @@ st.markdown("""
         border-radius: 999px;
         font-size: 0.74rem;
         font-weight: 800;
-        background: rgba(56, 189, 248, 0.18);
-        color: #bae6fd !important;
-        border: 1px solid rgba(56, 189, 248, 0.55);
+        background: rgba(235, 200, 128, 0.16);
+        color: #fef08a !important;
+        border: 1px solid rgba(235, 200, 128, 0.62);
     }
 
     @keyframes vipLivePulse {
@@ -806,7 +901,7 @@ st.markdown("""
     }
 
     .race-outcome-bar {
-        background: linear-gradient(135deg, rgba(6, 78, 59, 0.52) 0%, rgba(7, 17, 36, 0.70) 100%);
+        background: linear-gradient(135deg, rgba(6, 78, 59, 0.54) 0%, rgba(56, 10, 20, 0.70) 100%);
         border: 1.5px solid rgba(74, 222, 128, 0.62);
         border-radius: 14px;
         padding: 12px 16px;
@@ -855,9 +950,9 @@ st.markdown("""
 
     .vip-crown-card {
         position: relative;
-        background: linear-gradient(145deg, rgba(10, 24, 48, 0.64), rgba(6, 14, 30, 0.72)) !important;
+        background: linear-gradient(145deg, rgba(76, 14, 26, 0.60), rgba(44, 7, 15, 0.70)) !important;
         border: 2px solid #facc15 !important;
-        box-shadow: 0 0 22px rgba(250, 204, 21, 0.30), 0 0 38px rgba(56, 189, 248, 0.22), 0 12px 30px rgba(0, 0, 0, 0.50) !important;
+        box-shadow: 0 0 22px rgba(250, 204, 21, 0.30), 0 0 34px rgba(220, 38, 38, 0.22), 0 12px 30px rgba(0, 0, 0, 0.50) !important;
         text-shadow: 0 1px 5px rgba(0, 0, 0, 0.90);
     }
     .vip-crown-card::after {
@@ -902,8 +997,8 @@ st.markdown("""
         gap: 7px;
         padding: 7px 14px;
         border-radius: 10px;
-        background: rgba(0, 0, 0, 0.62);
-        border: 1.5px solid rgba(56, 189, 248, 0.62);
+        background: rgba(34, 4, 11, 0.72);
+        border: 1.5px solid rgba(235, 200, 128, 0.68);
         font-family: 'Montserrat', sans-serif !important;
         font-size: 1.58rem !important;
         font-weight: 900 !important;
@@ -932,21 +1027,21 @@ st.markdown("""
     .conf-bar-fill-gold {
         height: 100%;
         border-radius: 999px;
-        background: linear-gradient(90deg, #f59e0b, #fef08a, #38bdf8);
+        background: linear-gradient(90deg, #d97706, #facc15, #fef08a);
     }
     .conf-bar-fill-sky {
         height: 100%;
         border-radius: 999px;
-        background: linear-gradient(90deg, #0284c7, #38bdf8, #7dd3fc);
+        background: linear-gradient(90deg, #b91c1c, #e11d48, #fbbf24);
     }
 
     .ticket-bar-vip {
-        background: linear-gradient(135deg, rgba(8, 19, 40, 0.62), rgba(5, 12, 26, 0.70));
-        border: 1.5px solid rgba(250, 204, 21, 0.68);
+        background: linear-gradient(135deg, rgba(64, 11, 22, 0.58), rgba(38, 6, 14, 0.68));
+        border: 1.5px solid rgba(235, 200, 128, 0.72);
         border-radius: 14px;
         padding: 14px 18px;
         margin-bottom: 12px;
-        box-shadow: 0 0 22px rgba(250, 204, 21, 0.16), 0 10px 26px rgba(0, 0, 0, 0.42);
+        box-shadow: 0 0 22px rgba(235, 200, 128, 0.16), 0 10px 26px rgba(0, 0, 0, 0.42);
         text-shadow: 0 1px 4px rgba(0, 0, 0, 0.88);
     }
 
@@ -1010,12 +1105,12 @@ st.markdown("""
 
     /* Night's Top 2-3 Win Locks Spotlight (Right at the Top of Live Matrix) */
     .locks-shell {
-        background: linear-gradient(145deg, rgba(7, 17, 36, 0.42), rgba(5, 12, 26, 0.48));
-        border: 2px solid rgba(250, 204, 21, 0.82);
+        background: linear-gradient(145deg, rgba(58, 9, 19, 0.44), rgba(34, 5, 12, 0.52));
+        border: 2px solid rgba(235, 200, 128, 0.84);
         border-radius: 16px;
         padding: 16px 18px;
         margin: 6px 0 14px 0;
-        box-shadow: 0 0 24px rgba(250, 204, 21, 0.18), 0 10px 26px rgba(0, 0, 0, 0.45);
+        box-shadow: 0 0 24px rgba(235, 200, 128, 0.18), 0 10px 26px rgba(0, 0, 0, 0.45);
         text-shadow: 0 1px 5px rgba(0, 0, 0, 0.92);
     }
     .locks-header {
@@ -1039,8 +1134,8 @@ st.markdown("""
         align-items: stretch;
     }
     .lock-card {
-        background: linear-gradient(145deg, rgba(8, 19, 40, 0.58), rgba(5, 12, 26, 0.66));
-        border: 1.5px solid rgba(125, 211, 252, 0.62);
+        background: linear-gradient(145deg, rgba(66, 12, 23, 0.56), rgba(38, 6, 14, 0.66));
+        border: 1.5px solid rgba(235, 200, 128, 0.64);
         border-radius: 13px;
         padding: 13px 14px;
         display: flex;
@@ -1052,7 +1147,7 @@ st.markdown("""
     }
     .lock-card-primary {
         border: 1.8px solid #facc15;
-        box-shadow: 0 0 18px rgba(250, 204, 21, 0.26), 0 6px 18px rgba(0, 0, 0, 0.5);
+        box-shadow: 0 0 18px rgba(250, 204, 21, 0.28), 0 6px 18px rgba(0, 0, 0, 0.5);
     }
 
     @media (max-width: 768px) {
@@ -1125,9 +1220,9 @@ st.markdown("""
 
     /* Quick Race Jump Pills & Copy Popover VIP Styling */
     button[data-testid="stBaseButton-pills"] {
-        background: rgba(15, 23, 42, 0.72) !important;
-        border: 1px solid rgba(56, 189, 248, 0.45) !important;
-        color: #f8fafc !important;
+        background: rgba(58, 10, 20, 0.74) !important;
+        border: 1px solid rgba(235, 200, 128, 0.52) !important;
+        color: #fffbeb !important;
         font-weight: 800 !important;
         border-radius: 10px !important;
     }
@@ -1138,14 +1233,14 @@ st.markdown("""
     button[data-testid="stBaseButton-pillsActive"] {
         background: linear-gradient(90deg, #facc15, #f59e0b) !important;
         border: 1px solid #fef08a !important;
-        color: #090d16 !important;
+        color: #2b060e !important;
         font-weight: 900 !important;
         border-radius: 10px !important;
         box-shadow: 0 0 16px rgba(250, 204, 21, 0.45) !important;
     }
     button[data-testid="stBaseButton-pillsActive"] p,
     button[data-testid="stBaseButton-pillsActive"] span {
-        color: #090d16 !important;
+        color: #2b060e !important;
     }
     [data-testid="stPopover"] > button {
         background: linear-gradient(90deg, #facc15, #f59e0b) !important;
@@ -1181,70 +1276,59 @@ st.markdown("""
         padding: 6px 20px;
         width: fit-content;
         border-radius: 999px;
-        background: rgba(7, 17, 36, 0.78);
-        border: 1px solid rgba(250, 204, 21, 0.55);
+        background: rgba(58, 9, 19, 0.78);
+        border: 1px solid rgba(235, 200, 128, 0.58);
         font-weight: 800;
-        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.92), 0 0 14px rgba(165, 216, 255, 0.25);
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.92), 0 0 14px rgba(250, 204, 21, 0.25);
     }
     
     /* Responsive adjustments for mobile and tablets */
     @media (max-width: 768px) {
         .block-container, [data-testid="stMainBlockContainer"] {
             padding-top: 0.55rem !important;
-            padding-left: 0.85rem !important;
-            padding-right: 0.85rem !important;
+            padding-left: 0.78rem !important;
+            padding-right: 0.78rem !important;
         }
-        .desktop-hero-only {
-            display: none !important;
+        .boxing-hero-card {
+            flex-direction: column !important;
+            align-items: center !important;
+            padding: 10px 10px 12px 10px !important;
+            gap: 9px !important;
+            border-radius: 16px !important;
+            backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
         }
-        .mobile-celestial-hero {
-            display: flex !important;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            width: 100%;
-            margin: 0 auto 4px auto;
+        .boxing-hero-img-col {
+            width: 100% !important;
         }
-        .mobile-xmas-pill {
-            display: inline-block;
-            background: rgba(7, 17, 36, 0.84);
-            border: 1.5px solid rgba(250, 204, 21, 0.82);
-            border-radius: 999px;
-            padding: 6px 12px;
-            font-family: 'Montserrat', 'Inter', sans-serif;
-            font-size: 0.70rem;
-            font-weight: 900;
-            letter-spacing: 0.5px;
-            color: #fef08a !important;
-            text-transform: uppercase;
-            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.55), 0 0 14px rgba(250, 204, 21, 0.22);
-            max-width: 96%;
-            line-height: 1.28;
+        .boxing-hero-banner-img {
+            width: 92% !important;
+            max-width: 344px !important;
+            border-radius: 12px !important;
         }
-        .mobile-xmas-sub {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.70rem;
-            font-weight: 800;
-            letter-spacing: 1.4px;
-            color: #e0f2fe !important;
-            margin: 4px 0 5px 0;
-            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.95);
+        .boxing-hero-meta-col {
+            align-items: center !important;
+            text-align: center !important;
+            gap: 4px !important;
+            width: 100% !important;
         }
-        .mobile-xmas-chips {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 6px;
-            margin-bottom: 2px;
+        .boxing-hero-eyebrow {
+            font-size: 0.68rem !important;
+            letter-spacing: 0.6px !important;
+            line-height: 1.28 !important;
         }
-        .mobile-xmas-chips .banner-pill-base,
-        .mobile-xmas-chips .banner-pill-bots {
-            background: rgba(7, 17, 36, 0.82) !important;
+        .boxing-hero-title {
+            font-size: 1.18rem !important;
+            letter-spacing: 0.8px !important;
         }
-        .mobile-celestial-sky-window {
-            width: 100%;
-            height: 135px;
-            pointer-events: none;
+        .boxing-hero-sub {
+            font-size: 0.70rem !important;
+            letter-spacing: 0.8px !important;
+            margin-bottom: 2px !important;
+        }
+        .boxing-hero-pills {
+            justify-content: center !important;
+            gap: 6px !important;
         }
         .banner-frame-vip {
             border-radius: 14px !important;
@@ -1284,36 +1368,36 @@ st.markdown("""
         }
     }
     
-    /* VIP Midnight Celestial Translucent Glass Panels with Gold & Ice-Blue Accents */
+    /* Boxing Day Crimson & Champagne-Gold Semi-See-Through Glass Panels */
     .tech-panel { 
         position: relative;
-        background: linear-gradient(145deg, rgba(8, 19, 40, 0.60), rgba(5, 12, 26, 0.68)) !important;
+        background: linear-gradient(145deg, rgba(66, 12, 23, 0.56), rgba(38, 6, 14, 0.66)) !important;
         backdrop-filter: blur(2.5px);
         -webkit-backdrop-filter: blur(2.5px);
         padding: 22px; 
         border-radius: 14px;
-        border: 1.5px solid rgba(125, 211, 252, 0.50); 
+        border: 1.5px solid rgba(235, 200, 128, 0.58); 
         margin: 12px 0; 
-        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(186, 230, 253, 0.22);
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(254, 240, 138, 0.22);
         text-shadow: 0 1px 5px rgba(0, 0, 0, 0.90);
         transition: all 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
         overflow: hidden;
     }
     .tech-panel:hover {
         transform: translateY(-3px);
-        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6), 0 0 18px rgba(56, 189, 248, 0.4);
-        border-color: rgba(56, 189, 248, 0.8);
+        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.58), 0 0 18px rgba(235, 200, 128, 0.34);
+        border-color: rgba(250, 204, 21, 0.86);
     }
 
-    /* Edge Lighting Effects (Light Blue, Cyan, and Rose) */
-    .border-accent-gold { border-left: 5px solid #38bdf8 !important; box-shadow: -4px 0 14px rgba(56, 189, 248, 0.35), 0 10px 30px rgba(0,0,0,0.45); }
-    .border-accent-blue { border-left: 5px solid #38bdf8 !important; box-shadow: -4px 0 14px rgba(56, 189, 248, 0.35), 0 10px 30px rgba(0,0,0,0.45); }
-    .border-accent-red { border-left: 5px solid #f43f5e !important; box-shadow: -4px 0 14px rgba(244, 63, 94, 0.35), 0 10px 30px rgba(0,0,0,0.45); }
+    /* Edge Lighting Effects (Champagne Gold, Amber, and Crimson) */
+    .border-accent-gold { border-left: 5px solid #facc15 !important; box-shadow: -4px 0 14px rgba(250, 204, 21, 0.35), 0 10px 30px rgba(0,0,0,0.45); }
+    .border-accent-blue { border-left: 5px solid #f59e0b !important; box-shadow: -4px 0 14px rgba(245, 158, 11, 0.32), 0 10px 30px rgba(0,0,0,0.45); }
+    .border-accent-red { border-left: 5px solid #fb7185 !important; box-shadow: -4px 0 14px rgba(251, 113, 133, 0.35), 0 10px 30px rgba(0,0,0,0.45); }
 
     .data-label {
         font-family: 'Inter', sans-serif;
         font-size: 0.82rem;
-        color: #38bdf8 !important;
+        color: #fde68a !important;
         letter-spacing: 1.5px;
         text-transform: uppercase;
         margin-bottom: 5px;
@@ -1329,43 +1413,43 @@ st.markdown("""
     /* 3D Expanders */
     .streamlit-expanderHeader { 
         font-family: 'Montserrat', sans-serif;
-        color: #7dd3fc !important; 
+        color: #fef08a !important; 
         font-weight: 800;
-        border: 1.5px solid rgba(125, 211, 252, 0.50) !important;
+        border: 1.5px solid rgba(235, 200, 128, 0.56) !important;
         border-radius: 8px;
-        background: linear-gradient(145deg, rgba(10, 24, 50, 0.72), rgba(6, 14, 30, 0.78)) !important;
+        background: linear-gradient(145deg, rgba(72, 13, 25, 0.70), rgba(42, 7, 15, 0.78)) !important;
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
     }
     [data-testid="stExpander"] details {
-        background: rgba(7, 17, 36, 0.42);
+        background: rgba(58, 9, 19, 0.44);
         border-radius: 8px;
-        border: 1px solid rgba(125, 211, 252, 0.40);
+        border: 1px solid rgba(235, 200, 128, 0.44);
     }
     
-    /* 3D Progress Bar in Light Blue */
+    /* 3D Progress Bar in Crimson & Gold */
     .stProgress > div > div > div > div {
-        background: linear-gradient(90deg, #0284c7, #38bdf8);
-        box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
+        background: linear-gradient(90deg, #b91c1c, #facc15);
+        box-shadow: 0 0 12px rgba(250, 204, 21, 0.4);
         border-radius: 10px;
     }
     
     /* Elegant Tabs */
     .stTabs [data-baseweb="tab-list"] {
         gap: 10px;
-        border-bottom: 2px solid rgba(250, 204, 21, 0.45);
-        background: rgba(7, 17, 36, 0.80);
+        border-bottom: 2px solid rgba(250, 204, 21, 0.50);
+        background: rgba(58, 9, 19, 0.80);
         backdrop-filter: blur(8px);
         -webkit-backdrop-filter: blur(8px);
         padding: 5px 12px;
         border-radius: 12px;
-        border: 1px solid rgba(165, 216, 255, 0.38);
+        border: 1px solid rgba(235, 200, 128, 0.46);
     }
     .stTabs [data-baseweb="tab"] {
         font-family: 'Montserrat', sans-serif;
         font-weight: 800;
         letter-spacing: 1px;
         font-size: 0.95rem;
-        color: #e2e8f0;
+        color: #f3e8d8;
     }
     .stTabs [aria-selected="true"] { 
         color: #fef08a !important; 
@@ -1390,13 +1474,13 @@ st.markdown("""
     .horse-profile-link:active,
     .horse-profile-link:hover span,
     .horse-profile-link:active span {
-        color: #38bdf8 !important;
-        text-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
+        color: #fde047 !important;
+        text-shadow: 0 0 12px rgba(250, 204, 21, 0.6);
         text-decoration: none !important;
     }
     .hkjc-link-arrow {
         font-size: 0.78em;
-        color: #38bdf8 !important;
+        color: #fde047 !important;
         font-weight: 800;
         margin-left: 3px;
         display: inline-block;
@@ -1408,30 +1492,30 @@ st.markdown("""
 
     /* Distinct Non-Distracting Pick Card Accents & Quick-Glance Ticket Pills */
     .pick-card-1 {
-        border-left: 5px solid #38bdf8 !important;
-        border-top: 2px solid rgba(56, 189, 248, 0.85) !important;
-        box-shadow: -4px 0 16px rgba(56, 189, 248, 0.4), 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+        border-left: 5px solid #facc15 !important;
+        border-top: 2px solid rgba(250, 204, 21, 0.88) !important;
+        box-shadow: -4px 0 16px rgba(250, 204, 21, 0.38), 0 10px 30px rgba(0, 0, 0, 0.5) !important;
     }
     .pick-card-2 {
-        border-left: 5px solid #0ea5e9 !important;
-        box-shadow: -4px 0 14px rgba(14, 165, 233, 0.35), 0 10px 30px rgba(0, 0, 0, 0.45) !important;
+        border-left: 5px solid #f59e0b !important;
+        box-shadow: -4px 0 14px rgba(245, 158, 11, 0.32), 0 10px 30px rgba(0, 0, 0, 0.45) !important;
     }
     .pick-card-3 {
-        border-left: 5px solid #0284c7 !important;
+        border-left: 5px solid #eab308 !important;
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45) !important;
     }
     .pick-card-4 {
-        border-left: 5px solid #0369a1 !important;
+        border-left: 5px solid #d97706 !important;
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45) !important;
     }
     .pick-card-5 {
-        border-left: 5px solid #7dd3fc !important;
-        border-top: 1.5px dashed rgba(125, 211, 252, 0.6) !important;
-        box-shadow: -4px 0 14px rgba(125, 211, 252, 0.3), 0 10px 30px rgba(0, 0, 0, 0.45) !important;
+        border-left: 5px solid #fbbf24 !important;
+        border-top: 1.5px dashed rgba(251, 191, 36, 0.65) !important;
+        box-shadow: -4px 0 14px rgba(251, 191, 36, 0.28), 0 10px 30px rgba(0, 0, 0, 0.45) !important;
     }
     .ticket-pill {
-        background: rgba(56, 189, 248, 0.16);
-        border: 1.5px solid rgba(56, 189, 248, 0.55);
+        background: rgba(94, 18, 32, 0.48);
+        border: 1.5px solid rgba(235, 200, 128, 0.62);
         color: #ffffff !important;
         padding: 6px 13px;
         border-radius: 9px;
@@ -3572,7 +3656,7 @@ with tab1:
                 l2 = get_leg_bet_type(b2)
 
                 st.markdown(clean_html(f'''
-                <div style="margin-top:10px; padding: 16px 20px; background: linear-gradient(145deg, rgba(8, 19, 40, 0.62), rgba(5, 12, 26, 0.70)); border-radius: 10px; border: 1.5px solid rgba(125, 211, 252, 0.55); font-family:'Inter'; color:#f8fafc; box-shadow: 0 6px 18px rgba(0,0,0,0.42); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
+                <div style="margin-top:10px; padding: 16px 20px; background: linear-gradient(145deg, rgba(66, 12, 23, 0.60), rgba(38, 6, 14, 0.70)); border-radius: 10px; border: 1.5px solid rgba(235, 200, 128, 0.62); font-family:'Inter'; color:#fffbeb; box-shadow: 0 6px 18px rgba(0,0,0,0.42); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; margin-bottom:8px;">
                         <span style="color:#38bdf8; font-family:'Montserrat'; font-weight:800; font-size:1.15rem; letter-spacing:0.5px;">🎯 AI-CALCULATED 2x3 ALL UP (過關 2串3 BANKER)</span>
                         <span style="font-size:0.80rem; background:rgba(56, 189, 248, 0.15); border:1px solid #38bdf8; border-radius:4px; padding:2px 8px; color:#38bdf8; font-weight:700;">CROSS-POOL INTELLIGENCE</span>
@@ -3608,7 +3692,7 @@ with tab1:
                 dual_html = '<div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:8px;">'
                 for bet in dual_staking_bets:
                     dual_html += clean_html(f'''
-                    <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.62), rgba(5, 12, 26, 0.70)); padding: 12px 18px; border-radius: 8px; border: 1.5px solid rgba(125, 211, 252, 0.48); font-size:0.95rem; color:#f8fafc; line-height:1.5; min-width: 250px; box-shadow: 0 4px 14px rgba(0,0,0,0.40); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
+                    <div style="background: linear-gradient(145deg, rgba(66, 12, 23, 0.60), rgba(38, 6, 14, 0.70)); padding: 12px 18px; border-radius: 8px; border: 1.5px solid rgba(235, 200, 128, 0.56); font-size:0.95rem; color:#fffbeb; line-height:1.5; min-width: 250px; box-shadow: 0 4px 14px rgba(0,0,0,0.40); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                         <b style="color:#38bdf8;">Race {bet['race_no']} Bet Selection:</b><br>
                         🎯 Anchor (Rank 1): <span style="color:#ffffff; font-weight:800;">{bet['p1_link']}</span> (<span style="color:#38bdf8; font-weight:700;">{safe_fmt(bet.get('p1_odds'))}</span>)<br>
                         💣 Sleeper (Rank 5): <span style="color:#38bdf8; font-weight:800;">{bet['p5_link']}</span> (<span style="color:#38bdf8; font-weight:700;">{safe_fmt(bet.get('p5_odds'))}</span>)
@@ -3625,7 +3709,7 @@ with tab1:
                 for alert in sorted_steam[:6]: # Show top 6
                     pct_str = f"{safe_num(alert.get('pct')) * 100:.0f}%"
                     steam_html += clean_html(f'''
-                    <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.62), rgba(5, 12, 26, 0.70)); padding: 12px 18px; border-radius: 8px; border: 1.5px solid rgba(125, 211, 252, 0.52); font-size:0.95rem; color:#f8fafc; line-height:1.5; box-shadow: 0 4px 14px rgba(0,0,0,0.40); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
+                    <div style="background: linear-gradient(145deg, rgba(66, 12, 23, 0.60), rgba(38, 6, 14, 0.70)); padding: 12px 18px; border-radius: 8px; border: 1.5px solid rgba(235, 200, 128, 0.58); font-size:0.95rem; color:#fffbeb; line-height:1.5; box-shadow: 0 4px 14px rgba(0,0,0,0.40); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                         <b style="color:#ffffff;">R{alert.get('race_no')} {alert.get('link')}</b><br>
                         <span style="color:#38bdf8; font-weight:800;">Steam: {pct_str}</span> (<span style="color:#cbd5e1;">{safe_fmt(alert.get('base'))} → <b style="color:#38bdf8;">{safe_fmt(alert.get('curr'))}</b></span>) | <i style="color:#94a3b8;">{alert.get('jockey', 'Unknown')}</i>
                     </div>
@@ -3745,25 +3829,25 @@ with tab1:
             time_badge_html = ""
             if hkt_time_str != "TBD":
                 time_badge_html = f'''
-                <div style="background: linear-gradient(145deg, rgba(14, 165, 233, 0.24), rgba(8, 19, 40, 0.68)); padding: 8px 16px; border-radius: 8px; border: 1.5px solid #38bdf8; box-shadow: 0 4px 14px rgba(0,0,0,0.38); display:flex; align-items:center; text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
-                    <span style="font-size:0.85rem; color:#38bdf8; text-transform:uppercase; font-weight:800; letter-spacing:0.5px;">🕒 Post Time:</span>
+                <div style="background: linear-gradient(145deg, rgba(120, 22, 36, 0.66), rgba(48, 8, 16, 0.74)); padding: 8px 16px; border-radius: 8px; border: 1.5px solid #facc15; box-shadow: 0 4px 14px rgba(0,0,0,0.38); display:flex; align-items:center; text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
+                    <span style="font-size:0.85rem; color:#fde047; text-transform:uppercase; font-weight:800; letter-spacing:0.5px;">🕒 Post Time:</span>
                     <span style="font-size:0.95rem; color:#ffffff; font-weight:800; margin-left:6px;">{hkt_time_str}</span>
-                    <span style="font-size:0.85rem; color:#cbd5e1; font-weight:700; margin-left:6px;">({est_time_str})</span>
+                    <span style="font-size:0.85rem; color:#f3e8d8; font-weight:700; margin-left:6px;">({est_time_str})</span>
                 </div>
                 '''
 
             st.markdown(clean_html(f'''
-            <div style="font-family:'Montserrat'; font-size:1.6rem; font-weight:800; color:#38bdf8; margin-top:30px; margin-bottom:8px; text-shadow: 0 2px 8px rgba(0,0,0,0.5);">
+            <div style="font-family:'Montserrat'; font-size:1.6rem; font-weight:800; color:#fde047; margin-top:30px; margin-bottom:8px; text-shadow: 0 2px 10px rgba(0,0,0,0.85);">
                 RACE {race.get("race_no", "")} – <span style="font-family:'Inter'; font-weight:700; font-size:1.2rem; color:#ffffff;">{class_dist}</span>
             </div>
             <div style="display:flex; gap: 15px; margin-bottom:15px; flex-wrap:wrap;">
                 {time_badge_html}
-                <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.64), rgba(5, 12, 26, 0.72)); padding: 8px 16px; border-radius: 8px; border: 1.5px solid rgba(125, 211, 252, 0.48); box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
-                    <span style="font-size:0.85rem; color:#38bdf8; text-transform:uppercase; font-weight:700;">⏱️ Standard Time:</span>
+                <div style="background: linear-gradient(145deg, rgba(66, 12, 23, 0.62), rgba(38, 6, 14, 0.72)); padding: 8px 16px; border-radius: 8px; border: 1.5px solid rgba(235, 200, 128, 0.56); box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
+                    <span style="font-size:0.85rem; color:#fde68a; text-transform:uppercase; font-weight:700;">⏱️ Standard Time:</span>
                     <span style="font-size:0.95rem; color:#ffffff; font-weight:800; margin-left:5px;">{std_time}</span>
                 </div>
-                <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.64), rgba(5, 12, 26, 0.72)); padding: 8px 16px; border-radius: 8px; border: 1.5px solid rgba(125, 211, 252, 0.48); box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
-                    <span style="font-size:0.85rem; color:#38bdf8; text-transform:uppercase; font-weight:700;">🏆 Course Record:</span>
+                <div style="background: linear-gradient(145deg, rgba(66, 12, 23, 0.62), rgba(38, 6, 14, 0.72)); padding: 8px 16px; border-radius: 8px; border: 1.5px solid rgba(235, 200, 128, 0.56); box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
+                    <span style="font-size:0.85rem; color:#fde68a; text-transform:uppercase; font-weight:700;">🏆 Course Record:</span>
                     <span style="font-size:0.95rem; color:#ffffff; font-weight:800; margin-left:5px;">{rec_time} ({rec_horse})</span>
                 </div>
             </div>
@@ -3804,7 +3888,7 @@ with tab1:
                 border_color = "rgba(56, 189, 248, 0.3)"
                 
             st.markdown(clean_html(f'''
-            <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.62), rgba(5, 12, 26, 0.70)); padding: 12px 18px; border-radius: 8px; border: 1.5px solid {border_color}; margin-bottom: 15px; font-size:0.95rem; color:#f8fafc; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
+            <div style="background: linear-gradient(145deg, rgba(66, 12, 23, 0.60), rgba(38, 6, 14, 0.70)); padding: 12px 18px; border-radius: 8px; border: 1.5px solid rgba(235, 200, 128, 0.52); margin-bottom: 15px; font-size:0.95rem; color:#fffbeb; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                 {pace_summary}
             </div>
             '''), unsafe_allow_html=True)
@@ -3989,7 +4073,7 @@ with tab1:
                 with st.expander("⚡ TACTICAL EDGE & OUTLIER RADAR (STEWARDS & VET MONITOR)", expanded=False):
                     radar_html = '<div style="display:flex; flex-direction:column; gap:8px;">'
                     for item in tactical_radar_items:
-                        radar_html += f'''<div style="background:linear-gradient(145deg, rgba(8, 19, 40, 0.62), rgba(5, 12, 26, 0.70)); border-left:4px solid {item['color']}; padding:10px 14px; border-radius:6px; font-size:0.92rem; color:#f8fafc; font-family:\'Inter\', sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
+                        radar_html += f'''<div style="background:linear-gradient(145deg, rgba(66, 12, 23, 0.60), rgba(38, 6, 14, 0.70)); border-left:4px solid {item['color']}; padding:10px 14px; border-radius:6px; font-size:0.92rem; color:#fffbeb; font-family:\'Inter\', sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                             <span style="color:{item['color']}; font-weight:700; font-size:0.82rem; text-transform:uppercase; margin-right:8px;">[{item['type']}]</span>{item['text']}
                         </div>'''
                     radar_html += '</div>'
@@ -4001,7 +4085,7 @@ with tab1:
                 do_you_just_no = next((r.get('no') for r in race.get('runners', []) if str(r.get('code', '')).upper() == 'L094'), 12)
                 dyj_link = format_horse_link({'no': do_you_just_no, 'name': 'DO YOU JUST', 'code': 'L094'}, '#')
                 st.markdown(clean_html(f'''
-                <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.64), rgba(5, 12, 26, 0.72)); padding: 14px 20px; border-radius: 8px; border: 2px solid #38bdf8; margin-bottom: 15px; font-size:0.95rem; color:#f8fafc; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
+                <div style="background: linear-gradient(145deg, rgba(66, 12, 23, 0.62), rgba(38, 6, 14, 0.72)); padding: 14px 20px; border-radius: 8px; border: 2px solid #facc15; margin-bottom: 15px; font-size:0.95rem; color:#fffbeb; font-family:'Inter', sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                     🚨 <b style="color:#38bdf8;">EXOTIC SLEEPER ALERT (TACTICAL INSIDER PICK)</b>: <b style="color:#ffffff;">{dyj_link}</b> (Code L094) has won his last 2 races. Form indicates high effectiveness when putting Cheek Pieces (CP) back on and removing the Hood. Crucial exotic addition for exotic ticket structures!
                 </div>
                 '''), unsafe_allow_html=True)
@@ -4213,7 +4297,7 @@ with tab1:
                 _use_shimmer = should_use_crown_shimmer(rank_num, is_results_mode, _act_pla)
 
                 card_cls = f"tech-panel vip-crown-card {row_sym_cls}" if _use_shimmer else f"tech-panel pick-card-{rank_num} {row_sym_cls}"
-                label_col = "#fde047" if _use_shimmer else ("#cbd5e1" if rank_num == 4 else "#38bdf8")
+                label_col = "#fde047" if _use_shimmer else ("#f3e8d8" if rank_num == 4 else "#fde68a")
                 title_size = "1.22rem" if rank_num <= 2 else "1.06rem"
                 p_silk_url = get_silks_url(pick_row)
                 pod_cls = "silk-pod silk-pod-lg" if rank_num <= 2 else "silk-pod silk-pod-md"
@@ -4310,7 +4394,7 @@ with tab1:
                 bold_pick = longshots.iloc[0]
                 with st.expander(f"🔥 HIGH-CONVEXITY OPPORTUNITIES & EXOTIC STRUCTURES", expanded=False):
                     st.markdown(clean_html(f'''
-                    <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.64), rgba(5, 12, 26, 0.72)); padding: 20px; border-radius: 8px; border: 1.5px dashed rgba(125, 211, 252, 0.65); margin-bottom: 5px; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
+                    <div style="background: linear-gradient(145deg, rgba(66, 12, 23, 0.62), rgba(38, 6, 14, 0.72)); padding: 20px; border-radius: 8px; border: 1.5px dashed rgba(235, 200, 128, 0.68); margin-bottom: 5px; box-shadow: 0 4px 14px rgba(0,0,0,0.38); text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
                         <div style="color:#38bdf8; font-family:'Montserrat'; font-weight:800; font-size:1.15rem; margin-bottom:8px; letter-spacing: 1px;">STATISTICAL OUTLIER DETECTED: {format_horse_link(bold_pick, '#')}</div>
                         <div style="color:#f8fafc; font-size:1rem; margin-bottom: 15px; line-height:1.5;">
                             Our quantitative models have identified a significant probabilistic upside on <b style="color:#ffffff;">{format_horse_link(bold_pick, '#')}</b> relative to the current market implied probability at <b style="color:#38bdf8;">{safe_fmt(bold_pick.get('win_odds'), decimals=0)}</b> odds. 
@@ -4343,8 +4427,8 @@ with tab1:
                     for _, r_row in df_by_no.iterrows()
                 ])
                 st.markdown(clean_html(f'''
-                <div style="background: linear-gradient(145deg, rgba(8, 19, 40, 0.64), rgba(5, 12, 26, 0.72)); padding: 12px 16px; border-radius: 8px; border: 1px solid rgba(125, 211, 252, 0.48); margin-bottom: 10px; text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
-                    <div style="color:#38bdf8; font-family:'Montserrat'; font-weight:800; font-size:0.85rem; margin-bottom:6px; letter-spacing:0.5px;">🐎 DIRECT HKJC PROFILES — ALL RACE {race.get('race_no')} RUNNERS (TAP ANY HORSE):</div>
+                <div style="background: linear-gradient(145deg, rgba(66, 12, 23, 0.62), rgba(38, 6, 14, 0.72)); padding: 12px 16px; border-radius: 8px; border: 1px solid rgba(235, 200, 128, 0.56); margin-bottom: 10px; text-shadow: 0 1px 4px rgba(0,0,0,0.88);">
+                    <div style="color:#fde68a; font-family:'Montserrat'; font-weight:800; font-size:0.85rem; margin-bottom:6px; letter-spacing:0.5px;">🐎 DIRECT HKJC PROFILES — ALL RACE {race.get('race_no')} RUNNERS (TAP ANY HORSE):</div>
                     <div style="display:flex; flex-wrap:wrap; gap:4px;">{runner_pills_html}</div>
                 </div>
                 '''), unsafe_allow_html=True)
