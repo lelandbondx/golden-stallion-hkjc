@@ -27,12 +27,12 @@
     },
     "run_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-23T01:26:32Z",
-      "last_success_at": "2026-12-23T01:26:32Z",
+      "last_attempt_at": "2026-12-24T17:13:39Z",
+      "last_success_at": "2026-12-24T17:13:39Z",
       "metrics": {
-        "meeting_date": "2026-12-23",
-        "venue": "Happy Valley",
-        "races_predicted": 9
+        "meeting_date": "2026-12-26",
+        "venue": "Sha Tin",
+        "races_predicted": 11
       },
       "error": null
     },
@@ -142,14 +142,14 @@
     },
     "baseline_odds": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T17:32:29Z",
-      "last_success_at": "2026-12-22T17:32:29Z",
+      "last_attempt_at": "2026-12-24T17:12:04Z",
+      "last_success_at": "2026-12-24T17:12:04Z",
       "metrics": {
-        "meeting_date": "2026-12-23",
-        "venue": "Happy Valley",
-        "runners_checked": 108,
-        "runners_with_live_baseline_price": 108,
-        "file": "data/baseline_odds_20261223.json"
+        "meeting_date": "2026-12-26",
+        "venue": "Sha Tin",
+        "runners_checked": 147,
+        "runners_with_live_baseline_price": 147,
+        "file": "data/baseline_odds_20261226.json"
       },
       "error": null
     },
@@ -176,37 +176,37 @@
     },
     "frozen_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-23T01:26:32Z",
-      "last_success_at": "2026-12-23T01:26:32Z",
+      "last_attempt_at": "2026-12-24T17:13:39Z",
+      "last_success_at": "2026-12-24T17:13:39Z",
       "metrics": {
-        "file": "frozen_predictions_20261223.json",
-        "races_cached": 9
+        "file": "frozen_predictions_20261226.json",
+        "races_cached": 11
       },
       "error": null
     },
     "model_training": {
       "status": "ok",
-      "last_attempt_at": "2026-12-22T17:32:32Z",
-      "last_success_at": "2026-12-22T17:32:32Z",
+      "last_attempt_at": "2026-12-24T17:12:08Z",
+      "last_success_at": "2026-12-24T17:12:08Z",
       "metrics": {
-        "trained_at": "2026-12-22T17:32:30Z",
+        "trained_at": "2026-12-24T17:12:05Z",
         "feature_list_hash": "ff60299a1e20fd8e",
         "train_rows": 93659
       },
       "error": null
     },
     "bot_feed_coverage": {
-      "status": "ok",
-      "last_attempt_at": "2026-12-23T01:26:29Z",
+      "status": "fail",
+      "last_attempt_at": "2026-12-24T17:13:36Z",
       "last_success_at": "2026-12-23T01:26:29Z",
       "metrics": {
-        "meeting_date": "2026-12-23",
-        "venue": "HV",
-        "matched": 108,
-        "declared": 108,
-        "coverage_ratio": 1.0
+        "meeting_date": "2026-12-26",
+        "venue": "ST",
+        "matched": 0,
+        "declared": 147,
+        "coverage_ratio": 0.0
       },
-      "error": null
+      "error": "No trial_bot rows for target meeting 2026-12-26 ST"
     },
     "bot_feed_replay": {
       "status": "ok",
@@ -229,14 +229,13 @@
       "error": null
     },
     "bot_feed_steward": {
-      "status": "ok",
-      "last_attempt_at": "2026-12-23T01:27:03Z",
+      "status": "fail",
+      "last_attempt_at": "2026-12-24T17:13:15Z",
       "last_success_at": "2026-12-23T01:27:03Z",
       "metrics": {
-        "ref": "trial-data",
-        "checksums_verified": 2
+        "ref": "trial-data"
       },
-      "error": null
+      "error": "sha256 mismatch on horses_latest.json: expected 720e8edd3164..., got 6f7d047093fc..."
     },
     "bot_feed_grok_rising": {
       "status": "ok",
