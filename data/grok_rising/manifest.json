@@ -3,15 +3,16 @@
   "producer": "grok_rising",
   "status": "ok",
   "branch": "trial-data",
-  "run_time_hkt": "2026-12-24T02:01:28+08:00",
-  "run_time_utc": "2026-12-23T18:01:28+00:00",
-  "manifest_written_at_hkt": "2026-12-24T02:03:31+08:00",
-  "manifest_written_at_utc": "2026-12-23T18:03:31+00:00",
+  "run_time_hkt": "2026-12-25T11:09:19+08:00",
+  "run_time_utc": "2026-12-25T03:09:19+00:00",
+  "manifest_written_at_hkt": "2026-12-25T11:12:00+08:00",
+  "manifest_written_at_utc": "2026-12-25T03:12:00+00:00",
   "data_commits": [
     "a9c4d944a5dc945943fc480c1719c5085cc41db9",
     "4b8ae51394574068afc5139fbf59fcba7c10d7e6",
     "d9858678a84bb0a0e42d466c1e0c298c7240bb53",
-    "be9c97c8666f36c8d2fe36de466ba3b00f4856f9"
+    "be9c97c8666f36c8d2fe36de466ba3b00f4856f9",
+    "8a4aadf7e2f8377c443df7ea555c218ccb4ffae2"
   ],
   "meetings": [
     {
@@ -333,6 +334,30 @@
       "clearance_required_true": 4,
       "verified_true": 88,
       "verified_false": 0
+    },
+    {
+      "meeting_date": "2026-12-26",
+      "venue": "ST",
+      "rows": 181,
+      "source_record_count": 181,
+      "flag_type_counts": {
+        "trip_excuse": 60,
+        "medical": 6,
+        "gear": 29,
+        "trial": 86
+      },
+      "direction_counts": {
+        "upgrade_candidate": 80,
+        "caution": 66,
+        "neutral": 35
+      },
+      "priority_counts": {
+        "high": 39,
+        "normal": 142
+      },
+      "clearance_required_true": 0,
+      "verified_true": 181,
+      "verified_false": 0
     }
   ],
   "row_counts": {
@@ -361,7 +386,9 @@
     "2026-12-20_ST.csv": 159,
     "2026-12-20_ST.json": 159,
     "2026-12-23_HV.csv": 88,
-    "2026-12-23_HV.json": 88
+    "2026-12-23_HV.json": 88,
+    "2026-12-26_ST.csv": 181,
+    "2026-12-26_ST.json": 181
   },
   "completeness": {
     "2026-11-11_HV": {
@@ -973,6 +1000,15 @@
         }
       ],
       "row_count_matches_source": true
+    },
+    "2026-12-26_ST": {
+      "rows": 181,
+      "rows_with_horse_code": 181,
+      "rows_with_race_no": 181,
+      "rows_with_source_url": 181,
+      "missing_horse_code": [],
+      "missing_race_no": [],
+      "row_count_matches_source": true
     }
   },
   "validation": {
@@ -1046,6 +1082,11 @@
       "json": "/workspace/silks_ev_summaries/2026-12-23_HV.json",
       "md": "/workspace/silks_ev_summaries/2026-12-23_HV.md",
       "source_record_count": 88
+    },
+    "2026-12-26_ST": {
+      "json": "/workspace/silks_ev_summaries/2026-12-26_ST_prerace.json",
+      "md": "/workspace/silks_ev_summaries/2026-12-26_ST_prerace.md",
+      "source_record_count": 181
     }
   },
   "files": [
@@ -1088,7 +1129,10 @@
     "data/grok_rising/2026-12-23_HV.csv",
     "data/grok_rising/2026-12-23_HV.json",
     "data/grok_rising/2026-12-23_HV.md",
-    "data/grok_rising/schema.md"
+    "data/grok_rising/schema.md",
+    "data/grok_rising/2026-12-26_ST.csv",
+    "data/grok_rising/2026-12-26_ST.json",
+    "data/grok_rising/2026-12-26_ST.md"
   ],
   "sha256": {
     "2026-11-11_HV.csv": "c433fbb37a2e0395ec28712968dbd28533026e32f857f3c3aaeca92ed0074e6b",
@@ -1130,7 +1174,10 @@
     "schema.md": "0767ce111286a33e01102a437ea2c2980fbf437b1e823c73a50b022629430f47",
     "2026-12-23_HV.csv": "01bb375f28c74882692ea7cb0d4954aa367ba5e9cc9e5f63c8ac87bccd61eeac",
     "2026-12-23_HV.json": "256484a7a93021e31a999a5b7b1173108d94c8ab5f99710832e53b153129e98c",
-    "2026-12-23_HV.md": "878c3efed5286edabbda741c79d43a89cb26a779b9c5bb12f791bab98ef1f0e6"
+    "2026-12-23_HV.md": "878c3efed5286edabbda741c79d43a89cb26a779b9c5bb12f791bab98ef1f0e6",
+    "2026-12-26_ST.csv": "fc00166919f76e2f0bbf93cd144a264c59ecf298de9c477c5c1f19d82a4fb082",
+    "2026-12-26_ST.json": "78e24689d24635b62e23ca9bbe186f053f87ddb4eee0fe753674294c0af2d4aa",
+    "2026-12-26_ST.md": "453d1fa3b50f80917729e24d825fe96c90ee1b391ed532c8215984376794e7d8"
   },
   "size_bytes": {
     "2026-11-11_HV.csv": 11928,
@@ -1172,7 +1219,10 @@
     "schema.md": 20296,
     "2026-12-23_HV.csv": 124973,
     "2026-12-23_HV.json": 158118,
-    "2026-12-23_HV.md": 28307
+    "2026-12-23_HV.md": 28307,
+    "2026-12-26_ST.csv": 185550,
+    "2026-12-26_ST.json": 327138,
+    "2026-12-26_ST.md": 55383
   },
   "superseded": {
     "2026-12-06_ST": "pre-race flags (145 rows) committed at af482cc (manifest ac09dae) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-06_ST_prerace.*",
