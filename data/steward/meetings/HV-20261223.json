@@ -20,7 +20,9 @@
    "FLYING FORTUNE (L057) (R3, 12th): blood in its mouth (not nostril, not tracheal); no requirement stated"
   ],
   "irregular_heart": [],
-  "lameness": [],
+  "lameness": [
+   "FLYING FORTUNE (L057) (R3, 12th): '<24/12/2026 Additional Veterinary Reports>' added in the revised stewards' report (read 24/12/2026 20:56 HKT): examined at trainer W K Mo's stables on the morning after racing and noted lame in its right front leg: official vet exam before racing again"
+  ],
   "injury": [
    "GLORIOUS JOURNEY (J137) (R2, 8th): laceration to the left front pastern; no requirement stated"
   ],
@@ -94,6 +96,14 @@
     "barrier trial (around a bend)"
    ],
    "since": "2026-12-23"
+  },
+  {
+   "horse_id": "HK_2025_L057",
+   "horse_name": "FLYING FORTUNE",
+   "remaining": [
+    "official vet exam"
+   ],
+   "since": "2026-12-24"
   }
  ],
  "sources_checked": [
@@ -108,14 +118,18 @@
   "MCS stalls-test result zips 23/12 and 24/12/2026 (2854-byte empty files: no results)",
   "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=12 and https://racing.hkjc.com/en-us/local/information/entries",
   "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/26&Racecourse=ST&RaceNo=1..11 ('No information', not published)",
-  "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?Date=20261220 (ST 20/12 report content unchanged)"
+  "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?Date=20261220 (ST 20/12 report content unchanged)",
+  "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?Date=20261223 (re-read 24/12/2026 20:56 HKT: revised with '<24/12/2026 Additional Veterinary Reports>' for FLYING FORTUNE R3; other differences are trip-comment wording only)",
+  "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=HK_2025_L057 (24/12/2026 21:08 HKT: no 23/12 or 24/12 entry yet)",
+  "https://racing.hkjc.com/en-us/local/information/veterinaryrecord?racedate=2026/12/23&Racecourse=HV&RaceNo=1..9 (24/12/2026 ~20:58 HKT: still 'No information.')"
  ],
  "source_gaps": [
   "Per-horse vet pages and HV 23/12 per-race vet pages show no 23/12/2026 entries yet for the new flags; findings rest on the stewards' report; Passed On unknown.",
   "Per-horse vet pages of PARROT BLESSING (L063) and DAZZLING BLUE (M122) show 'No information is found.'",
-  "Stewards' report may be revised later (additional veterinary reports); re-read on next runs."
+  "FLYING FORTUNE (L057) 24/12/2026 day-after lameness: per-horse vet page not yet updated (latest entry 12/11/2026, Passed 26/11/2026); finding rests on the revised stewards' report.",
+  "HV 23/12 per-race vet pages R1-R9 still 'No information.' at 24/12/2026 ~20:58 HKT (gap already reported)."
  ],
- "replay_bot_coverage": "Replay Bot /workspace/replays/2026-12-23/trip_notes.csv: 108 rows, generated 24/12/2026 ~01:09-01:12 HKT. Finish positions match official Pla. with 0 differences (including R8 dead heats). PARROT BLESSING (both nostrils, barrier trial + vet exam), STANLEY EXPRESS and TOURBILLON GOLFER (tracheal blood, vet exam; roarer noted), DAZZLING BLUE (racing manners, barrier trial around a bend) flagged vet_blocked with official wording and correct requirements. GLORIOUS JOURNEY laceration, FLYING FORTUNE blood in mouth, and M F Poon suspension (1-7 Jan 2027) quoted. limitations.json records the ST 20/12 R6 adjourned inquiry outcome for M Guyon. Replay Bot notes the 'interim' wording is only in an HTML comment, which matches the page source. Replay Bot states video analysis could not be run, so notes are stewards-sourced only. Nothing material missed or wrong.",
+ "replay_bot_coverage": "Replay Bot /workspace/replays/2026-12-23/trip_notes.csv: 108 rows, generated 24/12/2026 ~01:09-01:12 HKT. Finish positions match official Pla. with 0 differences (including R8 dead heats). PARROT BLESSING (both nostrils, barrier trial + vet exam), STANLEY EXPRESS and TOURBILLON GOLFER (tracheal blood, vet exam; roarer noted), DAZZLING BLUE (racing manners, barrier trial around a bend) flagged vet_blocked with official wording and correct requirements. GLORIOUS JOURNEY laceration, FLYING FORTUNE blood in mouth, and M F Poon suspension (1-7 Jan 2027) quoted. limitations.json records the ST 20/12 R6 adjourned inquiry outcome for M Guyon. Replay Bot notes the 'interim' wording is only in an HTML comment, which matches the page source. Replay Bot states video analysis could not be run, so notes are stewards-sourced only. Nothing material missed or wrong. Re-checked 24/12/2026 ~21:17 HKT: trip_notes.csv unchanged since 24/12 01:12 HKT and predates the revised stewards' report, so it quotes FLYING FORTUNE's blood in mouth only and does not include the 24/12/2026 additional veterinary report (day-after right front lameness, official vet exam required). Not an error at the time the notes were written.",
  "replay_bot_agent_id": "dd4ab063-c9a5-4d02-b1f8-1c38a0de8980",
  "next_meeting": {
   "id": "ST-20261226",
@@ -123,7 +137,12 @@
   "venue": "ST",
   "session": "day",
   "verified": true,
-  "card_published": false
+  "card_published": true
  },
- "notes": "FLAGGED: 4 new open requirement horses, 1 suspension. Findings from the stewards' report; vet pages not yet updated with 23/12 entries. Not an all-clear."
+ "notes": "FLAGGED: 4 new open requirement horses, 1 suspension. Findings from the stewards' report; vet pages not yet updated with 23/12 entries. Not an all-clear.",
+ "revision_20261224_pm": {
+  "at_hkt": "2026-12-24T21:20:00+08:00",
+  "change": "Revised stewards' report adds '<24/12/2026 Additional Veterinary Reports>' for FLYING FORTUNE (L057) R3: lame right front leg on the morning after racing; official vet exam required before racing again. Appended flag 6ed56ea2 and requirement c973c2f7.",
+  "status": "FLAGGED"
+ }
 }
