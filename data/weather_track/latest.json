@@ -4,14 +4,14 @@
   "meeting_date": "2026-12-26",
   "venue": "ST",
   "venue_name": "Sha Tin",
-  "retrieved_at_hkt": "2026-12-26T07:11:23+08:00",
-  "retrieved_at_utc": "2026-12-25T23:11:23Z",
+  "retrieved_at_hkt": "2026-12-26T11:08:18+08:00",
+  "retrieved_at_utc": "2026-12-26T03:08:18Z",
   "hkjc_track": {
     "surface": "TURF+AWT",
     "course": "A",
     "official_going_turf": "GOOD",
     "official_going_awt": "GOOD",
-    "penetrometer": null,
+    "penetrometer": 2.72,
     "going_stick": null,
     "irrigation_mm_24h": null,
     "going_changed_from": null,
@@ -32,11 +32,11 @@
   },
   "hko_weather": {
     "station": "Sha Tin",
-    "temp_c": 11.0,
-    "humidity_pct": 53.0,
+    "temp_c": 12.0,
+    "humidity_pct": 48.0,
     "rain_mm_last_1h": 0.0,
     "rain_mm_24h": null,
-    "wind_dir": "North force 5, force 6 to 7 offshore, up to force 8 on high ground.",
+    "wind_dir": "North force 5, force 6 to 7 offshore, up to force 8 on high ground at first.",
     "wind_kmh": null,
     "active_warnings": [
       "Cold Weather Warning",
@@ -48,7 +48,7 @@
     ],
     "rain_risk_level": "LOW",
     "downgrade_risk_flag": false,
-    "forecast_through_last_race": "HKO local forecast (2026-12-26T06:45:00+08:00): Cold in the morning and at night. It will be very cold over parts of the New Territories, and there may be icing conditions on high ground. Mainly cloudy at first. Becoming fine and dry during the day with a maximum temperature of around 14 degrees. Fresh northerly winds, strong offshore, up to gale force on high ground. 9-day forecast for 2026-12-26: Cold in the morning and at night. Mainly cloudy at first. Becoming fine and dry during the day. Wind: North force 5, force 6 to 7 offshore, up to force 8 on high ground. Probability of Significant Rain (PSR): Low. Active warnings: Cold Weather Warning, Strong Monsoon Signal, Fire Danger Warning (Red), The Strong Monsoon Signal has been issued., The Fire Danger Warning is Red and the fire risk is extreme., The Cold Weather Warning is now in force. Cold weather might cause adverse health effects. Members of the public should take care to keep warm.."
+    "forecast_through_last_race": "HKO local forecast (2026-12-26T10:45:00+08:00): Cold in the morning and at night. It will be very cold over parts of the New Territories, and there may be icing conditions on high ground. Mainly cloudy at first. Dry during the day. Becoming fine later. Fresh northerly winds, strong offshore, up to gale force on high ground at first. 9-day forecast for 2026-12-26: Cold in the morning and at night. Mainly cloudy at first. Dry during the day. Becoming fine later. Wind: North force 5, force 6 to 7 offshore, up to force 8 on high ground at first. Probability of Significant Rain (PSR): Low. Active warnings: Cold Weather Warning, Strong Monsoon Signal, Fire Danger Warning (Red), The Strong Monsoon Signal has been issued., The Fire Danger Warning is Red and the fire risk is extreme., The Cold Weather Warning is now in force. Cold weather might cause adverse health effects. Members of the public should take care to keep warm.."
   },
   "sources": [
     "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/26&Racecourse=ST&RaceNo=1",
@@ -73,11 +73,12 @@
   ],
   "notes": [
     "Going/course are taken from the HKJC racecard race headers (going from HKJC Weather and Track Condition meeting data where the racecard header shows none); if the meeting has not been raced yet this is the going HKJC currently publishes (declared/preliminary), and HKJC may change it on race day.",
-    "Penetrometer: no reading found on the HKJC racecard pages or in HKJC Weather and Track Condition meeting data (penetrometerReadings empty); set to null (not yet published at retrieval time).",
-    "GoingStick: not published by HKJC; set to null. Clegg Hammer: no hammer readings listed by HKJC for this meeting; set to null. Irrigation/watering amount and going changes: not published on the HKJC pages fetched; set to null.",
+    "Penetrometer: 2.72, reading as of 2026-12-26T08:00:00+08:00, from HKJC Weather and Track Condition meeting data (HKJC public GraphQL commonMeetings.penetrometerReadings).",
+    "Clegg Hammer readings in HKJC meeting data: [{'sequenceNumber': 1, 'readingTime': '2026-12-26T08:00:00+08:00', 'reading': '8.50'}] (not mapped to a schema field other than going_stick; going_stick left null).",
+    "GoingStick: not published by HKJC; set to null. Clegg Hammer: set to null. Irrigation/watering amount and going changes: not published on the HKJC pages fetched; set to null.",
     "Per-race card from HKJC racecard (HKT): R1 12:30 Turf \"A\" Course going GOOD; R2 13:00 AWT going GOOD; R3 13:30 Turf \"A\" Course going GOOD; R4 14:00 AWT going GOOD; R5 14:30 Turf \"A\" Course going GOOD; R6 15:00 Turf \"A\" Course going GOOD; R7 15:35 AWT going GOOD; R8 16:05 Turf \"A\" Course going GOOD; R9 16:35 Turf \"A\" Course going GOOD; R10 17:10 Turf \"A\" Course going GOOD; R11 17:45 Turf \"A\" Course going GOOD.",
-    "Relative humidity is HKO's Hong Kong Observatory reading (2026-12-26T07:00:00+08:00); HKO publishes no Sha Tin-specific humidity.",
-    "rain_mm_last_1h = HKO hourlyRainfall AWS Sha Tin (RF020), obsTime 2026-12-26T06:45:00+08:00.",
+    "Relative humidity is HKO's Hong Kong Observatory reading (2026-12-26T11:00:00+08:00); HKO publishes no Sha Tin-specific humidity.",
+    "rain_mm_last_1h = HKO hourlyRainfall AWS Sha Tin (RF020), obsTime 2026-12-26T10:45:00+08:00.",
     "rain_mm_24h: HKO open data (rhrread/hourlyRainfall) publishes no past-24h rainfall total for this station; set to null.",
     "rain_risk_level=LOW, downgrade_risk_flag=false derived from: HKO PSR 'Low' for 2026-12-26, active warnings, forecast text, and last-hour rain (6 warnings, 0.0 mm). Rule: HIGH if rainstorm/thunderstorm/TC warning or PSR>=Medium High; MODERATE if PSR Medium or showers/heavy rain wording or >=2 mm/h; LOW if PSR Low/Medium Low or rain-patch wording; else NONE. Flag true for MODERATE/HIGH.",
     "wind_kmh null: HKO publishes forecast wind as Beaufort force text, not numeric km/h; wind_dir is the HKO 9-day forecast wind text.",
