@@ -3419,11 +3419,11 @@ with tab1:
         _up_ex_res = select_upcoming_best_exotics(races, max_bets=3, min_bets=2)
         _top_exotics = _up_ex_res.get("bets") or []
         _ex_pm = bool(_up_ex_res.get("is_premarket"))
-        _ex_title = f"🎯 TOP {len(_top_exotics)} STRUCTURED EXOTICS — SAFE QPL · CORE QIN · 10x+ FORECAST"
+        _ex_title = f"🎯 TOP {len(_top_exotics)} STRUCTURED EXOTICS — SAFE QPL · CORE QIN · FORECAST BOX"
         _ex_sub = (
-            '<span style="background:rgba(56,189,248,0.2); color:#bae6fd; border:1px solid rgba(56,189,248,0.65); padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">🕒 SAFE QPL · CORE QIN · 10x+ FORECAST · UPDATES LIVE</span>'
+            '<span style="background:rgba(56,189,248,0.2); color:#bae6fd; border:1px solid rgba(56,189,248,0.65); padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">🕒 SAFE QPL · CORE QIN · FCT BOX 1–4 · UPDATES LIVE</span>'
             if _ex_pm else
-            '<span style="background:rgba(250,204,21,0.22); color:#fef08a; border:1px solid #facc15; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">🛡️ SAFE QPL · 🎯 CORE QIN · 🔥 10x+ FORECAST</span>'
+            '<span style="background:rgba(250,204,21,0.22); color:#fef08a; border:1px solid #facc15; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">🛡️ SAFE QPL · 🎯 CORE QIN · 🔥 FCT BOX 1–4</span>'
         )
 
     if _top_exotics:
@@ -3433,22 +3433,17 @@ with tab1:
             _ex_rtag = f"R{_ex.get('race_no')}" + (f" · {_ex_hkt}" if _ex_hkt != "TBD" else "")
             _btype = str(_ex.get("bet_type") or "")
 
-            if (not is_results_mode) and _btype == "forecast_10x" and _ex.get("anchor_runner"):
-                _anc = _ex["anchor_runner"]
-                _anc_pill = (
-                    '<span class="exotic-no-chip exotic-no-chip-anchor">'
-                    + '<span style="font-size:0.72rem; letter-spacing:0.4px; color:#fef08a;">1ST</span>'
-                    + get_silks_img_html(_anc, size=26)
-                    + f'#{safe_int(_anc.get("no"), 0)}</span>'
+            if (not is_results_mode) and _btype == "forecast_10x" and _ex.get("box_runners"):
+                _ex_silks = "".join(
+                    (
+                        '<span class="exotic-no-chip exotic-no-chip-anchor">'
+                        if _bi == 0 else
+                        '<span class="exotic-no-chip" style="color:#fde047 !important;">'
+                    )
+                    + get_silks_img_html(_br, size=26)
+                    + f'#{safe_int(_br.get("no"), 0)}</span>'
+                    for _bi, _br in enumerate(_ex.get("box_runners") or [])
                 )
-                _arrow_pill = '<span style="display:inline-flex; align-items:center; font-size:0.98rem; font-weight:900; color:#facc15; padding:0 3px;">➔ 2ND:</span>'
-                _part_pills = "".join(
-                    '<span class="exotic-no-chip" style="color:#fde047 !important;">'
-                    + get_silks_img_html(_pr, size=26)
-                    + f'#{safe_int(_pr.get("no"), 0)}</span>'
-                    for _pr in (_ex.get("partner_runners") or [])
-                )
-                _ex_silks = _anc_pill + _arrow_pill + _part_pills
             else:
                 _ex_silks = "".join(
                     '<span class="exotic-no-chip">'

@@ -828,8 +828,9 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
     Read-only institutional Top 3 Structured Exotic selector for upcoming cards:
       1. BET 1 (SAFE): Quinella Place (QPL) — highest Top-3 podium concentration (any 2 in Top 3 cash).
       2. BET 2 (CORE): Quinella (QIN / Q-Box 1-4) — highest Top-4 probability compression (+35.1% backtested ROI).
-      3. BET 3 (10x+ STRIKE): Banker Forecast (FCT, exact 1st -> 2nd) anchored on our MOST CONFIDENT
-         Winning Bet (Pick 1 to finish 1st) paired with 2-3 danger horses for 2nd targeting 10.0x+ (10-to-1+).
+      3. BET 3 (STRIKE): Core Forecast Box (FCT Box 1-4, 12 combos) on our highest-conviction Win Lock
+         race (backtested 64.3% hit rate / +21.3% ROI Nov-Dec; 80.0% last 5 meetings), with the 3-combo
+         Banker (`1st: P1 -> 2nd: P2/P3/P4`) included as a smaller-budget option.
     Pure decimal odds only (zero '$' symbols).
     """
     if not races:
@@ -982,15 +983,18 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
         p1_no = _sno(p1)
         p_nos = [_sno(x) for x in best_partners]
         p_str = "/".join(f"#{n}" for n in p_nos)
+        box_nos = [p1_no] + p_nos
+        box_str = "-".join(str(n) for n in box_nos)
         n_combos = len(p_nos)
+        box_combos = len(box_nos) * (len(box_nos) - 1)
 
         if best_ests:
             lo_x = min(best_ests)
             hi_x = max(best_ests)
-            badge_txt = f"🔥 FORECAST {lo_x:.0f}x–{hi_x:.0f}x"
+            badge_txt = f"🔥 FCT BOX {lo_x:.0f}x–{hi_x:.0f}x"
             est_lbl = f"Est. {lo_x:.0f}x–{hi_x:.0f}x"
         else:
-            badge_txt = "🔥 FORECAST 10x+ TARGET"
+            badge_txt = "🔥 FCT BOX 1–4 · 10x+"
             est_lbl = "Target 10.0x+ · Updates Live"
 
         bet3_entry = {
@@ -999,14 +1003,14 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
             "race_no": ri["race_no"],
             "time": r.get("time"),
             "class_dist": str(r.get("class_dist") or ""),
-            "headline_pool": "BANKER FORECAST (1st ➔ 2nd · 10x+)",
+            "headline_pool": "FORECAST BOX (1–4) · 12 COMBOS",
             "badge_text": badge_txt,
             "top4_share_pct": round(ri["p_sum4"], 1),
             "comp_score": round(ri["comp_score"], 1),
             "anchor_runner": p1,
             "partner_runners": best_partners,
             "box_runners": [p1] + list(best_partners),
-            "detail_line": f"1st: #{p1_no} (Top Win Lock) ➔ 2nd: {p_str} ({n_combos} Combos · {est_lbl})",
+            "detail_line": f"FCT Box(4): {box_str} ({box_combos} Combos · {est_lbl}) · Banker: #{p1_no} ➔ {p_str} ({n_combos}c)",
         }
 
     out_bets = []

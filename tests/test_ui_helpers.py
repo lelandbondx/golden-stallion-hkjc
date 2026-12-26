@@ -298,12 +298,16 @@ class TestUiDisplayHelpers(unittest.TestCase):
         self.assertEqual(len(b2["box_runners"]), 4)
         self.assertIn("QUINELLA", b2["headline_pool"])
 
-        # Bet 3: 10x+ Banker Forecast anchored on #1 Win Lock (R4, GS 24, +6 gap) -> Picks 2, 3, 4 (never skips Pick 2!)
+        # Bet 3: Forecast Box (1-4) (12 Combos) on #1 Win Lock race (R4, GS 24, +6 gap) + Banker fallback option
         b3 = res["bets"][2]
         self.assertEqual(b3["race_no"], 4)
-        self.assertIn("FORECAST", b3["headline_pool"])
+        self.assertIn("FORECAST BOX", b3["headline_pool"])
+        self.assertEqual(len(b3["box_runners"]), 4)
         self.assertIn("anchor_runner", b3)
         self.assertEqual([r["no"] for r in b3["partner_runners"]], [2, 3, 4])
+        self.assertIn("FCT Box(4):", b3["detail_line"])
+        self.assertIn("12 Combos", b3["detail_line"])
+        self.assertIn("Banker:", b3["detail_line"])
         self.assertIn("Est.", b3["detail_line"])
 
         for b in res["bets"]:
