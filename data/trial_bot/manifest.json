@@ -1,14 +1,14 @@
 {
  "schema_version": "1.0",
- "run_id": "2026-12-27_1613HKT_HV_20261229",
+ "run_id": "2026-12-28_0605HKT_HV_20261229",
  "status": "ok",
- "run_time_hkt": "2026-12-27T16:13:41+08:00",
- "retrieved_at_hkt": "2026-12-27T16:13:41+08:00",
- "retrieved_at_utc": "2026-12-27T08:13:41+00:00",
- "manifest_written_at_hkt": "2026-12-27T16:32:11+08:00",
+ "run_time_hkt": "2026-12-28T06:05:35+08:00",
+ "retrieved_at_hkt": "2026-12-28T06:05:35+08:00",
+ "retrieved_at_utc": "2026-12-27T22:05:35+00:00",
+ "manifest_written_at_hkt": "2026-12-28T06:17:49+08:00",
  "window_hkt": [
-  "2026-12-27T16:00:00+08:00",
-  "2026-12-31T16:00:00+08:00"
+  "2026-12-28T06:00:00+08:00",
+  "2027-01-01T06:00:00+08:00"
  ],
  "meetings": [
   {
@@ -22,15 +22,15 @@
   }
  ],
  "meetings_checked_without_card": [
-  "HV 2026-12-27",
-  "ST 2026-12-27",
   "HV 2026-12-28",
   "ST 2026-12-28",
   "ST 2026-12-29",
   "HV 2026-12-30",
   "ST 2026-12-30",
   "HV 2026-12-31",
-  "ST 2026-12-31"
+  "ST 2026-12-31",
+  "HV 2027-01-01",
+  "ST 2027-01-01"
  ],
  "row_counts": {
   "declared_trials_latest_csv": 126,
@@ -39,7 +39,7 @@
   "meeting_json": 126,
   "trials_history": 1246,
   "trials_history_seeded_this_run": 0,
-  "trials_history_new_this_run": 37
+  "trials_history_new_this_run": 0
  },
  "coverage": {
   "runners": 126,
@@ -78,7 +78,7 @@
  "source_failures": {
   "http_failures": [],
   "horse_pages_unavailable": [],
-  "note": "All fetches HTTP 200. 629 opponent horse pages retrieved 2026-12-27 16:21-16:30 HKT; pages with no Current Rating (some show Last Rating only) recorded as rating unavailable. 174 indexed btresult pages re-fetched; parsed content unchanged vs 2026-12-24 archive. 25-27 Dec btresult pages: No information."
+  "note": "All fetches HTTP 200. Opponent horse pages retrieved 2026-12-28 morning HKT; pages with no Current Rating (some show Last Rating only) recorded as rating unavailable. 174 indexed btresult pages re-fetched; parsed content unchanged vs 2026-12-27 archive. 25-28 Dec btresult pages: No information."
  },
  "validation": {
   "checks_failed": [],
@@ -87,10 +87,10 @@
   "csv_json_counts_match": true
  },
  "sha256": {
-  "declared_trials_latest.csv": "799bd4c2a872489dc856babcac44f033ec46101a4add28d6a018720e39ccab84",
-  "declared_trials_latest.json": "28ed8f41bcbd7aad594b7d183621100120d70506dfba56acce3d54a750272a45",
-  "meeting_2026-12-29_HV.csv": "799bd4c2a872489dc856babcac44f033ec46101a4add28d6a018720e39ccab84",
-  "meeting_2026-12-29_HV.json": "045bf17a252d738c194890d1f638fd666e2100496735244c67110fff22fa87d0",
+  "declared_trials_latest.csv": "e2c7fec392c7fdd2c1c706e3795e81347bf448049f38f269778cdc2acd343ab3",
+  "declared_trials_latest.json": "090d20ef7209b6f24dd6581935a6760645f26f25147be9a65f48e2d228e0fe19",
+  "meeting_2026-12-29_HV.csv": "e2c7fec392c7fdd2c1c706e3795e81347bf448049f38f269778cdc2acd343ab3",
+  "meeting_2026-12-29_HV.json": "41503a31840fdbf9200c816d0c49b724ba42ddd0995e90bb559e9134e644025d",
   "schema.md": "6ac00f3856e3407d7a880aae595d79958a25127261c366a44790506f2e1aa01f",
   "trials_history.csv": "24077ca92d5e0ee613ac60a8618b7114e2b68c9b450d140018ebc29f01adeb1c"
  }
