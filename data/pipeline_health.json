@@ -1,6 +1,6 @@
 {
   "overall_status": "warn",
-  "updated_at": "2026-12-26T16:10:03Z",
+  "updated_at": "2026-12-27T07:33:00Z",
   "components": {
     "scraper": {
       "status": "warn",
@@ -73,19 +73,19 @@
     },
     "veterinary_records": {
       "status": "ok",
-      "last_attempt_at": "2026-12-26T16:08:23Z",
-      "last_success_at": "2026-12-26T16:08:23Z",
+      "last_attempt_at": "2026-12-27T07:33:00Z",
+      "last_success_at": "2026-12-27T07:33:00Z",
       "metrics": {
         "status": "ok",
-        "horses_scraped": 1033,
-        "target_horses_this_run": 160,
-        "horses_declared": 16,
-        "declared_horses_scraped": 16,
+        "horses_scraped": 1043,
+        "target_horses_this_run": 283,
+        "horses_declared": 125,
+        "declared_horses_scraped": 125,
         "declared_coverage_pct": 100.0,
         "overecord_disagreements_count": 0,
         "overecord_disagreements": [],
-        "latest_stats_rows_updated": 1018,
-        "last_successful_commit_at": "2026-12-26T16:08:23Z",
+        "latest_stats_rows_updated": 1020,
+        "last_successful_commit_at": "2026-12-27T07:33:00Z",
         "source_url": "https://racing.hkjc.com/en-us/local/information/ovehorse"
       },
       "error": null
