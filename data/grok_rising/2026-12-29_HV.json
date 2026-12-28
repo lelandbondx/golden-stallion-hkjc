@@ -1,0 +1,1001 @@
+[... earlier output omitted: 3507 lines, 226031 characters dropped from the start ...]
+        "race_no": 5,
+        "horse_no": 6,
+        "horse_name": "BEAUTY THUNDER",
+        "horse_code": "J299",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 5,
+        "horse_no": 7,
+        "horse_name": "COPPER CORE",
+        "horse_code": "L214",
+        "steward_health_risk": false,
+        "has_qualifying_flag": false,
+        "flags": [],
+        "no_flag_reason": "no qualifying trip excuse, trial flag, medical flag or first-time/removed gear",
+        "earlier_grok_rising_flags_latest_meeting": {
+          "meeting_date": "2026-11-18",
+          "file": "2026-11-18_HV.csv",
+          "flags": [
+            {
+              "flag_type": "trip_excuse",
+              "direction": "upgrade_candidate",
+              "priority": "normal"
+            }
+          ]
+        }
+      },
+      {
+        "race_no": 5,
+        "horse_no": 8,
+        "horse_name": "LOOKING BRIGHT",
+        "horse_code": "K315",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 5,
+        "horse_no": 9,
+        "horse_name": "SMART HIGH",
+        "horse_code": "L349",
+        "steward_health_risk": false,
+        "has_qualifying_flag": false,
+        "flags": [],
+        "no_flag_reason": "no qualifying trip excuse, trial flag, medical flag or first-time/removed gear",
+        "earlier_grok_rising_flags_latest_meeting": null
+      },
+      {
+        "race_no": 5,
+        "horse_no": 10,
+        "horse_name": "FORTUNE GOLDSADDLE",
+        "horse_code": "L090",
+        "steward_health_risk": true,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "medical",
+            "direction": "caution",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "gear",
+            "direction": "neutral",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 5,
+        "horse_no": 11,
+        "horse_name": "MAPOGO",
+        "horse_code": "L175",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 5,
+        "horse_no": 12,
+        "horse_name": "GIANT SPIRIT",
+        "horse_code": "L169",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 6,
+        "horse_no": 1,
+        "horse_name": "KING LOTUS",
+        "horse_code": "K186",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 6,
+        "horse_no": 2,
+        "horse_name": "FALCON HUNTER",
+        "horse_code": "K503",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 6,
+        "horse_no": 3,
+        "horse_name": "WORLD HERO",
+        "horse_code": "J413",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 6,
+        "horse_no": 4,
+        "horse_name": "ENDURANCE EXPRESS",
+        "horse_code": "L397",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 6,
+        "horse_no": 5,
+        "horse_name": "TACTICAL ACE",
+        "horse_code": "L249",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 6,
+        "horse_no": 6,
+        "horse_name": "GRAND NOVA",
+        "horse_code": "J323",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 6,
+        "horse_no": 7,
+        "horse_name": "FASTEST ONE",
+        "horse_code": "M074",
+        "steward_health_risk": false,
+        "has_qualifying_flag": false,
+        "flags": [],
+        "no_flag_reason": "no qualifying trip excuse, trial flag, medical flag or first-time/removed gear",
+        "earlier_grok_rising_flags_latest_meeting": null
+      },
+      {
+        "race_no": 6,
+        "horse_no": 8,
+        "horse_name": "FORZA LEADER",
+        "horse_code": "L034",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 6,
+        "horse_no": 9,
+        "horse_name": "LUCKY MAN",
+        "horse_code": "J315",
+        "steward_health_risk": true,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "medical",
+            "direction": "caution",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 6,
+        "horse_no": 10,
+        "horse_name": "BULLISH NOVA",
+        "horse_code": "L200",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "gear",
+            "direction": "neutral",
+            "priority": "normal",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 6,
+        "horse_no": 11,
+        "horse_name": "NEXT FORTUNE",
+        "horse_code": "L199",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 6,
+        "horse_no": 12,
+        "horse_name": "KING OBERON",
+        "horse_code": "H407",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 7,
+        "horse_no": 1,
+        "horse_name": "FORTUNATE SON",
+        "horse_code": "J446",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 7,
+        "horse_no": 2,
+        "horse_name": "CHINA WIN",
+        "horse_code": "K395",
+        "steward_health_risk": true,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "medical",
+            "direction": "caution",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 7,
+        "horse_no": 3,
+        "horse_name": "WINDLORD",
+        "horse_code": "L184",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 7,
+        "horse_no": 4,
+        "horse_name": "WITHOUT COMPARE",
+        "horse_code": "L151",
+        "steward_health_risk": true,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "medical",
+            "direction": "caution",
+            "priority": "high",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 7,
+        "horse_no": 5,
+        "horse_name": "FLOW WATER FLOW",
+        "horse_code": "K562",
+        "steward_health_risk": false,
+        "has_qualifying_flag": false,
+        "flags": [],
+        "no_flag_reason": "fast-outlier/quality-opposition trial 2026-10-22 is 68 days old (>30), not an upgrade",
+        "earlier_grok_rising_flags_latest_meeting": {
+          "meeting_date": "2026-11-25",
+          "file": "2026-11-25_HV.csv",
+          "flags": [
+            {
+              "flag_type": "trip_excuse",
+              "direction": "neutral",
+              "priority": "normal"
+            }
+          ]
+        }
+      },
+      {
+        "race_no": 7,
+        "horse_no": 6,
+        "horse_name": "FORZA TORO",
+        "horse_code": "K355",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 7,
+        "horse_no": 7,
+        "horse_name": "MONEY GAMES",
+        "horse_code": "L402",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "neutral",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 7,
+        "horse_no": 8,
+        "horse_name": "PRECISION TIME",
+        "horse_code": "M021",
+        "steward_health_risk": false,
+        "has_qualifying_flag": false,
+        "flags": [],
+        "no_flag_reason": "most recent replay excuse 2026-11-25 R8 superseded by a later start (2026-12-16 R8)",
+        "earlier_grok_rising_flags_latest_meeting": {
+          "meeting_date": "2026-11-25",
+          "file": "2026-11-25_HV.csv",
+          "flags": [
+            {
+              "flag_type": "regulatory",
+              "direction": "neutral",
+              "priority": "normal"
+            }
+          ]
+        }
+      },
+      {
+        "race_no": 7,
+        "horse_no": 9,
+        "horse_name": "MIGHTY STEED",
+        "horse_code": "J384",
+        "steward_health_risk": false,
+        "has_qualifying_flag": false,
+        "flags": [],
+        "no_flag_reason": "no qualifying trip excuse, trial flag, medical flag or first-time/removed gear",
+        "earlier_grok_rising_flags_latest_meeting": null
+      },
+      {
+        "race_no": 7,
+        "horse_no": 10,
+        "horse_name": "VIOLET STAR",
+        "horse_code": "L149",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 7,
+        "horse_no": 11,
+        "horse_name": "SILENT FORGE",
+        "horse_code": "L517",
+        "steward_health_risk": false,
+        "has_qualifying_flag": false,
+        "flags": [],
+        "no_flag_reason": "no qualifying trip excuse, trial flag, medical flag or first-time/removed gear",
+        "earlier_grok_rising_flags_latest_meeting": null
+      },
+      {
+        "race_no": 7,
+        "horse_no": 12,
+        "horse_name": "SUNDAY'S SERENADE",
+        "horse_code": "J231",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 8,
+        "horse_no": 1,
+        "horse_name": "SIGHT HERMOSO",
+        "horse_code": "L003",
+        "steward_health_risk": false,
+        "has_qualifying_flag": false,
+        "flags": [],
+        "no_flag_reason": "fast-outlier/quality-opposition trial 2026-11-26 is 33 days old (>30), not an upgrade",
+        "earlier_grok_rising_flags_latest_meeting": null
+      },
+      {
+        "race_no": 8,
+        "horse_no": 2,
+        "horse_name": "MOTOR",
+        "horse_code": "K165",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 8,
+        "horse_no": 3,
+        "horse_name": "MY DAY MY WAY",
+        "horse_code": "J519",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 8,
+        "horse_no": 4,
+        "horse_name": "BRIGHT DAY",
+        "horse_code": "J530",
+        "steward_health_risk": false,
+        "has_qualifying_flag": false,
+        "flags": [],
+        "no_flag_reason": "no qualifying trip excuse, trial flag, medical flag or first-time/removed gear",
+        "earlier_grok_rising_flags_latest_meeting": null
+      },
+      {
+        "race_no": 8,
+        "horse_no": 5,
+        "horse_name": "FOUR STARS ALIGN",
+        "horse_code": "L481",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 8,
+        "horse_no": 6,
+        "horse_name": "FLASHING FIGHTER",
+        "horse_code": "L281",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 8,
+        "horse_no": 7,
+        "horse_name": "HEAVEN'S TALENT",
+        "horse_code": "L469",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 8,
+        "horse_no": 8,
+        "horse_name": "PAPAYA BROSE",
+        "horse_code": "L264",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          },
+          {
+            "flag_type": "gear",
+            "direction": "neutral",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 8,
+        "horse_no": 9,
+        "horse_name": "SOSORU",
+        "horse_code": "L472",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "neutral",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 8,
+        "horse_no": 10,
+        "horse_name": "GALLANT DESIGN",
+        "horse_code": "L161",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 8,
+        "horse_no": 11,
+        "horse_name": "GOLDEN CHAMP",
+        "horse_code": "L135",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 8,
+        "horse_no": 12,
+        "horse_name": "RUN RUN SMART",
+        "horse_code": "K080",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          },
+          {
+            "flag_type": "gear",
+            "direction": "neutral",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 9,
+        "horse_no": 1,
+        "horse_name": "CALIFORNIA BLITZ",
+        "horse_code": "J370",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 9,
+        "horse_no": 2,
+        "horse_name": "GIANT BALLON",
+        "horse_code": "K451",
+        "steward_health_risk": false,
+        "has_qualifying_flag": false,
+        "flags": [],
+        "no_flag_reason": "no qualifying trip excuse, trial flag, medical flag or first-time/removed gear",
+        "earlier_grok_rising_flags_latest_meeting": null
+      },
+      {
+        "race_no": 9,
+        "horse_no": 3,
+        "horse_name": "AMAZING KID",
+        "horse_code": "K434",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trip_excuse",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 9,
+        "horse_no": 4,
+        "horse_name": "FRANKFIELD",
+        "horse_code": "L511",
+        "steward_health_risk": false,
+        "has_qualifying_flag": false,
+        "flags": [],
+        "no_flag_reason": "fast-outlier/quality-opposition trial 2026-11-17 is 42 days old (>30), not an upgrade",
+        "earlier_grok_rising_flags_latest_meeting": null
+      },
+      {
+        "race_no": 9,
+        "horse_no": 5,
+        "horse_name": "SAVVY BRILLIANT",
+        "horse_code": "J437",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 9,
+        "horse_no": 6,
+        "horse_name": "CAUSEWAY KING",
+        "horse_code": "L196",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "gear",
+            "direction": "neutral",
+            "priority": "normal",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 9,
+        "horse_no": 7,
+        "horse_name": "GUSTOSISIMO",
+        "horse_code": "J303",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "gear",
+            "direction": "neutral",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 9,
+        "horse_no": 8,
+        "horse_name": "THUNDER KIT",
+        "horse_code": "L121",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 9,
+        "horse_no": 9,
+        "horse_name": "SENSE OF DUTY",
+        "horse_code": "M136",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "gear",
+            "direction": "neutral",
+            "priority": "normal",
+            "verified": true
+          },
+          {
+            "flag_type": "trial",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 9,
+        "horse_no": 10,
+        "horse_name": "DOUBLE MONEY",
+        "horse_code": "K512",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "upgrade_candidate",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 9,
+        "horse_no": 11,
+        "horse_name": "ELEGANT LIFE",
+        "horse_code": "J366",
+        "steward_health_risk": false,
+        "has_qualifying_flag": true,
+        "flags": [
+          {
+            "flag_type": "trial",
+            "direction": "caution",
+            "priority": "normal",
+            "verified": true
+          }
+        ]
+      },
+      {
+        "race_no": 9,
+        "horse_no": 12,
+        "horse_name": "DYNAMIC BROSE",
+        "horse_code": "L470",
+        "steward_health_risk": false,
+        "has_qualifying_flag": false,
+        "flags": [],
+        "no_flag_reason": "most recent replay excuse 2026-12-02 R7 superseded by a later start (2026-12-16 R9); fast-outlier/quality-opposition trial 2026-10-05 is 85 days old (>30), not an upgrade",
+        "earlier_grok_rising_flags_latest_meeting": {
+          "meeting_date": "2026-12-02",
+          "file": "2026-12-02_HV.csv",
+          "flags": [
+            {
+              "flag_type": "trip_excuse",
+              "direction": "upgrade_candidate",
+              "priority": "normal"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
