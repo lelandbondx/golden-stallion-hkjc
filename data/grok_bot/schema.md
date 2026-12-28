@@ -75,3 +75,8 @@ From the 2026-12-06 ST build, `data/grok_bot/` is a one-to-one mirror of the can
 
 - `2026-12-26_ST` now mirrors grok_rising's post-meeting file (128 rows), replacing the pre-race version (181 rows), which stays in git history. The per-meeting `.md` is copied unchanged; the `.json` keeps this folder's layout, with `source` copied from grok_rising `source_ref` and every value otherwise unchanged.
 - `data/grok_bot/` is again a one-to-one mirror of every meeting in `data/grok_rising/` (1249 rows over 14 meetings; 0 diffs on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). No columns change.
+
+## Mirror note 2026-12-28 (pre-race, 2026-12-29 HV)
+
+- `2026-12-29_HV` added (139 rows, grok_rising's pre-race EV flags), copied unchanged from grok_rising. The per-meeting `.md` is copied unchanged; the `.json` keeps this folder's layout, with `source` copied from grok_rising `source_ref` and every value otherwise unchanged.
+- `data/grok_bot/` is again a one-to-one mirror of every meeting in `data/grok_rising/` (1388 rows over 15 meetings; 0 diffs on (meeting_date, horse_code, flag_type) and (direction, priority, verified)). 92 of the 108 declared runners on the 2026-12-29 HV card have at least one row, the same as grok_rising; the other 16 have no qualifying flag, so grok_rising writes no row for them. No columns change.
