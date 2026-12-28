@@ -1,0 +1,107 @@
+{
+  "meeting_id": "ST-20261226",
+  "meeting_date": "2026-12-26",
+  "venue": "ST",
+  "description": "Sha Tin day, Turf A Course / AWT, 11 races (306-316), going GOOD. Meeting start 12:30 HKT. Race 11 advertised 17:45 HKT. Official results for all 11 races published. Full stewards' report R1-R11, General and Summary published. The sentence 'The Racing Incident Report is interim and will be finalised after the conclusion of the race meeting' is present only inside an HTML comment and is not displayed. Reviewed at the 26/12/2026 20:30 HKT run (~20:56-21:20 HKT), more than 2 hours after the last race.",
+  "status": "FLAGGED",
+  "reviewed_at": "2026-12-26T21:20:00+08:00",
+  "records_count": 180,
+  "records_count_note": "40 ST 26/12 stewards-report rows; 1 integrity row for the HV 23/12 R5 whip fine of M L Yeung (SUPERB KID) published in the ST 26/12 General section; 139 vet-history rows not previously in the ledger.",
+  "summary": {
+    "bleeding": [
+      "POWER PATCH (L100) (R1, 5th): bled from both nostrils: barrier trial + official vet exam"
+    ],
+    "tracheal_blood": [
+      "SEA DIAMOND (L072) (R1, 8th): substantial blood in trachea (endoscopy): official vet exam",
+      "LIGHT YEARS GLORY (K204) (R4, 9th): substantial blood in trachea (endoscopy): official vet exam",
+      "EFFORTLESS WIN (L310) (R8, 8th): substantial blood in trachea (endoscopy): official vet exam",
+      "URANUS STAR (K511) (R9, 10th): substantial blood in trachea (endoscopy): official vet exam"
+    ],
+    "blood_in_mouth": [
+      "SUPER SUPREME (M092) (R5, 12th): blood in its mouth (not nostril, not tracheal); no requirement stated"
+    ],
+    "irregular_heart": [],
+    "lameness": [],
+    "injury": [
+      "VIVA TASTE (K415) (R2, 3rd): small abrasion to left front pastern; examined and passed suitable to race; no requirement stated",
+      "PHOENIX LIGHT (G192) (R1, withdrawn): dislodged rider on the way to the Start, galloped riderless, withdrawn on veterinary advice: official vet exam"
+    ],
+    "heat_stress": [],
+    "performance_requirements": [
+      "GOLDEN FORTUNE (K500) (R2, 11th): disappointing performance: barrier trial + official vet exam",
+      "HAPPY BUDDIES (K344) (R2, 14th): unacceptable performance: barrier trial + official vet exam",
+      "SKY DEEP (K041) (R4, 13th): disappointing performance: barrier trial + official vet exam",
+      "ACE EAGLE (L341) (R8, 14th): disappointing performance: barrier trial + official vet exam",
+      "MATZDEN (L133) (R9, 14th): unacceptable performance: barrier trial + official vet exam including additional diagnostic assessments",
+      "EMBLAZON (K122) (R11, 13th): unacceptable performance: barrier trial on two consecutive occasions + official vet exam",
+      "CELESTIAL FLAIR (L425) (R11, 14th): unacceptable performance: barrier trial + official vet exam"
+    ],
+    "racing_manners": [
+      "ACE TYCOON (M104) (R5, 4th): reluctant to proceed to the Start, rider dismounted: parade test"
+    ],
+    "stalls_test_requirements": [
+      "SMILING FLAME (M081) (R6, 14th): difficult to load: stalls test",
+      "LIONS SPIRIT (L548) (R11, 11th): fractious in the barriers, removed and passed suitable to race: stalls test"
+    ],
+    "vet_scratchings": [
+      "PHOENIX LIGHT (G192) R1 scratched 26/12 12:29; stewards: withdrawn on veterinary advice"
+    ],
+    "failed_vet_exams": [],
+    "riding": [
+      "A Badel (EMERGING STAR, R1): advised to exercise more care / warning",
+      "R Ryan (MASSIVE GLORY, R2): reprimanded",
+      "H Doyle (SUPREME AGILITY, R7): warning, reminded to ride mounts out",
+      "Y L Chung (GLORYSPEED, R8): severely reprimanded",
+      "A Badel (PRECISION HOPE, R9): warning on tactics",
+      "M L Yeung (STEPS AHEAD, R10): fined $3,000 for weighing out without a stirrup iron",
+      "M L Yeung (SUPERB KID, HV 23/12 R5): fined $2,000 for whip on consecutive occasions, published in this report's General item 1"
+    ],
+    "suspensions": [],
+    "disqualifications": [],
+    "inquiries": []
+  },
+  "winners": {
+    "1": "BULLISH PRIDE",
+    "2": "I EXCELLE",
+    "3": "BRAVEFIELD",
+    "4": "HERO RISING",
+    "5": "KING'S ARROW",
+    "6": "PRIME ACE",
+    "7": "ALL ROUND WINNER",
+    "8": "LEADING ADVANTAGE",
+    "9": "GUTSY BRAVO",
+    "10": "HAPPY INDEX",
+    "11": "CELESTIAL HERO"
+  },
+  "finish_positions_check": "Finishing positions taken from official LocalResults Pla. PHOENIX LIGHT withdrawn, no placing.",
+  "sources_checked": [
+    "https://racing.hkjc.com/racing/information/English/Reports/RaceReportFull.aspx?Date=20261226 (full report R1-R11 + General + Summary; interim sentence only in HTML comment)",
+    "https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2026/12/26&Racecourse=ST&RaceNo=1..11",
+    "https://racing.hkjc.com/en-us/local/information/veterinaryrecord?racedate=2026/12/26&Racecourse=ST&RaceNo=1..11 (pre-race history; no 26/12/2026 post-race entries)",
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=... (232 listed horse pages plus 10 extra card horses, HTTP 200)",
+    "https://racing.hkjc.com/en-us/local/information/ovedatabase (Veterinary Records Database as at Friday, December 25, 2026; no 26/12/2026 rows)",
+    "https://racing.hkjc.com/en-us/local/information/changes?racedate=2026/12/26 (PHOENIX LIGHT scratched 26/12 12:29; otherwise weight changes)",
+    "https://racing.hkjc.com/en-us/local/information/btresult (latest listed date 24/12/2026; 25/12 and 26/12 No information)",
+    "MCS stalls-test result pages for 25/12 and 26/12 redirected to maintenance; schedule 25/12 lists SUPER STRONG KID (K180) Conghua 07:45; 26/12 schedule No information",
+    "https://racing.hkjc.com/racing/information/English/Racing/Fixture.aspx?CalYear=2026&CalMonth=12 and https://racing.hkjc.com/racing/information/English/Racing/Entries.aspx",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2026/12/29&Racecourse=HV&RaceNo=1 (No information)"
+  ],
+  "source_gaps": [
+    "Per-horse vet pages show no 26/12/2026 entries yet for the new flags. Findings rest on the stewards' report. Passed On unknown.",
+    "ST 26/12 per-race veterinary pages are pre-race history and do not yet show 26/12 post-race findings.",
+    "Stalls-test result pages for 25/12 and 26/12 redirected to HKJC maintenance, so SUPER STRONG KID (K180) stalls-test result remains unpublished."
+  ],
+  "replay_bot_coverage": "Replay Bot /workspace/replays/2026-12-26/trip_notes.csv: 147 rows (146 starters plus PHOENIX LIGHT withdrawn). Finish positions match official Pla. with 0 differences. Material medical and requirement wording is quoted for POWER PATCH, SEA DIAMOND, PHOENIX LIGHT, GOLDEN FORTUNE, HAPPY BUDDIES, VIVA TASTE, SKY DEEP, LIGHT YEARS GLORY, ACE TYCOON, SUPER SUPREME, SMILING FLAME, EFFORTLESS WIN, ACE EAGLE, URANUS STAR, MATZDEN, STEPS AHEAD, EMBLAZON, LIONS SPIRIT and CELESTIAL FLAIR. Riding reprimands are quoted on MASSIVE GLORY and BEAR CHAMP. Nothing material missed or wrong.",
+  "replay_bot_agent_id": "dd4ab063-c9a5-4d02-b1f8-1c38a0de8980",
+  "next_meeting": {
+    "id": "HV-20261229",
+    "date": "2026-12-29",
+    "venue": "HV",
+    "session": "night",
+    "verified": true,
+    "card_published": false,
+    "source": "Entries page tabs: 26 Dec - Sha Tin, 29 Dec - Happy Valley, 01 Jan - Sha Tin. Entries text: 29 December, Tuesday Meeting at Happy Valley. December fixture calendar marks 29 as HV night. HV 29/12 racecard Race 1: No information."
+  },
+  "open_item_recheck": "Mandatory 20:30 HKT recheck. 85 open/pending horses' vet tables identical to the 26/12/2026 01:30 HKT copies. No new Passed On dates. No open item newly cleared or escalated. Barrier trials unchanged since 24/12/2026. SUPER STRONG KID stalls result still unpublished.",
+  "notes": "CLEARED is not used: material flags found. Status FLAGGED means material findings were recorded, not that sources were missing. Vet-page publication of today's findings is still pending and is a gap, not a blanket all-clear."
+}
