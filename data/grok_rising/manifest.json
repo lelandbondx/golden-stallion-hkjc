@@ -3,10 +3,10 @@
   "producer": "grok_rising",
   "status": "ok",
   "branch": "trial-data",
-  "run_time_hkt": "2026-12-28T10:27:07+08:00",
-  "run_time_utc": "2026-12-28T02:27:07+00:00",
-  "manifest_written_at_hkt": "2026-12-28T10:27:07+08:00",
-  "manifest_written_at_utc": "2026-12-28T02:27:07+00:00",
+  "run_time_hkt": "2026-12-30T01:54:13+08:00",
+  "run_time_utc": "2026-12-29T17:54:13+00:00",
+  "manifest_written_at_hkt": "2026-12-30T01:54:13+08:00",
+  "manifest_written_at_utc": "2026-12-29T17:54:13+00:00",
   "data_commits": [
     "a9c4d944a5dc945943fc480c1719c5085cc41db9",
     "4b8ae51394574068afc5139fbf59fcba7c10d7e6",
@@ -15,7 +15,8 @@
     "8a4aadf7e2f8377c443df7ea555c218ccb4ffae2",
     "84c36fdcfcf5f19fcd5f8515a8060a8f28c55f78",
     "cc129ec7aedd379a397a54963d29a90e366cc1c1",
-    "c220a9f4f7accd2ef10ae6699d1f72b53467c7c9"
+    "c220a9f4f7accd2ef10ae6699d1f72b53467c7c9",
+    "83877599c7e040f385a6495bc0bb0a9fbaf061da"
   ],
   "meetings": [
     {
@@ -365,25 +366,25 @@
     {
       "meeting_date": "2026-12-29",
       "venue": "HV",
-      "rows": 139,
-      "source_record_count": 139,
+      "rows": 113,
+      "source_record_count": 113,
       "flag_type_counts": {
-        "trip_excuse": 44,
-        "medical": 8,
-        "gear": 18,
-        "trial": 69
+        "trip_excuse": 71,
+        "medical": 14,
+        "regulatory": 10,
+        "gear": 18
       },
       "direction_counts": {
-        "upgrade_candidate": 52,
-        "caution": 66,
-        "neutral": 21
+        "upgrade_candidate": 55,
+        "caution": 20,
+        "neutral": 38
       },
       "priority_counts": {
-        "normal": 107,
-        "high": 32
+        "normal": 98,
+        "high": 15
       },
-      "clearance_required_true": 0,
-      "verified_true": 139,
+      "clearance_required_true": 6,
+      "verified_true": 113,
       "verified_false": 0
     }
   ],
@@ -416,8 +417,8 @@
     "2026-12-23_HV.json": 88,
     "2026-12-26_ST.csv": 128,
     "2026-12-26_ST.json": 128,
-    "2026-12-29_HV.csv": 139,
-    "2026-12-29_HV.json": 139
+    "2026-12-29_HV.csv": 113,
+    "2026-12-29_HV.json": 113
   },
   "completeness": {
     "2026-11-11_HV": {
@@ -1046,12 +1047,18 @@
       "row_count_matches_source": true
     },
     "2026-12-29_HV": {
-      "rows": 139,
-      "rows_with_horse_code": 139,
-      "rows_with_race_no": 139,
-      "rows_with_source_url": 139,
+      "rows": 113,
+      "rows_with_horse_code": 113,
+      "rows_with_race_no": 112,
+      "rows_with_source_url": 113,
       "missing_horse_code": [],
-      "missing_race_no": [],
+      "missing_race_no": [
+        {
+          "horse_name": "E HOPEFUL",
+          "horse_code": "L181",
+          "flag_type": "regulatory"
+        }
+      ],
       "row_count_matches_source": true
     }
   },
@@ -1133,9 +1140,9 @@
       "source_record_count": 128
     },
     "2026-12-29_HV": {
-      "json": "/workspace/silks_ev_summaries/2026-12-29_HV_prerace.json",
-      "md": "/workspace/silks_ev_summaries/2026-12-29_HV_prerace.md",
-      "source_record_count": 139
+      "json": "/workspace/silks_ev_summaries/2026-12-29_HV.json",
+      "md": "/workspace/silks_ev_summaries/2026-12-29_HV.md",
+      "source_record_count": 113
     }
   },
   "files": [
@@ -1223,16 +1230,16 @@
     "2026-12-20_ST.csv": "e796d21a4176d54f1d757e90a216bf00ab0e8279660f794a0246ea4de61ce5fe",
     "2026-12-20_ST.json": "638ff61693d6dd844304a0cd6d8dbb7b74b7457d43f517c207e6bb689c2bfb34",
     "2026-12-20_ST.md": "d88fe2c31873f310bef2aef68b9a59e95acd1bed3f031025c9b216868d9c0171",
-    "schema.md": "a9516f2fd21ae75230e2ab65c33b00fd3c9108be78cea9930e0122a5d8f07e68",
     "2026-12-23_HV.csv": "01bb375f28c74882692ea7cb0d4954aa367ba5e9cc9e5f63c8ac87bccd61eeac",
     "2026-12-23_HV.json": "256484a7a93021e31a999a5b7b1173108d94c8ab5f99710832e53b153129e98c",
     "2026-12-23_HV.md": "878c3efed5286edabbda741c79d43a89cb26a779b9c5bb12f791bab98ef1f0e6",
+    "schema.md": "5c3639fcc41834e3eaba8ad52810120d09bb0b0b7f82d45273379ba07f61e9e7",
     "2026-12-26_ST.csv": "c61805e997211baca810223da8512f57feefbe4a6fd5cf09125e451132387899",
     "2026-12-26_ST.json": "b10cf76f49c40e0208de11b2c3bffe5476e377833f659ff2f16d7f64924a7dfa",
     "2026-12-26_ST.md": "022064de9e2f65d2c992b51d69be17ec1993eacdecda9330961da85e89fcbd3e",
-    "2026-12-29_HV.csv": "904555ed5e44dd54daa54c10754d9051acebaf8bfde6ac77d9b525763904da3e",
-    "2026-12-29_HV.json": "523a5f3e57c215928774558686bda17d6f9f93ae6e4c95585fb428f6d5a00ba4",
-    "2026-12-29_HV.md": "ad4880f05ac4ef7651a60b7abe809dea12e4651e3c80ea751d7c4366dd8eb0ef"
+    "2026-12-29_HV.csv": "851e2d19d8397cdaf1c59a004e697f98a62f4dafee8e0040aecdc6b784e5ffda",
+    "2026-12-29_HV.json": "b6048dfbb0944071cdbab6b5e898233b71f9d8780824782343638f853418656d",
+    "2026-12-29_HV.md": "a280ead043272c7a5034f40d0a0f1d9e1ee8c5e05ad626e9544472c57a5386fe"
   },
   "size_bytes": {
     "2026-11-11_HV.csv": 11928,
@@ -1271,16 +1278,16 @@
     "2026-12-20_ST.csv": 210399,
     "2026-12-20_ST.json": 270502,
     "2026-12-20_ST.md": 27417,
-    "schema.md": 22732,
     "2026-12-23_HV.csv": 124973,
     "2026-12-23_HV.json": 158118,
     "2026-12-23_HV.md": 28307,
+    "schema.md": 25656,
     "2026-12-26_ST.csv": 175044,
     "2026-12-26_ST.json": 223267,
     "2026-12-26_ST.md": 25122,
-    "2026-12-29_HV.csv": 147537,
-    "2026-12-29_HV.json": 252750,
-    "2026-12-29_HV.md": 48891
+    "2026-12-29_HV.csv": 164921,
+    "2026-12-29_HV.json": 207474,
+    "2026-12-29_HV.md": 22075
   },
   "superseded": {
     "2026-12-06_ST": "pre-race flags (145 rows) committed at af482cc (manifest ac09dae) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-06_ST_prerace.*",
@@ -1288,6 +1295,7 @@
     "2026-12-16_HV": "pre-race flags (108 rows) committed at b5ab94b (manifest 057c652) replaced in place by post-meeting flags; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-16_HV_prerace.*",
     "2026-12-20_ST": "declaration-day pre-race flags (161 rows) committed at 49773f9 (manifest 8b30b24) and race-morning rebuild (162 rows) committed at a9c4d94 (manifest d9de1b9) replaced in place by post-meeting flags (159 rows) at 4b8ae51",
     "2026-12-23_HV": "race-morning pre-race flags (138 rows) committed at d985867 (manifest cd39e5e) replaced in place by post-meeting flags (88 rows) at be9c97c; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-23_HV_prerace.*",
-    "2026-12-26_ST": "pre-race flags (181 rows) committed at 8a4aadf (manifest f28d4b4) replaced in place by post-meeting flags (128 rows) at 84c36fd; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-26_ST_prerace.*"
+    "2026-12-26_ST": "pre-race flags (181 rows) committed at 8a4aadf (manifest f28d4b4) replaced in place by post-meeting flags (128 rows) at 84c36fd; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-26_ST_prerace.*",
+    "2026-12-29_HV": "pre-race flags (139 rows) committed at cc129ec (manifest b9d1f3a) replaced in place by post-meeting flags (113 rows) at 8387759; pre-race copy kept locally as /workspace/silks_ev_summaries/2026-12-29_HV_prerace.*"
   }
 }
