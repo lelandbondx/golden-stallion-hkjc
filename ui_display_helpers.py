@@ -1092,7 +1092,7 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
     return {"bets": out_bets[:max_bets], "is_premarket": not has_live_market}
 
 
-DEFAULT_VIP_ACCESS_PASSWORD = "BLUE333"
+DEFAULT_VIP_ACCESS_PASSWORD = "BOXER333"
 _VIP_HMAC_KEY = b"silks-ai-vip-access-gate-v1"
 
 
