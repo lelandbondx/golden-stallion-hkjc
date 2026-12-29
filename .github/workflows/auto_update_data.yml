@@ -2,14 +2,16 @@ name: Auto-Update Horse Database
 
 on:
   schedule:
-    # Run four times daily (HKT = UTC+8):
+    # Run five times daily (HKT = UTC+8):
     # - 01:30 UTC (09:30 HKT) morning declaration, vet, trial & live odds refresh
-    # - 03:40 UTC (11:40 HKT) final pre-lock refresh AFTER all 6 Grok bots (Trial 06:00, Weather 11:00, Steward 11:15, Rising 11:25, Bot 11:30) and BEFORE the 12:00 HKT race-day freeze guard
-    # - 07:00 UTC (15:00 HKT) non-race-day afternoon refresh (skipped on race days by 12:00-23:59 HKT guard)
+    # - 03:40 UTC (11:40 HKT) pre-lock refresh AFTER morning Grok bots (Trial 06:00, Weather 11:00, Steward 11:15, Rising 11:25, Bot 11:30)
+    # - 07:00 UTC (15:00 HKT) afternoon refresh (runs on HV night meetings & non-race days; skipped on ST day meetings by guard)
+    # - 09:20 UTC (17:20 HKT) final pre-lock refresh for HV night meetings (18:40+ post; skipped on ST day meetings by guard)
     # - 10:00 UTC (18:00 HKT) overnight baseline on non-race days (skipped on race days by guard)
     - cron: '30 1 * * *'
     - cron: '40 3 * * *'
     - cron: '0 7 * * *'
+    - cron: '20 9 * * *'
     - cron: '0 10 * * *'
   workflow_dispatch: # Allow manual trigger from GitHub UI
     inputs:
@@ -43,12 +45,32 @@ jobs:
         id: guard
         run: |
           TODAY_HKT=$(TZ=Asia/Hong_Kong date +%Y%m%d)
+          TODAY_ISO=$(TZ=Asia/Hong_Kong date +%Y-%m-%d)
           HHMM_HKT=$(TZ=Asia/Hong_Kong date +%H%M)
           FROZEN_FILE="data/frozen_predictions_${TODAY_HKT}.json"
           FORCE_RUN="${{ github.event.inputs.force }}"
-          echo "HKT date=${TODAY_HKT}, HKT time=${HHMM_HKT}, frozen_exists=$(test -f "$FROZEN_FILE" && echo yes || echo no), force=${FORCE_RUN}"
-          if [ "$FORCE_RUN" != "true" ] && [ -f "$FROZEN_FILE" ] && (( 10#$HHMM_HKT >= 1225 && 10#$HHMM_HKT <= 2359 )); then
-            echo "SKIPPED: race-day guard (${FROZEN_FILE} exists and HKT time ${HHMM_HKT} is within 12:25-23:59 locked race-day window)"
+          LOCKOUT_HHMM=$(python3 -c '
+          import json
+          from datetime import datetime, timedelta
+          lockout = 1225
+          try:
+              d = json.load(open("data/last_scraped_meeting.json", encoding="utf-8"))
+              for m in (d.get("meetings") or []):
+                  if str(m.get("date") or "") == "'"$TODAY_ISO"'":
+                      times = [r.get("time") for r in (m.get("races") or []) if r.get("time")]
+                      if times:
+                          r1 = min(datetime.fromisoformat(t) for t in times)
+                          if r1.hour >= 17:
+                              cut = r1 - timedelta(minutes=45)
+                              lockout = cut.hour * 100 + cut.minute
+                      break
+          except Exception:
+              pass
+          print(lockout)
+          ')
+          echo "HKT date=${TODAY_HKT}, HKT time=${HHMM_HKT}, lockout=${LOCKOUT_HHMM}, frozen_exists=$(test -f "$FROZEN_FILE" && echo yes || echo no), force=${FORCE_RUN}"
+          if [ "$FORCE_RUN" != "true" ] && [ -f "$FROZEN_FILE" ] && (( 10#$HHMM_HKT >= 10#$LOCKOUT_HHMM && 10#$HHMM_HKT <= 2359 )); then
+            echo "SKIPPED: race-day guard (${FROZEN_FILE} exists and HKT time ${HHMM_HKT} is within ${LOCKOUT_HHMM}-23:59 locked race-day window)"
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
