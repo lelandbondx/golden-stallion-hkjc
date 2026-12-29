@@ -1,11 +1,11 @@
 {
   "overall_status": "ok",
-  "updated_at": "2026-12-28T20:47:47Z",
+  "updated_at": "2026-12-29T02:01:39Z",
   "components": {
     "scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-12-28T20:47:30Z",
-      "last_success_at": "2026-12-28T20:47:30Z",
+      "last_attempt_at": "2026-12-29T02:01:04Z",
+      "last_success_at": "2026-12-29T02:01:04Z",
       "metrics": {
         "source": "live_html_racecard",
         "feed_status": "ok",
@@ -27,8 +27,8 @@
     },
     "run_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-28T20:47:47Z",
-      "last_success_at": "2026-12-28T20:47:47Z",
+      "last_attempt_at": "2026-12-29T02:01:39Z",
+      "last_success_at": "2026-12-29T02:01:39Z",
       "metrics": {
         "meeting_date": "2026-12-29",
         "venue": "Happy Valley",
@@ -176,8 +176,8 @@
     },
     "frozen_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-28T20:47:47Z",
-      "last_success_at": "2026-12-28T20:47:47Z",
+      "last_attempt_at": "2026-12-29T02:01:39Z",
+      "last_success_at": "2026-12-29T02:01:39Z",
       "metrics": {
         "file": "frozen_predictions_20261229.json",
         "races_cached": 9
@@ -197,8 +197,8 @@
     },
     "bot_feed_coverage": {
       "status": "ok",
-      "last_attempt_at": "2026-12-28T20:47:44Z",
-      "last_success_at": "2026-12-28T20:47:44Z",
+      "last_attempt_at": "2026-12-29T02:01:37Z",
+      "last_success_at": "2026-12-29T02:01:37Z",
       "metrics": {
         "meeting_date": "2026-12-29",
         "venue": "HV",
@@ -210,8 +210,8 @@
     },
     "bot_feed_replay": {
       "status": "ok",
-      "last_attempt_at": "2026-12-28T20:47:44Z",
-      "last_success_at": "2026-12-28T20:47:44Z",
+      "last_attempt_at": "2026-12-29T02:01:37Z",
+      "last_success_at": "2026-12-29T02:01:37Z",
       "metrics": {
         "matched_total": 98
       },
@@ -219,8 +219,8 @@
     },
     "bot_feed_trial_bot": {
       "status": "ok",
-      "last_attempt_at": "2026-12-28T20:47:44Z",
-      "last_success_at": "2026-12-28T20:47:44Z",
+      "last_attempt_at": "2026-12-29T02:01:37Z",
+      "last_success_at": "2026-12-29T02:01:37Z",
       "metrics": {
         "matched_total": 108
       },
@@ -228,8 +228,8 @@
     },
     "bot_feed_steward": {
       "status": "ok",
-      "last_attempt_at": "2026-12-28T20:47:44Z",
-      "last_success_at": "2026-12-28T20:47:44Z",
+      "last_attempt_at": "2026-12-29T02:01:37Z",
+      "last_success_at": "2026-12-29T02:01:37Z",
       "metrics": {
         "matched_total": 43
       },
@@ -237,8 +237,8 @@
     },
     "bot_feed_grok_rising": {
       "status": "ok",
-      "last_attempt_at": "2026-12-28T20:47:44Z",
-      "last_success_at": "2026-12-28T20:47:44Z",
+      "last_attempt_at": "2026-12-29T02:01:37Z",
+      "last_success_at": "2026-12-29T02:01:37Z",
       "metrics": {
         "matched_total": 98
       },

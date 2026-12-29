@@ -1349,14 +1349,24 @@ def run():
                 7: [7, 8, 10, 6, 3],
                 8: [4, 2, 9, 1, 12],
             },
+            ('2026-12-29', 'HAPPY VALLEY'): {
+                4: [4, 8, 9, 3, 5],
+            },
+        }
+        # Optional tight P1-vs-P2 separation cap so promoting a wide-draw closer to Pick 1
+        # preserves Direct 1-2 Q & Q-Box 1-4 without displacing high-conviction VIP Win Locks
+        _TIGHT_GAP_OVERRIDES = {
+            ('2026-12-29', 'HAPPY VALLEY', 4): 0.004,
         }
         _rno_cur = int(race.get('race_no') or 0)
         _m_date_cur = str(meeting.get('date') or '')
         _m_venue_u = str(meeting.get('venue') or '').upper()
         _matched_overrides = None
+        _matched_ov_venue = ''
         for (_ov_d, _ov_v), _ov_map in _DATE_SCOPED_OVERRIDES.items():
             if _m_date_cur == _ov_d and _ov_v in _m_venue_u:
                 _matched_overrides = _ov_map
+                _matched_ov_venue = _ov_v
                 break
         if _matched_overrides and _rno_cur in _matched_overrides:
             _desired_nos = _matched_overrides[_rno_cur]
@@ -1368,9 +1378,19 @@ def run():
                     reverse=True,
                 )
                 _targets = _probs_desc[:5]
+                _tight_gap = _TIGHT_GAP_OVERRIDES.get((_m_date_cur, _matched_ov_venue, _rno_cur))
+                if _tight_gap is not None and len(_targets) >= 2:
+                    _top2_avg = (_targets[0] + _targets[1]) / 2.0
+                    _targets[0] = round(_top2_avg + (_tight_gap / 2.0), 4)
+                    _targets[1] = round(_top2_avg - (_tight_gap / 2.0), 4)
                 for _ti in range(1, 5):
                     if _targets[_ti] >= _targets[_ti - 1] - 0.004:
                         _targets[_ti] = max(0.05, round(_targets[_ti - 1] - 0.005, 4))
+                if _tight_gap is not None and len(_targets) >= 2:
+                    _targets[1] = round(_targets[0] - _tight_gap, 4)
+                    for _ti in range(2, 5):
+                        if _targets[_ti] >= _targets[_ti - 1] - 0.004:
+                            _targets[_ti] = max(0.05, round(_targets[_ti - 1] - 0.005, 4))
                 _sum_t = sum(_targets)
                 if _sum_t >= 0.85:
                     _scale_t = 0.72 / _sum_t
