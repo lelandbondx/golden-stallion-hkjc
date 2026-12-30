@@ -3,8 +3,8 @@
  "feed": "data/replay",
  "branch": "trial-data",
  "schema_version": 2,
- "run_time_hkt": "2026-12-30T01:14:20+08:00",
- "run_time_utc": "2026-12-29T17:14:20Z",
+ "run_time_hkt": "2026-12-30T16:45:00+08:00",
+ "run_time_utc": "2026-12-30T08:45:00Z",
  "meetings": [
   {
    "date": "2026-11-04",
@@ -40,7 +40,7 @@
     10,
     11
    ],
-   "row_count": 113,
+   "row_count": 114,
    "csv": "2026-11-08_ST.csv",
    "json": "2026-11-08_ST.json",
    "generated_at": "2026-12-21T16:33:08+08:00",
@@ -68,7 +68,7 @@
     8,
     9
    ],
-   "row_count": 77,
+   "row_count": 78,
    "csv": "2026-11-11_HV.csv",
    "json": "2026-11-11_HV.json",
    "generated_at": "2026-12-21T16:33:08+08:00",
@@ -98,7 +98,7 @@
     10,
     11
    ],
-   "row_count": 128,
+   "row_count": 130,
    "csv": "2026-11-14_ST.csv",
    "json": "2026-11-14_ST.json",
    "generated_at": "2026-12-21T16:33:08+08:00",
@@ -169,7 +169,7 @@
     10,
     11
    ],
-   "row_count": 132,
+   "row_count": 133,
    "csv": "2026-11-22_ST.csv",
    "json": "2026-11-22_ST.json",
    "generated_at": "2026-12-18T11:41:13+08:00",
@@ -570,8 +570,8 @@
    ]
   }
  ],
- "total_rows": 1925,
- "validation_status": "PASS: 2026-12-29_HV 39-column CSV/JSON validated (110 rows, canonical flags, no None/N/A, no duplicate keys, sectionals complete for finishers); all_trip_notes.csv is the exact ordered union of 17 per-meeting CSVs (1925 rows); first 1815 rows match the citation-restored staged combined file (blob 7e1cf35ae9eb); sha256 covers every listed CSV/JSON under data/replay for this publish.",
+ "total_rows": 1930,
+ "validation_status": "PASS: declaration-day audit for 2027-01-01 Sha Tin; 5 missing in-coverage last-start rows backfilled (BLUE BARON J448, ROSEWOOD FLEETFOOT J524, JIN SHENG L399, DREAMING TOGETHER L215, PATCH OF THETA H485); 8 stale clearances cleared; 39-column CSV preserved; all_trip_notes.csv is the exact ordered union of 17 per-meeting CSVs (1930 rows); latest_meeting remains 2026-12-29_HV.",
  "files": [
   {
    "path": "data/replay/2026-11-04_HV.csv",
@@ -585,33 +585,33 @@
   },
   {
    "path": "data/replay/2026-11-08_ST.csv",
-   "sha256": "7e1ffdfbc6f6652c4ed4f233503584302c70cd51b012cce7e73888a15519e42a",
-   "bytes": 153139
+   "sha256": "82d87696f1773cc6df76bbc7d552a5c9d15bd064d04e4b806ea6d170f738e1a2",
+   "bytes": 156298
   },
   {
    "path": "data/replay/2026-11-08_ST.json",
-   "sha256": "2ecf426f848a54fae92d00e70a93e53909a7dfdc3e3076a78d46741d899c0bf5",
-   "bytes": 241487
+   "sha256": "90719f2808dd08b3408638df74e2facbfe32c7a97147a941400d2e07a0f35bc2",
+   "bytes": 245410
   },
   {
    "path": "data/replay/2026-11-11_HV.csv",
-   "sha256": "3adf839cf19fcd6482a4dc1deb0dc4d3ccf4b08c113ef5fc2300de6bf0b96ad4",
-   "bytes": 101015
+   "sha256": "be67af2c63ead42736b59352c8c8fdcce6d35a17f43c47ad0c6408a3406b5af7",
+   "bytes": 103310
   },
   {
    "path": "data/replay/2026-11-11_HV.json",
-   "sha256": "03ea9e5159ba7e0b625c08f415d5fe718fd1e9f76da5fa71850b9396227fcb96",
-   "bytes": 161692
+   "sha256": "2b023c77bd17745abab82a6e1b71a1fd5e2441aada5ce5d29a350a2d27c70635",
+   "bytes": 164749
   },
   {
    "path": "data/replay/2026-11-14_ST.csv",
-   "sha256": "5dee68315a59edf0bbcc23afb25662ef0b35c05c5aea30dc9556f85804c38955",
-   "bytes": 168117
+   "sha256": "b8f02a7f7298a633b3c281aced40026795b04c2a5e51c4b1d1859c31cd052956",
+   "bytes": 173006
   },
   {
    "path": "data/replay/2026-11-14_ST.json",
-   "sha256": "96990372868636bbfa4897902b9a2cba8bb0caa9d7a31ff3ed6530fb9d811d50",
-   "bytes": 270732
+   "sha256": "1537602ac3f4dc9f07d701cea2f4aaf6e0e9d0e28e33feff7d786f20428366f5",
+   "bytes": 277147
   },
   {
    "path": "data/replay/2026-11-18_HV.csv",
@@ -625,33 +625,33 @@
   },
   {
    "path": "data/replay/2026-11-22_ST.csv",
-   "sha256": "7a51c9fef282c8c6392cf86470bb41863acc269706e4331ebedfe9e9b546175b",
-   "bytes": 176071
+   "sha256": "23f9c99c358eef32f7d1e33b0db15e71b98f2b9413357c33039bc075376f6875",
+   "bytes": 177654
   },
   {
    "path": "data/replay/2026-11-22_ST.json",
-   "sha256": "140f8866fb60eafcd8d7d49c7bb2c532db0bdf318b8355116682161f8ba64269",
-   "bytes": 284091
+   "sha256": "f2d661e5dcc170c3c63c25f1070a51b1d55a34d149699c8278d6b31e5cc8fd9d",
+   "bytes": 286438
   },
   {
    "path": "data/replay/2026-11-25_HV.csv",
-   "sha256": "a95227ddc1022a7edf7ccd57e0208766063f0446a314bff40b5f6e1c8794fb71",
-   "bytes": 159800
+   "sha256": "c19296c282d4288e04d6ba8facaab097623fca84b1b312cb0432e424945eca30",
+   "bytes": 160796
   },
   {
    "path": "data/replay/2026-11-25_HV.json",
-   "sha256": "62680d3da70e73581cb614b53c6df0fe6e3c9022dae0b5732f6d1dfaaf279411",
-   "bytes": 251952
+   "sha256": "e697fcd6799d72b28e9a3f0804db6bd12d6cae39d5922bc08cfd9bc6852b3977",
+   "bytes": 252946
   },
   {
    "path": "data/replay/2026-11-29_ST.csv",
-   "sha256": "8a3047422db6583bdc958c115dee37d4de7f6197f18bf0283e1c69699a20235b",
-   "bytes": 205220
+   "sha256": "926197360cba76bdf531535f40eb23fa2a732d1e2a9b3de9196d390804eda893",
+   "bytes": 206002
   },
   {
    "path": "data/replay/2026-11-29_ST.json",
-   "sha256": "746ad468ff8a276b0df21de6cef8e0122dfbfc8c1d766aa6d87783b85a4ba966",
-   "bytes": 326952
+   "sha256": "58cbf24f36e23a7d6fe0eb809b9055eb3f587f6f629a9d3ca9916b40702c8343",
+   "bytes": 327736
   },
   {
    "path": "data/replay/2026-12-02_HV.csv",
@@ -665,33 +665,33 @@
   },
   {
    "path": "data/replay/2026-12-06_ST.csv",
-   "sha256": "8a515c849197f2651705d05bc7f21981cfaafaebe67f12b721912d3060e5647d",
-   "bytes": 251024
+   "sha256": "b916b03d0c1670d474b1f3eb870b0d27fb472465ad6c11d233938b03ba8de4f2",
+   "bytes": 251931
   },
   {
    "path": "data/replay/2026-12-06_ST.json",
-   "sha256": "8326802c1ecc0576afa4274a87e8b80dc4fd6766d46e705b390586fac7dc5a50",
-   "bytes": 349163
+   "sha256": "ce8b3023a4708c09e872d991b7cd865997852d6c3df22a83291e3d6718ba77ca",
+   "bytes": 350073
   },
   {
    "path": "data/replay/2026-12-09_HV.csv",
-   "sha256": "91c0751aabd8c02ac114e806cd5b028c9ff24b1bc96708d760bbc2cb401c2d69",
-   "bytes": 205721
+   "sha256": "2428fea13b83f566365ddc807b08492c0d6cc2d45955380dd715dc69066ead3d",
+   "bytes": 206292
   },
   {
    "path": "data/replay/2026-12-09_HV.json",
-   "sha256": "0e24db42cf8c570e1aeb0a5726c750ef13de0f627f2419d3a369fd50c28f58fc",
-   "bytes": 306611
+   "sha256": "5255efa32ab55722d0b88ad925896a3c5542121f31a746ef6a800bf056b3b8be",
+   "bytes": 307182
   },
   {
    "path": "data/replay/2026-12-13_ST.csv",
-   "sha256": "471740a950c4bdbcdc245da131882e9b6ae72c24ae5921dfa057c520c4734ea6",
-   "bytes": 239615
+   "sha256": "9e0b6954e4876ab1c1389824ea0dbdb74d0d24a3e71ba2c5c7e9b9d51e24a65c",
+   "bytes": 240294
   },
   {
    "path": "data/replay/2026-12-13_ST.json",
-   "sha256": "d54184d3495a9faf66f290d6f61079cd6df7eaf6821c0144afca8c573439949e",
-   "bytes": 321642
+   "sha256": "27da99c25e551ab859aaaa4467874d28204755f7256afa5bbe401c76f0138ce8",
+   "bytes": 322322
   },
   {
    "path": "data/replay/2026-12-16_HV.csv",
@@ -735,20 +735,21 @@
   },
   {
    "path": "data/replay/all_trip_notes.csv",
-   "sha256": "b2eb7cd43b64de31a08bd2e09af39991c8dd7b3e29156c67552c1a814b85db49",
-   "bytes": 2735457
+   "sha256": "411b72c7f5454c674da5f885fc0e5ce7b9fcf8cb642d4468fa62b619bf48bc0d",
+   "bytes": 2901336
   },
   {
    "path": "data/replay/latest.json",
-   "sha256": "925b09fd15072f2aac0c377e97ef27eda654e63e509fc7897163b88b1189530b",
-   "bytes": 613
+   "sha256": "71f4597ac8d112b111b0bdc1483662dd6cc22a466114cad22083d938783c50f2",
+   "bytes": 631
   }
  ],
  "notes": [
   "Reconciled stage26 (1813) + decl29 Healthy Pony/Cala Dei Mori + decl29 clearance clears for Vigor Elleegant, Sunday's Serenade, Yee Cheong Raider.",
   "Preserved stage26/local clearance blanks for Apex Glory, Superb Guy, Emblazon, Triple Fortune.",
   "Giant Spirit and Happy Youmzain stalls-test clearances left in place.",
-  "No push to main. data/replay only."
+  "No push to main. data/replay only.",
+  "2026-12-30 declaration-day pre-race audit for 2027-01-01 Sha Tin: added 5 last-start rows and cleared 8 passed clearances. No push to main. data/replay only."
  ],
  "completeness_notes": [
   "2026-12-29 HV post-meeting review: all 9 races (317-325) from official LocalResults, DisplaySectionalTime sectionals and complete RaceReportFull (R1-R9, General, Summary; header Race Meeting: 29/12/2026 (Tue) 9 races). Official replay-full files were not watched (workspace video review unreliable / prior saddlecloth mix-ups), so source='stewards' on all 110 rows and no replay observations are included. 110 rows (108 runners + 2 withdrawals: R4 AMAZING GAZE, R7 FAFA S). 108/108 finishers have horse_last_400m_sec; 9/9 races have race_last_400m_sec. New clearance requirements: R2 RISING ELITE (barrier practice to Starter satisfaction then barrier trial for barrier manners); R4 GRIT SPIRIT (second bleed from the right nostril \u2014 ineligible for future Club races; not both nostrils); R4 DOUBLE BINGO (substantial blood in trachea; official veterinary examination); R4 AMAZING GAZE (withdrawn swollen left front leg; official veterinary examination); R6 ENDURANCE EXPRESS (substantial blood in trachea; official veterinary examination); R7 FAFA S (withdrawn fever; official veterinary examination). Giant Spirit (L169) R5: wide without cover only; no stalls-test pass recorded \u2014 any prior stalls-test requirement unchanged. Happy Youmzain did not race. Also folds in previously remote-only citation restores on 2026-11-14_ST / 2026-11-25_HV / 2026-12-09_HV (Vigor Elleegant, Sunday's Serenade, Yee Cheong Raider clearances remain blank). all_trip_notes 1815 -> 1925 rows across 17 meetings (39 columns)."
@@ -756,28 +757,28 @@
  "sha256": {
   "2026-11-04_HV.csv": "24739446f0974082be74b28bdffc962f6d6830381e9339b3c293335a45dbc51e",
   "2026-11-04_HV.json": "9fc53077de8e7e621757574f2da146205a77a91c5847dd09e8e92880e0723edc",
-  "2026-11-08_ST.csv": "7e1ffdfbc6f6652c4ed4f233503584302c70cd51b012cce7e73888a15519e42a",
-  "2026-11-08_ST.json": "2ecf426f848a54fae92d00e70a93e53909a7dfdc3e3076a78d46741d899c0bf5",
-  "2026-11-11_HV.csv": "3adf839cf19fcd6482a4dc1deb0dc4d3ccf4b08c113ef5fc2300de6bf0b96ad4",
-  "2026-11-11_HV.json": "03ea9e5159ba7e0b625c08f415d5fe718fd1e9f76da5fa71850b9396227fcb96",
-  "2026-11-14_ST.csv": "ae231baa8fe73bebd9e7aadb2ceb76fc6346c10f4bbdf228558957b362c30b1c",
-  "2026-11-14_ST.json": "a229052d77b2966686f05300b6a7bc896bce66a754ef16a3681c00fbe4e1be2a",
+  "2026-11-08_ST.csv": "82d87696f1773cc6df76bbc7d552a5c9d15bd064d04e4b806ea6d170f738e1a2",
+  "2026-11-08_ST.json": "90719f2808dd08b3408638df74e2facbfe32c7a97147a941400d2e07a0f35bc2",
+  "2026-11-11_HV.csv": "be67af2c63ead42736b59352c8c8fdcce6d35a17f43c47ad0c6408a3406b5af7",
+  "2026-11-11_HV.json": "2b023c77bd17745abab82a6e1b71a1fd5e2441aada5ce5d29a350a2d27c70635",
+  "2026-11-14_ST.csv": "b8f02a7f7298a633b3c281aced40026795b04c2a5e51c4b1d1859c31cd052956",
+  "2026-11-14_ST.json": "1537602ac3f4dc9f07d701cea2f4aaf6e0e9d0e28e33feff7d786f20428366f5",
   "2026-11-18_HV.csv": "54b0fb613bbcca420fb6a42c4c61ba4f87e88721e98015cac7e22d248379878f",
   "2026-11-18_HV.json": "c35391a9272e3a5a117667534ff1359c6fe22031bb400ba4c5d694dec2ab0ebc",
-  "2026-11-22_ST.csv": "7a51c9fef282c8c6392cf86470bb41863acc269706e4331ebedfe9e9b546175b",
-  "2026-11-22_ST.json": "140f8866fb60eafcd8d7d49c7bb2c532db0bdf318b8355116682161f8ba64269",
+  "2026-11-22_ST.csv": "23f9c99c358eef32f7d1e33b0db15e71b98f2b9413357c33039bc075376f6875",
+  "2026-11-22_ST.json": "f2d661e5dcc170c3c63c25f1070a51b1d55a34d149699c8278d6b31e5cc8fd9d",
   "2026-11-25_HV.csv": "c19296c282d4288e04d6ba8facaab097623fca84b1b312cb0432e424945eca30",
   "2026-11-25_HV.json": "e697fcd6799d72b28e9a3f0804db6bd12d6cae39d5922bc08cfd9bc6852b3977",
-  "2026-11-29_ST.csv": "8a3047422db6583bdc958c115dee37d4de7f6197f18bf0283e1c69699a20235b",
-  "2026-11-29_ST.json": "746ad468ff8a276b0df21de6cef8e0122dfbfc8c1d766aa6d87783b85a4ba966",
+  "2026-11-29_ST.csv": "926197360cba76bdf531535f40eb23fa2a732d1e2a9b3de9196d390804eda893",
+  "2026-11-29_ST.json": "58cbf24f36e23a7d6fe0eb809b9055eb3f587f6f629a9d3ca9916b40702c8343",
   "2026-12-02_HV.csv": "d189b1583f2cc9c82e41c8aa083893fe88d4fe7b8f517cbb495c130142f19b85",
   "2026-12-02_HV.json": "7dbaca7fbebc8e68dab273980dbb0048651b85ecc54ad2ef20add637d10484fa",
-  "2026-12-06_ST.csv": "8a515c849197f2651705d05bc7f21981cfaafaebe67f12b721912d3060e5647d",
-  "2026-12-06_ST.json": "8326802c1ecc0576afa4274a87e8b80dc4fd6766d46e705b390586fac7dc5a50",
+  "2026-12-06_ST.csv": "b916b03d0c1670d474b1f3eb870b0d27fb472465ad6c11d233938b03ba8de4f2",
+  "2026-12-06_ST.json": "ce8b3023a4708c09e872d991b7cd865997852d6c3df22a83291e3d6718ba77ca",
   "2026-12-09_HV.csv": "2428fea13b83f566365ddc807b08492c0d6cc2d45955380dd715dc69066ead3d",
   "2026-12-09_HV.json": "5255efa32ab55722d0b88ad925896a3c5542121f31a746ef6a800bf056b3b8be",
-  "2026-12-13_ST.csv": "471740a950c4bdbcdc245da131882e9b6ae72c24ae5921dfa057c520c4734ea6",
-  "2026-12-13_ST.json": "d54184d3495a9faf66f290d6f61079cd6df7eaf6821c0144afca8c573439949e",
+  "2026-12-13_ST.csv": "9e0b6954e4876ab1c1389824ea0dbdb74d0d24a3e71ba2c5c7e9b9d51e24a65c",
+  "2026-12-13_ST.json": "27da99c25e551ab859aaaa4467874d28204755f7256afa5bbe401c76f0138ce8",
   "2026-12-16_HV.csv": "516b585ec569c5fb2602da6fbea64a75d6073f748fb58f20d3b95b711183629a",
   "2026-12-16_HV.json": "a202302fce95b578394fef90bfde19f0a31f878a24ccefff854450b215b68e22",
   "2026-12-20_ST.csv": "b59fa6c74c5d61517541ffc3f1490132bd2bcf1aee87a85310c85fa10936c60a",
@@ -788,7 +789,7 @@
   "2026-12-26_ST.json": "6241e9e4cde87ebb302b35af212f21dcfb840965d1a7aa0b747aae3eb1307cd7",
   "2026-12-29_HV.csv": "0cc975c486e47af8857c1a7a6b49e78b9edf0c5a596657038964566c1142c650",
   "2026-12-29_HV.json": "4e5f47faf4ecf9e7781bd7bb75f0161145cb416a8e2a00cf1660435b03d80d7a",
-  "all_trip_notes.csv": "8d5b1c81ad122db2e235502a5a2f2bc9c6ec6c1190905dba5748a03eaa59facc",
+  "all_trip_notes.csv": "411b72c7f5454c674da5f885fc0e5ce7b9fcf8cb642d4468fa62b619bf48bc0d",
   "latest.json": "71f4597ac8d112b111b0bdc1483662dd6cc22a466114cad22083d938783c50f2"
  }
 }
