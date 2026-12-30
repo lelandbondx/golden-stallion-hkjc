@@ -1,84 +1,83 @@
 {
  "schema_version": "1.0",
- "run_id": "2026-12-28_1606HKT_HV_20261229",
+ "run_id": "2026-12-30_1606HKT_ST_20270101",
  "status": "ok",
- "run_time_hkt": "2026-12-28T16:07:06+08:00",
- "retrieved_at_hkt": "2026-12-28T16:07:06+08:00",
- "retrieved_at_utc": "2026-12-28T08:07:06+00:00",
- "manifest_written_at_hkt": "2026-12-28T16:25:37+08:00",
+ "run_time_hkt": "2026-12-30T16:08:15+08:00",
+ "retrieved_at_hkt": "2026-12-30T16:08:15+08:00",
+ "retrieved_at_utc": "2026-12-30T08:08:15+00:00",
+ "manifest_written_at_hkt": "2026-12-30T16:25:12+08:00",
  "window_hkt": [
-  "2026-12-28T16:00:00+08:00",
-  "2027-01-01T16:00:00+08:00"
+  "2026-12-30T16:00:00+08:00",
+  "2027-01-03T16:00:00+08:00"
  ],
  "meetings": [
   {
-   "meeting_date": "2026-12-29",
-   "venue": "HV",
-   "races": 9,
-   "runners": 126,
-   "declared": 108,
-   "standby": 16,
-   "withdrawn_listed": 2
+   "meeting_date": "2027-01-01",
+   "venue": "ST",
+   "races": 11,
+   "runners": 159,
+   "declared": 141,
+   "standby": 18,
+   "withdrawn_listed": 0
   }
  ],
  "meetings_checked_without_card": [
-  "HV 2026-12-28",
-  "ST 2026-12-28",
-  "ST 2026-12-29",
   "HV 2026-12-30",
   "ST 2026-12-30",
   "HV 2026-12-31",
   "ST 2026-12-31",
   "HV 2027-01-01",
-  "ST 2027-01-01"
+  "HV 2027-01-02",
+  "ST 2027-01-02",
+  "HV 2027-01-03",
+  "ST 2027-01-03"
  ],
  "row_counts": {
-  "declared_trials_latest_csv": 126,
-  "declared_trials_latest_json": 126,
-  "meeting_csv": 126,
-  "meeting_json": 126,
-  "trials_history": 1246,
+  "declared_trials_latest_csv": 159,
+  "declared_trials_latest_json": 159,
+  "meeting_csv": 159,
+  "meeting_json": 159,
+  "trials_history": 1311,
   "trials_history_seeded_this_run": 0,
-  "trials_history_new_this_run": 0
+  "trials_history_new_this_run": 65
  },
  "coverage": {
-  "runners": 126,
-  "with_trial": 126,
+  "runners": 159,
+  "with_trial": 159,
   "missing_trial": 0,
   "trial_coverage_pct": 100.0
  },
  "completeness": {
-  "complete": 126
+  "complete": 159
  },
  "flag_counts": {
   "flag_speed_outlier_fast": {
-   "false": 116,
-   "true": 8,
-   "unknown": 2
+   "false": 144,
+   "unknown": 3,
+   "true": 12
   },
   "flag_speed_outlier_slow": {
-   "false": 120,
-   "true": 4,
-   "unknown": 2
+   "false": 156,
+   "unknown": 3
   },
   "flag_quality_opposition": {
-   "unknown": 25,
-   "false": 61,
-   "true": 40
+   "true": 58,
+   "false": 81,
+   "unknown": 20
   },
   "flag_poor_finish": {
-   "false": 82,
-   "true": 44
+   "true": 49,
+   "false": 110
   },
   "flag_stale_trial": {
-   "true": 37,
-   "false": 89
+   "false": 132,
+   "true": 27
   }
  },
  "source_failures": {
   "http_failures": [],
   "horse_pages_unavailable": [],
-  "note": "All fetches HTTP 200. Opponent horse pages retrieved 2026-12-28 afternoon HKT; pages with no Current Rating (some show Last Rating only) recorded as rating unavailable. 174 indexed btresult pages re-fetched; parsed content compared vs 2026-12-28 06:00 HKT archive. 25-29 Dec btresult pages: No information."
+  "note": "All fetches HTTP 200. Opponent horse pages retrieved 2026-12-30 afternoon HKT; pages with no Current Rating (some show Last Rating only) recorded as rating unavailable. 174 indexed btresult pages re-fetched; parsed content matched the prior refresh except 25/06/2026 (comments/running positions now published). 25-30 Dec btresult pages: No information. Starter PDFs for 30 Dec-03 Jan returned HTTP 404 (unpublished)."
  },
  "validation": {
   "checks_failed": [],
@@ -87,11 +86,11 @@
   "csv_json_counts_match": true
  },
  "sha256": {
-  "declared_trials_latest.csv": "182f825d2ceee3639cdfd7afeaad68b177df1273f5fcaf4eaef70d0602f90d5b",
-  "declared_trials_latest.json": "619f298ce4dc721402b935053c43b12fceb69e4178ad60865caa1d500ff55b52",
-  "meeting_2026-12-29_HV.csv": "182f825d2ceee3639cdfd7afeaad68b177df1273f5fcaf4eaef70d0602f90d5b",
-  "meeting_2026-12-29_HV.json": "afcde1999420c9e714189b5b724c22f25ef8858de5392d2b1cf35a21dfc4d34a",
+  "declared_trials_latest.csv": "ef481925c8a8bf0e4f2eb107bb47df6537c37bf89ad0aa3c441f6a74951adc28",
+  "declared_trials_latest.json": "02933c02a83bc7ce1f5e9f4f5bbc8c333c6ebc7f24eb99afa36395e98e37f81d",
+  "meeting_2027-01-01_ST.csv": "ef481925c8a8bf0e4f2eb107bb47df6537c37bf89ad0aa3c441f6a74951adc28",
+  "meeting_2027-01-01_ST.json": "b43c4a8e234218f81b7982ee0521972c072b46e31bfd8c0a08ac0d56c74d738b",
   "schema.md": "6ac00f3856e3407d7a880aae595d79958a25127261c366a44790506f2e1aa01f",
-  "trials_history.csv": "24077ca92d5e0ee613ac60a8618b7114e2b68c9b450d140018ebc29f01adeb1c"
+  "trials_history.csv": "92e8df1de88ad5ce16212706ce6c34c2f92392b1d648924412e4b783385b8347"
  }
 }
