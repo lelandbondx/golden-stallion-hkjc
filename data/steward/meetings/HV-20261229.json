@@ -1,0 +1,90 @@
+{
+  "meeting_id": "HV-20261229",
+  "meeting_date": "2026-12-29",
+  "venue": "HV",
+  "description": "Happy Valley night, Turf A Course, 9 races (317-325), going GOOD. Meeting start 18:40 HKT. Race 9 advertised 22:55 HKT; General item 1 says races 3-9 were each put back 5 minutes. Official results for all 9 races published. Full stewards report R1-R9, General and Summary published. The interim sentence is only inside an HTML comment and is not displayed. Reviewed at the 30/12/2026 01:30 HKT run, more than 2 hours after the last race.",
+  "status": "FLAGGED",
+  "reviewed_at": "2026-12-30T02:10:51+08:00",
+  "records_count": 72,
+  "records_count_note": "22 HV 29/12 stewards-report rows (flags, requirements, riding); 1 integrity row for the ST 26/12 R1 whip reprimand of J Orman (E HOPEFUL) published in the HV 29/12 General section; 2 clearances (MY WISH, PHOENIX LIGHT); 47 vet-history rows not previously in the ledger.",
+  "summary": {
+    "bleeding": [
+      "GRIT SPIRIT (L116) (R4, 8th): bled from the right nostril; second occasion; ineligible to run in any race conducted by the Club in the future"
+    ],
+    "tracheal_blood": [
+      "DOUBLE BINGO (J309) (R4, 9th): substantial amount of blood in trachea: official vet exam",
+      "ENDURANCE EXPRESS (L397) (R6, 11th): substantial amount of blood in trachea: official vet exam"
+    ],
+    "irregular_heart": [],
+    "lameness": [],
+    "injury": [
+      "AMAZING GAZE (K444) (R4, withdrawn 28/12/2026 on veterinary advice, swollen left front leg): official vet exam"
+    ],
+    "heat_stress": [],
+    "fever": [
+      "FAFA S (L429) (R7, withdrawn 27/12/2026 on veterinary advice, fever): official vet exam"
+    ],
+    "airway": [
+      "GOOD JOB (M004) (R3, 11th): roarer which had previously been reported; no requirement stated",
+      "DYNAMIC BROSE (L470) (R9, 11th): respiratory noise; found to be a roarer; no requirement stated"
+    ],
+    "racing_manners": [
+      "RISING ELITE (K544) (R2, 5th): difficult to load; barrier practice to the satisfaction of the Starter, then a satisfactory barrier trial"
+    ],
+    "suspensions": [
+      "R Ryan (BITS SUPERSTAR, R3): careless riding near the 1000 Metres; 1 Hong Kong raceday, Wednesday 20 January 2027, Happy Valley",
+      "A Atzeni (COUNTRY PRIDE, R5): careless riding approaching the 150 Metres; from Sunday 17 January 2027 until Thursday 21 January 2027 on which day he may resume (2 Hong Kong racedays)",
+      "E C W Wong (GOLDEN CHAMP, R8): careless riding shortly after the start; from Sunday 10 January 2027 until Monday 18 January 2027 on which day he may resume (3 Hong Kong racedays); fined $40,000",
+      "Apprentice H Y Yuen (CAUSEWAY KING, R9): careless riding approaching the 1000 Metres; 1 Hong Kong raceday, Wednesday 20 January 2027, Happy Valley"
+    ],
+    "other_riding": [
+      "H Doyle (ONLY U, R1) reprimanded",
+      "D B McMonagle (FRIENDS OF SHAJING, R3) advised to exercise more care",
+      "M Guyon (VIOLET STAR, R7) and Y L Chung (MIGHTY STEED, R7) advised to exercise more care; incident principally caused by racing manners of FLOW WATER FLOW, no requirement stated for that horse",
+      "General: J Orman (E HOPEFUL) reprimanded for whip use on a horse clearly out of contention, ST 26/12 R1, not previously ledgered"
+    ],
+    "disqualification": []
+  },
+  "winners": {
+    "1": "ONLY U",
+    "2": "BEAUTY GEMINI",
+    "3": "FRIENDS OF SHAJING",
+    "4": "WIN METHOD",
+    "5": "COUNTRY PRIDE",
+    "6": "FASTEST ONE",
+    "7": "MONEY GAMES",
+    "8": "FOUR STARS ALIGN",
+    "9": "DOUBLE MONEY"
+  },
+  "finish_positions_check": "Finishing positions taken from official results Pla. column, not saddle-cloth numbers.",
+  "sources_checked": [
+    "https://racing.hkjc.com/en-us/local/information/racereportfull?racedate=20261229 (full report R1-R9 + General + Summary; interim sentence only in HTML comment)",
+    "https://racing.hkjc.com/en-us/local/information/localresults?racedate=2026/12/29&Racecourse=HV&RaceNo=1..9",
+    "https://racing.hkjc.com/en-us/local/information/resultsall?racedate=2026/12/29",
+    "https://racing.hkjc.com/en-us/local/information/veterinaryrecord?racedate=2026/12/29&Racecourse=HV&RaceNo=1..9 (pre-race history; no 29/12/2026 post-race entries)",
+    "https://racing.hkjc.com/en-us/local/information/ovehorse?horseid=... (110 meeting horse pages, HTTP 200; no 29/12/2026 post-race rows yet)",
+    "https://racing.hkjc.com/en-us/local/information/ovedatabase (Veterinary Records Database as at Wednesday, December 30, 2026; 29/12/2026 appears as Passed Date 29/12/2026 on MY WISH 13/12/2026 lame right front)",
+    "https://racing.hkjc.com/en-us/local/information/changes?racedate=2026/12/29",
+    "https://racing.hkjc.com/en-us/local/information/btresult (latest listed date 24/12/2026; 29/12 and 30/12 No information)",
+    "MCS stalls-test results 29/12/2026 Conghua: M298 and FORTUNE GLORY (M289) passed 1st trial; FLASH CURRENT (J500) passed Visor test. 30/12 result page unavailable.",
+    "https://racing.hkjc.com/en-us/local/information/fixture?calyear=2026&calmonth=12 and https://racing.hkjc.com/en-us/local/information/fixture?calyear=2027&calmonth=01",
+    "https://racing.hkjc.com/en-us/local/information/entries",
+    "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2027/01/01&Racecourse=ST&RaceNo=1 (No information)"
+  ],
+  "source_gaps": [
+    "Per-horse vet pages show no 29/12/2026 entries yet for the new flags. Findings rest on the stewards report. Passed On unknown.",
+    "HV 29/12 per-race veterinary pages are pre-race history and do not yet show 29/12 post-race findings."
+  ],
+  "replay_bot_coverage": "Replay Bot /workspace/replays/2026-12-29/trip_notes.csv: 110 rows (108 finishers plus AMAZING GAZE and FAFA S withdrawn). Finish positions match official Pla. with 0 differences. Material medical and requirement wording is quoted for RISING ELITE, GOOD JOB, GRIT SPIRIT, DOUBLE BINGO, AMAZING GAZE, ENDURANCE EXPRESS, FAFA S and DYNAMIC BROSE. Suspensions are quoted. General whip reprimand of J Orman (E HOPEFUL) is in Replay Bot official_stewards_general.json. Nothing material missed or wrong.",
+  "replay_bot_agent_id": "dd4ab063-c9a5-4d02-b1f8-1c38a0de8980",
+  "next_meeting": {
+    "id": "ST-20270101",
+    "date": "2027-01-01",
+    "venue": "ST",
+    "session": "day",
+    "verified": true,
+    "source": "Entries page tab 01 Jan - Sha Tin; Race Meeting: 01/01/2027 Sha Tin - Turf B+2 Course. January 2027 fixture calendar lists 1 January. Racecard RaceNo=1 returned No information, so declared runners are not published."
+  },
+  "open_item_recheck": "97 open/pending horses re-read. MY WISH (J256) Passed Date 29/12/2026 for 13/12/2026 lame right front; cleared. PHOENIX LIGHT (G192) Passed Date 28/12/2026 for 26/12/2026 withdrawal; cleared. Other open vet tables unchanged versus 29/12 20:30 copies. Barrier trials latest still 24/12/2026.",
+  "notes": "CLEARED is not used: material flags found. Vet pages not yet updated with 29/12 findings, noted as a publication gap, not a blanket all-clear."
+}
