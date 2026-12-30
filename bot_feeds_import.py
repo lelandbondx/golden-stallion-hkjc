@@ -442,11 +442,21 @@ def _compute_age_hours(ts: Any, now_utc: Optional[datetime] = None) -> Optional[
 # HTTP / fixture transport & completeness gate
 # ---------------------------------------------------------------------------
 
+def _normalize_folder_relpath(folder: str, relpath: str) -> str:
+    """Strip any leading `data/<folder>/` or `<folder>/` prefix so repo-root manifest keys resolve cleanly."""
+    s = str(relpath or "").replace("\\", "/").lstrip("/")
+    for prefix in (f"data/{folder}/", f"{folder}/"):
+        if s.startswith(prefix):
+            s = s[len(prefix):]
+            break
+    return s
+
+
 def _default_http_transport(ref: str, timeout_s: float) -> Callable[[str, str], bytes]:
     token = clean_val(os.environ.get("GITHUB_TOKEN"))
 
     def _fetch(folder: str, relpath: str) -> bytes:
-        rel_clean = relpath.lstrip("/")
+        rel_clean = _normalize_folder_relpath(folder, relpath)
         raw_url = f"https://raw.githubusercontent.com/{REPO_SLUG}/{ref}/data/{folder}/{rel_clean}"
         headers = {"User-Agent": "SilksAI-BotFeeds/1.0"}
         if token:
@@ -520,7 +530,8 @@ def _validate_and_parse_folder(
     verified_checksums: list[str] = []
     parsed: dict[str, Any] = {"manifest": manifest}
 
-    sha_map = manifest.get("sha256") or {}
+    raw_sha_map = manifest.get("sha256") or {}
+    sha_map = {_normalize_folder_relpath(folder, k): v for k, v in raw_sha_map.items()}
 
     if folder == "trial_bot":
         if manifest.get("status") != "ok":
@@ -647,10 +658,11 @@ def _validate_and_parse_folder(
     elif folder == "grok_rising":
         if manifest.get("status") != "ok":
             raise ValueError(f"grok_rising manifest status={manifest.get('status')!r} != 'ok'")
-        rc = manifest.get("row_counts") or {}
+        raw_rc = manifest.get("row_counts") or {}
+        rc = {_normalize_folder_relpath(folder, k): v for k, v in raw_rc.items()}
         csv_files = [k for k in sha_map if k.endswith(".csv")]
         if not csv_files:
-            csv_files = [os.path.basename(f) for f in (manifest.get("files") or []) if str(f).endswith(".csv")]
+            csv_files = [_normalize_folder_relpath(folder, f) for f in (manifest.get("files") or []) if str(f).endswith(".csv")]
 
         combined_rows: list[dict[str, str]] = []
         for rel in csv_files:
@@ -716,7 +728,7 @@ def _load_cached_folder(folder: str, folder_dir: str) -> Optional[tuple[dict[str
         return None
 
     def _disk_fetcher(_folder: str, relpath: str) -> bytes:
-        p = os.path.join(folder_dir, relpath)
+        p = os.path.join(folder_dir, _normalize_folder_relpath(_folder, relpath))
         if not os.path.exists(p):
             raise FileNotFoundError(relpath)
         with open(p, "rb") as f:
@@ -1960,7 +1972,8 @@ def load_weather_track_feed(
             manifest = json.loads(man_bytes.decode("utf-8"))
             if not isinstance(manifest, dict) or manifest.get("status") != "ok":
                 return None
-            sha_map = manifest.get("sha256") or {}
+            raw_sha_map = manifest.get("sha256") or {}
+            sha_map = {_normalize_folder_relpath("weather_track", k): v for k, v in raw_sha_map.items()}
 
             chosen_rel = target_rel if target_rel in sha_map else "latest.json"
             raw_bytes = fetch_fn("weather_track", chosen_rel)

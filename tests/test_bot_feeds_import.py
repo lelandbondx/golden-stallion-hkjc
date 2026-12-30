@@ -755,6 +755,57 @@ class TestBotFeedsImport(unittest.TestCase):
         self.assertEqual(ev_flags[0]["meeting_date"], "2026-12-16")
         self.assertEqual(ev_flags[0]["flag_type"], "trial")
 
+    def test_26_repo_prefixed_manifest_keys_normalized(self):
+        """Manifest sha256/row_counts keys prefixed with `data/<folder>/` resolve without duplicate paths."""
+        import hashlib
+
+        self.assertEqual(
+            bfi._normalize_folder_relpath("grok_rising", "data/grok_rising/2027-01-01_ST.csv"),
+            "2027-01-01_ST.csv",
+        )
+        self.assertEqual(
+            bfi._normalize_folder_relpath("grok_rising", "2027-01-01_ST.csv"),
+            "2027-01-01_ST.csv",
+        )
+
+        cols = list(bfi.REQUIRED_COLUMNS["grok_rising"])
+        row_vals = {c: "" for c in cols}
+        row_vals.update({
+            "meeting_date": "2027-01-01",
+            "venue": "ST",
+            "race_no": "1",
+            "horse_name": "TEST RUNNER",
+            "horse_code": "L999",
+            "flag_type": "trial",
+            "direction": "upgrade_candidate",
+            "priority": "high",
+            "clearance_required": "false",
+            "verified": "true",
+        })
+        csv_bytes = (",".join(cols) + "\n" + ",".join(row_vals[c] for c in cols) + "\n").encode("utf-8")
+        csv_sha = hashlib.sha256(csv_bytes).hexdigest()
+        manifest_bytes = json.dumps({
+            "status": "ok",
+            "run_time_hkt": "2026-12-30T18:03:42+08:00",
+            "files": ["data/grok_rising/2027-01-01_ST.csv"],
+            "row_counts": {"data/grok_rising/2027-01-01_ST.csv": 1},
+            "sha256": {"data/grok_rising/2027-01-01_ST.csv": csv_sha},
+        }).encode("utf-8")
+
+        seen_paths = []
+        def _transport(folder: str, relpath: str) -> bytes:
+            seen_paths.append((folder, relpath))
+            if relpath == "manifest.json":
+                return manifest_bytes
+            if relpath == "2027-01-01_ST.csv":
+                return csv_bytes
+            raise FileNotFoundError(f"Unexpected path {folder}/{relpath}")
+
+        _, parsed, meta = bfi._validate_and_parse_folder("grok_rising", _transport)
+        self.assertEqual(len(parsed["rows"]), 1)
+        self.assertIn("2027-01-01_ST.csv", meta["verified_files"])
+        self.assertIn(("grok_rising", "2027-01-01_ST.csv"), seen_paths)
+
 
 if __name__ == "__main__":
     unittest.main()
