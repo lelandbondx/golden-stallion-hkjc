@@ -2,12 +2,12 @@
   "schema_version": "1",
   "feed": "steward_medical_integrity",
   "status": "ok",
-  "run_time_hkt": "2026-12-30T17:55:19+08:00",
-  "run_time_utc": "2026-12-30T09:55:19+00:00",
-  "source_last_run": "2026-12-30T02:10:51+08:00",
+  "run_time_hkt": "2026-12-31T21:00:33+08:00",
+  "run_time_utc": "2026-12-31T13:00:33+00:00",
+  "source_last_run": "2026-12-31T20:58:40+08:00",
   "row_counts": {
-    "records.jsonl": 1333,
-    "records.csv": 1333,
+    "records.jsonl": 1348,
+    "records.csv": 1348,
     "horses_latest.json": 540,
     "schema.md": 1,
     "meetings/HV-20261104.json": 1,
@@ -194,7 +194,7 @@
     "horses_snapshot_count": 540,
     "meeting_files": 20,
     "reviewed_meetings_in_state": 17,
-    "open_items": 97,
+    "open_items": 91,
     "records_without_meeting": 767,
     "meeting_ids_in_records_missing_file": [
       "ST-20261028"
@@ -552,9 +552,7 @@
       "horse_id": "HK_2025_L347",
       "horse_name": "MIGHTY PROFIT",
       "remaining": [
-        "barrier practice",
-        "barrier trial",
-        "official vet exam"
+        "barrier practice"
       ],
       "since": "2026-11-22"
     },
@@ -603,14 +601,6 @@
     {
       "horse_id": "HK_2024_K252",
       "horse_name": "ENTHRALLED",
-      "remaining": [
-        "official vet exam"
-      ],
-      "since": "2026-11-25"
-    },
-    {
-      "horse_id": "HK_2024_K397",
-      "horse_name": "KING OF SELECTION",
       "remaining": [
         "official vet exam"
       ],
@@ -797,7 +787,7 @@
       "horse_id": "HK_2022_H197",
       "horse_name": "TACTICAL COMMAND",
       "remaining": [
-        "barrier trial + official vet exam"
+        "official vet exam"
       ],
       "since": "2026-12-09"
     },
@@ -845,23 +835,6 @@
       "since": "2026-12-13"
     },
     {
-      "horse_id": "HK_2025_L447",
-      "horse_name": "LITTLE GUT",
-      "remaining": [
-        "barrier trial"
-      ],
-      "since": "2026-12-13"
-    },
-    {
-      "horse_id": "HK_2025_L040",
-      "horse_name": "SUPERB SPIRIT",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-13"
-    },
-    {
       "horse_id": "HK_2025_L491",
       "horse_name": "VICTORY MOMENTUM",
       "remaining": [
@@ -898,15 +871,6 @@
     {
       "horse_id": "HK_2025_L075",
       "horse_name": "PEGAS",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-16"
-    },
-    {
-      "horse_id": "HK_2025_L195",
-      "horse_name": "RED SEA",
       "remaining": [
         "barrier trial",
         "official vet exam"
@@ -1009,29 +973,12 @@
       "since": "2026-12-20"
     },
     {
-      "horse_id": "HK_2025_L509",
-      "horse_name": "SAINT JOSE PATCH",
-      "remaining": [
-        "barrier trial",
-        "official vet exam"
-      ],
-      "since": "2026-12-20"
-    },
-    {
       "horse_id": "HK_2024_K532",
       "horse_name": "WINNING NOW",
       "remaining": [
         "official vet exam"
       ],
       "since": "2026-12-20"
-    },
-    {
-      "horse_id": "HK_2026_M122",
-      "horse_name": "DAZZLING BLUE",
-      "remaining": [
-        "barrier trial (around a bend)"
-      ],
-      "since": "2026-12-23"
     },
     {
       "horse_id": "HK_2025_L063",
@@ -1218,14 +1165,6 @@
       "since": "2026-12-29"
     },
     {
-      "horse_id": "HK_2025_L116",
-      "horse_name": "GRIT SPIRIT",
-      "remaining": [
-        "compulsory retirement"
-      ],
-      "since": "2026-12-29"
-    },
-    {
       "horse_id": "HK_2024_K544",
       "horse_name": "RISING ELITE",
       "remaining": [
@@ -1233,10 +1172,18 @@
         "barrier trial"
       ],
       "since": "2026-12-29"
+    },
+    {
+      "horse_id": "HK_2025_L034",
+      "horse_name": "FORZA LEADER",
+      "remaining": [
+        "official vet exam"
+      ],
+      "since": "2026-12-30"
     }
   ],
   "sha256": {
-    "horses_latest.json": "4af3a72f5a3206d3a5d9a91df3b0720243c1343d2b2013a514fb83944c953c13",
+    "horses_latest.json": "33fc89bd510acbee193d7fcf0cc29b0df7f01248061aff381bcf1934b71d5ed1",
     "meetings/HV-20261104.json": "7fc96c609a9795d05dc3e336f4f8558e469f797753c6c6cc45ec41aaa10eaa82",
     "meetings/HV-20261111.json": "1d46de0e326418db08f40226d427ee305ba3083dae1cf58407f91293c6eb8bce",
     "meetings/HV-20261118.json": "6354e1141518f1dffb5da316d26cff9cb8a6830380dd792108418fbd7734db50",
@@ -1267,8 +1214,8 @@
     "prerace/ST-20261213.json": "25158abbd8b7b316286101ea2d7ac9cd953780751f52fb55eb27f49d0fb0ad93",
     "prerace/ST-20261220.csv": "435150dc07c6152d19e0445b382a1d90dd5966aff9308b09f3d6b25c991fe2d3",
     "prerace/ST-20261220.json": "303c644462102467765426cd9ce4c7e963aff709525d743ff872a88a30a0902c",
-    "records.csv": "795743afc4f0684b8fc6194043dcb71df91db634fb8a4aae4af6d7f85cf30ada",
-    "records.jsonl": "b2eefcc76c762148de72dc8b1bf48e88d0fd1e9843b68dc5ecf795e5d42fdff9",
+    "records.csv": "54994f46a1a171468578573f43c2ac5317e270bb58bd7e52531c0c668c4f1f09",
+    "records.jsonl": "38456377aadcb97a336c8901d8bcdf0d998801de62d33f7ba58ce1813acc2f89",
     "schema.md": "beb4f5b5c9f813ea84236b4aa63ee6e0b256a0fc3b382440876389879ddc2734",
     "prerace/HV-20261223.json": "1efed82cfe7e1dad2165beaf3701d785071cbf80c18f660ff4ac063a999f0bfe",
     "prerace/HV-20261223.csv": "5b96d89446338a9505ebf0d35b175dbc009d06870c93829bfc3a3ee140fbeb7b",
@@ -1278,7 +1225,7 @@
     "meetings/ST-20261226.json": "35c9f025ef9ba421e23f76a3ba0bf807d54996dab01dc02c93afd5cc27d49c2d",
     "prerace/HV-20261229.json": "061bb31766682d96179232c7ad36f069687c7b9fbd5b34d74f8f80a2da4e986a",
     "prerace/HV-20261229.csv": "85df88567d413186f99c40caccc5c0020b3c4f5bae4cf65edadc97e4cbad3028",
-    "meetings/HV-20261229.json": "3f9d9e4f9cc130013b4cf236999e943d426dffbaacb48119a4b22b0620e227ae",
+    "meetings/HV-20261229.json": "86e602a5650edf0bb49ac6e92c4ab503223bf0fa63516376e51ff1884a609616",
     "prerace/ST-20270101.json": "ad55adf0b680aa89452294218799d185e22158b6f7e49097bb89dc1c17396086",
     "prerace/ST-20270101.csv": "ec6d571c9d2f1e3f8d1650103837667e0fc6a25ac9e67569046f4a85e1ec4bbc"
   },
@@ -1287,6 +1234,7 @@
   "remote_folder": "data/steward",
   "git": {
     "branch": "trial-data",
-    "manifest_rule": "Commit data files first (<=4 files/commit), then manifest.json alone last. Started from live trial-data manifest at 2a353037. Ledger commit: 77 appended records (1256 -> 1333), append-only; the first 1256 lines are byte-identical to trial-data. 14 older superseded active_requirement rows edited in place locally by the 30/12 declaration-day routine were restored to their previously pushed text and are not pushed as edited. Then ST-20270101 prerace files. All prior prerace/ entries preserved."
+    "data_commit": "974af09f60d7dac7b0b53f2bfaa5a1a868a02247",
+    "manifest_rule": "Started from current trial-data manifest and kept every existing entry, including all data/steward/prerace files. Refreshed records.jsonl, records.csv, horses_latest.json and meetings/HV-20261229.json after ledger commit 974af09f. Manifest committed separately last."
   }
 }
