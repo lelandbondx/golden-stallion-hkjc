@@ -2352,6 +2352,15 @@ with tab1:
                                 p1_p = safe_num(df_runners.loc[p1_idx, 'model_prob'])
                                 p1_h = bool(df_runners.loc[p1_idx, 'has_health_risk']) if 'has_health_risk' in df_runners.columns else False
                                 p1_row_f = df_runners.loc[p1_idx]
+                                _p1_code_f = str(p1_row_f.get('code') or p1_row_f.get('horse_code') or '').strip().upper()
+                                _p1_name_f = str(p1_row_f.get('name') or p1_row_f.get('clean_name') or '').strip().upper()
+                                p1_steward_rec_f = (
+                                    bool(p1_row_f.get('steward_vet_recurrence', False))
+                                    or bool(
+                                        steward_prerace_risks
+                                        and ((_p1_code_f and _p1_code_f in steward_prerace_risks) or (_p1_name_f and _p1_name_f in steward_prerace_risks))
+                                    )
+                                )
                                 p1_is_cd_dom_f = (
                                     (safe_num(p1_row_f.get('HV_win_rate', 0)) >= 0.20)
                                     and (safe_num(p1_row_f.get('distance_win_rate', 0)) >= 0.20)
@@ -2360,7 +2369,7 @@ with tab1:
                                     and bool(p1_row_f.get('had_excuse', False))
                                 )
                                 p1_live = (p1_o > 0) and (p1_o < 20.0)
-                                p1_pass = p1_live and (p1_o <= 6.0) and (not p1_h)
+                                p1_pass = p1_live and (p1_o <= 6.0) and (not p1_h) and (not p1_steward_rec_f)
                                 
                                 df_runners['win_stake_active'] = 0
                                 df_runners.loc[df_runners['card_rank'] != 1, 'primary_reason'] = ""
@@ -3119,8 +3128,17 @@ with tab1:
         )
         p1_is_crosser = (p1_first_pos <= 3.5) or (p1_recent_pos <= 3.5) or p1_is_cd_dom
         p1_has_health_risk = bool(p1.get('has_health_risk', False))
+        _p1_code_live = str(p1.get('code') or p1.get('horse_code') or '').strip().upper()
+        _p1_name_live = str(p1.get('name') or p1.get('clean_name') or '').strip().upper()
+        p1_steward_vet_rec = (
+            bool(p1.get('steward_vet_recurrence', False))
+            or bool(
+                steward_prerace_risks
+                and ((_p1_code_live and _p1_code_live in steward_prerace_risks) or (_p1_name_live and _p1_name_live in steward_prerace_risks))
+            )
+        )
         p1_live = (p1_odds > 0) and (p1_odds < 20.0)
-        p1_passes_val = p1_live and (p1_odds <= 6.0) and (not p1_has_health_risk)
+        p1_passes_val = p1_live and (p1_odds <= 6.0) and (not p1_has_health_risk) and (not p1_steward_vet_rec)
         
         # Check sprint wide+heavy split rule:
         is_sprint = (distance <= 1200)
@@ -3416,7 +3434,7 @@ with tab1:
         _ex_title = f"🎯 TOP {len(_top_exotics)} CASHED EXOTIC &amp; QUINELLA BETS ({meeting.get('date')} {str(meeting.get('venue', '')).upper()})"
         _ex_sub = '<span style="background:rgba(16,185,129,0.26); color:#6ee7b7; border:1px solid #34d399; padding:3px 10px; border-radius:999px; font-size:0.78rem; font-weight:900;">💥 ALL OFFICIAL SWEEP ODDS ✓</span>'
     else:
-        _up_ex_res = select_upcoming_best_exotics(races, max_bets=3, min_bets=2)
+        _up_ex_res = select_upcoming_best_exotics(races, max_bets=3, min_bets=2, steward_risks=steward_prerace_risks)
         _top_exotics = _up_ex_res.get("bets") or []
         _ex_pm = bool(_up_ex_res.get("is_premarket"))
         _ex_title = f"🎯 TOP {len(_top_exotics)} STRUCTURED EXOTICS — SAFE QPL · CORE QIN · FORECAST BOX"

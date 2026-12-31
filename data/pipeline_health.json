@@ -1,11 +1,11 @@
 {
   "overall_status": "ok",
-  "updated_at": "2026-12-31T11:38:03Z",
+  "updated_at": "2026-12-31T12:25:17Z",
   "components": {
     "scraper": {
       "status": "ok",
-      "last_attempt_at": "2026-12-31T11:37:41Z",
-      "last_success_at": "2026-12-31T11:37:41Z",
+      "last_attempt_at": "2026-12-31T12:25:13Z",
+      "last_success_at": "2026-12-31T12:25:13Z",
       "metrics": {
         "source": "live_html_racecard",
         "feed_status": "ok",
@@ -27,8 +27,8 @@
     },
     "run_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-31T11:38:03Z",
-      "last_success_at": "2026-12-31T11:38:03Z",
+      "last_attempt_at": "2026-12-31T12:25:17Z",
+      "last_success_at": "2026-12-31T12:25:17Z",
       "metrics": {
         "meeting_date": "2027-01-01",
         "venue": "Sha Tin",
@@ -176,8 +176,8 @@
     },
     "frozen_predictions": {
       "status": "ok",
-      "last_attempt_at": "2026-12-31T11:38:03Z",
-      "last_success_at": "2026-12-31T11:38:03Z",
+      "last_attempt_at": "2026-12-31T12:25:17Z",
+      "last_success_at": "2026-12-31T12:25:17Z",
       "metrics": {
         "file": "frozen_predictions_20270101.json",
         "races_cached": 11
@@ -197,8 +197,8 @@
     },
     "bot_feed_coverage": {
       "status": "ok",
-      "last_attempt_at": "2026-12-31T11:38:00Z",
-      "last_success_at": "2026-12-31T11:38:00Z",
+      "last_attempt_at": "2026-12-31T12:25:15Z",
+      "last_success_at": "2026-12-31T12:25:15Z",
       "metrics": {
         "meeting_date": "2027-01-01",
         "venue": "ST",
@@ -210,8 +210,8 @@
     },
     "bot_feed_replay": {
       "status": "ok",
-      "last_attempt_at": "2026-12-31T11:38:00Z",
-      "last_success_at": "2026-12-31T11:38:00Z",
+      "last_attempt_at": "2026-12-31T12:25:15Z",
+      "last_success_at": "2026-12-31T12:25:15Z",
       "metrics": {
         "matched_total": 113
       },
@@ -219,8 +219,8 @@
     },
     "bot_feed_trial_bot": {
       "status": "ok",
-      "last_attempt_at": "2026-12-31T11:38:00Z",
-      "last_success_at": "2026-12-31T11:38:00Z",
+      "last_attempt_at": "2026-12-31T12:25:15Z",
+      "last_success_at": "2026-12-31T12:25:15Z",
       "metrics": {
         "matched_total": 141
       },
@@ -228,8 +228,8 @@
     },
     "bot_feed_steward": {
       "status": "ok",
-      "last_attempt_at": "2026-12-31T11:38:00Z",
-      "last_success_at": "2026-12-31T11:38:00Z",
+      "last_attempt_at": "2026-12-31T12:25:15Z",
+      "last_success_at": "2026-12-31T12:25:15Z",
       "metrics": {
         "matched_total": 33
       },
@@ -237,8 +237,8 @@
     },
     "bot_feed_grok_rising": {
       "status": "ok",
-      "last_attempt_at": "2026-12-31T11:38:00Z",
-      "last_success_at": "2026-12-31T11:38:00Z",
+      "last_attempt_at": "2026-12-31T12:25:15Z",
+      "last_success_at": "2026-12-31T12:25:15Z",
       "metrics": {
         "matched_total": 130
       },

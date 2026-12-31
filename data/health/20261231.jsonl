@@ -59,3 +59,21 @@
 {"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T11:38:03Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
 {"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T11:38:03Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
 {"component": "run_predictions", "status": "ok", "timestamp": "2026-12-31T11:38:03Z", "metrics": {"meeting_date": "2027-01-01", "venue": "Sha Tin", "races_predicted": 11}, "error": null}
+{"component": "scraper", "status": "ok", "timestamp": "2026-12-31T12:25:13Z", "metrics": {"source": "live_html_racecard", "feed_status": "ok", "meeting_date": "2027-01-01", "meetings_count": 2, "races_count": 11}, "error": null}
+{"component": "bot_feed_coverage", "status": "ok", "timestamp": "2026-12-31T12:25:15Z", "metrics": {"meeting_date": "2027-01-01", "venue": "ST", "matched": 141, "declared": 141, "coverage_ratio": 1.0}, "error": null}
+{"component": "bot_feed_trial_bot", "status": "ok", "timestamp": "2026-12-31T12:25:15Z", "metrics": {"matched_total": 141}, "error": null}
+{"component": "bot_feed_steward", "status": "ok", "timestamp": "2026-12-31T12:25:15Z", "metrics": {"matched_total": 33}, "error": null}
+{"component": "bot_feed_replay", "status": "ok", "timestamp": "2026-12-31T12:25:15Z", "metrics": {"matched_total": 113}, "error": null}
+{"component": "bot_feed_grok_rising", "status": "ok", "timestamp": "2026-12-31T12:25:15Z", "metrics": {"matched_total": 130}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T12:25:15Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T12:25:15Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T12:25:15Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T12:25:16Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T12:25:16Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T12:25:16Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T12:25:16Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T12:25:16Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T12:25:16Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T12:25:17Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
+{"component": "frozen_predictions", "status": "ok", "timestamp": "2026-12-31T12:25:17Z", "metrics": {"file": "frozen_predictions_20270101.json", "races_cached": 11}, "error": null}
+{"component": "run_predictions", "status": "ok", "timestamp": "2026-12-31T12:25:17Z", "metrics": {"meeting_date": "2027-01-01", "venue": "Sha Tin", "races_predicted": 11}, "error": null}

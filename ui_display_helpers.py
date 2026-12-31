@@ -823,7 +823,12 @@ def select_results_best_exotics(races: list[dict], results_archive: dict, max_be
     return out
 
 
-def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets: int = 2) -> dict:
+def select_upcoming_best_exotics(
+    races: list[dict],
+    max_bets: int = 3,
+    min_bets: int = 2,
+    steward_risks: dict | None = None,
+) -> dict:
     """
     Read-only institutional Top 3 Structured Exotic selector for upcoming cards:
       1. BET 1 (SAFE): Quinella Place (QPL) — highest Top-3 podium concentration (any 2 in Top 3 cash).
@@ -871,9 +876,19 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
         p_sum4 = sum(probs_pct[:4])
         p5_pct = probs_pct[4]
         comp_score = p_sum4 - p5_pct
+        def _is_risky_runner(rn: dict) -> bool:
+            if bool(rn.get("has_health_risk", False)) or bool(rn.get("steward_vet_recurrence", False)):
+                return True
+            if steward_risks:
+                rc = str(rn.get("code") or rn.get("horse_code") or "").strip().upper()
+                nm = str(rn.get("name") or rn.get("clean_name") or "").strip().upper()
+                if (rc and rc in steward_risks) or (nm and nm in steward_risks):
+                    return True
+            return False
+
         gs_top2 = _sf(top4[0].get("gs_score")) + _sf(top4[1].get("gs_score"))
-        healthy_top2 = not any(bool(x.get("has_health_risk", False)) for x in top4[:2])
-        healthy_p1 = not bool(top4[0].get("has_health_risk", False))
+        healthy_top2 = not any(_is_risky_runner(x) for x in top4[:2])
+        healthy_p1 = not _is_risky_runner(top4[0])
 
         p1_odds = _sf(top4[0].get("win_odds"), 20.0)
         p2_odds = _sf(top4[1].get("win_odds"), 20.0)
@@ -931,7 +946,7 @@ def select_upcoming_best_exotics(races: list[dict], max_bets: int = 3, min_bets:
     bet3_entry = None
     bet3_rno = None
     if max_bets >= 3:
-        win_locks = (select_upcoming_best_bets(races, max_picks=3, min_picks=2).get("picks") or [])
+        win_locks = (select_upcoming_best_bets(races, max_picks=3, min_picks=2, steward_risks=steward_risks).get("picks") or [])
         fc_order = []
         seen_fc = set()
         for lk in win_locks:

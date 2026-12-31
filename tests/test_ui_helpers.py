@@ -459,6 +459,34 @@ class TestUiDisplayHelpers(unittest.TestCase):
         self.assertEqual([p["race_no"] for p in res["picks"]], [3, 9])
         self.assertNotIn("UNSTOPPAPLE", [p.get("horse_name") or (p.get("runner") or {}).get("name") for p in res["picks"]])
 
+    def test_steward_recurrence_forwarded_in_upcoming_best_exotics(self):
+        """Steward-flagged runners must not be chosen as Forecast Banker anchor or Safe QPL/Core QIN Top-2 when healthy races exist."""
+        def mk_full_race(rno, p1_code, p1_name, p1_gs, p1_odds):
+            return {
+                "race_no": rno,
+                "class_dist": "Class 4 - 1600m",
+                "time": f"2027-01-01T1{rno}:00:00+08:00",
+                "processed_runners": [
+                    {"no": 1, "code": p1_code, "name": p1_name, "card_rank": 1, "gs_score": p1_gs, "model_prob": p1_gs / 100.0, "win_odds": p1_odds, "confidence": 85, "has_health_risk": False},
+                    {"no": 2, "code": f"A{rno}02", "name": f"H2_{rno}", "card_rank": 2, "gs_score": 16.0, "model_prob": 0.16, "win_odds": 7.5, "confidence": 75, "has_health_risk": False},
+                    {"no": 3, "code": f"A{rno}03", "name": f"H3_{rno}", "card_rank": 3, "gs_score": 13.0, "model_prob": 0.13, "win_odds": 9.0, "confidence": 65, "has_health_risk": False},
+                    {"no": 4, "code": f"A{rno}04", "name": f"H4_{rno}", "card_rank": 4, "gs_score": 11.0, "model_prob": 0.11, "win_odds": 11.0, "confidence": 55, "has_health_risk": False},
+                    {"no": 5, "code": f"A{rno}05", "name": f"H5_{rno}", "card_rank": 5, "gs_score": 7.0, "model_prob": 0.07, "win_odds": 15.0, "confidence": 40, "has_health_risk": False},
+                ],
+            }
+
+        races = [
+            mk_full_race(6, "L268", "QUANTUM LEGEND", 26.0, 3.5),
+            mk_full_race(3, "L112", "PACKING FIGHTER", 24.0, 2.5),
+            mk_full_race(8, "L411", "SOLID STATE", 22.0, 3.3),
+            mk_full_race(10, "L171", "POWER OF VITAM", 21.0, 4.5),
+        ]
+        steward_risks = {"L268": {"horse_code": "L268", "name": "QUANTUM LEGEND", "recurrence_reason": "bleed within 90d"}}
+        ex = udh.select_upcoming_best_exotics(races, max_bets=3, min_bets=2, steward_risks=steward_risks)
+        chosen_rnos = [b["race_no"] for b in ex["bets"]]
+        self.assertEqual(len(chosen_rnos), 3)
+        self.assertNotIn(6, chosen_rnos)
+
 
 if __name__ == "__main__":
     unittest.main()
