@@ -3,10 +3,10 @@
   "producer": "grok_rising",
   "status": "ok",
   "branch": "trial-data",
-  "run_time_hkt": "2026-12-30T18:03:42+08:00",
-  "run_time_utc": "2026-12-30T10:03:42+00:00",
-  "manifest_written_at_hkt": "2026-12-30T18:03:42+08:00",
-  "manifest_written_at_utc": "2026-12-30T10:03:42+00:00",
+  "run_time_hkt": "2027-01-01T11:43:02+08:00",
+  "run_time_utc": "2027-01-01T03:43:02+00:00",
+  "manifest_written_at_hkt": "2027-01-01T11:43:02+08:00",
+  "manifest_written_at_utc": "2027-01-01T03:43:02+00:00",
   "data_commits": [
     "a9c4d944a5dc945943fc480c1719c5085cc41db9",
     "4b8ae51394574068afc5139fbf59fcba7c10d7e6",
@@ -17,7 +17,8 @@
     "cc129ec7aedd379a397a54963d29a90e366cc1c1",
     "c220a9f4f7accd2ef10ae6699d1f72b53467c7c9",
     "83877599c7e040f385a6495bc0bb0a9fbaf061da",
-    "f02a51e156c982231741f4b0b880ded4a644d511"
+    "f02a51e156c982231741f4b0b880ded4a644d511",
+    "619c954deebc2dc046c272df4242cec23ff0d555"
   ],
   "meetings": [
     {
@@ -1285,7 +1286,7 @@
     "data/grok_rising/2026-12-29_HV.md": "a280ead043272c7a5034f40d0a0f1d9e1ee8c5e05ad626e9544472c57a5386fe",
     "data/grok_rising/2027-01-01_ST.csv": "2a9445a15f79a7e5581bb8dc19249fde0f0f0cbcae787a119606a81c5781adad",
     "data/grok_rising/2027-01-01_ST.json": "24aaaab22ff0acd7b00df2ce7bdc8566817bd48d5aa42c04827044ab7e5263ed",
-    "data/grok_rising/2027-01-01_ST.md": "39cbaa984401207e16d69634d5d111d234083798e10d60e79e8db1251eb75035",
+    "data/grok_rising/2027-01-01_ST.md": "d92afcfcda6390932e400b11076b8b12fd5b42493a497cfa5b363759c616f13c",
     "data/grok_rising/schema.md": "5c3639fcc41834e3eaba8ad52810120d09bb0b0b7f82d45273379ba07f61e9e7"
   },
   "size_bytes": {
@@ -1336,7 +1337,7 @@
     "data/grok_rising/2026-12-29_HV.md": 22075,
     "data/grok_rising/2027-01-01_ST.csv": 188746,
     "data/grok_rising/2027-01-01_ST.json": 325933,
-    "data/grok_rising/2027-01-01_ST.md": 51533,
+    "data/grok_rising/2027-01-01_ST.md": 54167,
     "data/grok_rising/schema.md": 25656
   },
   "superseded": {
