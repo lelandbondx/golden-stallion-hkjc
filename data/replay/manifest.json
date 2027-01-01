@@ -3,8 +3,8 @@
  "feed": "data/replay",
  "branch": "trial-data",
  "schema_version": 2,
- "run_time_hkt": "2026-12-30T16:45:00+08:00",
- "run_time_utc": "2026-12-30T08:45:00Z",
+ "run_time_hkt": "2027-01-01T22:59:45+08:00",
+ "run_time_utc": "2027-01-01T14:59:45Z",
  "meetings": [
   {
    "date": "2026-11-04",
@@ -431,7 +431,7 @@
     "Keyword matches intentionally not flagged (manual review): R1 ON THE LASH 'contact' (causer), R3 GOOD POWER 'contact' (causer), R7 CYCLOTRON 'contact' (causer), R8 YOUNG ACHIEVER 'contact' (running rail).",
     "Blood in the trachea (endoscopic finding) is NOT bleeding from both nostrils: R5 UNSTOPPAPLE (official spelling), R6 FORTUNE STAR and R9 LIGHTNESS OF MUSIC (endoscopy at the trainer's request) - each 'will be subjected to an official veterinary examination' before being allowed to race again (no barrier-trial requirement stated). The bleeders (bled from both nostrils) are R9 PEGAS and RED SEA: each 'will be required to perform satisfactorily in a barrier trial and be subjected to an official veterinary examination'. R2 MAJESTIC DELIGHT: performance considered disappointing; 'will be required to perform to the satisfaction of the Stewards in a barrier trial and be subjected to an official veterinary examination' (its post-race veterinary inspection did not show any significant findings).",
     "Official actions (stewards' summary, verbatim labels): suspension Race 3 Apprentice H Y Yuen (FALCON HUNTER) for careless riding near the 600 Metres (Wednesday, 6 January 2027 - 1 Hong Kong raceday); reprimands Race 4 M F Poon (BLAZING METEOR) for careless riding near the 1600 Metres, Race 5 D B McMonagle (BETTER AND BETTER) for shifting in near the 600 Metres; warnings Race 1 Apprentice H Y Yuen (ON THE LASH) re her riding in the early stages, K Teetan (YOUNG FIGHTER) re his riding in the middle stages, A Atzeni (POLAR PATCH) for shifting in approaching the 1900 Metres, Race 9 E C W Wong (JUMBO BLESSING) for shifting in near the 150 Metres; R1 Apprentice Yuen's riding was referred to the riding skills panel under Rule 12(47) for remedial training (official text: 'riding sills panel'). Rolling Arrangement: 'The track was rolled after Race 4.' No protests; R5 GIANT LEAP and POSITIVE SMILE dead-heated for 3rd (official '3 DH').",
-    "Adjourned-inquiry follow-up resolved: this meeting's stewards GENERAL item 1 resolves the 9 December 2026 Happy Valley Race 6 adjourned inquiry. Verbatim: 'Adjourned Inquiry \u2013 9 December 2026 Happy Valley Racemeeting \u2013 Race 6 (263) CLOUD NINE \u2013 Leaving the 900 Metres, when racing keenly, was steadied to avoid HAPPY BRETHREN (L Hewitson) which shifted in when not sufficiently clear. Jockey Lewitson was advised to exercise more care.' The summary lists under Warnings: 'General L Hewitson (HAPPY BRETHREN) for shifting in leaving the 900 Metres'. Recorded here as the resolution of the 2026-12-09 follow-up; the 2026-12-09 files and rows were not modified.",
+    "Adjourned-inquiry follow-up resolved: this meeting's stewards GENERAL item 1 resolves the 9 December 2026 Happy Valley Race 6 adjourned inquiry. Verbatim: 'Adjourned Inquiry – 9 December 2026 Happy Valley Racemeeting – Race 6 (263) CLOUD NINE – Leaving the 900 Metres, when racing keenly, was steadied to avoid HAPPY BRETHREN (L Hewitson) which shifted in when not sufficiently clear. Jockey Lewitson was advised to exercise more care.' The summary lists under Warnings: 'General L Hewitson (HAPPY BRETHREN) for shifting in leaving the 900 Metres'. Recorded here as the resolution of the 2026-12-09 follow-up; the 2026-12-09 files and rows were not modified.",
     "Stewards' report checked complete (R1-R9, General and Summary all published; the 'interim' sentence exists only inside an HTML comment, not displayed). Official spellings kept as published (UNSTOPPAPLE; 'FALCON HUTNER' in the TURF QUEST entry; 'Lewitson').",
     "Timing limitation: no official finish clock is published. Meeting start 18:40 HKT; the racecard advertises R9 (Sea Eagle Handicap, 1000M) at 22:50 HKT (R9 run in 0:56.98). The R9 replay CDN Last-Modified is 2026-12-16T22:58:33+08:00 (the R7 replay was re-published 22:59:46 HKT). Official results/racecards/stewards were fetched from 2026-12-17T01:40:25+08:00 and the review started ~01:40 HKT 17 Dec, i.e. more than 2 hours after the R9 replay publication.",
     "Opinions of riders and trainers (e.g. YOUNG FIGHTER, ON THE LASH, POLAR PATCH rider explanations; ICONICAL rider on blinkers; FORTUNE STAR rider on racing outside; HAPPY SPECIAL rider on greenness; KINGLY DEMEANOR rider) are untested and attributed only. No surface, draw, rail or bias conclusion is drawn from this single card, and no formula or rating adjustment is implied by any flag.",
@@ -467,7 +467,7 @@
     "Timing: no official race finish clock is published by HKJC. Race 11 was advertised at 17:50 HKT; R11 replay-full CDN Last-Modified was 17:57:50 HKT; official post-meeting data fetch began at 19:35 HKT (over 95 minutes after R11 replay publication; final stewards report with verified 20/12/2026 header and all 11 DisplaySectionalTime pages complete).",
     "General stewards item 1 records whip rule offences from the 16 December 2026 Happy Valley meeting (R1 M L Yeung reprimand; R7 H T Mo $2,000 fine; R7 Apprentice P N Wong warning); recorded here only, 2026-12-16 HV rows unchanged.",
     "R10 LUCKY WITH YOU (E356) was withdrawn on 18.12.26 on veterinary advice (colic) and replaced by standby Victor The Winner (G404): stewards-only row with blank draw, finish, win_odds, running positions, and horse_last_400m_sec.",
-    "Cross-check against official results, sectionals and stewards' report dropped or corrected 37 watchVideo claims (primarily saddlecloth misreads and uncorroborated wide/blocked claims): R1: (1) dropped '#15 slightly slow into stride' (no #15 in 14-runner field); (2) corrected #12 CHANCHENG SPARKLE 'slightly slow into stride' (official: jumped awkwardly and made contact with left side of starting gate; rp 5-6-7-4); (3) dropped/corrected #1 SECRET HEDGE 'saves ground on rail mid-pack / angled off rail near 300m' (official stewards: raced wide and without cover for the majority of the event; lay in early straight and steadied near 400m); (4) dropped #5 HARMONY N JOY 'caught 3-wide no cover' (official rp 2-3-3-5; no wide-no-cover report); (5) dropped #2 SAINT JOSE PATCH 'blocked behind tiring #9 from 400m to 250m' (official: failed to respond under pressure, disappointing performance, barrier trial + vet exam; #9 was steadied to avoid #2 shifting in); R2: (6) dropped/corrected '#14 (Automated) slightly sluggish / wide no cover at rear' (misread: #14 is DRACO dr4 rp 8-7-8-6; AUTOMATED is #1 dr13 rp 10-11-6-13, bled from both nostrils; no wide-no-cover report for either); (7) corrected #12 HE WAS ME 'slightly sluggish' (official: shifted out on jumping and urged forward, rp 4-2-13-14; irregular heart rhythm); (8) corrected #13 SOARING BRONCO 'leads with #6' (official rp 6-5-3-2, settled midfield; #6 WORD OF KINDNESS led 1-1-1-4); (9) dropped '#4 (Francis Meynell) 3-wide no cover early' (misread: #4 is EXCELLENT BOY rp 7-8-10-7; FRANCIS MEYNELL is #3 rp 3-4-4-10; no wide-no-cover report); (10) dropped '#2 (Excellent Boy) strong late closer for 5th' (misread: #2 is ILLUMINOUS 9th, #4 is EXCELLENT BOY 7th, 5th was #5 WHOWROTETHATSONG l400 23.74 vs race 23.55); (11) dropped #11 FORTUNE KINGO 'steady late headway' as a closer claim (official 14-14-14-12, l400 23.72 vs race 23.55; stewards note difficulty making up ground); R3: (12) dropped/corrected '#3 slow by ~1L from gate 1 / #3 tracks behind #14' (#3 MASTER OF ALL drew gate 13, rp 10-7-12, jumped awkwardly; gate 1 was #6 CIRCUIT LUCKY STAR); (13) corrected #2 SUPER BOOM 'severely blocked from ~350m to final 50m behind #3 and #11' (official: held up between 300m and 150m; #3 was rp 10-7-12); (14) corrected #8 MASTERHORSEMAN and #5 ALOHA DRAGON 'strong late closer' claims (l400 22.98 and 22.96 both slower than race 22.88; fastest closer was #10 SIGHT GENIUS 22.64); R4: (15) corrected '#1 (Celestial Strider)' (CELESTIAL STRIDER is #2 dr1; #1 is CALL ME SUCCESS dr11); (16) dropped/corrected '#5 (View of Cosmos) slightly slow' (VIEW OF COSMOS is #8 dr5, bumped after short distance; #5 is SUPER DRAGON dr9); (17) corrected '#9 (Call Me Success) 2nd outside' (CALL ME SUCCESS is #1, 2-3-12, wide no cover; #9 is WAVE GARDEN 3rd); (18) dropped/corrected '#4 (Winning Now) blocked behind #12 and #9' (WINNING NOW is #6, 3-2-10, pressured in lead, tracheal blood, not blocked; #4 is LIGHTNING ACE 2nd, steadied near 500m); (19) corrected '#2 (Swagger Bro)' (SWAGGER BRO is #11, badly held up final 300m; #2 is CELESTIAL STRIDER); (20) corrected '#8 (Wave Garden)' (WAVE GARDEN is #9, 3rd; #8 is VIEW OF COSMOS 8th); (21) corrected '#3 (Lightning Ace) for 2nd' (LIGHTNING ACE is #4, 2nd; #3 is I AM BACK 6th); (22) corrected '#11 (I Am Back) for 5th' (I AM BACK is #3 and finished 6th, not 5th \u2014 5th was #7 ROBOT KNIGHT; #11 is SWAGGER BRO 11th); (23) dropped #10 VIVA CHALEUR 'caught 3-wide no cover throughout' (uncorroborated by stewards; official wide-no-cover finding was #1 CALL ME SUCCESS); R5: (24) corrected 'gate 10 (Young Arrow)' (#12 YOUNG ARROW drew gate 6; gate 10 was #5 DO YOU JUST); (25) dropped '#2 2nd on rail' (#2 AURORA PATCH was 6-6-5; #7 SKY CAP was 2-2-4); (26) dropped '#6 caught 3-wide no cover throughout' (official: #6 KINDHEARTED was on-pace 3-5-11 and resented kickback behind #7 Sky Cap; official wide-no-cover horse was #5 DO YOU JUST); R6: (27) corrected '#12 (Devas Twelve) leads initially' (DEVAS TWELVE is #1, 3-4-4-9; #12 is THE COSMIC POWER 13-13-13-10); (28) dropped '#2 (Gulu Gogo) 3-wide no cover' (official rp 2-2-2-7 outside leader, no wide-no-cover report); (29) dropped/corrected '#10 (Hang's Warrior) very wide at rear' (HANG'S WARRIOR is #9, rp 6-5-10-14, hung out; #10 is NOT USUAL DOUBLE 3rd); (30) corrected '#3 (Not Usual Double) 3rd / #1 (Glory Patch) 4th' (NOT USUAL DOUBLE is #10 3rd; GLORY PATCH is #3 4th; #1 is DEVAS TWELVE 9th); R7: (31) dropped/corrected '#12 caught 3-to-4 wide no cover / #14 wide with cover behind #12' (official stewards: #14 LUCKY TOGETHER raced wide and without cover for the majority of the event; no wide-no-cover report for #12 JOY TOGETHER); (32) dropped '#13 deep closer for 4th' (#13 ALL ARE MINE finished 14th, concern with action behind, vet exam required; 4th was #7 CAVA PIONEER l400 23.65); (33) corrected #2 SHANNON GLOW 'boxed in behind #10 and #4' (official: shifted out around #9 KING ZOOM near 400m, contacted #3 Dragon Joy, then shifted inside #9 King Zoom); R8: (34) dropped/corrected R8 saddlecloth misreads (#8 Samarkand blocked -> SAMARKAND is #9 no report, #8 is MAJESTIC ST PAUL'S; #6 King of the Sky wide -> KING OF THE SKY is #7 no wide report, #6 is HAPPY DRAMA; #11 It Is You 4th -> IT IS YOU is #13 4th, #11 is LEATHER HERO; #12 Patonga Heart trapped behind #1 uncorroborated; #14 Stay Cosmic rp 8-8-6-3 midfield not rear); R9: (35) dropped/corrected R9 claims (dropped '#15 taken back to rear' \u2014 no #15 in 14-runner field; corrected #5 HONG KONG SPIRIT 'leads on rail' \u2014 raced 2nd outside leader #3 DAY DAY OT; dropped uncorroborated #2 YOUNG ARCHER wide-no-cover flag; corrected 'no severe traffic' \u2014 official stewards cite #7 MIGHTY COMMANDER checked at 500m and #1 RIDING TOGETHER difficulty 450m-350m); R10: (36) dropped/corrected R10 claims (corrected '#4 Victor The Winner' -> #1 VICTOR THE WINNER, wide no cover until 600m, #4 is RISING FORCE; dropped uncorroborated #7 MEGASTAR HEART wide-no-cover and #6 JUMBO TREASURE held-up claims; corrected '#1 Turquoise Velocity' -> #3 TURQUOISE VELOCITY 4th); R11: (37) dropped/corrected R11 claims (dropped/corrected '#4 slow away / 4th' -> #4 AEROVOLANIC was 5-4-5-5 wide no cover and 5th, 4th was #2 MIGHTY MASTS; dropped '#1 2nd on rail' -> #1 GARRIX was 8-7-4-6; dropped '#2 wide no cover / 5th' -> #2 was 4th, #4 was wide no cover 5th; corrected '#13 strong closer for 2nd' -> #13 KING PATCH was 8th, 2nd was #8 ENDUED)."
+    "Cross-check against official results, sectionals and stewards' report dropped or corrected 37 watchVideo claims (primarily saddlecloth misreads and uncorroborated wide/blocked claims): R1: (1) dropped '#15 slightly slow into stride' (no #15 in 14-runner field); (2) corrected #12 CHANCHENG SPARKLE 'slightly slow into stride' (official: jumped awkwardly and made contact with left side of starting gate; rp 5-6-7-4); (3) dropped/corrected #1 SECRET HEDGE 'saves ground on rail mid-pack / angled off rail near 300m' (official stewards: raced wide and without cover for the majority of the event; lay in early straight and steadied near 400m); (4) dropped #5 HARMONY N JOY 'caught 3-wide no cover' (official rp 2-3-3-5; no wide-no-cover report); (5) dropped #2 SAINT JOSE PATCH 'blocked behind tiring #9 from 400m to 250m' (official: failed to respond under pressure, disappointing performance, barrier trial + vet exam; #9 was steadied to avoid #2 shifting in); R2: (6) dropped/corrected '#14 (Automated) slightly sluggish / wide no cover at rear' (misread: #14 is DRACO dr4 rp 8-7-8-6; AUTOMATED is #1 dr13 rp 10-11-6-13, bled from both nostrils; no wide-no-cover report for either); (7) corrected #12 HE WAS ME 'slightly sluggish' (official: shifted out on jumping and urged forward, rp 4-2-13-14; irregular heart rhythm); (8) corrected #13 SOARING BRONCO 'leads with #6' (official rp 6-5-3-2, settled midfield; #6 WORD OF KINDNESS led 1-1-1-4); (9) dropped '#4 (Francis Meynell) 3-wide no cover early' (misread: #4 is EXCELLENT BOY rp 7-8-10-7; FRANCIS MEYNELL is #3 rp 3-4-4-10; no wide-no-cover report); (10) dropped '#2 (Excellent Boy) strong late closer for 5th' (misread: #2 is ILLUMINOUS 9th, #4 is EXCELLENT BOY 7th, 5th was #5 WHOWROTETHATSONG l400 23.74 vs race 23.55); (11) dropped #11 FORTUNE KINGO 'steady late headway' as a closer claim (official 14-14-14-12, l400 23.72 vs race 23.55; stewards note difficulty making up ground); R3: (12) dropped/corrected '#3 slow by ~1L from gate 1 / #3 tracks behind #14' (#3 MASTER OF ALL drew gate 13, rp 10-7-12, jumped awkwardly; gate 1 was #6 CIRCUIT LUCKY STAR); (13) corrected #2 SUPER BOOM 'severely blocked from ~350m to final 50m behind #3 and #11' (official: held up between 300m and 150m; #3 was rp 10-7-12); (14) corrected #8 MASTERHORSEMAN and #5 ALOHA DRAGON 'strong late closer' claims (l400 22.98 and 22.96 both slower than race 22.88; fastest closer was #10 SIGHT GENIUS 22.64); R4: (15) corrected '#1 (Celestial Strider)' (CELESTIAL STRIDER is #2 dr1; #1 is CALL ME SUCCESS dr11); (16) dropped/corrected '#5 (View of Cosmos) slightly slow' (VIEW OF COSMOS is #8 dr5, bumped after short distance; #5 is SUPER DRAGON dr9); (17) corrected '#9 (Call Me Success) 2nd outside' (CALL ME SUCCESS is #1, 2-3-12, wide no cover; #9 is WAVE GARDEN 3rd); (18) dropped/corrected '#4 (Winning Now) blocked behind #12 and #9' (WINNING NOW is #6, 3-2-10, pressured in lead, tracheal blood, not blocked; #4 is LIGHTNING ACE 2nd, steadied near 500m); (19) corrected '#2 (Swagger Bro)' (SWAGGER BRO is #11, badly held up final 300m; #2 is CELESTIAL STRIDER); (20) corrected '#8 (Wave Garden)' (WAVE GARDEN is #9, 3rd; #8 is VIEW OF COSMOS 8th); (21) corrected '#3 (Lightning Ace) for 2nd' (LIGHTNING ACE is #4, 2nd; #3 is I AM BACK 6th); (22) corrected '#11 (I Am Back) for 5th' (I AM BACK is #3 and finished 6th, not 5th — 5th was #7 ROBOT KNIGHT; #11 is SWAGGER BRO 11th); (23) dropped #10 VIVA CHALEUR 'caught 3-wide no cover throughout' (uncorroborated by stewards; official wide-no-cover finding was #1 CALL ME SUCCESS); R5: (24) corrected 'gate 10 (Young Arrow)' (#12 YOUNG ARROW drew gate 6; gate 10 was #5 DO YOU JUST); (25) dropped '#2 2nd on rail' (#2 AURORA PATCH was 6-6-5; #7 SKY CAP was 2-2-4); (26) dropped '#6 caught 3-wide no cover throughout' (official: #6 KINDHEARTED was on-pace 3-5-11 and resented kickback behind #7 Sky Cap; official wide-no-cover horse was #5 DO YOU JUST); R6: (27) corrected '#12 (Devas Twelve) leads initially' (DEVAS TWELVE is #1, 3-4-4-9; #12 is THE COSMIC POWER 13-13-13-10); (28) dropped '#2 (Gulu Gogo) 3-wide no cover' (official rp 2-2-2-7 outside leader, no wide-no-cover report); (29) dropped/corrected '#10 (Hang's Warrior) very wide at rear' (HANG'S WARRIOR is #9, rp 6-5-10-14, hung out; #10 is NOT USUAL DOUBLE 3rd); (30) corrected '#3 (Not Usual Double) 3rd / #1 (Glory Patch) 4th' (NOT USUAL DOUBLE is #10 3rd; GLORY PATCH is #3 4th; #1 is DEVAS TWELVE 9th); R7: (31) dropped/corrected '#12 caught 3-to-4 wide no cover / #14 wide with cover behind #12' (official stewards: #14 LUCKY TOGETHER raced wide and without cover for the majority of the event; no wide-no-cover report for #12 JOY TOGETHER); (32) dropped '#13 deep closer for 4th' (#13 ALL ARE MINE finished 14th, concern with action behind, vet exam required; 4th was #7 CAVA PIONEER l400 23.65); (33) corrected #2 SHANNON GLOW 'boxed in behind #10 and #4' (official: shifted out around #9 KING ZOOM near 400m, contacted #3 Dragon Joy, then shifted inside #9 King Zoom); R8: (34) dropped/corrected R8 saddlecloth misreads (#8 Samarkand blocked -> SAMARKAND is #9 no report, #8 is MAJESTIC ST PAUL'S; #6 King of the Sky wide -> KING OF THE SKY is #7 no wide report, #6 is HAPPY DRAMA; #11 It Is You 4th -> IT IS YOU is #13 4th, #11 is LEATHER HERO; #12 Patonga Heart trapped behind #1 uncorroborated; #14 Stay Cosmic rp 8-8-6-3 midfield not rear); R9: (35) dropped/corrected R9 claims (dropped '#15 taken back to rear' — no #15 in 14-runner field; corrected #5 HONG KONG SPIRIT 'leads on rail' — raced 2nd outside leader #3 DAY DAY OT; dropped uncorroborated #2 YOUNG ARCHER wide-no-cover flag; corrected 'no severe traffic' — official stewards cite #7 MIGHTY COMMANDER checked at 500m and #1 RIDING TOGETHER difficulty 450m-350m); R10: (36) dropped/corrected R10 claims (corrected '#4 Victor The Winner' -> #1 VICTOR THE WINNER, wide no cover until 600m, #4 is RISING FORCE; dropped uncorroborated #7 MEGASTAR HEART wide-no-cover and #6 JUMBO TREASURE held-up claims; corrected '#1 Turquoise Velocity' -> #3 TURQUOISE VELOCITY 4th); R11: (37) dropped/corrected R11 claims (dropped/corrected '#4 slow away / 4th' -> #4 AEROVOLANIC was 5-4-5-5 wide no cover and 5th, 4th was #2 MIGHTY MASTS; dropped '#1 2nd on rail' -> #1 GARRIX was 8-7-4-6; dropped '#2 wide no cover / 5th' -> #2 was 4th, #4 was wide no cover 5th; corrected '#13 strong closer for 2nd' -> #13 KING PATCH was 8th, 2nd was #8 ENDUED)."
    ]
   },
   {
@@ -496,7 +496,7 @@
     "Timing: no official race finish clock is published by HKJC. Race 9 was advertised at 22:50 HKT; R9 replay-full CDN Last-Modified was 22:59:50 HKT; official post-meeting sources (results R1-R9, RaceReportFull, DisplaySectionalTime R1-R9) were fetched 01:04-01:07 HKT on 24 Dec 2026, after both the advertised+2h (00:50 HKT) and replay-upload+2h (00:59:50 HKT) points.",
     "Sources: notes quote the official stewards' RaceReportFull entries (header confirmed 23/12/2026 Happy Valley, 9 races), official LocalResults placings, margins, draws, odds and running positions, and official DisplaySectionalTime last-400m times. All 108 declared runners ran; no withdrawals.",
     "Interim items: the stewards' report carries no displayed interim notice (the 'interim' wording appears only inside an HTML comment and is not displayed). No adjourned inquiry arising from this meeting is recorded.",
-    "General stewards item 1 records the adjourned inquiry from 20 December 2026 Sha Tin Race 6 (291): 'Adjourned Inquiry \u2013 20 December 2026 Sha Tin Racemeeting Race 6 (291) TANG HEART \u2013 At a subsequent inquiry at the Happy Valley racemeeting on 23 December 2026, M Guyon, the rider of GULU GOGO, was advised to exercise more care when permitting his mount to shift in near the 900 Meters when not fully clear.' Recorded here only as a meeting-level note; 2026-12-20 ST rows unchanged.",
+    "General stewards item 1 records the adjourned inquiry from 20 December 2026 Sha Tin Race 6 (291): 'Adjourned Inquiry – 20 December 2026 Sha Tin Racemeeting Race 6 (291) TANG HEART – At a subsequent inquiry at the Happy Valley racemeeting on 23 December 2026, M Guyon, the rider of GULU GOGO, was advised to exercise more care when permitting his mount to shift in near the 900 Meters when not fully clear.' Recorded here only as a meeting-level note; 2026-12-20 ST rows unchanged.",
     "R8 (304) SATURN HANDICAP: dead heat for 1st, LEADING AGILITY (K553) and MASK WARRIOR (L518), official placing '1 DH'; dead heat for 7th, FORTUNE BONUS (L543) and LEGEND RED HARE (M032), official placing '7 DH'.",
     "Flags were mapped only from explicit official stewards wording. Left unflagged as uncertain: 'jumped only fairly' / 'began only fairly' / 'jumped awkwardly' (not flagged slow_away); 'tightened for room' (R2 KWAI CHUNG TALENTS, R3 LUCKY BALERION, R6 RIDING HIGH, R9 BRAVEMARCH; not flagged crowded); 'inconvenienced' (R2 DRAGON GENERATION); R4 VERBIER, where only the rider's explanation says he was left 'three wide and without cover' before gaining cover (not flagged wide_no_cover). R3 FLYING FORTUNE is flagged wide_no_cover because its official entry says the rider 'was obliged to race three wide and without cover for the majority of the event'. No strong_closer flag was assigned: no official entry describes a strong late run.",
     "HAPPY YOUMZAIN (L529): ran R8 #6 and finished 12th; the 23/12/2026 stewards' entry for it records no clearance or stalls-test outcome, so the existing clearance_required on its 2026-11-29 ST R11 row is unchanged."
@@ -568,228 +568,337 @@
     "Giant Spirit (L169) raced in Race 5 and was noted only as racing wide and without cover. No stalls-test clearance was recorded; any prior stalls-test requirement remains unless an official stalls-test pass is verified separately.",
     "Happy Youmzain did not race at this meeting; any prior stalls-test requirement is unchanged."
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "venue": "ST",
+   "venue_name": "Sha Tin",
+   "csv": "2027-01-01_ST.csv",
+   "json": "2027-01-01_ST.json",
+   "row_count": 141,
+   "races_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "generated_at": "2027-01-01T22:58:52+08:00",
+   "source_fetched_at": "2027-01-01T22:57:24+08:00",
+   "validation": "OVERALL PASS",
+   "limitations": [
+    "No official full-race replay was watched for this meeting. Video watching previously failed in this workspace, and earlier watchVideo passes mixed up saddlecloth numbers. Trip notes are based only on official HKJC results, stewards' reports and sectional times. Do not treat any row as a replay observation.",
+    "Official replay-full files for races 01–11 returned HTTP 200 on HEAD (CDN available) but were not downloaded for analysis and were not watched.",
+    "AERIS NOVA (J534, Race 3) and SKY JEWELLERY (K032, Race 8) each bled from both nostrils (second occasion) and are ineligible to run in any race conducted by the Club in the future.",
+    "COUNTRY DANCER (H436) and BLUE BARON (J448) each had a substantial amount of blood in the trachea on endoscopic examination after Race 1; that is not bleeding from both nostrils.",
+    "DO YOUR PART (J444, Race 11) was noted to have blood in its mouth after racing wide and without cover; that is not bleeding from both nostrils and no clearance was mandated for that finding.",
+    "Happy Youmzain (L529) and Giant Spirit (L169) did not race at this meeting; any prior stalls-test requirements remain unless an official stalls-test pass is verified separately.",
+    "Races 5 to 8 were each put back 5 minutes (official general notice)."
+   ],
+   "finishers": 141,
+   "withdrawals": 0,
+   "race_indices": [
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    333,
+    334,
+    335,
+    336
+   ]
   }
  ],
- "total_rows": 1930,
- "validation_status": "PASS: declaration-day audit for 2027-01-01 Sha Tin; 5 missing in-coverage last-start rows backfilled (BLUE BARON J448, ROSEWOOD FLEETFOOT J524, JIN SHENG L399, DREAMING TOGETHER L215, PATCH OF THETA H485); 8 stale clearances cleared; 39-column CSV preserved; all_trip_notes.csv is the exact ordered union of 17 per-meeting CSVs (1930 rows); latest_meeting remains 2026-12-29_HV.",
- "files": [
-  {
-   "path": "data/replay/2026-11-04_HV.csv",
+ "latest_meeting": "2027-01-01_ST",
+ "total_rows": 2071,
+ "total_meetings": 18,
+ "columns": 39,
+ "validation_status": "PASS",
+ "completeness": {
+  "official_results_races": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "stewards_races": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "sectionals_races": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "replays_available_head": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "replays_watched": [],
+  "horse_last_400m_filled": 141,
+  "race_last_400m_filled_rows": 141
+ },
+ "limitations": [
+  "No official full-race replay was watched for this meeting. Video watching previously failed in this workspace, and earlier watchVideo passes mixed up saddlecloth numbers. Trip notes are based only on official HKJC results, stewards' reports and sectional times. Do not treat any row as a replay observation.",
+  "Official replay-full files for races 01–11 returned HTTP 200 on HEAD (CDN available) but were not downloaded for analysis and were not watched.",
+  "AERIS NOVA (J534, Race 3) and SKY JEWELLERY (K032, Race 8) each bled from both nostrils (second occasion) and are ineligible to run in any race conducted by the Club in the future.",
+  "COUNTRY DANCER (H436) and BLUE BARON (J448) each had a substantial amount of blood in the trachea on endoscopic examination after Race 1; that is not bleeding from both nostrils.",
+  "DO YOUR PART (J444, Race 11) was noted to have blood in its mouth after racing wide and without cover; that is not bleeding from both nostrils and no clearance was mandated for that finding.",
+  "Happy Youmzain (L529) and Giant Spirit (L169) did not race at this meeting; any prior stalls-test requirements remain unless an official stalls-test pass is verified separately.",
+  "Races 5 to 8 were each put back 5 minutes (official general notice)."
+ ],
+ "files": {
+  "2026-11-04_HV.csv": {
    "sha256": "24739446f0974082be74b28bdffc962f6d6830381e9339b3c293335a45dbc51e",
-   "bytes": 7242
+   "size": 7242,
+   "git_blob_sha": "a08059d07cd67857233d4b46c215705da533e620"
   },
-  {
-   "path": "data/replay/2026-11-04_HV.json",
+  "2026-11-04_HV.json": {
    "sha256": "9fc53077de8e7e621757574f2da146205a77a91c5847dd09e8e92880e0723edc",
-   "bytes": 10757
+   "size": 10757,
+   "git_blob_sha": "7cb572ef00aa887f6c9a64b07177381e16b8b529"
   },
-  {
-   "path": "data/replay/2026-11-08_ST.csv",
+  "2026-11-08_ST.csv": {
    "sha256": "82d87696f1773cc6df76bbc7d552a5c9d15bd064d04e4b806ea6d170f738e1a2",
-   "bytes": 156298
+   "size": 156298,
+   "git_blob_sha": "555612c3eec8448404784282fbee181718f505ca"
   },
-  {
-   "path": "data/replay/2026-11-08_ST.json",
+  "2026-11-08_ST.json": {
    "sha256": "90719f2808dd08b3408638df74e2facbfe32c7a97147a941400d2e07a0f35bc2",
-   "bytes": 245410
+   "size": 245410,
+   "git_blob_sha": "56d72a40991c71681c4cf6a6fb2ed4c4c9132015"
   },
-  {
-   "path": "data/replay/2026-11-11_HV.csv",
+  "2026-11-11_HV.csv": {
    "sha256": "be67af2c63ead42736b59352c8c8fdcce6d35a17f43c47ad0c6408a3406b5af7",
-   "bytes": 103310
+   "size": 103310,
+   "git_blob_sha": "6c6f74d1d433483592b562cf9f0883f7e2f8a26d"
   },
-  {
-   "path": "data/replay/2026-11-11_HV.json",
+  "2026-11-11_HV.json": {
    "sha256": "2b023c77bd17745abab82a6e1b71a1fd5e2441aada5ce5d29a350a2d27c70635",
-   "bytes": 164749
+   "size": 164749,
+   "git_blob_sha": "11b8df332462e5e003ea6258ee917cb7144fa199"
   },
-  {
-   "path": "data/replay/2026-11-14_ST.csv",
+  "2026-11-14_ST.csv": {
    "sha256": "b8f02a7f7298a633b3c281aced40026795b04c2a5e51c4b1d1859c31cd052956",
-   "bytes": 173006
+   "size": 173006,
+   "git_blob_sha": "e8ec08655feea6b238177deb1af0b5c0ec29548d"
   },
-  {
-   "path": "data/replay/2026-11-14_ST.json",
+  "2026-11-14_ST.json": {
    "sha256": "1537602ac3f4dc9f07d701cea2f4aaf6e0e9d0e28e33feff7d786f20428366f5",
-   "bytes": 277147
+   "size": 277147,
+   "git_blob_sha": "3272b59f1ef9b86c6f43034373d461222c752813"
   },
-  {
-   "path": "data/replay/2026-11-18_HV.csv",
+  "2026-11-18_HV.csv": {
    "sha256": "54b0fb613bbcca420fb6a42c4c61ba4f87e88721e98015cac7e22d248379878f",
-   "bytes": 132691
+   "size": 132691,
+   "git_blob_sha": "e70efde3279367f10a968589926ef7fc35a7c937"
   },
-  {
-   "path": "data/replay/2026-11-18_HV.json",
+  "2026-11-18_HV.json": {
    "sha256": "c35391a9272e3a5a117667534ff1359c6fe22031bb400ba4c5d694dec2ab0ebc",
-   "bytes": 214256
+   "size": 214256,
+   "git_blob_sha": "0684e14f73d77bf93703f537c20cdf96a6307d82"
   },
-  {
-   "path": "data/replay/2026-11-22_ST.csv",
+  "2026-11-22_ST.csv": {
    "sha256": "23f9c99c358eef32f7d1e33b0db15e71b98f2b9413357c33039bc075376f6875",
-   "bytes": 177654
+   "size": 177654,
+   "git_blob_sha": "4e493dcd4aac1fa58d43e466627a03fcdc07efb8"
   },
-  {
-   "path": "data/replay/2026-11-22_ST.json",
+  "2026-11-22_ST.json": {
    "sha256": "f2d661e5dcc170c3c63c25f1070a51b1d55a34d149699c8278d6b31e5cc8fd9d",
-   "bytes": 286438
+   "size": 286438,
+   "git_blob_sha": "d6a2985ca4cb421f10528ff172025c609e8db231"
   },
-  {
-   "path": "data/replay/2026-11-25_HV.csv",
+  "2026-11-25_HV.csv": {
    "sha256": "c19296c282d4288e04d6ba8facaab097623fca84b1b312cb0432e424945eca30",
-   "bytes": 160796
+   "size": 160796,
+   "git_blob_sha": "a7399c0bbc35f2311b9ee92a0e94ea4095620679"
   },
-  {
-   "path": "data/replay/2026-11-25_HV.json",
+  "2026-11-25_HV.json": {
    "sha256": "e697fcd6799d72b28e9a3f0804db6bd12d6cae39d5922bc08cfd9bc6852b3977",
-   "bytes": 252946
+   "size": 252946,
+   "git_blob_sha": "6b8cb8af081bf61ae257f46b822123545ebb2788"
   },
-  {
-   "path": "data/replay/2026-11-29_ST.csv",
+  "2026-11-29_ST.csv": {
    "sha256": "926197360cba76bdf531535f40eb23fa2a732d1e2a9b3de9196d390804eda893",
-   "bytes": 206002
+   "size": 206002,
+   "git_blob_sha": "796d48cfeb839795387ee18f3ad562ed9947b28c"
   },
-  {
-   "path": "data/replay/2026-11-29_ST.json",
+  "2026-11-29_ST.json": {
    "sha256": "58cbf24f36e23a7d6fe0eb809b9055eb3f587f6f629a9d3ca9916b40702c8343",
-   "bytes": 327736
+   "size": 327736,
+   "git_blob_sha": "50a5467907a0eae55b1c79df91bbdb0f1a1bff20"
   },
-  {
-   "path": "data/replay/2026-12-02_HV.csv",
+  "2026-12-02_HV.csv": {
    "sha256": "d189b1583f2cc9c82e41c8aa083893fe88d4fe7b8f517cbb495c130142f19b85",
-   "bytes": 163213
+   "size": 163213,
+   "git_blob_sha": "bf5ec2cd3e83bf44e8b1d599dae27415c774a78f"
   },
-  {
-   "path": "data/replay/2026-12-02_HV.json",
+  "2026-12-02_HV.json": {
    "sha256": "7dbaca7fbebc8e68dab273980dbb0048651b85ecc54ad2ef20add637d10484fa",
-   "bytes": 236241
+   "size": 236241,
+   "git_blob_sha": "2fa8130fa376e1c662f5c5f93958fde542dd4189"
   },
-  {
-   "path": "data/replay/2026-12-06_ST.csv",
+  "2026-12-06_ST.csv": {
    "sha256": "b916b03d0c1670d474b1f3eb870b0d27fb472465ad6c11d233938b03ba8de4f2",
-   "bytes": 251931
+   "size": 251931,
+   "git_blob_sha": "1bb1fc5ff5b9ffe9ebc7eb50d7799dd5fd30c237"
   },
-  {
-   "path": "data/replay/2026-12-06_ST.json",
+  "2026-12-06_ST.json": {
    "sha256": "ce8b3023a4708c09e872d991b7cd865997852d6c3df22a83291e3d6718ba77ca",
-   "bytes": 350073
+   "size": 350073,
+   "git_blob_sha": "6dd53dedd3ceb96867b2a4822b9df3e23c54e2a4"
   },
-  {
-   "path": "data/replay/2026-12-09_HV.csv",
+  "2026-12-09_HV.csv": {
    "sha256": "2428fea13b83f566365ddc807b08492c0d6cc2d45955380dd715dc69066ead3d",
-   "bytes": 206292
+   "size": 206292,
+   "git_blob_sha": "194907d192749d5c126ef4eae63e5940f39b0da6"
   },
-  {
-   "path": "data/replay/2026-12-09_HV.json",
+  "2026-12-09_HV.json": {
    "sha256": "5255efa32ab55722d0b88ad925896a3c5542121f31a746ef6a800bf056b3b8be",
-   "bytes": 307182
+   "size": 307182,
+   "git_blob_sha": "4d9323f99c85906ddf5c2855dee340119fcb1dcc"
   },
-  {
-   "path": "data/replay/2026-12-13_ST.csv",
+  "2026-12-13_ST.csv": {
    "sha256": "9e0b6954e4876ab1c1389824ea0dbdb74d0d24a3e71ba2c5c7e9b9d51e24a65c",
-   "bytes": 240294
+   "size": 240294,
+   "git_blob_sha": "6accda304c26b1f9254933c24345968f15890afc"
   },
-  {
-   "path": "data/replay/2026-12-13_ST.json",
+  "2026-12-13_ST.json": {
    "sha256": "27da99c25e551ab859aaaa4467874d28204755f7256afa5bbe401c76f0138ce8",
-   "bytes": 322322
+   "size": 322322,
+   "git_blob_sha": "714769d2bc9268e89e7932998138cdce58828dc2"
   },
-  {
-   "path": "data/replay/2026-12-16_HV.csv",
+  "2026-12-16_HV.csv": {
    "sha256": "516b585ec569c5fb2602da6fbea64a75d6073f748fb58f20d3b95b711183629a",
-   "bytes": 200224
+   "size": 200224,
+   "git_blob_sha": "1530bf753ec4c18ff1d821e8bcf2b7ce13153aae"
   },
-  {
-   "path": "data/replay/2026-12-16_HV.json",
+  "2026-12-16_HV.json": {
    "sha256": "a202302fce95b578394fef90bfde19f0a31f878a24ccefff854450b215b68e22",
-   "bytes": 277410
+   "size": 277410,
+   "git_blob_sha": "1de3c5855651993f9ed042808b75df958a54451f"
   },
-  {
-   "path": "data/replay/2026-12-20_ST.csv",
+  "2026-12-20_ST.csv": {
    "sha256": "b59fa6c74c5d61517541ffc3f1490132bd2bcf1aee87a85310c85fa10936c60a",
-   "bytes": 249912
+   "size": 249912,
+   "git_blob_sha": "36b92d6739401787dc8b66c3c01cf8427d8eead8"
   },
-  {
-   "path": "data/replay/2026-12-20_ST.json",
+  "2026-12-20_ST.json": {
    "sha256": "b1833f38075d92ffc96e563d4597fecd2f689fc367128fc3f2b485a1d5c434c7",
-   "bytes": 343509
+   "size": 343509,
+   "git_blob_sha": "9287ec67986429414508d91b643b5f9f81e8e381"
   },
-  {
-   "path": "data/replay/2026-12-23_HV.csv",
+  "2026-12-23_HV.csv": {
    "sha256": "8278c04e9f94a690696ffd9c8c416def0d42feb400fed3a91b9a28b664846c2c",
-   "bytes": 137385
+   "size": 137385,
+   "git_blob_sha": "44e152ac9d27f6b2f28cf140131cd6b7a025a2da"
   },
-  {
-   "path": "data/replay/2026-12-23_HV.json",
+  "2026-12-23_HV.json": {
    "sha256": "33940b0802f4c33e0434e96e7c434db29c718297a569a8b146f8463dd09e705b",
-   "bytes": 203093
+   "size": 203093,
+   "git_blob_sha": "0b67bc16c0efb5cd4f6898dc826f9ffdb0ecad02"
   },
-  {
-   "path": "data/replay/2026-12-26_ST.csv",
+  "2026-12-26_ST.csv": {
    "sha256": "099c61a8b0c99317f45bd4ffc8f830ba2c9174891fb5350fc248ab64d1b120af",
-   "bytes": 191203
+   "size": 191203,
+   "git_blob_sha": "31d17746a2cc1523fd11843d280a8787b7e7c385"
   },
-  {
-   "path": "data/replay/2026-12-26_ST.json",
+  "2026-12-26_ST.json": {
    "sha256": "6241e9e4cde87ebb302b35af212f21dcfb840965d1a7aa0b747aae3eb1307cd7",
-   "bytes": 308371
+   "size": 308371,
+   "git_blob_sha": "96aec75be2bcdacdff655b853a75d3218925737f"
   },
-  {
-   "path": "data/replay/all_trip_notes.csv",
-   "sha256": "411b72c7f5454c674da5f885fc0e5ce7b9fcf8cb642d4468fa62b619bf48bc0d",
-   "bytes": 2901336
+  "2026-12-29_HV.csv": {
+   "sha256": "0cc975c486e47af8857c1a7a6b49e78b9edf0c5a596657038964566c1142c650",
+   "size": 150427,
+   "git_blob_sha": "71d18525ebfc25abab6a46e8900d81f924248649"
   },
-  {
-   "path": "data/replay/latest.json",
-   "sha256": "71f4597ac8d112b111b0bdc1483662dd6cc22a466114cad22083d938783c50f2",
-   "bytes": 631
+  "2026-12-29_HV.json": {
+   "sha256": "4e5f47faf4ecf9e7781bd7bb75f0161145cb416a8e2a00cf1660435b03d80d7a",
+   "size": 235690,
+   "git_blob_sha": "3ff427625fd52ac921eb797a69fd7c77393f4b9b"
+  },
+  "2027-01-01_ST.csv": {
+   "sha256": "9f40f3fcd261b7f3986b7d4e6aeefa3b2e1f99a33328063d1822d0fda39e98e0",
+   "size": 193673,
+   "git_blob_sha": "3a7caff4935439c662156ceebff8e2b3532d3d94"
+  },
+  "2027-01-01_ST.json": {
+   "sha256": "2cd28d3ef1d8d8d2d81b72d73a60ed029ee31e5cd7bca8d107c534986f1c2146",
+   "size": 302443,
+   "git_blob_sha": "3c4305dc1b1775d3fc21914a3e54db32e485035e"
+  },
+  "all_trip_notes.csv": {
+   "sha256": "ea6f79daaab98079c1c808aac722f34f4e8b42fbd5f3e09c210bc5e4d56a8008",
+   "size": 3094600,
+   "git_blob_sha": "a4a05b2a86bd75039b5c26c5ce81a388ac3ce782"
+  },
+  "latest.json": {
+   "sha256": "93ad414516c2bcfb8bd7a3df7717a3606b96b443570e83ed68fa0f46053050f7",
+   "size": 650,
+   "git_blob_sha": "00daba918b69060c1b715cf6cd8c5ddd84268b13"
   }
- ],
- "notes": [
-  "Reconciled stage26 (1813) + decl29 Healthy Pony/Cala Dei Mori + decl29 clearance clears for Vigor Elleegant, Sunday's Serenade, Yee Cheong Raider.",
-  "Preserved stage26/local clearance blanks for Apex Glory, Superb Guy, Emblazon, Triple Fortune.",
-  "Giant Spirit and Happy Youmzain stalls-test clearances left in place.",
-  "No push to main. data/replay only.",
-  "2026-12-30 declaration-day pre-race audit for 2027-01-01 Sha Tin: added 5 last-start rows and cleared 8 passed clearances. No push to main. data/replay only."
- ],
- "completeness_notes": [
-  "2026-12-29 HV post-meeting review: all 9 races (317-325) from official LocalResults, DisplaySectionalTime sectionals and complete RaceReportFull (R1-R9, General, Summary; header Race Meeting: 29/12/2026 (Tue) 9 races). Official replay-full files were not watched (workspace video review unreliable / prior saddlecloth mix-ups), so source='stewards' on all 110 rows and no replay observations are included. 110 rows (108 runners + 2 withdrawals: R4 AMAZING GAZE, R7 FAFA S). 108/108 finishers have horse_last_400m_sec; 9/9 races have race_last_400m_sec. New clearance requirements: R2 RISING ELITE (barrier practice to Starter satisfaction then barrier trial for barrier manners); R4 GRIT SPIRIT (second bleed from the right nostril \u2014 ineligible for future Club races; not both nostrils); R4 DOUBLE BINGO (substantial blood in trachea; official veterinary examination); R4 AMAZING GAZE (withdrawn swollen left front leg; official veterinary examination); R6 ENDURANCE EXPRESS (substantial blood in trachea; official veterinary examination); R7 FAFA S (withdrawn fever; official veterinary examination). Giant Spirit (L169) R5: wide without cover only; no stalls-test pass recorded \u2014 any prior stalls-test requirement unchanged. Happy Youmzain did not race. Also folds in previously remote-only citation restores on 2026-11-14_ST / 2026-11-25_HV / 2026-12-09_HV (Vigor Elleegant, Sunday's Serenade, Yee Cheong Raider clearances remain blank). all_trip_notes 1815 -> 1925 rows across 17 meetings (39 columns)."
- ],
- "sha256": {
-  "2026-11-04_HV.csv": "24739446f0974082be74b28bdffc962f6d6830381e9339b3c293335a45dbc51e",
-  "2026-11-04_HV.json": "9fc53077de8e7e621757574f2da146205a77a91c5847dd09e8e92880e0723edc",
-  "2026-11-08_ST.csv": "82d87696f1773cc6df76bbc7d552a5c9d15bd064d04e4b806ea6d170f738e1a2",
-  "2026-11-08_ST.json": "90719f2808dd08b3408638df74e2facbfe32c7a97147a941400d2e07a0f35bc2",
-  "2026-11-11_HV.csv": "be67af2c63ead42736b59352c8c8fdcce6d35a17f43c47ad0c6408a3406b5af7",
-  "2026-11-11_HV.json": "2b023c77bd17745abab82a6e1b71a1fd5e2441aada5ce5d29a350a2d27c70635",
-  "2026-11-14_ST.csv": "b8f02a7f7298a633b3c281aced40026795b04c2a5e51c4b1d1859c31cd052956",
-  "2026-11-14_ST.json": "1537602ac3f4dc9f07d701cea2f4aaf6e0e9d0e28e33feff7d786f20428366f5",
-  "2026-11-18_HV.csv": "54b0fb613bbcca420fb6a42c4c61ba4f87e88721e98015cac7e22d248379878f",
-  "2026-11-18_HV.json": "c35391a9272e3a5a117667534ff1359c6fe22031bb400ba4c5d694dec2ab0ebc",
-  "2026-11-22_ST.csv": "23f9c99c358eef32f7d1e33b0db15e71b98f2b9413357c33039bc075376f6875",
-  "2026-11-22_ST.json": "f2d661e5dcc170c3c63c25f1070a51b1d55a34d149699c8278d6b31e5cc8fd9d",
-  "2026-11-25_HV.csv": "c19296c282d4288e04d6ba8facaab097623fca84b1b312cb0432e424945eca30",
-  "2026-11-25_HV.json": "e697fcd6799d72b28e9a3f0804db6bd12d6cae39d5922bc08cfd9bc6852b3977",
-  "2026-11-29_ST.csv": "926197360cba76bdf531535f40eb23fa2a732d1e2a9b3de9196d390804eda893",
-  "2026-11-29_ST.json": "58cbf24f36e23a7d6fe0eb809b9055eb3f587f6f629a9d3ca9916b40702c8343",
-  "2026-12-02_HV.csv": "d189b1583f2cc9c82e41c8aa083893fe88d4fe7b8f517cbb495c130142f19b85",
-  "2026-12-02_HV.json": "7dbaca7fbebc8e68dab273980dbb0048651b85ecc54ad2ef20add637d10484fa",
-  "2026-12-06_ST.csv": "b916b03d0c1670d474b1f3eb870b0d27fb472465ad6c11d233938b03ba8de4f2",
-  "2026-12-06_ST.json": "ce8b3023a4708c09e872d991b7cd865997852d6c3df22a83291e3d6718ba77ca",
-  "2026-12-09_HV.csv": "2428fea13b83f566365ddc807b08492c0d6cc2d45955380dd715dc69066ead3d",
-  "2026-12-09_HV.json": "5255efa32ab55722d0b88ad925896a3c5542121f31a746ef6a800bf056b3b8be",
-  "2026-12-13_ST.csv": "9e0b6954e4876ab1c1389824ea0dbdb74d0d24a3e71ba2c5c7e9b9d51e24a65c",
-  "2026-12-13_ST.json": "27da99c25e551ab859aaaa4467874d28204755f7256afa5bbe401c76f0138ce8",
-  "2026-12-16_HV.csv": "516b585ec569c5fb2602da6fbea64a75d6073f748fb58f20d3b95b711183629a",
-  "2026-12-16_HV.json": "a202302fce95b578394fef90bfde19f0a31f878a24ccefff854450b215b68e22",
-  "2026-12-20_ST.csv": "b59fa6c74c5d61517541ffc3f1490132bd2bcf1aee87a85310c85fa10936c60a",
-  "2026-12-20_ST.json": "b1833f38075d92ffc96e563d4597fecd2f689fc367128fc3f2b485a1d5c434c7",
-  "2026-12-23_HV.csv": "8278c04e9f94a690696ffd9c8c416def0d42feb400fed3a91b9a28b664846c2c",
-  "2026-12-23_HV.json": "33940b0802f4c33e0434e96e7c434db29c718297a569a8b146f8463dd09e705b",
-  "2026-12-26_ST.csv": "099c61a8b0c99317f45bd4ffc8f830ba2c9174891fb5350fc248ab64d1b120af",
-  "2026-12-26_ST.json": "6241e9e4cde87ebb302b35af212f21dcfb840965d1a7aa0b747aae3eb1307cd7",
-  "2026-12-29_HV.csv": "0cc975c486e47af8857c1a7a6b49e78b9edf0c5a596657038964566c1142c650",
-  "2026-12-29_HV.json": "4e5f47faf4ecf9e7781bd7bb75f0161145cb416a8e2a00cf1660435b03d80d7a",
-  "all_trip_notes.csv": "411b72c7f5454c674da5f885fc0e5ce7b9fcf8cb642d4468fa62b619bf48bc0d",
-  "latest.json": "71f4597ac8d112b111b0bdc1483662dd6cc22a466114cad22083d938783c50f2"
+ },
+ "per_meeting_row_count": {
+  "2026-11-04_HV": 4,
+  "2026-11-08_ST": 114,
+  "2026-11-11_HV": 78,
+  "2026-11-14_ST": 130,
+  "2026-11-18_HV": 100,
+  "2026-11-22_ST": 133,
+  "2026-11-25_HV": 109,
+  "2026-11-29_ST": 145,
+  "2026-12-02_HV": 108,
+  "2026-12-06_ST": 145,
+  "2026-12-09_HV": 111,
+  "2026-12-13_ST": 131,
+  "2026-12-16_HV": 108,
+  "2026-12-20_ST": 149,
+  "2026-12-23_HV": 108,
+  "2026-12-26_ST": 147,
+  "2026-12-29_HV": 110,
+  "2027-01-01_ST": 141
  }
 }
