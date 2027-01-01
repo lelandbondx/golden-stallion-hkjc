@@ -4,14 +4,14 @@
   "meeting_date": "2027-01-01",
   "venue": "ST",
   "venue_name": "Sha Tin",
-  "retrieved_at_hkt": "2027-01-01T07:12:23+08:00",
-  "retrieved_at_utc": "2026-12-31T23:12:23Z",
+  "retrieved_at_hkt": "2027-01-01T11:05:22+08:00",
+  "retrieved_at_utc": "2027-01-01T03:05:22Z",
   "hkjc_track": {
     "surface": "TURF",
     "course": "B+2",
     "official_going_turf": "GOOD",
     "official_going_awt": null,
-    "penetrometer": null,
+    "penetrometer": 2.72,
     "going_stick": null,
     "irrigation_mm_24h": null,
     "going_changed_from": null,
@@ -33,20 +33,18 @@
   "hko_weather": {
     "station": "Sha Tin",
     "temp_c": 16.0,
-    "humidity_pct": 56.0,
+    "humidity_pct": 51.0,
     "rain_mm_last_1h": 0.0,
     "rain_mm_24h": null,
-    "wind_dir": "North force 4 to 5, force 6 offshore and on high ground, gusty at times.",
+    "wind_dir": "North force 4 to 5, occasionally force 6 offshore and on high ground at first.",
     "wind_kmh": null,
     "active_warnings": [
-      "Strong Monsoon Signal",
       "Fire Danger Warning (Red)",
-      "The Strong Monsoon Signal has been issued.",
       "The Fire Danger Warning is Red and the fire risk is extreme."
     ],
     "rain_risk_level": "LOW",
     "downgrade_risk_flag": false,
-    "forecast_through_last_race": "HKO local forecast (2027-01-01T06:45:00+08:00): Cool and dry. Mainly cloudy. Bright periods during the day, and temperatures will linger around 17 degrees. Moderate to fresh northerly winds, strong offshore and on high ground, gusty at times. 9-day forecast for 2027-01-01: Dry and mainly cloudy. Bright periods during the day. Wind: North force 4 to 5, force 6 offshore and on high ground, gusty at times. Probability of Significant Rain (PSR): Low. Active warnings: Strong Monsoon Signal, Fire Danger Warning (Red), The Strong Monsoon Signal has been issued., The Fire Danger Warning is Red and the fire risk is extreme. These HKO forecasts for today cover racing from 12:30 through the last race (race 11) at 17:50 HKT."
+    "forecast_through_last_race": "HKO local forecast (2027-01-01T10:45:00+08:00): Cool and dry. Mainly cloudy. Bright periods during the day. Moderate to fresh northerly winds, occasionally strong offshore and on high ground at first. 9-day forecast for 2027-01-01: Dry and mainly cloudy. Bright periods during the day. Wind: North force 4 to 5, occasionally force 6 offshore and on high ground at first. Probability of Significant Rain (PSR): Low. Active warnings: Fire Danger Warning (Red), The Fire Danger Warning is Red and the fire risk is extreme. These HKO forecasts for today cover racing from 12:30 through the last race (race 11) at 17:50 HKT."
   },
   "sources": [
     "https://racing.hkjc.com/en-us/local/information/racecard?racedate=2027/01/01&Racecourse=ST&RaceNo=1",
@@ -73,21 +71,23 @@
   ],
   "notes": [
     "Going/course are taken from the HKJC racecard race headers (going from HKJC Weather and Track Condition meeting data where the racecard header shows none); if the meeting has not been raced yet this is the going HKJC currently publishes (declared/preliminary), and HKJC may change it on race day.",
-    "Penetrometer: no reading found on the HKJC racecard pages or in HKJC Weather and Track Condition meeting data (penetrometerReadings empty); set to null (not yet published at retrieval time).",
+    "Penetrometer: 2.72, reading as of 2027-01-01T08:00:00+08:00, from HKJC Weather and Track Condition meeting data (HKJC public GraphQL commonMeetings.penetrometerReadings).",
     "GoingStick: not published by HKJC; set to null. Clegg Hammer: no hammer readings listed by HKJC for this meeting; set to null. Irrigation/watering amount and going changes: not published on the HKJC pages fetched; set to null.",
     "Per-race card from HKJC racecard (HKT): R1 12:30 Turf \"B+2\" Course going GOOD; R2 13:00 Turf \"B+2\" Course going GOOD; R3 13:30 Turf \"B+2\" Course going GOOD; R4 14:00 Turf \"B+2\" Course going GOOD; R5 14:30 Turf \"B+2\" Course going GOOD; R6 15:00 Turf \"B+2\" Course going GOOD; R7 15:35 Turf \"B+2\" Course going GOOD; R8 16:05 Turf \"B+2\" Course going GOOD; R9 16:40 Turf \"B+2\" Course going GOOD; R10 17:15 Turf \"B+2\" Course going GOOD; R11 17:50 Turf \"B+2\" Course going GOOD.",
-    "Relative humidity is HKO's Hong Kong Observatory reading (2027-01-01T07:00:00+08:00); HKO publishes no Sha Tin-specific humidity.",
-    "rain_mm_last_1h = HKO hourlyRainfall AWS Sha Tin (RF020), obsTime 2027-01-01T06:45:00+08:00.",
+    "Relative humidity is HKO's Hong Kong Observatory reading (2027-01-01T11:00:00+08:00); HKO publishes no Sha Tin-specific humidity.",
+    "rain_mm_last_1h = HKO hourlyRainfall AWS Sha Tin (RF020), obsTime 2027-01-01T10:45:00+08:00.",
     "rain_mm_24h: HKO open data (rhrread/hourlyRainfall) publishes no past-24h rainfall total for this station; set to null.",
-    "rain_risk_level=LOW, downgrade_risk_flag=false derived from: HKO PSR 'Low' for 2027-01-01, active warnings, forecast text, and last-hour rain (4 warnings, 0.0 mm). Rule: HIGH if rainstorm/thunderstorm/TC warning or PSR>=Medium High; MODERATE if PSR Medium or showers/heavy rain wording or >=2 mm/h; LOW if PSR Low/Medium Low or rain-patch wording; else NONE. Flag true for MODERATE/HIGH.",
+    "rain_risk_level=LOW, downgrade_risk_flag=false derived from: HKO PSR 'Low' for 2027-01-01, active warnings, forecast text, and last-hour rain (2 warnings, 0.0 mm). Rule: HIGH if rainstorm/thunderstorm/TC warning or PSR>=Medium High; MODERATE if PSR Medium or showers/heavy rain wording or >=2 mm/h; LOW if PSR Low/Medium Low or rain-patch wording; else NONE. Flag true for MODERATE/HIGH.",
     "wind_kmh null: HKO publishes forecast wind as Beaufort force text, not numeric km/h; wind_dir is the HKO 9-day forecast wind text.",
     "HKJC meeting data: meetingTrack 'TURF', status 'DEFINED', 11 races. HKO rhrread icon code [60].",
     "HKJC starter list (declared starters PDF) header: '01 | 01 | 2027 Friday \u661f\u671f\u4e94 Turf (\"B+2\" Course)'; 'Data as at: 11:30 on 31 Dec 2026'. The starter list shows no going for this meeting.",
     "Last race on HKJC racecard: race 11 at 17:50 HKT.",
-    "HKO rhrread (updated 2027-01-01T07:02:00+08:00): Sha Tin temperature 16 C recorded 2027-01-01T07:00:00+08:00; Sha Tin district rainfall max 0 mm for 2027-01-01T05:45:00+08:00 to 2027-01-01T06:45:00+08:00.",
-    "HKO 9-day forecast general situation (issued 2027-01-01T06:20:00+08:00): Under the influence of the winter monsoon and a broad band of clouds, it will be windy and become appreciably cooler over the coast of southern China today and tomorrow. It will be rather cool in the morning and at night over the weekend, and cold over inland areas. The band of clouds covering southern China is expected to thin out briefly early next week. Temperatures will rise slightly during the day over the region, and it will still be rather cool in the morning and at night. A replenishment of the winter monsoon will bring cold and dry weather to southern China in the middle and latter parts of next week. It will be brighter over the region.",
-    "Course \"B+2\" and official turf going GOOD for all 11 races are unchanged from the 2026-12-31 20:30 HKT record; no rail, course or going change is indicated in the HKJC data fetched, so going_changed_from remains null.",
+    "HKO warnsum: Strong Monsoon Signal was cancelled at 2027-01-01T10:45:00+08:00; excluded from active warnings.",
+    "HKO rhrread (updated 2027-01-01T11:02:00+08:00): Sha Tin temperature 16 C recorded 2027-01-01T11:00:00+08:00; Sha Tin district rainfall max 0 mm for 2027-01-01T09:45:00+08:00 to 2027-01-01T10:45:00+08:00.",
+    "HKO 9-day forecast general situation (issued 2027-01-01T10:50:00+08:00): Under the influence of the winter monsoon and a broad band of clouds, it will be windy and become appreciably cooler over the coast of southern China today and tomorrow. It will be rather cool in the morning and at night over the weekend, and cold over inland areas. The band of clouds covering southern China is expected to thin out briefly early next week. Temperatures will rise slightly during the day over the region, and it will still be rather cool in the morning and at night. A replenishment of the winter monsoon will bring cold and dry weather to southern China in the middle and latter parts of next week. It will be brighter over the region.",
+    "Course \"B+2\" and official turf going GOOD for all 11 races are unchanged from the 2027-01-01 07:12 HKT record; no rail, course or going change is indicated in the HKJC data fetched, so going_changed_from remains null. The 08:00 HKT penetrometer reading of 2.72 is newly published since that record.",
     "official_going_awt null: this meeting has 11 turf races and no All Weather Track races; no official AWT going is published for this meeting in the HKJC data fetched.",
-    "HKJC Changes page for 01/01/2027 Sha Tin lists no changes for races 1-11."
+    "HKJC Changes page for 01/01/2027 Sha Tin lists no changes for races 1-11.",
+    "HKJC January 2027 fixture calendar lists only a Sha Tin day turf meeting on 2027-01-01; HKJC local meeting data lists no other local meeting for today."
   ]
 }
