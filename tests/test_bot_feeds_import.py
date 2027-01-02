@@ -806,6 +806,66 @@ class TestBotFeedsImport(unittest.TestCase):
         self.assertIn("2027-01-01_ST.csv", meta["verified_files"])
         self.assertIn(("grok_rising", "2027-01-01_ST.csv"), seen_paths)
 
+    def test_27_replay_extracts_best_last400_and_diff_and_merges_live_only(self):
+        """Replay Bot extracts strictly-prior best_last400_sec/diff/strong_closer and merges into best_last_sec only in live replay mode."""
+        from unittest import mock
+
+        prior_rows = [
+            {
+                "meeting_date": "2026-11-22",
+                "race_no": "9",
+                "finish": "12",
+                "horse_last_400m_sec": "22.48",
+                "race_last_400m_sec": "22.57",
+                "flags": "",
+            },
+            {
+                "meeting_date": "2026-12-16",
+                "race_no": "6",
+                "finish": "3",
+                "horse_last_400m_sec": "22.95",
+                "race_last_400m_sec": "23.51",
+                "flags": "bumped;strong_closer",
+            },
+        ]
+        feats = bfi._extract_replay_features(prior_rows)
+        self.assertAlmostEqual(feats["bot_replay_best_last400_sec"], 22.48, places=2)
+        self.assertAlmostEqual(feats["bot_replay_last400_sec"], 22.95, places=2)
+        self.assertAlmostEqual(feats["bot_replay_last400_diff"], 0.56, places=2)
+        self.assertAlmostEqual(feats["bot_replay_best_last400_diff"], 0.56, places=2)
+        self.assertTrue(feats["bot_replay_strong_closer"])
+        for k, v in feats.items():
+            self.assertIsNotNone(v, f"{k} must never be None")
+
+        tf = {
+            "NEGENTROPY": feats,
+            "FASTER HORSE": {
+                "bot_replay_best_last400_sec": 22.60,
+                "bot_replay_last400_diff": 0.20,
+            },
+        }
+        base_df = pd.DataFrame([
+            {"clean_name": "NEGENTROPY", "best_last_sec": 99.0, "has_health_risk": False, "had_excuse": False},
+            {"clean_name": "FASTER HORSE", "best_last_sec": 22.10, "has_health_risk": False, "had_excuse": False},
+        ])
+
+        # Off & shadow modes must leave df_runners completely untouched
+        for mode in ("off", "shadow"):
+            with mock.patch.dict(os.environ, {"SILKS_BOT_FEEDS": mode, "SILKS_BOT_LIVE_REPLAY": "1"}):
+                df_copy = base_df.copy()
+                out_df, _ = bfi.apply_live_bot_runner_overlays(df_copy, tf, {})
+                self.assertEqual(float(out_df.loc[0, "best_last_sec"]), 99.0)
+                self.assertNotIn("bot_replay_last400_diff", out_df.columns)
+
+        # Live replay mode rescues 99.0 -> 22.48 and keeps faster existing 22.10 < 22.60
+        with mock.patch.dict(os.environ, {"SILKS_BOT_FEEDS": "live", "SILKS_BOT_LIVE_REPLAY": "1", "SILKS_BOT_LIVE_STEWARD": "0"}):
+            df_live = base_df.copy()
+            out_df, _ = bfi.apply_live_bot_runner_overlays(df_live, tf, {})
+            self.assertAlmostEqual(float(out_df.loc[0, "best_last_sec"]), 22.48, places=2)
+            self.assertAlmostEqual(float(out_df.loc[0, "bot_replay_last400_diff"]), 0.56, places=2)
+            self.assertTrue(bool(out_df.loc[0, "bot_replay_strong_closer"]))
+            self.assertAlmostEqual(float(out_df.loc[1, "best_last_sec"]), 22.10, places=2)
+
 
 if __name__ == "__main__":
     unittest.main()

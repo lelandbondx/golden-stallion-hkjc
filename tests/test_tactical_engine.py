@@ -20,6 +20,7 @@ from data.incident_engine import (
     parse_hkjc_racereport_html,
 )
 from monitoring.contracts import (
+    compute_effective_form_pos,
     compute_hv_course_calibrations,
     compute_sha_tin_calibrations,
     compute_telemetry_harmony_multipliers,
@@ -27,6 +28,7 @@ from monitoring.contracts import (
     evaluate_exotic_class_droppers,
     evaluate_pick5_sleeper_candidates,
     evaluate_wet_pace_test_mode,
+    parse_lbw_lengths,
     validate_racecard_contract,
     validate_odds_contract,
     validate_incident_contract,
@@ -885,6 +887,51 @@ class TestFailLoudMonitoringRegressions(unittest.TestCase):
             {"no": 12, "clean_name": "CLOSER", "actual_weight": 118, "avg_first_pos": 10.4},
         ])
         self.assertTrue(np.allclose(evaluate_wet_pace_test_mode(df_awt, 1650, "WET SLOW", True, 10, apply_live=True), [-0.015, 0.0]))
+
+    def test_peaking_form_effective_pos_and_negentropy_pick5_qualifier(self):
+        """Improving horse striking form (Top 3 within <=1.5L) unlocks effective_form_pos and PEAKING_SECTIONAL_LIGHTWEIGHT Pick 5."""
+        self.assertAlmostEqual(parse_lbw_lengths("Last Run: Fin 03 (LBW 3/4) | RunPos: 8 8 9 3"), 0.75)
+        self.assertAlmostEqual(parse_lbw_lengths("Last Run: Fin 02 (LBW 1-1/4)"), 1.25)
+        self.assertAlmostEqual(parse_lbw_lengths("Last Run: Fin 02 (LBW HD)"), 0.20)
+        self.assertAlmostEqual(parse_lbw_lengths("Last Run: Fin 01 (LBW -)"), 0.0)
+        self.assertAlmostEqual(parse_lbw_lengths("Unraced HK Debutant"), 99.0)
+
+        df_form = pd.DataFrame([
+            {"no": 12, "last_run_summary": "Last Run (16/12/26 HV 1650m): Fin 03 (LBW 3/4)"},
+            {"no": 5, "last_run_summary": "Last Run (16/12/26 HV 1650m): Fin 03 (LBW 3-1/2)"},
+            {"no": 4, "last_run_summary": "Unraced HK Debutant"},
+            {"no": 9, "last_run_summary": "Last Run (16/12/26 HV 1650m): Fin 02 (LBW 1/2)"},
+        ])
+        recent_pos = pd.Series([7.33, 7.33, 7.0, 6.5])
+        parsed_last_fin = pd.Series([3.0, 3.0, np.nan, 2.0])
+        is_deb = np.array([False, False, True, False])
+        vet_issue = np.array([0, 0, 0, 1])  # #9 has vet issue -> must not unlock
+
+        res_form = compute_effective_form_pos(df_form, recent_pos, parsed_last_fin, is_deb, vet_issue)
+        eff = res_form["effective_form_pos"]
+        self.assertAlmostEqual(float(eff.iloc[0]), 4.0)   # Negentropy: 7.33 -> 4.0
+        self.assertAlmostEqual(float(eff.iloc[1]), 7.33)  # Beaten 3.5L > 1.5L -> unchanged
+        self.assertAlmostEqual(float(eff.iloc[2]), 7.0)   # Debutant -> unchanged
+        self.assertAlmostEqual(float(eff.iloc[3]), 6.5)   # Vet issue -> unchanged
+
+        # Pick 5 PEAKING_SECTIONAL_LIGHTWEIGHT: promotes #12 NEGENTROPY (GS 7.83 vs 5th 9.40, diff=0.56s, 119 lb, odds 4.9)
+        # while excluding a far-behind runner (>3.0 GS below 5th) and a >12.0 longshot
+        df_p5 = pd.DataFrame([
+            {"no": 2, "clean_name": "P1", "gs_score": 22.5, "win_odds": 5.5, "actual_weight": 133, "rank_sec400": 2, "best_last_sec": 22.20, "draw": 4, "has_health_risk": False, "active_vet_risk_penalty": 0.0, "last_run_summary": "Fin 01 (LBW 1)"},
+            {"no": 7, "clean_name": "P2", "gs_score": 19.5, "win_odds": 8.3, "actual_weight": 124, "rank_sec400": 7, "best_last_sec": 22.75, "draw": 6, "has_health_risk": False, "active_vet_risk_penalty": 0.0, "last_run_summary": "Fin 12 (LBW 5-3/4)"},
+            {"no": 4, "clean_name": "P3", "gs_score": 11.1, "win_odds": 15.0, "actual_weight": 125, "rank_sec400": 13, "best_last_sec": 99.0, "draw": 2, "has_health_risk": False, "active_vet_risk_penalty": 0.0, "last_run_summary": "Unraced HK Debutant"},
+            {"no": 1, "clean_name": "P4", "gs_score": 11.0, "win_odds": 4.2, "actual_weight": 135, "rank_sec400": 9, "best_last_sec": 23.70, "draw": 5, "has_health_risk": False, "active_vet_risk_penalty": 0.0, "last_run_summary": "Fin 09 (LBW 5-1/4)"},
+            {"no": 5, "clean_name": "BOOM BOX", "gs_score": 9.4, "win_odds": 21.0, "actual_weight": 125, "rank_sec400": 1, "best_last_sec": 22.15, "draw": 9, "has_health_risk": False, "active_vet_risk_penalty": 0.0, "last_run_summary": "Fin 08 (LBW 3-1/2)"},
+            {"no": 12, "clean_name": "NEGENTROPY", "gs_score": 7.83, "win_odds": 4.9, "actual_weight": 119, "rank_sec400": 5, "best_last_sec": 22.48, "bot_replay_last400_diff": 0.56, "bot_replay_strong_closer": True, "draw": 8, "has_health_risk": False, "active_vet_risk_penalty": 0.0, "last_run_summary": "Last Run (16/12/26 HV): Fin 03 (LBW 3/4)"},
+            {"no": 10, "clean_name": "TOO FAR BEHIND", "gs_score": 5.5, "win_odds": 6.0, "actual_weight": 118, "rank_sec400": 3, "best_last_sec": 22.30, "draw": 3, "has_health_risk": False, "active_vet_risk_penalty": 0.0, "last_run_summary": "Last Run: Fin 02 (LBW 1/2)"},
+            {"no": 11, "clean_name": "TOO LONG ODDS", "gs_score": 8.0, "win_odds": 18.0, "actual_weight": 118, "rank_sec400": 3, "best_last_sec": 22.30, "draw": 3, "has_health_risk": False, "active_vet_risk_penalty": 0.0, "last_run_summary": "Last Run: Fin 02 (LBW 1/2)"},
+        ])
+        p5_res = evaluate_pick5_sleeper_candidates(df_p5, top4_nos=[2, 7, 4, 1], trial_features={}, is_hv=False, race_no=10)
+        reasons = dict(zip(df_p5["no"], p5_res["reasons"]))
+        self.assertEqual(reasons[12], "PEAKING_SECTIONAL_LIGHTWEIGHT")
+        self.assertEqual(reasons[10], "")  # Below gs_5th - 3.0 floor
+        self.assertEqual(reasons[11], "")  # Odds 18.0 > 12.0 cap
+        self.assertEqual(p5_res["selected_no"], 12)
 
 
 if __name__ == '__main__':

@@ -2549,6 +2549,14 @@ with tab1:
         
         # Scale debutant penalty (strictly zero race starts; never flag horses with an actual last_run_summary/last_run_date):
         is_debutant = (recent_pos == 7.0) & (recent_win == 0.0) & (~has_actual_last_run)
+        from monitoring.contracts import compute_effective_form_pos
+        effective_form_pos = compute_effective_form_pos(
+            df_runners=df_runners,
+            recent_pos=recent_pos,
+            parsed_last_fin=parsed_last_fin,
+            is_debutant=is_debutant,
+            vet_issue=vet_issue,
+        )["effective_form_pos"]
         debutant_penalty_val = np.where(is_debutant, -0.05, 0.0)
         if class_int == 5:
             debutant_penalty_val = debutant_penalty_val * 0.5
@@ -2633,10 +2641,10 @@ with tab1:
             df_runners, race_horse_memory = apply_live_bot_runner_overlays(df_runners, trial_features, horse_memory)
         except Exception as _ov_err:
             print("Warning in apply_live_bot_runner_overlays:", _ov_err)
-        # False Favorite Penalty: -3.0% only if odds < 5.0 / implied > 20%, recent_pos > 6.0, no class drop, and run is not excused
+        # False Favorite Penalty: -3.0% only if odds < 5.0 / implied > 20%, effective_form_pos > 6.0, no class drop, and run is not excused
         false_fav_penalty = np.where(
             ((df_runners['implied_prob'] > 0.20) | ((df_runners['win_odds'] > 0) & (df_runners['win_odds'] < 5.0))) & 
-            (recent_pos > 6.0) & 
+            (effective_form_pos > 6.0) & 
             (class_drop <= 0) & 
             (~df_runners['had_excuse']), 
             -0.03, 
@@ -2871,7 +2879,7 @@ with tab1:
 
         # Weight-Spread Agility Escalator: When weight gap >= 14 lbs, boost in-form lightweights (<= 122 lbs)
         weight_spread = actual_weights.max() - actual_weights.min() if len(actual_weights) > 0 else 0
-        is_in_form_lightweight = (actual_weights <= 122) & (recent_pos <= 5.0) & (vet_issue == 0) & (weight_spread >= 14)
+        is_in_form_lightweight = (actual_weights <= 122) & (effective_form_pos <= 5.0) & (vet_issue == 0) & (weight_spread >= 14)
         lightweight_agility_boost = np.where(is_in_form_lightweight, 0.025, 0.0)
 
         # Sha Tin Long Straight Closer Boost (Turf races >= 1200m at Sha Tin only)
@@ -2886,11 +2894,11 @@ with tab1:
         # Non-First Start for New Trainer with Good Rating (1.5% Boost)
         good_rating_thresh = 38 if class_int == 5 else 50
         is_good_rating = (get_series(df_runners, 'rtg', 40) >= good_rating_thresh) | (get_series(df_runners, 'horse_rating', 40) >= good_rating_thresh)
-        is_settled_stable_horse = is_good_rating & (recent_pos <= 6.0) & (vet_issue == 0) & (~is_debutant)
+        is_settled_stable_horse = is_good_rating & (effective_form_pos <= 6.0) & (vet_issue == 0) & (~is_debutant)
         trainer_transfer_2nd_up_boost = np.where(is_settled_stable_horse, 0.015, 0.0)
 
         # Fresh Horses Distance Fitness Sweet Spot (within 250m of optimal distance with form) (1.5% Boost)
-        is_fit_fresh = (recent_pos <= 5.0) & (vet_issue == 0) & (
+        is_fit_fresh = (effective_form_pos <= 5.0) & (vet_issue == 0) & (
             (get_series(df_runners, 'distance_win_rate', 0) > 0) | 
             (distance >= 1400) |
             (get_series(df_runners, 'days_since_last_run', 0) >= 28)
@@ -2947,7 +2955,7 @@ with tab1:
 
         # Early-Season 2nd-Up Peak Fitness Sweet Spot (+2.0% Boost for horses with 1 run 14-35 days ago)
         days_since = get_series(df_runners, 'days_since_last_run', 0)
-        is_second_up_fitness = (days_since >= 14) & (days_since <= 35) & (recent_pos <= 6.0) & (vet_issue == 0) & (~is_debutant)
+        is_second_up_fitness = (days_since >= 14) & (days_since <= 35) & (effective_form_pos <= 6.0) & (vet_issue == 0) & (~is_debutant)
         second_up_fitness_boost = np.where(is_second_up_fitness, 0.02, 0.0)
 
         # Cumulative Closer Boost Ceiling: Cap all stacked closer multipliers at +2.0% max at Happy Valley, +3.5% at Sha Tin

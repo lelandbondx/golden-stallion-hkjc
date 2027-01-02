@@ -843,6 +843,97 @@ def evaluate_debutant_relaxed_trial_waiver(
     return waive_50pct_cut
 
 
+def parse_lbw_lengths(summary: str) -> float:
+    """
+    Parse beaten lengths from an HKJC `last_run_summary` string, e.g.:
+      - 'Fin 03 (LBW 3/4)' -> 0.75
+      - 'Fin 02 (LBW 1-1/4)' -> 1.25
+      - 'Fin 02 (LBW HD)' -> 0.2
+      - 'Fin 01 (LBW -)' -> 0.0
+    Returns 99.0 when LBW cannot be parsed.
+    """
+    if not summary:
+        return 99.0
+    m = re.search(r"LBW\s+([^)\s|]+)", str(summary), re.IGNORECASE)
+    if not m:
+        return 99.0
+    tok = m.group(1).strip().upper()
+    special = {
+        "-": 0.0,
+        "DH": 0.0,
+        "NOSE": 0.05,
+        "N": 0.05,
+        "SH": 0.10,
+        "HD": 0.20,
+        "NK": 0.25,
+    }
+    if tok in special:
+        return special[tok]
+    m_mix = re.match(r"^(\d+)-(\d+)/(\d+)$", tok)
+    if m_mix:
+        denom = float(m_mix.group(3))
+        return float(m_mix.group(1)) + (float(m_mix.group(2)) / denom if denom > 0 else 0.0)
+    m_frac = re.match(r"^(\d+)/(\d+)$", tok)
+    if m_frac:
+        denom = float(m_frac.group(2))
+        return float(m_frac.group(1)) / denom if denom > 0 else 99.0
+    try:
+        return float(tok)
+    except Exception:
+        return 99.0
+
+
+def compute_effective_form_pos(
+    df_runners: pd.DataFrame,
+    recent_pos: pd.Series,
+    parsed_last_fin: pd.Series,
+    is_debutant,
+    vet_issue,
+) -> dict:
+    """
+    Prevents a flat unweighted multi-run average (`recent_avg_pos`) from penalizing an
+    improving horse that just struck peak form last start (e.g., 12th -> 7th -> 3rd by 3/4L).
+
+    A non-debutant, vet-clear runner whose last start finished Top 3 beaten <= 1.5L
+    (or won outright) receives `effective_form_pos = min(recent_pos, parsed_last_fin + 1.0)`
+    for lightweight agility, 2nd-up fitness, fresh distance fitness, settled-stable, and
+    false-favorite gates. All other runners retain exact `recent_pos`.
+    """
+    last_sum = (
+        df_runners.get("last_run_summary", pd.Series("", index=df_runners.index))
+        .fillna("")
+        .astype(str)
+    )
+    last_lbw = pd.Series(
+        [parse_lbw_lengths(s) for s in last_sum],
+        index=df_runners.index,
+        dtype=float,
+    )
+    deb_mask = pd.Series(np.asarray(is_debutant, dtype=bool), index=df_runners.index)
+    vet_clear = pd.Series(np.asarray(vet_issue, dtype=float) == 0, index=df_runners.index)
+    last_fin_s = pd.to_numeric(parsed_last_fin, errors="coerce")
+    rec_pos_s = pd.to_numeric(recent_pos, errors="coerce").fillna(7.0)
+
+    is_peaking_form = (
+        (~deb_mask)
+        & vet_clear
+        & last_fin_s.notna()
+        & (last_fin_s <= 3.0)
+        & ((last_lbw <= 1.5) | (last_fin_s == 1.0))
+    )
+    eff_vals = np.where(
+        is_peaking_form,
+        np.minimum(rec_pos_s.values, last_fin_s.fillna(7.0).values + 1.0),
+        rec_pos_s.values,
+    )
+    effective_form_pos = pd.Series(eff_vals, index=df_runners.index, dtype=float)
+    return {
+        "effective_form_pos": effective_form_pos,
+        "is_peaking_form": is_peaking_form,
+        "last_lbw": last_lbw,
+    }
+
+
 def evaluate_pick5_sleeper_candidates(
     df_runners: pd.DataFrame,
     top4_nos: list,
@@ -855,7 +946,11 @@ def evaluate_pick5_sleeper_candidates(
     without altering Picks 1-4, the hybrid formula, or multiplier normalization:
       - `TRIAL_SPEED_LIGHTWEIGHT_OUTLIER`: best_trial_speed_diff >= 0.80s + rank_sec400 <= 4 + weight <= 120 lb
       - `B1_TOP4_SECTIONAL`: First-time blinkers (B1, never XB1/SB1) + rank_sec400 <= 4
-    Requires valid `best_last_sec < 90.0`, no active health/vet risk, and honors HV wide+heavy veto.
+      - `PEAKING_SECTIONAL_LIGHTWEIGHT`: Last start Top 3 within <= 1.5L (struck form) +
+        lightweight (<= 122 lb) + strong closing sectional (rank_sec400 <= 4 & best_last_sec <= 22.8,
+        or Replay Bot relative burst >= 0.40s faster than race, or Replay strong_closer & <= 23.0s) +
+        competitive GS score (within 3.0 pts of GS #5, floor 6.0) + market-respected odds (<= 12.0).
+    Requires no active health/vet risk and honors HV wide+heavy veto.
     """
     if df_runners.empty:
         return {"reasons": pd.Series("", index=df_runners.index, dtype=object), "selected_no": None}
@@ -871,6 +966,13 @@ def evaluate_pick5_sleeper_candidates(
             df_runners.get("best_last_sec", pd.Series(99.0, index=df_runners.index)), errors="coerce"
         ).fillna(99.0)
         rank_sec_series = best_sec_tmp.rank(ascending=True, method="min").fillna(99).astype(int)
+
+    gs_all = pd.to_numeric(
+        df_runners.get("gs_score", pd.Series(0.0, index=df_runners.index)), errors="coerce"
+    ).fillna(0.0)
+    gs_sorted = sorted(gs_all.tolist(), reverse=True)
+    gs_5th = float(gs_sorted[4]) if len(gs_sorted) > 4 else (float(gs_sorted[-1]) if gs_sorted else 0.0)
+    peaking_min_gs = max(6.0, gs_5th - 3.0)
 
     qualifying_rows = []
     for row_idx, row in df_runners.iterrows():
@@ -892,24 +994,48 @@ def evaluate_pick5_sleeper_candidates(
             continue
 
         b_sec = float(pd.to_numeric(row.get("best_last_sec", 99.0), errors="coerce") or 99.0)
-        if b_sec >= 90.0:
-            continue
-
         r_sec = int(rank_sec_series.loc[row_idx])
-        if r_sec > 4:
-            continue
 
         clean_name = str(row.get("clean_name") or row.get("name") or "").strip().upper()
         td = tf.get(clean_name) or {}
         t_speed = float(pd.to_numeric(td.get("best_trial_speed_diff", 0.0), errors="coerce") or 0.0)
 
         matched = []
-        if t_speed >= 0.80 and wt <= 120.0:
-            matched.append("TRIAL_SPEED_LIGHTWEIGHT_OUTLIER")
+        if b_sec < 90.0 and r_sec <= 4:
+            if t_speed >= 0.80 and wt <= 120.0:
+                matched.append("TRIAL_SPEED_LIGHTWEIGHT_OUTLIER")
 
-        gear_str = str(row.get("horse_gear", "") or "").upper()
-        if re.search(r"(?<![A-Z])B1\b", gear_str):
-            matched.append("B1_TOP4_SECTIONAL")
+            gear_str = str(row.get("horse_gear", "") or "").upper()
+            if re.search(r"(?<![A-Z])B1\b", gear_str):
+                matched.append("B1_TOP4_SECTIONAL")
+
+        # 3rd qualifier: PEAKING_SECTIONAL_LIGHTWEIGHT
+        last_sum = str(row.get("last_run_summary") or "").strip()
+        is_deb_row = "debutant" in last_sum.lower()
+        m_fin = re.search(r"Fin\s+0*(\d+)", last_sum, re.IGNORECASE)
+        last_fin = int(m_fin.group(1)) if m_fin else None
+        last_lbw = parse_lbw_lengths(last_sum)
+        struck_form = (
+            (not is_deb_row)
+            and (last_fin is not None)
+            and (last_fin <= 3)
+            and ((last_lbw <= 1.5) or (last_fin == 1))
+        )
+        if struck_form and wt <= 122.0:
+            rp_diff_raw = row.get("bot_replay_last400_diff", td.get("bot_replay_last400_diff"))
+            rp_diff = float(pd.to_numeric(rp_diff_raw, errors="coerce")) if rp_diff_raw is not None else np.nan
+            rp_sc = bool(row.get("bot_replay_strong_closer", False)) or bool(td.get("bot_replay_strong_closer", False))
+            has_great_sec = (
+                (b_sec <= 22.8 and r_sec <= 4)
+                or (np.isfinite(rp_diff) and rp_diff >= 0.40)
+                or (rp_sc and b_sec <= 23.0)
+            )
+            gs_val_cand = float(pd.to_numeric(row.get("gs_score", 0.0), errors="coerce") or 0.0)
+            win_odds_cand = float(pd.to_numeric(row.get("win_odds", 0.0), errors="coerce") or 0.0)
+            odds_missing_cand = bool(row.get("odds_missing", False)) or (win_odds_cand <= 0.0)
+            market_ok = (0.0 < win_odds_cand <= 12.0) or (odds_missing_cand and gs_val_cand >= max(7.0, gs_5th - 2.0))
+            if has_great_sec and gs_val_cand >= peaking_min_gs and market_ok:
+                matched.append("PEAKING_SECTIONAL_LIGHTWEIGHT")
 
         if matched:
             reason_code = "+".join(matched)

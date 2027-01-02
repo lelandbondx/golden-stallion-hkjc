@@ -1058,6 +1058,29 @@ def _extract_replay_features(prior_rows: list[dict[str, str]]) -> dict[str, Any]
     _set_if_present(out, "bot_replay_win_odds", parse_float(latest.get("win_odds")))
     _set_if_present(out, "bot_replay_last400_sec", parse_float(latest.get("horse_last_400m_sec")))
     _set_if_present(out, "bot_replay_race_last400_sec", parse_float(latest.get("race_last_400m_sec")))
+
+    # Aggregate strictly-prior verified Replay Bot final-400m sectionals & relative bursts
+    # (meeting_date < target_date is already guaranteed by the caller's prior_rows filter).
+    valid_secs: list[float] = []
+    valid_diffs: list[float] = []
+    for row in sorted_rows:
+        hs = parse_float(row.get("horse_last_400m_sec"))
+        rs = parse_float(row.get("race_last_400m_sec"))
+        if hs is not None and 10.0 < hs < 40.0:
+            valid_secs.append(hs)
+            if rs is not None and 10.0 < rs < 40.0:
+                valid_diffs.append(round(rs - hs, 3))
+    if valid_secs:
+        _set_if_present(out, "bot_replay_best_last400_sec", round(min(valid_secs), 3))
+    latest_hs = parse_float(latest.get("horse_last_400m_sec"))
+    latest_rs = parse_float(latest.get("race_last_400m_sec"))
+    if latest_hs is not None and latest_rs is not None and 10.0 < latest_hs < 40.0 and 10.0 < latest_rs < 40.0:
+        _set_if_present(out, "bot_replay_last400_diff", round(latest_rs - latest_hs, 3))
+    if valid_diffs:
+        _set_if_present(out, "bot_replay_best_last400_diff", round(max(valid_diffs), 3))
+    if "strong_closer" in flags_list:
+        out["bot_replay_strong_closer"] = True
+
     _set_if_present(out, "bot_replay_clearance_text", clean_val(latest.get("clearance_required")))
     _set_if_present(out, "bot_replay_vet_finding", clean_val(latest.get("vet_finding")))
     _set_if_present(out, "bot_replay_source", clean_val(latest.get("source")))
@@ -1718,6 +1741,27 @@ def apply_live_bot_runner_overlays(
                 df_runners.at[idx, "latest_vet_note"] = req_note
 
         if use_replay:
+            # Merge live, point-in-time Replay Bot final-400m sectionals into best_last_sec
+            # so runners missing from historical sectionals (99.0) or setting newer bursts are up to date.
+            rp_best_sec = parse_float(bf.get("bot_replay_best_last400_sec"))
+            if rp_best_sec is None:
+                rp_best_sec = parse_float(bf.get("bot_replay_last400_sec"))
+            if rp_best_sec is not None and 10.0 < rp_best_sec < 40.0 and "best_last_sec" in df_runners.columns:
+                cur_bls = parse_float(df_runners.at[idx, "best_last_sec"])
+                if cur_bls is None or cur_bls <= 10.0 or rp_best_sec < cur_bls:
+                    df_runners.at[idx, "best_last_sec"] = rp_best_sec
+
+            rp_last_diff = parse_float(bf.get("bot_replay_last400_diff"))
+            if rp_last_diff is not None:
+                if "bot_replay_last400_diff" not in df_runners.columns:
+                    df_runners["bot_replay_last400_diff"] = np.nan
+                df_runners.at[idx, "bot_replay_last400_diff"] = rp_last_diff
+
+            if bf.get("bot_replay_strong_closer") is True:
+                if "bot_replay_strong_closer" not in df_runners.columns:
+                    df_runners["bot_replay_strong_closer"] = False
+                df_runners.at[idx, "bot_replay_strong_closer"] = True
+
             has_health = bool(df_runners.at[idx, "has_health_risk"]) if "has_health_risk" in df_runners.columns else False
             clearance_text = str(bf.get("bot_replay_clearance_text") or "").strip()
             vet_finding = str(bf.get("bot_replay_vet_finding") or "").strip().lower()

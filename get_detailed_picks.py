@@ -199,6 +199,14 @@ def run():
         
         # Scale debutant penalty (strictly zero race starts; never flag horses with an actual last_run_summary/last_run_date):
         is_debutant = (recent_pos == 7.0) & (recent_win == 0.0) & (~has_actual_last_run)
+        from monitoring.contracts import compute_effective_form_pos
+        effective_form_pos = compute_effective_form_pos(
+            df_runners=df_runners,
+            recent_pos=recent_pos,
+            parsed_last_fin=parsed_last_fin,
+            is_debutant=is_debutant,
+            vet_issue=vet_issue,
+        )["effective_form_pos"]
         debutant_penalty_val = np.where(is_debutant, -0.05, 0.0)
         if class_int == 5:
             debutant_penalty_val = debutant_penalty_val * 0.5
@@ -281,10 +289,10 @@ def run():
             df_runners, race_horse_memory = apply_live_bot_runner_overlays(df_runners, trial_features, None)
         except Exception as e:
             print("Warning in apply_live_bot_runner_overlays:", e)
-        # False Favorite Penalty: -3.0% only if odds < 5.0 / implied > 20%, recent_pos > 6.0, no class drop, and run is not excused
+        # False Favorite Penalty: -3.0% only if odds < 5.0 / implied > 20%, effective_form_pos > 6.0, no class drop, and run is not excused
         false_fav_penalty = np.where(
             ((df_runners['implied_prob'] > 0.20) | ((df_runners['win_odds'] > 0) & (df_runners['win_odds'] < 5.0))) & 
-            (recent_pos > 6.0) & 
+            (effective_form_pos > 6.0) & 
             (class_drop <= 0) & 
             (~df_runners['had_excuse']), 
             -0.03, 
@@ -514,7 +522,7 @@ def run():
 
         # Weight-Spread Agility Escalator: When weight gap >= 14 lbs, boost in-form lightweights (<= 122 lbs)
         weight_spread = actual_weights.max() - actual_weights.min() if len(actual_weights) > 0 else 0
-        is_in_form_lightweight = (actual_weights <= 122) & (recent_pos <= 5.0) & (vet_issue == 0) & (weight_spread >= 14)
+        is_in_form_lightweight = (actual_weights <= 122) & (effective_form_pos <= 5.0) & (vet_issue == 0) & (weight_spread >= 14)
         lightweight_agility_boost = np.where(is_in_form_lightweight, 0.025, 0.0)
 
         # Sha Tin Long Straight Closer Boost (Turf races >= 1200m at Sha Tin only)
@@ -528,11 +536,11 @@ def run():
         # Non-First Start for New Trainer with Good Rating (1.5% Boost)
         good_rating_thresh = 38 if class_int == 5 else 50
         is_good_rating = (df_runners.get('rtg', 40) >= good_rating_thresh) | (pd.to_numeric(df_runners.get('horse_rating', 40), errors='coerce').fillna(40) >= good_rating_thresh)
-        is_settled_stable_horse = is_good_rating & (recent_pos <= 6.0) & (vet_issue == 0) & (~is_debutant)
+        is_settled_stable_horse = is_good_rating & (effective_form_pos <= 6.0) & (vet_issue == 0) & (~is_debutant)
         trainer_transfer_2nd_up_boost = np.where(is_settled_stable_horse, 0.015, 0.0)
 
         # Fresh Horses Distance Fitness Sweet Spot (within 250m of optimal distance with form) (1.5% Boost)
-        is_fit_fresh = (recent_pos <= 5.0) & (vet_issue == 0) & (
+        is_fit_fresh = (effective_form_pos <= 5.0) & (vet_issue == 0) & (
             (df_runners.get('distance_win_rate', 0) > 0) | 
             (distance >= 1400) |
             (pd.to_numeric(df_runners.get('days_since_last_run', 0), errors='coerce').fillna(0) >= 28)
@@ -589,7 +597,7 @@ def run():
 
         # Early-Season 2nd-Up Peak Fitness Sweet Spot (+2.0% Boost for horses with 1 run 14-35 days ago)
         days_since = pd.to_numeric(df_runners.get('days_since_last_run', 0), errors='coerce').fillna(0)
-        is_second_up_fitness = (days_since >= 14) & (days_since <= 35) & (recent_pos <= 6.0) & (vet_issue == 0) & (~is_debutant)
+        is_second_up_fitness = (days_since >= 14) & (days_since <= 35) & (effective_form_pos <= 6.0) & (vet_issue == 0) & (~is_debutant)
         second_up_fitness_boost = np.where(is_second_up_fitness, 0.02, 0.0)
 
         # Cumulative Closer Boost Ceiling: Cap all stacked closer multipliers at +2.0% max at Happy Valley, +3.5% at Sha Tin
@@ -698,7 +706,7 @@ def run():
             df_runners['kelly_stake'] = df_runners['kelly_stake'] * 0.5
             
         # MANDATES & 5-HORSE SELECTION CARD ARCHITECTURE:
-        from monitoring.contracts import evaluate_exotic_class_droppers
+        from monitoring.contracts import evaluate_exotic_class_droppers, evaluate_pick5_sleeper_candidates
         exotic_cd = evaluate_exotic_class_droppers(df_runners)
         df_runners['is_exotic_class_dropper'] = exotic_cd['mask']
         df_runners['is_tierce_class_dropper'] = df_runners['no'].isin(exotic_cd['tierce_dropper_nos'])
@@ -712,12 +720,21 @@ def run():
         
         true_p5_fallback = df_sorted_gs.iloc[4] if len(df_sorted_gs) > 4 else df_sorted_gs.iloc[-1]
         
-        # Pick 5 is highest EV survivor (or qualified Longshot Exotic Class Dropper) not wide+heavy vetoed,
+        # Pick 5 is highest EV survivor (or qualified Longshot Exotic Class Dropper / Pick 5 Sleeper Qualifier) not wide+heavy vetoed,
         # filtered by Ronan's Outlier Rule: Scrap massive outliers with low AI confidence in favor of True 5th.
         top4_nos = [p1['no']]
         if p2 is not None: top4_nos.append(p2['no'])
         if p3 is not None: top4_nos.append(p3['no'])
         if p4 is not None: top4_nos.append(p4['no'])
+
+        p5_qual = evaluate_pick5_sleeper_candidates(
+            df_runners,
+            top4_nos=top4_nos,
+            trial_features=trial_features,
+            is_hv=is_hv,
+            race_no=race.get('race_no', 0),
+        )
+        df_runners['pick5_qualifier_reason'] = p5_qual['reasons']
         
         rem = df_runners[~df_runners['no'].isin(top4_nos)].copy()
         if is_hv:
@@ -734,6 +751,8 @@ def run():
                 p5 = key_runner_rem.sort_values(by='gs_score', ascending=False).iloc[0]
             elif not rem_droppers.empty:
                 p5 = rem_droppers.sort_values(by='gs_score', ascending=False).iloc[0]
+            elif p5_qual['selected_no'] is not None:
+                p5 = df_runners[df_runners['no'] == p5_qual['selected_no']].iloc[0]
             else:
                 best_sleeper = rem_eligible.sort_values(by='value_diff', ascending=False).iloc[0]
                 s_odds = float(best_sleeper.get('win_odds', 20.0))
